@@ -312,19 +312,7 @@ def sprite_table() -> dict:
         if row.get("status") == "no_sprite" or not filename:
             table[sid] = {"path": "", "status": row.get("status") or "no_sprite", "character_id": row.get("character_id")}
             continue
-        # C01 F01 still shows a green hair-tie fringe in both the original and
-        # the current clean pass. Keep the C01 sheets already in the game until
-        # the replacement lands, and do not ship that fringe.
-        if filename.startswith("C01_protagonist__F01"):
-            table[sid] = {
-                "path": "res://assets/sprites/C01_protagonist__F04__P01__E01__r02.png",
-                "status": "held_for_clean_replacement",
-                "character_id": row.get("character_id"),
-                "cleaned": False,
-                "note": "F01 still has a green hair-tie fringe. Using the current C01 sheet until the replacement lands.",
-            }
-            continue
-        use_clean = clean.is_dir() and (clean / filename).is_file() and not filename.startswith("C01_")
+        use_clean = clean.is_dir() and (clean / filename).is_file()
         table[sid] = {
             "path": f"res://assets/sprites/{filename}",
             "status": row.get("status"),
