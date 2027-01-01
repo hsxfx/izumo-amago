@@ -7,6 +7,7 @@ signal title_requested
 var backdrop: AdvBackdrop
 var characters: CharacterLayer
 var dialogue: DialogueBox
+var glossary_popup: GlossaryPopup
 var history_panel: PanelContainer
 var history_label: Label
 var help_panel: PanelContainer
@@ -24,12 +25,14 @@ func _init() -> void:
 	add_child(characters)
 	dialogue = DialogueBox.new()
 	add_child(dialogue)
+	glossary_popup = GlossaryPopup.new()
+	add_child(glossary_popup)
 	history_panel = _overlay_panel()
 	history_label = AdvTheme.label("", 18, AdvTheme.PAPER, true)
 	history_panel.add_child(history_label)
 	add_child(history_panel)
 	help_panel = _overlay_panel()
-	var help := AdvTheme.label("点击或按空格：先显示全文，再进入下一句。\n自动：全文出现后稍候前进。\n跳过：快进到选择或结束。\n隐藏：收起对话框，再点一次恢复。\n回看：查看已经读过的句子。", 18, AdvTheme.PAPER, true)
+	var help := AdvTheme.label("点击或按空格：先显示全文，再进入下一句。\n标出的词可以点开或悬停查看。\n自动：全文出现后稍候前进。\n跳过：快进到选择或结束。\n隐藏：收起对话框，再点一次恢复。\n回看：查看已经读过的句子。", 18, AdvTheme.PAPER, true)
 	help_panel.add_child(help)
 	add_child(help_panel)
 	history_panel.visible = false
@@ -40,6 +43,8 @@ func _init() -> void:
 	dialogue.hide_requested.connect(_toggle_hide)
 	dialogue.history_requested.connect(_toggle_history)
 	dialogue.title_requested.connect(func(): title_requested.emit())
+	dialogue.glossary_requested.connect(_open_glossary)
+	dialogue.layout_requested.connect(_layout)
 	resized.connect(_layout)
 	set_process(true)
 	set_process_unhandled_input(true)
@@ -99,7 +104,14 @@ func _on_ended(reason: String) -> void:
 		title_requested.emit()
 
 
+func _open_glossary(entry_id: String, anchor: Vector2) -> void:
+	glossary_popup.open_entry(entry_id, anchor, Rect2(Vector2.ZERO, size))
+
+
 func _on_advance() -> void:
+	if glossary_popup.visible:
+		glossary_popup.visible = false
+		return
 	if history_panel.visible:
 		history_panel.visible = false
 		return
@@ -111,6 +123,9 @@ func _on_advance() -> void:
 		return
 	if dialogue.is_revealing():
 		dialogue.reveal_all()
+		return
+	if dialogue.advance_page():
+		_layout()
 		return
 	if AudioDirector != null:
 		AudioDirector.play_ui("click")
@@ -158,7 +173,7 @@ func _process(delta: float) -> void:
 		else:
 			_skip = false
 		return
-	if dialogue.is_auto() and not dialogue.is_revealing() and Game.runner.view().get("choices", []).is_empty():
+	if dialogue.is_auto() and not dialogue.is_revealing() and not dialogue.has_more_pages() and Game.runner.view().get("choices", []).is_empty():
 		_auto_wait += delta
 		if _auto_wait >= 1.15:
 			_auto_wait = 0.0

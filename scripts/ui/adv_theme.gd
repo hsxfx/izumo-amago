@@ -1,7 +1,6 @@
 class_name AdvTheme
 extends RefCounted
-## Visual tokens for the 出云尼子 ADV shell. Ink, vermillion, and warm paper —
-## not a flat purple CRPG panel.
+## Visual tokens for the 出云尼子 ADV. Ink, vermillion, and warm paper.
 
 const INK := Color("10141b")
 const LACQUER := Color("171c24")
@@ -15,19 +14,42 @@ const GOLD_SOFT := Color("e0c48a")
 const LINE := Color("3a3328")
 const CHOICE := Color("1d2430")
 const CHOICE_HOVER := Color("2a3344")
+const NARRATION := Color("e7dcc6")
+const DIALOGUE := Color("f6efe2")
+const EMPHASIS := Color("f0d7a2")
 
 static var font: Font
+static var font_bold: Font
+static var font_serif: Font
 
 
 static func ensure_font() -> Font:
 	if font != null:
 		return font
-	var path := "res://fonts/NotoSansSC-Regular.subset.ttf"
-	if ResourceLoader.exists(path) or FileAccess.file_exists(path):
-		font = load(path)
-	if font == null:
-		font = ThemeDB.fallback_font
+	font = _load_font("res://fonts/IzumoSans-Regular.ttf")
 	return font
+
+
+static func ensure_bold() -> Font:
+	if font_bold != null:
+		return font_bold
+	font_bold = _load_font("res://fonts/IzumoSans-Bold.ttf")
+	return font_bold
+
+
+static func ensure_serif() -> Font:
+	if font_serif != null:
+		return font_serif
+	font_serif = _load_font("res://fonts/IzumoSerif-Regular.ttf")
+	return font_serif
+
+
+static func _load_font(path: String) -> Font:
+	if ResourceLoader.exists(path) or FileAccess.file_exists(path):
+		var loaded := load(path)
+		if loaded is Font:
+			return loaded
+	return ThemeDB.fallback_font
 
 
 static func apply_to(control: Control) -> void:
@@ -39,10 +61,10 @@ static func apply_to(control: Control) -> void:
 	ThemeDB.fallback_font = f
 
 
-static func label(text: String, size: int, color: Color, wrap := false) -> Label:
+static func label(text: String, size: int, color: Color, wrap := false, bold := false) -> Label:
 	var l := Label.new()
 	l.text = text
-	l.add_theme_font_override("font", ensure_font())
+	l.add_theme_font_override("font", ensure_bold() if bold else ensure_font())
 	l.add_theme_font_size_override("font_size", size)
 	l.add_theme_color_override("font_color", color)
 	l.language = "zh"
@@ -105,7 +127,7 @@ static func button(text: String, cb: Callable, compact := false) -> Button:
 	b.add_theme_color_override("font_hover_color", GOLD_SOFT)
 	b.add_theme_color_override("font_pressed_color", GOLD)
 	var normal := StyleBoxFlat.new()
-	normal.bg_color = Color(0.12, 0.14, 0.18, 0.0)
+	normal.bg_color = Color(0.10, 0.09, 0.09, 0.0)
 	normal.content_margin_left = 12
 	normal.content_margin_right = 12
 	normal.content_margin_top = 6
@@ -125,20 +147,13 @@ static func button(text: String, cb: Callable, compact := false) -> Button:
 
 static func panel_style() -> StyleBoxFlat:
 	var s := StyleBoxFlat.new()
-	s.bg_color = Color(0.09, 0.11, 0.14, 0.94)
-	s.border_color = Color(0.77, 0.63, 0.36, 0.55)
-	s.border_width_left = 1
-	s.border_width_right = 1
-	s.border_width_top = 1
-	s.border_width_bottom = 1
-	s.corner_radius_top_left = 4
-	s.corner_radius_top_right = 4
-	s.corner_radius_bottom_left = 4
-	s.corner_radius_bottom_right = 4
+	s.bg_color = Color(0.08, 0.07, 0.07, 0.96)
+	s.border_color = Color(0.77, 0.63, 0.36, 0.7)
+	s.set_border_width_all(1)
 	s.content_margin_left = 22
 	s.content_margin_right = 22
 	s.content_margin_top = 16
 	s.content_margin_bottom = 12
-	s.shadow_color = Color(0, 0, 0, 0.35)
-	s.shadow_size = 10
+	s.shadow_color = Color(0, 0, 0, 0.4)
+	s.shadow_size = 12
 	return s

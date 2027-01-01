@@ -10,6 +10,7 @@ var title: TitleScreen
 var stage: AdvStage
 var _capture_dir := ""
 var _capture_tag := ""
+var _capture_review := false
 
 
 func _ready() -> void:
@@ -43,7 +44,9 @@ func _ready() -> void:
 	_apply_orientation()
 	_show_title()
 	_parse_args()
-	if _capture_dir != "":
+	if _capture_dir != "" and _capture_review:
+		_run_review_capture.call_deferred()
+	elif _capture_dir != "":
 		_run_capture.call_deferred()
 	elif "--smoke-test" in OS.get_cmdline_user_args():
 		_smoke.call_deferred()
@@ -58,6 +61,8 @@ func _parse_args() -> void:
 			_capture_dir = arg.substr("--capture-dir=".length())
 		elif arg.begins_with("--capture-tag="):
 			_capture_tag = arg.substr("--capture-tag=".length())
+		elif arg == "--capture-review":
+			_capture_review = true
 
 
 func _apply_orientation() -> void:
@@ -235,6 +240,90 @@ func _run_capture() -> void:
 	stage.dialogue.reveal_all()
 	await _wait_frames(4)
 	await _save_shot("play-full")
+	get_tree().quit(0)
+
+
+func _run_review_capture() -> void:
+	DirAccess.make_dir_recursive_absolute(_capture_dir)
+	await _wait_frames(8)
+	await _save_shot("title")
+	_start_demo()
+	await _wait_frames(4)
+	# Advance to the first line that names 钵屋众, then catch it mid-reveal.
+	var guard := 0
+	while Game.runner.active and guard < 12:
+		guard += 1
+		if str(Game.runner.view().get("text", "")).find("钵屋众") >= 0:
+			break
+		if stage.dialogue.is_revealing():
+			stage.dialogue.reveal_all()
+		if stage.dialogue.has_more_pages():
+			stage.dialogue.advance_page()
+		else:
+			Game.runner.advance()
+		await _wait_frames(2)
+	await get_tree().create_timer(1.15).timeout
+	await _save_shot("play-streaming")
+	stage.dialogue.reveal_all()
+	await _wait_frames(4)
+	await _save_shot("play-finished")
+	stage.dialogue.open_first_term()
+	await _wait_frames(6)
+	await _save_shot("play-glossary")
+	stage.glossary_popup.visible = false
+	# Spoken line with the child bust, then a long paginated line, then the choice.
+	var guard2 := 0
+	while Game.runner.active and guard2 < 24:
+		guard2 += 1
+		var view := Game.runner.view()
+		if str(view.get("speaker_name", "")).find("小七") >= 0 and str(view.get("sprite", "")).begins_with("SPR_C01"):
+			break
+		if stage.dialogue.is_revealing():
+			stage.dialogue.reveal_all()
+		if stage.dialogue.has_more_pages():
+			stage.dialogue.advance_page()
+		elif Game.runner.view().get("choices", []).is_empty():
+			Game.runner.advance()
+		else:
+			break
+		await _wait_frames(2)
+	stage.dialogue.reveal_all()
+	await _wait_frames(4)
+	await _save_shot("play-spoken")
+	var guard3 := 0
+	while Game.runner.active and guard3 < 24:
+		guard3 += 1
+		if str(Game.runner.view().get("text", "")).begins_with("【演义旁观】"):
+			break
+		if stage.dialogue.is_revealing():
+			stage.dialogue.reveal_all()
+		if stage.dialogue.has_more_pages():
+			stage.dialogue.advance_page()
+		elif Game.runner.view().get("choices", []).is_empty():
+			Game.runner.advance()
+		else:
+			break
+		await _wait_frames(2)
+	stage.dialogue.reveal_all()
+	await _wait_frames(4)
+	await _save_shot("play-page")
+	var guard4 := 0
+	while Game.runner.active and guard4 < 40:
+		guard4 += 1
+		if not Game.runner.view().get("choices", []).is_empty() and not stage.dialogue.has_more_pages():
+			break
+		if stage.dialogue.is_revealing():
+			stage.dialogue.reveal_all()
+		if stage.dialogue.has_more_pages():
+			stage.dialogue.advance_page()
+		elif Game.runner.view().get("choices", []).is_empty():
+			Game.runner.advance()
+		else:
+			break
+		await _wait_frames(2)
+	stage.dialogue.reveal_all()
+	await _wait_frames(4)
+	await _save_shot("play-choice")
 	get_tree().quit(0)
 
 
