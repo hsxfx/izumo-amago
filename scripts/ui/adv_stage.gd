@@ -272,8 +272,14 @@ func _layout() -> void:
 		panel.size = Vector2(_safe.size.x - side * 2.0, dialogue.position.y - _safe.position.y - 28.0)
 	if settings_panel != null:
 		var panel_w := minf(420.0, _safe.size.x - side * 2.0)
-		settings_panel.position = Vector2(_safe.position.x + side, _safe.position.y + 24.0)
-		settings_panel.size = Vector2(panel_w, 220.0)
+		var panel_h := 220.0
+		var panel_top := _safe.position.y + 24.0
+		# Stay above the dialogue box so the line being read remains visible.
+		var room := dialogue.position.y - panel_top - 16.0
+		if room > 120.0:
+			panel_h = minf(panel_h, room)
+		settings_panel.position = Vector2(_safe.position.x + side, panel_top)
+		settings_panel.size = Vector2(panel_w, panel_h)
 
 
 func _safe_rect() -> Rect2:

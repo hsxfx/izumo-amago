@@ -166,9 +166,11 @@ func _layout_overlays() -> void:
 	if root_ui == null:
 		return
 	var portrait := root_ui.size.y > root_ui.size.x
-	var width := 360.0 if portrait else 440.0
+	var width := 360.0 if portrait else 400.0
 	if settings_panel != null:
-		settings_panel.position = Vector2(24, 24)
+		# Landscape title, subtitle, and menu sit on the left. Keep the volume panel off them.
+		var panel_x := 24.0 if portrait else maxf(24.0, root_ui.size.x - width - 36.0)
+		settings_panel.position = Vector2(panel_x, 24.0)
 		settings_panel.size = Vector2(width, 230)
 	if route_panel != null:
 		route_panel.position = Vector2(24, 80)
@@ -344,6 +346,10 @@ func _run_review_capture() -> void:
 	stage.dialogue.reveal_all()
 	await _wait_frames(4)
 	await _save_shot("play-finished")
+	stage.open_settings()
+	await _wait_frames(4)
+	await _save_shot("play-settings-line")
+	stage.settings_panel.hide_panel()
 	stage.dialogue.open_first_term()
 	await _wait_frames(6)
 	await _save_shot("play-glossary")
