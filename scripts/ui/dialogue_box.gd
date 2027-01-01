@@ -255,9 +255,66 @@ func text_fits_above_controls() -> bool:
 	if body == null or controls == null or not visible:
 		return true
 	if body.get_parsed_text().strip_edges() == "":
-		return true
+		return _choices_fit_above_controls()
+	# Page line boxes stay the finished height while the line is still streaming.
+	var text_h := page_text_height()
+	if not _portrait:
+		if body.size.y > 1.0 and body.size.y + 1.0 < text_h:
+			return false
+		var text_bottom := body.global_position.y + text_h
+		var rule_y := global_position.y + size.y - FOOTER
+		if text_bottom > rule_y - 4.0:
+			return false
+		return _choices_fit_above_controls()
 	var text_bottom := body.global_position.y + body.get_content_height()
-	return text_bottom <= controls.global_position.y - 6.0
+	if text_bottom > controls.global_position.y - 6.0:
+		return false
+	return _choices_fit_above_controls()
+
+
+func page_text_height() -> float:
+	## Height of the current page's lines, without the unused separation under the last line.
+	if body != null and body.size.x > 8.0 and body.get_line_count() > 0:
+		var last := body.get_line_count() - 1
+		return maxf(1.0, body.get_line_offset(last) + float(body.get_line_height(last)) - LINE_GAP)
+	var lines := maxi(1, _page_plain().split("\n").size())
+	var font := _body_font()
+	var font_size := _body_size()
+	return float(lines) * font.get_height(font_size) + float(maxi(0, lines - 1)) * LINE_GAP
+
+
+func fitted_height() -> float:
+	## Landscape height for the current page. Streaming uses the finished page, not the revealed prefix.
+	var h := 26.0
+	if name_plate.visible:
+		var name_h := name_plate.get_combined_minimum_size().y
+		if name_plate.size.y > 1.0:
+			name_h = maxf(name_h, name_plate.size.y)
+		h += maxf(34.0, name_h) + 12.0
+	h += page_text_height()
+	# Leave the last line above the footer rule, without reserving another blank line.
+	h += 8.0
+	if choice_box.visible and choice_box.get_child_count() > 0:
+		h += 12.0
+		var choice_h := choice_box.get_combined_minimum_size().y
+		if choice_box.size.y > choice_h:
+			choice_h = choice_box.size.y
+		if choice_h < 8.0:
+			for child in choice_box.get_children():
+				if child is Button:
+					choice_h += maxf(52.0, (child as Button).custom_minimum_size.y) + 8.0
+			if choice_h > 0.0:
+				choice_h -= 8.0
+		h += choice_h
+	h += FOOTER
+	return ceilf(h)
+
+
+func _choices_fit_above_controls() -> bool:
+	if choice_box == null or not choice_box.visible or choice_box.get_child_count() == 0:
+		return true
+	var choice_bottom := choice_box.global_position.y + choice_box.size.y
+	return choice_bottom <= controls.global_position.y - 6.0
 
 
 func reflow() -> void:

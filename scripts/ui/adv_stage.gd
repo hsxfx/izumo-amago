@@ -222,13 +222,21 @@ func _layout() -> void:
 	var side := 16.0 if portrait else 36.0
 	dialogue.size = Vector2(_safe.size.x - side * 2.0, 180.0)
 	dialogue.reflow()
-	var box_h := dialogue.preferred_height(portrait)
-	var min_h := 204.0 if portrait else 176.0
 	var max_h := size.y * (0.72 if portrait else 0.62)
+	var box_h := dialogue.preferred_height(portrait)
+	var min_h := 204.0 if portrait else 148.0
+	if not portrait:
+		# Landscape follows the current page instead of keeping a fixed empty band.
+		box_h = dialogue.fitted_height()
 	box_h = clampf(box_h, min_h, max_h)
 	dialogue.position = Vector2(_safe.position.x + side, _safe.position.y + _safe.size.y - box_h - 12.0)
 	dialogue.size = Vector2(_safe.size.x - side * 2.0, box_h)
 	dialogue.reflow()
+	if not portrait:
+		box_h = clampf(dialogue.fitted_height(), min_h, max_h)
+		dialogue.position = Vector2(_safe.position.x + side, _safe.position.y + _safe.size.y - box_h - 12.0)
+		dialogue.size = Vector2(_safe.size.x - side * 2.0, box_h)
+		dialogue.reflow()
 	# If wrapping still needs more room, grow the box so the last line stays above the controls.
 	var guard := 0
 	while not dialogue.text_fits_above_controls() and box_h < max_h and guard < 8:
