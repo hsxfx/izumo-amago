@@ -1,0 +1,815 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L09_S04",
+  "volume_id": "ACT01_LOOP09",
+  "title": "苏格兰场外围听风与初次尝到借刀甜头",
+  "source_file": "loop_09_v2_fixed.json",
+  "source_drive_id": "1ASEFefbJvKy7ZdT7eO6tj6gm44Q4tl9_",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L09_S04_N001",
+  "default_background": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+  "prev_scene": "ACT01_L09_S03",
+  "next_scene": "ACT01_L09_S05",
+  "historical_date": "1881年11月19日 15:30–18:00",
+  "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+  "bgm_id": "bgm_whitehall_whisper_cold",
+  "tooltips": [
+    {
+      "term": "白厅外围巡警酒馆（Whitehall Police Tavern）",
+      "category": "伦敦暗面地理",
+      "protagonist_note": "紧挨苏格兰场后街的廉价小酒馆，装潢破烂却消息最灵通。巡警交班后喝下半品脱苦啤，总忍不住吹嘘警长刚拍板的案情，是底层掮客免费听风的绝佳耳朵。"
+    },
+    {
+      "term": "苏格兰场内部派系倾轧",
+      "category": "警界生态",
+      "protagonist_note": "雷斯垂德与格雷格森表面同僚，私下为了抢功恨不得互相绊倒。劳里斯顿花园街的血字谜案案把雷斯垂德逼到墙角，他比谁都急需一桩“干净利落”的结案来挽回颜面。"
+    },
+    {
+      "term": "素数账本的幕后视线",
+      "category": "核心暗线伏笔",
+      "protagonist_note": "三号码头刚被抄，侧门外就出现了看一眼囚车便离去的体面黑大衣绅士。我这招借刀虽甩掉了苏格兰场，却也在不知不觉间踩到了伦敦最深那张蛛网的边缘。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L09_S04_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "下午三点半，我拐进白教堂僻静水泵房外，拿冷水搓掉斗篷下摆的泥块和煤灰，把划破的右手袖口卷进里衬，跳上开往白厅的公共马车。",
+      "next": "L09_S04_N002",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "四点刚过，我推开苏格兰场侧门对面「黑犬酒馆」油腻的木门。壁炉煤烟混着廉价麦芽酒气扑面而来，我压低破软呢帽檐缩进最阴暗的墙角。",
+      "next": "L09_S04_N003",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L09_S04_N003",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "酒馆老板胖奥利弗",
+      "text": "（擦着一只豁口锡杯，斜眼打量我湿漉漉的破斗篷）哟，这位客人浑身一股泰晤士河泥腥味儿。喝点什么？先说好，小店不赊账。",
+      "next": "L09_S04_N004",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N004",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（右手把两枚铜便士按在油腻柜台上，左手死死插在斗篷内袋里）一杯温姜啤，烫点儿。刚替律所去东区送完催租单，差点没把老命冻在码头上。",
+      "next": "L09_S04_N005",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L09_S04_N005",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "酒馆老板胖奥利弗",
+      "text": "（收起便士，嗤笑一声把温姜啤推过来）律所跑腿的？那您可算赶巧了，听说苏格兰场今儿下午刚从东区码头押回来一车狠角色，整条白厅街都在传呢！",
+      "next": "L09_S04_N006",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N006",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "来得正好！这间黑犬酒馆离苏格兰场侧门不到五十步，巡警交完班都爱钻进来灌半品脱苦啤。只要坐这儿等十分钟，风声自己就会飘进耳朵里。",
+      "next": "L09_S04_N007",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L09_S04_N007",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我端着温姜啤坐回靠窗阴影，刚抿了两口驱寒，酒馆木门便被砰地撞开，一股凛冽寒风卷着两名身穿深蓝警服的巡警灌了进来。",
+      "next": "L09_S04_N008",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L09_S04_N008",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警汤姆",
+      "text": "（扯松领口拍掉肩上雾水，大嗓门嚷嚷）奥利弗，两大杯黑苦啤，烤两片咸牛肉！妈的，莱姆豪斯三号码头那鬼地方能把人骨头缝都冻裂！",
+      "next": "L09_S04_N008A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N008A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "酒馆老板胖奥利弗",
+      "text": "（麻利地端出两大杯冒白沫的黑苦啤，凑过去挤眉弄眼）哟，汤姆爷，小贝尔，刚才侧门那辆囚车塞得满满当当，真是克勒肯维尔杀警案的真凶？这回雷斯垂德警长可算扬眉吐气了！",
+      "next": "L09_S04_N009",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N009",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻巡警小贝尔",
+      "text": "（搓着冻红的手坐到我对面隔了一张木桌的位置，满脸兴奋）汤姆叔，别抱怨了！咱们今儿可是跟着雷斯垂德警长立了大功！刚才回局里，你瞧见格雷格森警长那张拉得像驴一样的臭脸没？",
+      "next": "L09_S04_N010",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N010",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警汤姆",
+      "text": "（哈哈大笑两声，灌了一大口苦啤）可不是嘛！劳里斯顿花园街那桩血字案闹得全伦敦满城风雨，格雷格森抢着邀功，贝克街那个福尔摩斯小姐又把咱们警长损得灰头土脸！",
+      "next": "L09_S04_N011",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N011",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警汤姆",
+      "text": "克勒肯维尔哈格里夫斯杀警案本来压得雷斯垂德警长睡不着觉，上头天天催着要交代！谁想到今儿晌午米勒手底下那个东区线人送来一封匿名密报，直接把咱们引到三号码头端了个正着！",
+      "next": "L09_S04_N011A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N011A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "酒馆老板胖奥利弗",
+      "text": "（咂咂嘴，把烤咸牛肉端上桌）乖乖，米勒养的东区线人这回可算没白吃警局的先令！可我听说哈格里夫斯生前手脚就不干净，警长真敢把内情写进卷宗里？",
+      "next": "L09_S04_N012",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N012",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻巡警小贝尔",
+      "text": "（压低嗓门却藏不住得意）我亲眼看见雷斯垂德警长半小时前把初审报告拍在局长桌上了！白纸黑字写得清清楚楚——定性为「黑警哈格里夫斯私下向莱姆豪斯走私帮勒索分赃不均，遭码头恶徒灭口」！",
+      "next": "L09_S04_N012A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N012A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警汤姆",
+      "text": "（嗤笑一声，拿指节敲了敲桌面）奥利弗，这你就不懂局里的门道了！把哈格里夫斯定成私下勒索的黑警，既解释了怎么会死在东区破巷子，又显得苏格兰场大义灭亲、连走私毒窝一起端了，上头高兴还来不及呢！",
+      "next": "L09_S04_N012B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N012B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻巡警小贝尔",
+      "text": "（压低声音嘿嘿笑）您不知道，警长刚走出局长办公室时腰杆挺得比谁都直！他临出门还拍着胸脯说，今晚去贝克街 221B 见福尔摩斯小姐，总算不用再被那位大小姐拿克勒肯维尔案戳脊梁骨了！",
+      "next": "L09_S04_N012C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N012C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "酒馆老板胖奥利弗",
+      "text": "（撇撇嘴，往木柜台上抹了一把水）贝克街那位女侦探？听说她连雷斯垂德警长的面子都不给，今儿警长赶去 221B，莫非劳里斯顿花园街那桩血字案也快抓着人了？",
+      "next": "L09_S04_N012D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N012D",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警汤姆",
+      "text": "（耸耸肩喝干半杯酒）谁知道呢！格雷格森警长下午也被一封电报叫去贝克街了。反正那桩洋人大案有他们两位警长抢功，咱们小巡警把莱姆豪斯这笔抓捕赏钱揣稳就够过个肥年啦！",
+      "next": "L09_S04_N013",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我握着锡杯的右手微微一紧，温热的姜啤气雾熏在帽檐下，遮住了我眼里骤然亮起的一抹阴冷狂喜。",
+      "next": "L09_S04_N014",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L09_S04_N014",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "初步定性了！真他妈的拍板定性了！雷斯垂德为了赶紧甩掉哈格里夫斯这块烫手山芋，连油纸上的朗姆酒做旧味儿都懒得深究，直接把铁案往铁钩老柯克脑袋上扣死了！",
+      "next": "L09_S04_N015",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L09_S04_N015",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻巡警小贝尔",
+      "text": "（咬了一口咸牛肉，皱眉嘀咕）不过汤姆叔，审讯室里那个铁钩老柯克嘴硬得很，一直骂什么有人栽赃，还说自己死也不敢碰杀警的脏活儿，只肯认走私烟土……",
+      "next": "L09_S04_N016",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N016",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警汤姆",
+      "text": "（嗤笑摆手）傻小子，你才干几年巡警？沾着煤灰与酒渍的分赃欠条，连同半枚断掉的旧铜警扣全从他们货箱夹缝里搜出来了，独耳托比也招认哈格里夫斯去码头敲过三次竹杠，陪审团能信他们喊冤？",
+      "next": "L09_S04_N016A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N016A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "酒馆老板胖奥利弗",
+      "text": "（叹了口气擦擦手）得，铁钩老柯克在莱姆豪斯横行了五六年，这回算是彻底栽进泰晤士河泥里爬不起来喽。等开庭一判，圣诞节前就能去纽盖特监狱排队上绞刑架。",
+      "next": "L09_S04_N017",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N017",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻巡警小贝尔",
+      "text": "（忽然压低声音，神色发紧）可有一件事怪得很……审讯官追问那两箱 P-137 烟土和素数货单的上家是谁时，连最横的老柯克都吓得脸色发白，死活不肯吐一个字。",
+      "next": "L09_S04_N018",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N018",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警汤姆",
+      "text": "（脸色也微微一沉，抿了口苦啤）嘘，少在酒馆里提那些带素数编号的货单。老柯克只抖着嘴唇说，背后记素数账的先生会扒了他们全家皮——雷斯垂德警长也没敢往深里捅，只把杀警案和走私罪先钉死再说。",
+      "next": "L09_S04_N019",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N019",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻巡警小贝尔",
+      "text": "而且汤姆叔，刚才咱们把囚车赶进苏格兰场侧门时，你瞅见街对面站着那个穿体面黑大衣、戴金边眼镜的陌生绅士没？他隔着雾冷冷盯了囚车一眼，看清押的是老柯克，连问都没问就坐双轮马车走了，看得我后脖子直发毛……",
+      "next": "L09_S04_N019A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N019A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警汤姆",
+      "text": "（沉着脸敲了敲小贝尔的杯沿）喝你的酒！白厅街上穿黑大衣的体面先生多了去了，别自己吓自己。只要咱们拿稳了赏钱，少打听那些咱们惹不起的大人物！",
+      "next": "L09_S04_N020",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N020",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我端着锡杯的手指骤然一僵，后背刚暖和过来的一点热气瞬间被一盆冰水浇透。",
+      "next": "L09_S04_N021",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L09_S04_N021",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "穿体面黑大衣的陌生绅士在苏格兰场侧门盯梢……三号码头一被抄，素数账本幕后黑手的眼线立刻就摸过来了！他们是在确认老柯克有没有把上家供出去，还是已经嗅出有人借刀动了他们的盘子？",
+      "next": "L09_S04_N022",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L09_S04_N022",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "两名巡警正准备结账回局，关于案情定性与素数货单的细节就在眼前。我该如何收尾这次白厅听风？",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "顺势套一句：装作怕惹麻烦的胆小抄写员，隔桌请老汤姆加半品脱苦啤，顺口打听雷斯垂德还会不会去克勒肯维尔复查。",
+          "next": "L09_S04_C3_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "彻底隐身：绝不跟条子搭半句话，只管低头喝完温姜啤，免得暴露东区口音和残废左手，等他们出门再跟去侧门外看一眼。",
+          "next": "L09_S04_C3_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "暗记眼线特征：把那名黑大衣绅士的马车去向与素数货单被扣的细节死死刻进脑子，盘算如何借这场乱局继续搅浑幕后黑手的账目。",
+          "next": "L09_S04_C3_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_C3_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（缩着肩膀挤出卑微拘谨的笑容，朝柜台扬了扬右手）老板，给两位警官爷再添半品脱苦啤算我账上！小人就住在克勒肯维尔那一片，听见杀警凶手抓着了，今儿夜里总算敢出门倒夜香了……以后警局不会再挨家搜查了吧？",
+      "next": "L09_S04_C3_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L09_S04_C3_A2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警汤姆",
+      "text": "（见有便宜酒喝，乐呵呵举杯冲我点点头）谢啦伙计！放心睡你的大觉吧，雷斯垂德警长已经下令撤回克勒肯维尔的暗哨了！今晚警长还得盯着劳里斯顿花园街那桩大案呢，哪有闲工夫再去翻你们破巷子！",
+      "next": "L09_S04_C3_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_C3_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（连连点头哈腰，帽檐下的嘴角却冷冷勾起）那可太好了，多谢警官爷保一方平安！您二位慢用，小人先回律所交差了。",
+      "next": "L09_S04_N023",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L09_S04_C3_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我连眼皮都没抬，静静听完两名巡警吹完牛皮、付账推门离去，把最后一口温姜啤咽进喉咙，才慢吞吞起身走出酒馆。",
+      "next": "L09_S04_C3_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L09_S04_C3_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（走在湿冷雾街里极轻地自语）多嘴的耗子死得最快。我已经亲耳听见雷斯垂德拍板定性了，何必在条子面前多露半张脸？",
+      "next": "L09_S04_N023",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L09_S04_C3_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手沾着桌上一滴姜啤水，在暗影里轻轻画了个 P-137，随后一掌抹平，趁着两名巡警大笑起身时悄无声息溜出黑犬酒馆。",
+      "next": "L09_S04_C3_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L09_S04_C3_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（迎着白厅寒风低笑一声）素数账本背后的大人物肯定以为是警局撞大运端了三号码头，或是老柯克自己贪心惹祸——只要他们算不准这场意外从哪儿冒出来的，我就能在缝隙里多活一阵子。",
+      "next": "L09_S04_N023",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L09_S04_N023",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "暮色四合，白厅街头的煤气灯一盏接一盏在浓雾里晕开惨淡黄光。苏格兰场厚重的侧门紧闭着，门口只剩两名搓手跺脚的值班警员。",
+      "next": "L09_S04_N023A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N023A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "值班警员",
+      "text": "（隔着雾气朝同伴打了个哈欠）今儿可算消停了，雷斯垂德警长刚急匆匆坐马车往贝克街去了，临走前还交代把三号码头那三个杀警犯看严实点，明天一早移交法院！",
+      "next": "L09_S04_N024",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S04_N024",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我站在苏格兰场侧门对街的石柱阴影下，缓缓抬起右手。寒风吹过指背，刚才在泥沟里死里逃生留下的细微颤抖竟然还没完全停歇。",
+      "next": "L09_S04_N025",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L09_S04_N025",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（盯着自己发抖的右手低声喃喃）还在抖……吉迪恩啊吉迪恩，你也就这点出息了，刚才在木料垛后头差点吓尿裤子……",
+      "next": "L09_S04_N026",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L09_S04_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "可下一秒，我猛地攥紧发抖的右拳，一股滚烫又带着铁锈味的战栗顺着脊梁直冲天灵盖，让我忍不住在寒风里低低笑出了声。",
+      "next": "L09_S04_N027",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L09_S04_N027",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（声音发哑却透着难以遏制的阴暗兴奋）可那三个挥铁钩的亡命徒，现在正铐在里头的地牢里等死呢！老子一枪没开，一拳没打，光靠半张做旧油纸、半枚假铜扣和一张歪嘴，就把绞刑架的绳套套到了别人脖子上！",
+      "next": "L09_S04_N028",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L09_S04_N028",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这就是借刀杀人的滋味吗？怪不得伦敦那些穿黑丝绸高礼帽的大人物从不自己脏手。只要摸准蠢货的贪心和急功近利，连苏格兰场重案组都能变成我手里的一把钝刀！",
+      "next": "L09_S04_N029",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L09_S04_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一阵穿堂冷风灌进破斗篷，左手旧伤骤然抽痛了一下，我脸上的得意瞬间褪去大半，下意识朝苏格兰场侧门外的浓雾深处扫了一圈。",
+      "next": "L09_S04_N030",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L09_S04_N030",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（把残废左手往怀里按了按，声音骤然冷下来）别飘太早……小贝尔说刚才有黑大衣绅士在侧门外看过囚车。素数账本背后的那群疯子，绝不会白白吞下两箱 P-137 烟土被抄的亏。",
+      "next": "L09_S04_N031",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L09_S04_N031",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "而且，骗过雷斯垂德算不上真安全。伦敦城里真正能把我剥皮拆骨的，是贝克街 221B 里那位盯着我残废左手看过不止一次的夏洛蒂·福尔摩斯。",
+      "next": "L09_S04_N032",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L09_S04_N032",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（抬头望向远方教堂钟楼模糊的指针，低声自语）快六点了……连雷斯垂德都往贝克街赶了，劳里斯顿花园街那桩血字案也该到收网的时候了。我得赶紧折返，免得那位怪脾气小姐起疑。",
+      "next": "L09_S04_N033",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L09_S04_N033",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "白厅街上的马车铃铛叮当作响，我裹紧满是江雾寒气的破斗篷，低头混入归家人流，朝着西北方的贝克街快步走去。",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "白厅外围「黑犬酒馆」 → 苏格兰场侧门寒风街角",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

@@ -1,0 +1,903 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L04_S02",
+  "volume_id": "ACT01_LOOP04",
+  "title": "潜入凶宅与血字残账",
+  "source_file": "loop_04_v2_fixed.json",
+  "source_drive_id": "18AuBfYDXnIu_tJjcX0WhtZ54wq7__CBp",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L04_S02_N001",
+  "default_background": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+  "prev_scene": "ACT01_L04_S01",
+  "next_scene": "ACT01_L04_S03",
+  "historical_date": "1881年11月15日 黄昏16:20–17:19",
+  "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+  "bgm_id": "bgm_lauriston_blood_ledger",
+  "tooltips": [
+    {
+      "term": "RACHE 血字与女士金婚戒",
+      "category": "核心物证",
+      "protagonist_note": "墙上齐眉高处用鲜血涂写的五个诡异字母，以及滚落在伊诺克·德雷伯尸体旁的纯金女士婚戒。我虽然眼馋那戒指值几个金镑，但更清楚动了正厅半粒灰就会被夏洛蒂当场剥皮。"
+    },
+    {
+      "term": "撕页地下数学账本存根（M-07 / Σ-14）",
+      "category": "暗线密档",
+      "protagonist_note": "藏在偏厅壁炉松动地砖下的防水黑油布包。右上角盖着暗红签章「M-07 / Σ-14」，页尾印着素数校验码「17-31-89 / 43-71-103」，不仅记着美国佬德雷伯的流亡旅资编号、白教堂灰雀烟馆三镑规费与旧码头抽成，还明晃晃写着付给黑警哈格里夫斯的十五英镑「清道费」。"
+    },
+    {
+      "term": "雷斯垂德与格雷格森",
+      "category": "苏格兰场",
+      "protagonist_note": "苏格兰场重案组两位互相较劲的男警长，精明急功又爱抢风头。此刻他们提着煤油灯踩过前院碎石路逼近大门、猛烈撞撬前门铜锁，逼得我必须在十秒内钻进后厨墙角的旧煤渣槽保命。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L04_S02_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "锈蚀铜锁舌在铁尺撬动下发出一声闷响。推开半扇腐朽百叶窗，混杂着陈年潮霉、冷灰与古怪药味的阴风立刻从黑洞洞的后厨扑了出来。",
+      "next": "L04_S02_N002",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S02_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手死抠住内侧积灰木窗台翻身爬进。左手旧伤根本抓不住窗沿，只能用黑皮手套掌背硬抵砖框借力，双腿胡乱一蹬才狼狈滚落进满地灰尘的后厨。",
+      "next": "L04_S02_N003",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S02_N003",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "嘶……见鬼的窗台！手腕差点又折一回。华生那娘们儿给的碘酊药瓶可别在兜里碎了，不然这一身药水味儿熏得连死人都能闻见。",
+      "next": "L04_S02_N004",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S02_N004",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "流浪小报童阿尔菲",
+      "text": "嘘！先生，您摔得可真响啊，我在篱笆外头都听见咚的一声了！里头真有《纪事报》上说的血字吗？大路那边雾越来越浓，刚才好像有辆双轮马车慢悠悠拐进布里克斯顿路，您动作可得麻利点！",
+      "next": "L04_S02_N005",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S02_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小兔崽子，不是叫你滚去巷口望风吗？趴在后窗底下偷窥什么！马车停没停在花园街口？",
+      "next": "L04_S02_N006",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L04_S02_N006",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "流浪小报童阿尔菲",
+      "text": "还没呢，估摸着是路过的客车。我昨夜烤土豆都没敢吃熟的就跑了，哪见过死人屋嘛！我这不是怕您待会儿翻墙跑路忘了那两便士尾款？成，我去大路拐角蹲着，一有条子大队过来我就学猫叫！",
+      "next": "L04_S02_N007",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S02_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "滚吧，只要我平安出去，少不了你那两便士。要是敢放空炮或者招来巡警，我做鬼也去白教堂报摊堵你。",
+      "next": "L04_S02_N008",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L04_S02_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "窗外脚步声远去。我掩上百叶窗留道细缝，压低破软呢帽穿过堆满破木箱的阴冷后厨，贴着走廊墙壁摸到偏厅门后阴影里。",
+      "next": "L04_S02_N009",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L04_S02_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "空屋死寂得可怕。透过偏厅半敞的雕花木门缝，黄昏惨白残光斜照在正厅光秃木地板上，一具穿体面深色毛呢大衣的男尸正僵硬仰卧中央，空气中弥漫着刺鼻的苦杏仁混酸涩药味。",
+      "next": "L04_S02_N010",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S02_N010",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "呕……妈的，伊诺克·德雷伯！四十来岁的阔佬，大衣领子好端端的，胸口也没半点刀口枪眼，整张脸却扭曲得像活活吓疯的恶鬼……这股苦杏仁似的酸药味儿，准是被人灌了见血封喉的洋毒药！",
+      "next": "L04_S02_N011",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S02_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我强忍反胃，目光从尸体僵直抽搐的五指缓缓上移，定格在正厅剥落的淡黄褐墙纸上——六英尺高处赫然用半干暗红鲜血涂写着硕大的字母「RACHE」。",
+      "next": "L04_S02_N012",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L04_S02_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "R、A、C、H、E……用人血抹在墙上的？写得这么高，我都得踮着脚才够得着。蕾切尔？这老东西临死前还记挂着叫蕾切尔的娘们儿，连最后一个字母都没写完就咽气了？",
+      "next": "L04_S02_N013",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S02_N013",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不对劲啊……死尸身上干干净净一滴血都没流，墙上这五个血字又是拿谁的血画的？难道是那个高个子黑衣车夫故意画来糊弄条子的？",
+      "next": "L04_S02_N013A",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L04_S02_N013A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "墙角木踢脚线上还凝着几滴红褐色的廉价蜡油……大衣口袋翻得乱七八糟，八成是上午格雷格森翻检过。可这张扭曲到极点的死人脸，跟昨晚克勒肯维尔那个倒霉蛋完全不一样。",
+      "next": "L04_S02_N013B",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L04_S02_N013B",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "昨晚哈格里夫斯是被我一砖头拍懵了断气的，死前满脸惊怒；可地板上这个伊诺克·德雷伯，却像是眼睁睁看着索命厉鬼一步步逼到眼前、活活被恐惧和毒药撕碎了胆子。",
+      "next": "L04_S02_N014",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S02_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "收回视线的瞬间，一抹刺眼亮金色在尸体右侧地板灰尘里微微一闪——那竟是一枚滚落在地、成色极纯的女士金婚戒！",
+      "next": "L04_S02_N015",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L04_S02_N015",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "纯金婚戒……在白教堂当铺少说能当出三四个金镑，够老子舒舒服服熬过整个冬天！苏格兰场那帮瞎子上午踩了半天，居然把它漏在灰里了！",
+      "next": "L04_S02_C3",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L04_S02_C3",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "正厅死寂无声，那枚亮闪闪的女士金婚戒就躺在距你不到五步远的灰尘里。但脑海里瞬间浮现夏洛蒂那双冰冷审视的灰蓝眼睛，你决定：",
+      "next": "",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "狠狠咽下口水、死死按住蠢蠢欲动的右手——正厅里的核心物证绝不能碰，动了一粒灰都逃不过夏洛蒂的眼睛。",
+          "next": "L04_S02_C3_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "贪念作祟，探出半个身子眯眼估量戒指成色，对着死尸冷笑咒骂两句，最后还是怕惹上绞刑架缩回了阴影。",
+          "next": "L04_S02_C3_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "绝不踏入正厅半步，但站在门缝后仔细默记下金婚戒、血字高度与墙面灰尘的细节，留着回头向夏洛蒂邀功。",
+          "next": "L04_S02_C3_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S02_C3_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "冷静，冷静……我他妈差点昏了头。三四个金镑买不来我一条贱命！夏洛蒂待会儿走正门进来，发现尸体旁边少了个金戒或者多了一串矮个子的泥脚印，我连明天太阳都见不着。",
+      "next": "L04_S02_C3_A2",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L04_S02_C3_A2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我狠心把右手插回兜里，连正厅门槛边都没沾，迅速退回偏厅浓重阴影之中。",
+      "next": "L04_S02_C3_END",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L04_S02_C3_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "啧，纯金的圈儿，死到临头还攥着女人的玩意儿，真是便宜了苏格兰场那帮穿制服的强盗。可惜老子现在脖子上还套着贝克街的狗链，今天先饶过你的棺材本！",
+      "next": "L04_S02_C3_B2",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L04_S02_C3_B2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我贪婪地最后剜了那枚金戒指一眼，到底还是怕死占了上风，悻悻地缩回脚退进偏厅暗处。",
+      "next": "L04_S02_C3_END",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L04_S02_C3_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "无外伤、苦杏仁酸药味、六英尺高的血字、滚落地板的女士金婚戒……行啊，正厅的戏台子留给福尔摩斯小姐和雷斯垂德去唱，我把这些细节全记牢，回头还能卖她个人情。",
+      "next": "L04_S02_C3_C2",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L04_S02_C3_C2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我没在正厅地板留下半枚鞋印，轻轻将雕花木门掩回原状，转身把全部注意力集中到阴冷偏厅。",
+      "next": "L04_S02_C3_END",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L04_S02_C3_END",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "偏厅窄小阴暗，内墙砌着一座厚重的灰石旧壁炉。炉膛里积满陈年冷灰，一根生锈的铸铁火钳斜倚在壁炉右侧砖角。",
+      "next": "L04_S02_N016",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S02_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "按夏洛蒂的暗令，我单膝跪在冰冷地砖上，左手无力垂在膝侧，右手握着旧铁尺沿壁炉底座前沿逐块叩击。",
+      "next": "L04_S02_N017",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L04_S02_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "实心的……这块也是实的……咦？左侧第三块，声音发空！砖缝边上还有新鲜刮下来的白石灰末，夏洛蒂那毒蛇眼力还真没猜错，哈格里夫斯的死信箱就在这儿！",
+      "next": "L04_S02_N018",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L04_S02_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我将铁尺插进松动砖缝右手死命上撬，残废左小臂压住砖沿借力稳住，咬牙将沉重青灰石砖掀翻挪到一旁，一把抓出浅坑里缠着麻绳的防水黑油布扁包。",
+      "next": "L04_S02_N019",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S02_N019",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哈！真藏在底下！和小阿尔菲亲眼看见哈格里夫斯前天傍晚怀里揣的那个黑油布包一模一样！左手使不上劲，老子用牙咬开这死结！",
+      "next": "L04_S02_N020",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L04_S02_N020",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "油布抖开，里头是十几张从精装总账上硬生生撕下的泛黄存根。撕口参差不齐，右上角无一例外盖着暗红签章「M-07 / Σ-14」，页尾还印着两串工整冰冷的素数校验码——「17-31-89 / 43-71-103」。",
+      "next": "L04_S02_N021",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S02_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这暗红印泥和工整得像机器刻出来的鬼符号……跟昨晚从哈格里夫斯怀里扯出的那张焦边残页一模一样！让我借着门缝光看看，前头这几页写着什么？",
+      "next": "L04_S02_N022",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S02_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "「白教堂灰雀烟馆十一月暗渠规费：三镑（待收）」「泰晤士河旧码头三号仓私货放行抽成：三十镑」……见鬼，连老巴纳比这个月刚涨到三镑的烟馆规费，全都在这本阴间账上！",
+      "next": "L04_S02_N023",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S02_N023",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "等等！最末两页折角处写着……「客号 #409-B：伊诺克·J·德雷伯，克利夫兰流亡汇兑及欧陆旅资转运，抽佣百分之十五，已通过布里克斯顿暗桩核验」……天杀的，外头那具美国死尸真在这本账上！",
+      "next": "L04_S02_N024",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S02_N024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "下面还有一行红笔朱批……「十一月十四日，布里克斯顿暗桩清道费：十五英镑。经手人：白教堂巡警哈格里夫斯。先付五镑，跨区盯梢德雷伯流亡资金交割并透出当晚南岸换防空档后结清尾款」！",
+      "next": "L04_S02_N025",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S02_N025",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "页脚还有一行冷冰冰的小字批注……「若目标遭复仇者逼近导致风险外溢，外围暗桩立即切割，停止一切接触」……妈的，画这数学符号的幕后主子可真够毒辣，拿钱办事，一出事就把人当垃圾扔了！",
+      "next": "L04_S02_N025A",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L04_S02_N025A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "背面还印着一行极细的铅字罚则……「凡私自留存总账撕页、或向警署与外人泄露编号者，由西区清算人按律抹除，株连亲属」……怪不得哈格里夫斯不敢把这油布包藏在宿舍里，只能偷偷埋在布里克斯顿荒宅的冷壁炉底下！",
+      "next": "L04_S02_N025B",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S02_N025B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这黑警生前大概也怕背后主子哪天卸磨杀驴，才偷偷撕下这十几页存根留作保命底牌，结果没等到用上，先折在了克勒肯维尔那条雨巷里……真他妈讽刺。",
+      "next": "L04_S02_N026",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L04_S02_N026",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我后背瞬间浸透冷汗。哈格里夫斯收了这伙地下账房十五英镑清道费，私下跨区替他们盯梢德雷伯并泄露南岸换防空档，结果没等账房切割，复仇车夫先动了手；而哈格里夫斯昨晚又死在了我手里！",
+      "next": "L04_S02_N026A",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S02_N026A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "等等……最末两页底下这串「17-31-89、43-71-103」到底算什么鬼画符？右上角盖着「M-07 / Σ-14」，右下角又配着素数校验码，这压根不是白教堂帮派能写出来的账本！",
+      "next": "L04_S02_N026B",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S02_N026B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "还有德雷伯那条「客号 #409-B」的欧陆旅资转运……十五英镑，抵得上底层巡警两个月薪水，难怪哈格里夫斯敢冒着掉警帽的风险大老远从白教堂溜到南岸来替人盯梢。",
+      "next": "L04_S02_N026C",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L04_S02_N026C",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "夏洛蒂叫我来翻这本残账，绝不只是为了抓德雷伯案的凶手。这本油布存根烫手得能烧穿掌心，要是全部原封不动交出去，她用完我之后一脚把我踢进泰晤士河怎么办？",
+      "next": "L04_S02_N026D",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S02_N026D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先别急着合上……让我把末页这角带「M-07 / Σ-14」残印和素数校验码的边纸再凑近门缝光瞧清楚，看看能不能留点保命的后手——",
+      "next": "L04_S02_N027",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L04_S02_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "念头刚起，一阵刺骨阴风猛地从虚掩的后厨窗缝灌进偏厅。方才单手翻窗与撬砖让左腕旧伤彻底受寒发作，整条残废左臂骤然剧烈痉挛外甩，黑皮手套手背重重扫在了壁炉砖角的铸铁火钳上！",
+      "next": "L04_S02_SFX01",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S02_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "咣当——哐啷啷！",
+      "next": "L04_S02_N028",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S02_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "铸铁火钳倒在石砖上滚了两圈，金属脆响在死寂凶宅里炸开。几乎就在同一秒，前院黄泥碎石路上骤然响起杂乱沉重的皮靴奔跑声，数盏剧烈晃动的煤油提灯光晕瞬间穿透了积灰的破窗！",
+      "next": "L04_S02_N029",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S02_N029",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "操！那小报童阿尔菲人死哪儿去了？连声猫叫都没有！前院碎石路上全是提灯和皮靴声……条子提前杀回来了！",
+      "next": "L04_S02_SFX02",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S02_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "砰！咔哒——哐哐！",
+      "next": "L04_S02_N030",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S02_N030",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "前门厚重橡木板猛地一震，生锈铜锁在门外急促的钥匙捅撬与撞击声里发出刺耳刮擦，两道沙哑粗暴的男声隔着门缝炸响，显然正一边拌嘴一边强行开锁！",
+      "next": "L04_S02_N031",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S02_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我魂飞魄散，根本来不及细看末页更别提撕角留私货，右手一把将整叠残账胡乱卷回黑油布死命塞进大衣最贴身的暗袋，又用右脚把撬开的壁炉青砖草草推回原位。",
+      "next": "L04_S02_N032",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S02_N032",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "正门被提灯光柱彻底封死了，后院篱笆外头保不齐也有巡警包抄！按这撞锁的动静，他们最多十秒就能踹门进来——爬窗已经彻底来不及了！",
+      "next": "L04_S02_N033",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S02_N033",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "被堵在正厅尸体旁边搜出哈格里夫斯的黑警残账，我明早就能直接上纽盖特绞刑架！刚才翻进后厨时，灶台墙角下好像有个堆满黑灰的旧煤渣槽……",
+      "next": "L04_S02_N034",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L04_S02_N034",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "只剩不到十秒！越脏越臭的地方，体面警长越懒得伸手摸——死马当活马医，趁铜锁还没彻底弹开，先钻进后厨墙角那口旧煤渣槽躲命！",
+      "next": "L04_S02_N035",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S02_N035",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我死死压住胸口鼓囊囊的油布包，借着暮色阴影压低破软呢帽，像只受惊的阴沟老鼠般贴着走廊墙根无声扑向漆黑的后厨！",
+      "next": "",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦南岸・劳里斯顿花园街3号 后厨 → 偏厅壁炉与正厅边缘",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    }
+  ]
+}

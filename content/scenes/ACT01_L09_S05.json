@@ -1,0 +1,736 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L09_S05",
+  "volume_id": "ACT01_LOOP09",
+  "title": "贝克街急召：血字捕兽夹收口",
+  "source_file": "loop_09_v2_fixed.json",
+  "source_drive_id": "1ASEFefbJvKy7ZdT7eO6tj6gm44Q4tl9_",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L09_S05_N001",
+  "default_background": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+  "prev_scene": "ACT01_L09_S04",
+  "next_scene": "ACT01_L10_S01",
+  "historical_date": "1881年11月19日 18:30–20:30",
+  "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+  "bgm_id": "bgm_baker_street_trap_eve",
+  "tooltips": [
+    {
+      "term": "贝克街小分队（Baker Street Irregulars）",
+      "category": "原著暗面交汇",
+      "protagonist_note": "夏洛蒂花一先令雇来的伦敦街头流浪儿与小报童，头目叫威金斯。这群小鬼能钻进绅士和巡警进不去的贫民窟与车行，鼻子尖得要命，是绝不能轻易露馅的危险眼线。"
+    },
+    {
+      "term": "杰斐逊·霍普（Jefferson Hope）",
+      "category": "原著主线案件",
+      "protagonist_note": "劳里斯顿花园街血字谜案的真正复仇者，伪装成四轮马车夫潜伏伦敦。他的落网将让夏洛蒂与华生名声大噪，也正好替我把苏格兰场所有目光彻底从黑警案上吸走。"
+    },
+    {
+      "term": "仅剩的半张素数残账",
+      "category": "核心物证与伏笔",
+      "protagonist_note": "我把前半截连同伪造分赃欠条塞进了三号码头货箱，只把这半张印着后续素数交割期的残页贴身藏着——既是悬在头顶的催命符，也是日后撬开更大黑暗的唯一钥匙。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L09_S05_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "傍晚六点半，伦敦的雾气沉得像压在屋顶上的铅板。我穿过马里波恩路拐进贝克街，破皮鞋踩在湿冷石板上发出孤零零的回响。",
+      "next": "L09_S05_N002",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S05_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手探进破斗篷内袋，指腹摩挲着里头仅剩的半张素数残账——纸边已经被汗水和寒雾浸得发毛，却是我手里唯一能摸到那张黑网的线头。",
+      "next": "L09_S05_N003",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L09_S05_N003",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哈格里夫斯杀警案的祸水总算引到了莱姆豪斯走私帮头上，但今晚我得把衣服上残余的焦油和江泥味儿彻底散干净，绝不能带进贝克街 221B。",
+      "next": "L09_S05_N004",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L09_S05_N004",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "啪嗒、啪嗒、啪嗒！一串又急又轻的破鞋跑动声骤然从煤气灯暗影里冲了出来！",
+      "next": "L09_S05_N005",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S05_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我浑身肌肉瞬间绷紧，右手本能地摸向袖里小折刀，却见一个满脸煤灰、戴着歪斜破鸭舌帽的瘦小身影猛地刹在面前，一把拽住我的斗篷边。",
+      "next": "L09_S05_N006",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L09_S05_N006",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "小报童威金斯",
+      "text": "（喘着粗气，一双贼亮的眼睛上下打量我）总算堵着你了，克劳先生！我带着弟兄们在贝克街两头转了三圈，福尔摩斯小姐正满世界找你呢！",
+      "next": "L09_S05_N007",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S05_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（立刻松开袖中折刀，压低嗓音咳嗽一声装出稳重）原来是贝克街小分队的威金斯。大呼小叫什么？我下午替人去城东跑了趟腿，福尔摩斯小姐找我有急事？",
+      "next": "L09_S05_N008",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L09_S05_N008",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "小报童威金斯",
+      "text": "（嘿嘿一笑，从满是油污的马甲兜里摸出一张折得方方正正、沾着白粉笔灰的纸条连同半枚先令塞进我右手）岂止是急事，是大案要收网了！小姐亲手写的急召条子，让我务必交到你本人手上！",
+      "next": "L09_S05_N009",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S05_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我借着头顶惨黄的煤气灯光展开纸条。上面没有多余废话，只有夏洛蒂·福尔摩斯凌厉纤瘦的钢笔字，边缘还沾着淡淡的实验室粉笔灰。",
+      "next": "L09_S05_N010",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L09_S05_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "纸条上赫然写着：「电报与物证已锁死凶手：系超过六英尺、穿磨损褐色厚大衣的四轮马车夫杰斐逊·霍普。今晚八点半携半枚先令在贝克街拐角灯柱敲三短一长，与威金斯小分队汇合，午夜前全城筛出车牌号，准备于221B设饵诱捕。——C.H.」",
+      "next": "L09_S05_N011",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S05_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（盯着那个名字微微一怔，喉结滚动了一下）杰斐逊·霍普……劳里斯顿花园街那桩血字案的真凶，她这么快就把身份和身形都锁死了？！",
+      "next": "L09_S05_N012",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L09_S05_N012",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "小报童威金斯",
+      "text": "（得意洋洋挺起小胸脯，拍了拍破马甲）那可不！前两天小姐给了咱们每人一先令，让弟兄们把伦敦城里各大车行摸了个底！不过那家伙滑得很，还没锁死他的挂牌车号呢！",
+      "next": "L09_S05_N012A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S05_N012A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（借着折纸条的动作稳住呼吸，顺口试探）超过六英尺、穿磨损褐色大衣的四轮马车夫……能在劳里斯顿花园街做下连环命案的家伙，手底下肯定不是善茬。",
+      "next": "L09_S05_N012B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L09_S05_N012B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "小报童威金斯",
+      "text": "（吐了吐舌头，比划着高个子的架势）听说凶得很！小姐说他准是刚从美洲荒原跑回来的亡命徒，手劲大得像铁钳！不过全伦敦两千辆夜班马车，只要今夜撒开网，早晚逃不出小姐的手掌心！",
+      "next": "L09_S05_N013",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S05_N013",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "小报童威金斯",
+      "text": "（压低嗓子挤眉弄眼）小姐说了，只要咱们午夜前把那辆四轮马车的车牌号筛出来，她就准备借口搬运重行李，在贝克街 221B 设饵把人请进屋里一网打尽！格雷格森警长和雷斯垂德警长到现在还蒙在鼓里呢！",
+      "next": "L09_S05_N013A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S05_N013A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "小报童威金斯",
+      "text": "（忽然斜着眼瞄了瞄我藏在斗篷下的左手，带点孩子气的狐疑）话说回来，克劳先生，下午三点那会儿小姐在楼上摆弄烧杯，还随口问了一句「那个总戴黑手套送烟丝的矮个子今天怎么没露面」呢！她找你守楼道干嘛呀？",
+      "next": "L09_S05_N013B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S05_N013B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（心头微微一凛，面上却挤出几分卑微苦笑）还能干嘛？小姐嫌全城筛车牌缺个盯梢跑腿的杂役，顺便替她盯着你们这群小鬼别偷懒罢了。像我这样手脚不灵便的穷鬼，也就只配在寒雾里打打下手。",
+      "next": "L09_S05_N013C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L09_S05_N013C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "小报童威金斯",
+      "text": "（抓了抓乱蓬蓬的头发，嘀咕着）对了，哈德森太太刚才还在楼道里念叨，说华生医生把药箱和左轮手枪都摆在起居室桌上了，气氛紧绷得连壁炉柴火噼啪响一声都吓人！",
+      "next": "L09_S05_N013D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S05_N013D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（顺着他的话不动声色往下探）连华生医生都把左轮摆出来了？看来福尔摩斯小姐今晚打算在屋里直接动硬的。雷斯垂德警长要是已经到了，他在楼上没提城东的案子吧？",
+      "next": "L09_S05_N013E",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L09_S05_N013E",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "小报童威金斯",
+      "text": "（摇摇头）没听见！我送完信下楼时，两位警长还没进门呢。不过雷斯垂德警长哪回见了小姐不是先吹一通自己刚破的案子？今晚准保又得挨小姐一顿冷笑！",
+      "next": "L09_S05_N014",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S05_N014",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "好险……夏洛蒂下午居然顺口问起过我没露面！还好劳里斯顿花园街的血字谜案和莱姆豪斯三号码头的哈格里夫斯案井水不犯河水，只要今晚霍普落网，雷斯垂德和格雷格森全副心神都会被吸干！",
+      "next": "L09_S05_N015",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L09_S05_N015",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "小报童威金斯",
+      "text": "（忽然抽了抽鼻子，歪着头狐疑地瞧我）咦，克劳先生，你身上怎么一股怪味儿？像是莱姆豪斯码头那边的湿煤灰混着劣质朗姆酒，你刚才去东区干嘛了？",
+      "next": "L09_S05_N016",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S05_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我心头猛地一紧，面皮却硬生生绷住。这群在伦敦街头混大的小鬼鼻子比猎犬还尖，万一他在夏洛蒂面前多嘴提一句莱姆豪斯码头，麻烦可就大了！",
+      "next": "L09_S05_N017",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L09_S05_N017",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "威金斯正歪着头嗅我斗篷上的气味，眼神滴溜溜转着。我该怎么糊弄过去并稳住这只街头小麻雀？",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "装腔作势打赏：从兜里摸出两枚便士弹给他，扯谎说去东区烟馆替小姐催一批上等烟丝，顺口套问 221B 今晚还有谁在。",
+          "next": "L09_S05_C4_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷声吓唬封口：压低帽檐露出一丝阴鸷，警告他收了小姐的钱就少打听大人的差事，别在 221B 里胡乱嚼舌根。",
+          "next": "L09_S05_C4_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "顺势反问探风：含糊推说路过酒馆被人泼了一身酒，转而询问威金斯下午在贝克街有没有见过穿黑大衣的陌生绅士盯梢。",
+          "next": "L09_S05_C4_C1",
+          "effects": [],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S05_C4_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（右手弹起两枚便士丢进威金斯掌心，故作不耐地摆手）小鬼鼻子倒尖。我替福尔摩斯小姐去白教堂老铺催烟丝，顺路碰翻个醉汉的酒杯罢了。说吧，221B 里现在除了小姐和华生医生，雷斯垂德到了没有？",
+      "next": "L09_S05_C4_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L09_S05_C4_A2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "小报童威金斯",
+      "text": "（一把接住便士咬了咬，眉开眼笑）谢啦克劳先生！华生医生刚才陪着小姐在楼上收拾家伙呢，听说两位警长晚些时候也会被叫来——小姐特意吩咐您八点半准时到贝克街拐角灯柱下找我，我这就去叫弟兄们集合！",
+      "next": "L09_S05_C4_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S05_C4_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（微微颔首）知道了。拿着钱去买块热肉派，别在雾里冻坏了，八点半拐角见，等会儿还得靠你们全城筛马车。",
+      "next": "L09_S05_N018",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L09_S05_C4_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（往前逼近半步，阴沉沉盯着这矮小报童）威金斯，想在伦敦街面上活得久，第一条规矩就是管好自己的鼻子和嘴巴。福尔摩斯小姐派我办的差事，也是你该乱闻乱问的？",
+      "next": "L09_S05_C4_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L09_S05_C4_B2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "小报童威金斯",
+      "text": "（被我身上尚未散尽的阴冷狠气吓得缩了缩脖子，连退两步）哎哟，克劳先生别生气！我就随口一问，绝对不在小姐面前多嘴！条子送到我这就去叫弟兄们，您八点半在拐角灯柱可千万别误了小姐的事！",
+      "next": "L09_S05_C4_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S05_C4_B3",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哼，连这种街头小滑头都开始怕我眼里的寒气了。刚才在三号码头沾上的那股杀气，倒是比客套话管用得多。",
+      "next": "L09_S05_N018",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L09_S05_C4_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（随手掸了掸斗篷，不动声色岔开话题）刚才路过穷街小酒馆，被两个醉鬼泼了半杯劣酒。不说这个——你和弟兄们一下午都在贝克街盯梢，有没有见过穿体面黑大衣、戴金边眼镜的陌生绅士在 221B 附近晃悠？",
+      "next": "L09_S05_C4_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L09_S05_C4_C2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "小报童威金斯",
+      "text": "（歪着脑袋认真想了半晌，摇摇头）穿黑大衣戴金边眼镜的绅士？贝克街来来往往体面人多着呢，可专门盯着 221B 窗户看的倒没有！倒是刚才有辆没挂徽记的黑马车慢吞吞从街口压过去，连停都没停。",
+      "next": "L09_S05_C4_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S05_C4_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（眼神微凝，点点头）行，我知道了。你先去招呼弟兄们集合，八点半在拐角灯柱下汇合，别耽误福尔摩斯小姐筛车牌的正事。",
+      "next": "L09_S05_N018",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L09_S05_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "威金斯冲我抬手按了按破鸭舌帽檐，转眼便像只敏捷的灰雀一样钻进浓雾深处，破鞋踢踏声很快消失在街角。",
+      "next": "L09_S05_N019",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S05_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "街上重新恢复冷清。我趁着离八点半还有些时间，先在附近冷水龙头下彻底洗净了袖口与鞋底，又顺手买了块廉价薄荷糖嚼碎，掩去满身酒气与煤灰味。",
+      "next": "L09_S05_N020",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S05_N020",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "八点二十分，我悄然折返贝克街 221B 对街的阴影里，仰头望向二楼起居室那扇透出微黄煤气灯光的窗帘。",
+      "next": "L09_S05_N021",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L09_S05_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（望着窗帘上隐约晃动的瘦削剪影，轻声自语）夏洛蒂·福尔摩斯……楼上那盏灯亮得多体面啊。今晚只要筛出车牌号、把杰斐逊·霍普按进捕兽夹里，华生医生就会拿起钢笔，把你写进全伦敦传颂的英雄传奇里。",
+      "next": "L09_S05_N022",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L09_S05_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（低头看了一眼自己戴着磨损黑皮手套的残废左手，嘴角勾起一抹自嘲又冰冷的笑）至于我这个雾夜暗巷里的杂役……白天刚把三个走私帮恶徒送进苏格兰场地牢替自己顶罪，晚上就得乖乖替大侦探在冷风里筛车牌、做跑腿。",
+      "next": "L09_S05_N022A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L09_S05_N022A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（抬头瞥了一眼昏黄灯光下飘过的冷雾，嗓音沉得像井底寒水）可那又怎么样？英雄站在亮处给人鼓掌，老鼠躲在暗巷里活命——总有一天，我会把你们这群高高在上的体面人，一个接一个拽进我的泥潭里。",
+      "next": "L09_S05_N023",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L09_S05_N023",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "但至少，我活下来了。从克勒肯维尔雨巷那声闷响开始，我每天夜里都梦见绞刑架的绳索勒断脖子——直到今天下午，我才第一次知道，原来老鼠只要足够狠、够脏，也能借着猎犬的牙齿咬死挡路的恶狼。",
+      "next": "L09_S05_N024",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L09_S05_N024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（右手隔着破斗篷死死攥紧兜里仅剩的半张素数残账，呼吸在寒雾里凝成一团白气）雷斯垂德暂时松了口，血字案今晚也要画上句号。可三号码头背后那张素数黑网，还有楼上这双能把人看穿的眼睛，真正的硬仗才刚刚开始。",
+      "next": "L09_S05_N025",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L09_S05_N025",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "当——！远处教堂钟楼敲响八点半的报时清音，黄灰色浓雾将贝克街拐角的煤油路灯裹成一团惨淡晕黄。",
+      "next": "L09_S05_N026",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L09_S05_N026",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（深吸一口刺骨的伦敦寒雾，伸右手把破旧软呢帽檐往下压了压）八点半整，撒网的时辰到了。走吧，吉迪恩，去看看今晚这出血字大戏是怎么收场的。",
+      "next": "L09_S05_N027",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L09_S05_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我攥紧兜里那半枚先令、急召纸条与仅剩的半张素数残账，顶着刺骨寒雾穿过昏黄街灯，一步步迈向贝克街拐角那盏煤油路灯下的暗影。",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街雾夜街口 → 221B 楼外煤气灯阴影",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    }
+  ]
+}

@@ -1,0 +1,1571 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT02_L14_S03",
+  "volume_id": "ACT02_LOOP14",
+  "title": "布里奥尼别墅雾巷失火戏与双线截杀",
+  "source_file": "loop_14_v2_fixed.json",
+  "source_drive_id": "1JYVvkeIeBiBgL5Vy7ArCJHnb5DIAw7kh",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L14_S03_N001",
+  "default_background": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+  "prev_scene": "ACT02_L14_S02",
+  "next_scene": "ACT02_L14_S04",
+  "historical_date": "1881年11月24日 16:10–17:45",
+  "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+  "bgm_id": "bgm_briony_smoke_ambush",
+  "tooltips": [
+    {
+      "term": "假失火与壁铃暗格",
+      "category": "推理机制",
+      "protagonist_note": "夏洛蒂借街头混战假装受伤入宅，再由华生掷入烟雾火箭高喊失火，精准逼出了艾琳藏匿合照的壁炉暗格。但我借着暗网清道夫闯入的混乱，用右手弹出的黄铜筹码替艾琳抢出了反杀的时间差。"
+    },
+    {
+      "term": "半枚金融暗记银质袖扣",
+      "category": "关键证物",
+      "protagonist_note": "在雾巷截击暗网清道夫时，我单用右手挥手杖打落并截获的崩断银质袖扣。断面锯齿锋利，刻有伦敦城秘密清算行的微雕暗记，是我留着追查金融城暗网与日后要挟的暗棋底牌。"
+    },
+    {
+      "term": "素数暗网清道夫",
+      "category": "暗线势力",
+      "protagonist_note": "乘着双狮纹黑马车前来的灭口杀手，目标直指合照夹层里的 P-163 欧陆债券抵押契约。他们不怕得罪波西米亚国王，说明藏在素数编号背后的债主远比王室更冷酷。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L14_S03_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "下午四点十一分，塞尔彭丁大道的灰雾浓得像浸了铅水。左侧化装成落魄马夫的夏洛蒂逼近铁栅栏，右侧那辆双料印记黑马车已彻底停稳。",
+      "next": "L14_S03_SFX01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "漆黑马车黄铜门锁轻响，车门推开半尺，浓雾瞬间涌出一股冷硬的松节油与枪油味。",
+      "next": "L14_S03_N002",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我贴紧红砖阴影，右手稳握乌木手杖，残废左手僵在黑羊皮手套里不敢动弹。两名穿深灰风衣的男子跃下车，领头者左袖口闪着冷银袖扣。",
+      "next": "L14_S03_N004",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L14_S03_N004",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫头目",
+      "text": "布拉格清算行已经没耐心等波西米亚国王慢慢讲礼数了。五点那女人一进门，盯准客厅壁炉右侧，拿到合照夹层里的 P-163 抵押契约立刻动手。",
+      "next": "L14_S03_N005",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_N005",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫随从",
+      "text": "头儿，要是屋里那个美国女低音肯乖乖交东西，还留不留活口？刚才巷口好像有个醉醺醺的破落马夫晃过去了。",
+      "next": "L14_S03_N006",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_N006",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫头目",
+      "text": "蠢货，伦敦城那边下的死令是连人带契约一起清干净，顺手点把火伪装成失火！那个破落马夫算什么东西，碍事就一并抹了脖子。",
+      "next": "L14_S03_N006A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_N006A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫随从",
+      "text": "明白。车夫把马车退到十步外的梧桐树影里候着，马蹄都裹了厚毡布，一旦得手咱们三分钟就能撤进摄政公园外环道。",
+      "next": "L14_S03_N007",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_N007",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "连人带契约一起清干净，还要伪装失火……素数暗网根本没把国王的颜面当回事！他们要是撞进客厅，艾琳的尾款和夏洛蒂的局全得见血！",
+      "next": "L14_S03_N010",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L14_S03_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "两名清道夫悄无声息摸向后院暗巷。四十多分钟后，追踪教堂方向归来的夏洛蒂已悄然隐去踪迹换装，马厩巷口却聚起五六个满嘴粗话的街头混混，街对面树影里也现出华生的身影。",
+      "next": "L14_S03_N013",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手压低黑色丝绸高礼帽，装作散步路过的体面绅士，缓步踱向戴着深绿圆帽、紧按外套口袋的华生。",
+      "next": "L14_S03_N014",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L14_S03_N014",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，冷雾这么重，您站在风口里吹着可容易着凉。福尔摩斯小姐不是交代我也在外围搭把手吗？",
+      "next": "L14_S03_N016",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L14_S03_N016",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生？夏洛蒂只说让你去马厩打听作息，可没让你靠到别墅正门这么近！你外套肩头怎么沾着股潮湿的红砖苔藓味？",
+      "next": "L14_S03_N017",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L14_S03_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "刚才在侧巷躲马车蹭上的。不过华生医生，您最好提醒福尔摩斯小姐留个神——方才有辆没挂牌照的黑马车，在后巷卸了两个带短刃的硬点子。",
+      "next": "L14_S03_N018",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L14_S03_N018",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "带短刃的硬点子？波西米亚国王背着我们又雇了别的打手？不对……整条街这么安静，怎么偏偏只有你看见了？",
+      "next": "L14_S03_N019",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L14_S03_N019",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "因为我这种东区底层跑腿的，天生就比体面人更习惯往墙角阴影里钻。话我已经带到，您口袋里那支烟雾火箭可得攥稳了——马车进街口了。",
+      "next": "L14_S03_N019A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L14_S03_N019A",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你连我口袋里揣着什么都猜得一清二楚……克劳先生，你到底是在替夏洛蒂办事，还是在替自己看戏？",
+      "next": "L14_S03_N019B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L14_S03_N019B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哪敢看戏，我只盼着这出戏平安落幕，好早点领我的跑腿钱。嘘——艾德勒小姐下车了。",
+      "next": "L14_S03_SFX02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L14_S03_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "清脆马蹄声刺破浓雾，一辆四轮敞篷马车停在布里奥尼别墅铁栅栏前。",
+      "next": "L14_S03_N020",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_N020",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳·艾德勒戴着黑羽酒红宽檐礼帽步下踏板，神色匆忙。几乎同时，街角快步走来一名身穿黑呢牧师长袍、戴宽檐黑帽的高瘦身影——正是换装后的夏洛蒂。",
+      "next": "L14_S03_N023",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_calm"
+    },
+    {
+      "id": "L14_S03_N023",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "受雇街头混混甲",
+      "text": "让开！这车门是我先摸着的，夫人赏的小费归我！你这东区瘪三少来抢饭碗！",
+      "next": "L14_S03_N024",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_N024",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "受雇街头混混乙",
+      "text": "放屁！滚一边去！夫人，您扶着我的胳膊下车——哎哟，谁他妈推老子！",
+      "next": "L14_S03_N026",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_N026",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "住手！你们这些疯子立刻退开！约翰，快拦住他们，别让他们挤进铁栅栏！",
+      "next": "L14_S03_N027",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_cornered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_cornered"
+    },
+    {
+      "id": "L14_S03_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "化装牧师的夏洛蒂大步冲进混战，厉声喝止间精准迎向一记挥空的拳头，右手借势把掌心红颜料往额角一抹，踉跄跌倒在石阶上。",
+      "next": "L14_S03_SFX03",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L14_S03_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一声闷响，黑袍牧师捂着渗血额角倒地，四周混混瞬间作鸟兽散。",
+      "next": "L14_S03_N028",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_N028",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "呃……诸位请勿动粗……我的头……夫人，您没伤着就好……",
+      "next": "L14_S03_N029",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_withdrawal"
+    },
+    {
+      "id": "L14_S03_N029",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "天哪，这位神父是为了护着我才挨的打！他额头流血了！快，帮我把他扶进客厅沙发上歇一歇！",
+      "next": "L14_S03_N031",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_calm"
+    },
+    {
+      "id": "L14_S03_N031",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "夫人莫慌，我略懂些外伤包扎，街上雾冷又乱，让我单手替您把这位可怜的神父扶进屋里处理伤口吧。",
+      "next": "L14_S03_N032",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L14_S03_N032",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "哦？这么巧就有位戴黑手套的热心绅士路过门前？看来今天圣约翰伍德的雾里，真是藏龙卧虎啊。",
+      "next": "L14_S03_N033",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_mock"
+    },
+    {
+      "id": "L14_S03_N033",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "那就多谢先生搭手了。请进吧——顺便把门带上，外头的冷雾可别吹进来着凉。",
+      "next": "L14_S03_N034",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_smile"
+    },
+    {
+      "id": "L14_S03_N034",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "沉重橡木大门在身后合拢。布里奥尼别墅一楼客厅暖意融融，壁炉炭火正旺，红丝绒窗帘半掩。",
+      "next": "L14_S03_N035",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_N035",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一入玄关，我立刻用右手摘下黑丝绸高礼帽搁在铜架上；夏洛蒂靠上沙发也按礼摘下宽檐牧师帽，露出一头紧贴头皮的银灰短假发与微皱额纹，倒真像位受了惊的老教士；艾琳摘下黑羽宽檐礼帽递给老男仆。",
+      "next": "L14_S03_N038",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L14_S03_N038",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "神父，喝一口温白兰地压压惊吧。这位先生，劳烦您替我瞧瞧，神父额角这处伤可需要请外科医生过来？",
+      "next": "L14_S03_N038A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L14_S03_N038A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "只是皮外擦破，并未伤及骨头。不过神父脸色发白，怕是刚才受了惊吓，又被这屋里的炭火熏得头晕。",
+      "next": "L14_S03_N038B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L14_S03_N038B",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "神父方才在门外替我挡拳时身手矫健得很，倒不像寻常教区里只知念经的老牧师。不知阁下在伦敦哪座教堂供职？",
+      "next": "L14_S03_N038C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L14_S03_N038C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "惭愧，夫人，我不过是肯辛顿一处小堂的代理牧师，年轻时在牛津练过几手拳击，才敢在混混面前逞强。",
+      "next": "L14_S03_N038D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L14_S03_N038D",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "原来如此。至于这位热心帮腔的先生——您一路扶着神父进屋，却始终只用右手发力，左手连衣角都没碰一下，也是旧伤未愈吗？",
+      "next": "L14_S03_N038E",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L14_S03_N038E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "夫人好眼力。前年冬天在东区讨生活时落下的残疾，抓不住重物，只盼别吓着您这间雅致的客厅。",
+      "next": "L14_S03_N039",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L14_S03_N039",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不必麻烦医生了，夫人……只是壁炉烧得太旺，我胸口闷得慌，能劳烦把靠花园的那扇落地窗推开一条缝透透气吗？",
+      "next": "L14_S03_N040",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L14_S03_N040",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "神父说得对，外伤最怕闷热晕厥。夫人别动，我右手方便，替您把窗栓拉开便是。",
+      "next": "L14_S03_N040A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L14_S03_N040A",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "先生真是体贴周到。不过拉窗栓时留神些，后院那扇窗的插销前两天才刚换过新的，可别让冷风把窗帘吹翻了。",
+      "next": "L14_S03_N042",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L14_S03_N042",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手拨开黄铜窗栓推开半尺。沙发上的夏洛蒂悄无声息朝窗外举起苍白的右手。",
+      "next": "L14_S03_SFX04",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L14_S03_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "咻的一声锐响，一支冒着刺鼻灰白浓烟的管状物飞入客厅地毯，窗外骤然炸开华生清亮急促的呼喊！",
+      "next": "L14_S03_N043",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_N043",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "着火了！布里奥尼别墅客厅着火了！里面的人快逃出来，快救火啊！",
+      "next": "L14_S03_N044",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L14_S03_N044",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "滚烫刺鼻的硫磺白烟瞬间吞没半间客厅，火光般的橙红烟雾剧烈翻涌。艾琳脸色骤变，本能地扑向壁炉右侧壁铃拉绳旁的滑门暗格！",
+      "next": "L14_S03_N046",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_N046",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "浓烟中，沙发上的夏洛蒂睁开亮得吓人的灰眸，死死锁住了那道弹开半寸的隐秘暗格，翻身跃起高声喝止。",
+      "next": "L14_S03_N047",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L14_S03_N047",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "各位别慌！只是街头顽童扔进来的恶作剧烟雾弹，并没有真起火！夫人，您快退开，别呛着了！",
+      "next": "L14_S03_SFX05",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L14_S03_SFX05",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "就在同一秒，客厅另一侧通往后院的落地窗门栓被暴力撬断，一道黑影裹着冷雾与寒光直扑艾琳背心与壁炉暗格！",
+      "next": "L14_S03_N049",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_N049",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫头目",
+      "text": "把夹层里的抵押契约交出来！今天你们谁也别想活着走出这栋房子！",
+      "next": "L14_S03_N050",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_N050",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "什么人？！克劳，拦住他！别让他碰壁炉那边的暗格！",
+      "next": "L14_S03_N050A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L14_S03_N050A",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "约翰！拿猎枪来！果然是布拉格那帮疯狗摸进来了！",
+      "next": "L14_S03_N051",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_cornered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_cornered"
+    },
+    {
+      "id": "L14_S03_N051",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "电光石火！夏洛蒂已经锁死暗格，清道夫的刀锋逼近艾琳，而我怀里正揣着艾琳给的半枚歌剧院黄铜验票筹码！",
+      "next": "L14_S03_C1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L14_S03_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "浓烟翻涌的客厅只剩不到两秒反应时间。夏洛蒂在左、清道夫的刀锋逼近艾琳与暗格在右，你踩在两头卖情报的钢丝上，右手决定如何出招？",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "借浓烟大喊‘小心火烛’，右手先把半枚黄铜筹码精准弹向艾琳脚边示警，同时挥乌木手杖横扫绊偏清道夫脚踝，替艾琳抢出合上暗格的半秒。",
+          "next": "L14_S03_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "假装慌乱绊倒茶几制造更大烟雾遮挡夏洛蒂视线，右手借倒地之势把黄铜筹码滑向艾琳裙边，再反手用杖头狠戳清道夫膝弯。",
+          "next": "L14_S03_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我深吸一口白烟，右手闪电般弹指一掷——半枚冰凉的歌剧院黄铜验票筹码贴着地毯滑出，轻撞在艾琳高跟鞋尖，同时我挥乌木手杖猛扫清道夫脚踝。",
+      "next": "L14_S03_C1_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L14_S03_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小心后背！有贼趁着起火摸进来了——夫人快锁好东西退开，神父您额头有伤别硬冲！",
+      "next": "L14_S03_C1_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L14_S03_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫头目",
+      "text": "嘶——哪来的矮子拿棍子绊老子！滚开，不然连你一起捅穿！",
+      "next": "L14_S03_C1_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "好一枚听话的黄铜筹码……多谢先生提醒，这出假失火加真灭口的戏，我可是看懂了。",
+      "next": "L14_S03_M1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L14_S03_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我故意惊呼一声扑倒撞翻茶几，滚烫烟雾瞬间遮住夏洛蒂视线；倒地刹那，我右手贴地将黄铜筹码滑进艾琳裙摆，反手用杖头狠捅清道夫膝弯。",
+      "next": "L14_S03_C1_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L14_S03_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哎哟！烟太大撞翻桌子了——夫人快躲开，这疯子手里真有刀子！",
+      "next": "L14_S03_C1_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L14_S03_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫头目",
+      "text": "呃啊！我的膝盖！你这装模作样的东西敢坏老子的事——滚开！",
+      "next": "L14_S03_C1_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "摔得真是时候啊，黑手套先生。这枚筹码我收下了——至于那位受伤的神父，演得也实在辛苦。",
+      "next": "L14_S03_M1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L14_S03_M1A",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳趁着白烟遮眼飞快按回暗格卡扣，优雅退向内室楼梯口，后院随即传来老男仆拉动猎枪枪栓的清脆金属声。",
+      "next": "L14_S03_M1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L14_S03_M1",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "真是热闹的一场下午茶啊，两位。约翰，拿猎枪出来——咱们这儿进了两拨不请自来的客人。",
+      "next": "L14_S03_M3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L14_S03_M3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "夫人既然有歹徒闯入，我一个受伤的传教士留在此处反倒添乱。告辞了——这位热心先生，劳烦扶我出门叫巡警吧。",
+      "next": "L14_S03_M3A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L14_S03_M3A",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "神父慢走，额角的颜料……哦不，血渍记得趁早擦干净，免得晚上吹风留疤。",
+      "next": "L14_S03_M5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L14_S03_M5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "清道夫头目眼见猎枪声逼近、暗格又已锁死，暗骂一声撞开后院落地窗，一瘸一拐翻身跃入浓雾深处。",
+      "next": "L14_S03_M6",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_M6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "神父您先往大街上走，华生医生就在对面！我去后巷追一眼那个持刀贼往哪儿跑了，免得他回头咬咱们一口！",
+      "next": "L14_S03_M7",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L14_S03_M7",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我冲过玄关，右手抄起黑丝绸高礼帽扣回额前，借着浓烟余势扎进后侧雾巷，抢在清道夫头目登车前堵住了梧桐树影下的漆黑马车。",
+      "next": "L14_S03_SFX06",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L14_S03_SFX06",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "短刃出鞘的寒光切开灰雾，黑马车车夫焦急地勒住嘶鸣的骏马。",
+      "next": "L14_S03_M9",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_M9",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫头目",
+      "text": "又是你这缩着左肩的鬼东西！你到底是贝克街的狗，还是艾德勒养的暗桩？！",
+      "next": "L14_S03_M10",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_M10",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我是专捡你们这帮蠢货掉在地上脏钱的乌鸦。刚才客厅里那记手杖还没吃够，就敢急着上车跑路？",
+      "next": "L14_S03_M10A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L14_S03_M10A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫头目",
+      "text": "找死！敢挡伦敦城清算行的差事，今天就把你的右手也一块儿废在这条雾巷里！",
+      "next": "L14_S03_M10B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_M10B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "伦敦城清算行？果然是你们这帮玩素数暗码的疯狗。波西米亚国王出钱请了贝克街，你们却想在后院直接烧楼灭口，规矩都喂狗了吗？",
+      "next": "L14_S03_M10C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L14_S03_M10C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫头目",
+      "text": "少他妈套老子的话！P-163 那份抵押契约一旦落进侦探手里，整个城中银号都要跟着陪葬！今天你听见了不该听的字，就别想活着走出这条巷子！",
+      "next": "L14_S03_M12",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_M12",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我左手手筋早断了，硬拼必死无疑，但他的左膝刚挨了我一杖，重心全压在右腿上——机会就在他发力挥刀与抓车门的那半寸空当！",
+      "next": "L14_S03_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L14_S03_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "清道夫的短刃已逼近胸前，左袖口那枚刻着暗记的银质袖扣寒光一闪。你只能靠右手与乌木手杖抢这一击，决定把目标锁在哪里？",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "侧身让过残废左肩，右手挥乌木手杖猛砸他握刀的腕骨与左袖口，宁可放马车逃走，也要把袖扣和怀里露角的单据截下来。",
+          "next": "L14_S03_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "右手猛挑手杖铜头直刺对方咽喉逼他抬臂格挡，趁他袖口勾住车门铜栓崩断的瞬间，冷血地顺手扯下袖扣与内袋存根。",
+          "next": "L14_S03_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我矮身护住无力的左肩，右手反握乌木手杖自下而上狠抽，结结实实砸在清道夫尺骨与袖口边缘，银质袖扣应声崩断，连同残页存根甩落石板。",
+      "next": "L14_S03_C2_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L14_S03_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫头目",
+      "text": "嘶——我的手腕！车夫，快赶车！前街巡警的哨声响了，别管那矮子！",
+      "next": "L14_S03_C2_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "慢走不送。你们掉在伦敦雾里的这半枚袖扣，我替你们好好收着。",
+      "next": "L14_S03_M13",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L14_S03_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手将乌木手杖当短刺直捅他咽喉，逼得他抬左臂格挡，风衣袖口瞬间勾死在马车铜栓上；马车骤冲，生生扯断半枚银质袖扣与半截存根。",
+      "next": "L14_S03_C2_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L14_S03_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫头目",
+      "text": "该死！我的袖扣断了……快走！再不走巡警就要封住塞尔彭丁大道了！",
+      "next": "L14_S03_C2_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L14_S03_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "滚回你们的清算行报丧去吧。这半枚带锯齿的银扣，迟早会替你们敲响丧钟。",
+      "next": "L14_S03_M13",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L14_S03_M13",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "黑马车嘶鸣着扎进灰雾。我单用右手抄起湿石板上的半枚银质袖扣与残页存根，借煤气灯一扫——上面赫然雕着伦敦城清算行暗记与‘P-163’核销编号。",
+      "next": "L14_S03_M15",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L14_S03_M15",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "好东西啊……我迅速用右手将半枚袖扣和存根按进大衣最内侧暗袋，整了整高礼帽，迎着前街渐近的脚步声走出雾巷。",
+      "next": "L14_S03_M17",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L14_S03_M17",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "克劳，你跑得倒挺快。那个闯进客厅的持刀客逃去哪儿了？有没有看清他的长相？",
+      "next": "L14_S03_M18",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L14_S03_M18",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "雾太厚，那家伙瘸着一条腿钻进一辆没点灯的黑马车跑远了，只闻见满身枪油味。福尔摩斯小姐，客厅里您看准位置了吗？",
+      "next": "L14_S03_M19",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L14_S03_M19",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "壁炉右侧壁铃拉绳旁的滑门暗格。女人遇火时本能去护的，永远是她最珍视的东西。明天一早八点，带国王去把东西拿回来，此案就算结了。",
+      "next": "L14_S03_M20",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L14_S03_M20",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "夏洛蒂，刚才那个闯进屋的持刀贼实在蹊跷……而且克劳先生，你的右手袖口怎么沾着一道崭新的黑漆刮痕？",
+      "next": "L14_S03_M20A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L14_S03_M20A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "华生，别大惊小怪。他若连追个瘸腿杀手都不会蹭上车漆，我也不会雇他跑腿。倒是那名闯入者直奔壁炉暗格的举动，说明波西米亚国王对我隐瞒了关键事实。",
+      "next": "L14_S03_M20B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L14_S03_M20B",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "连你也看出国王没说实话？那明早我们还去替他拿照片吗？",
+      "next": "L14_S03_M20C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L14_S03_M20C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "当然去。收了一千英镑订金却半途而废，不是我的规矩。至于照片背面究竟藏着什么秘密，明天上午八点亲手拿到手自然一清二楚。",
+      "next": "L14_S03_M21",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L14_S03_M21",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "追着那辆黑马车差点被车门刮倒，幸亏我缩得快。华生医生眼力真好，不过比起我的袖口，咱们明天一早还是先祝国王陛下好运吧。",
+      "next": "L14_S03_M21A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L14_S03_M21A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "明天清晨七点半在贝克街集合。克劳，把今晚马厩那边的动静再盯紧些，绝不能让艾琳·艾德勒察觉半点风声。",
+      "next": "L14_S03_M21B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L14_S03_M21B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您放心，福尔摩斯小姐。我一定守得严严实实——明早八点，咱们准时去布里奥尼别墅收网。",
+      "next": "L14_S03_M22",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L14_S03_M22",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "明早八点去收网？夏洛蒂啊夏洛蒂，你算尽了艾琳遇火的本能，却漏算了浓烟里那半枚黄铜筹码。明天清晨的布里奥尼别墅，可有一场好戏等着你。",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦圣约翰伍德・塞尔彭丁大道布里奥尼别墅外雾巷至客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    }
+  ]
+}

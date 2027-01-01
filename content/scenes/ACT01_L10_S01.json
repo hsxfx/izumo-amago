@@ -1,0 +1,1663 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L10_S01",
+  "volume_id": "ACT01_LOOP10",
+  "title": "急召纸条与夜雾中的贝克街小分队",
+  "source_file": "loop_10_v2_fixed.json",
+  "source_drive_id": "1MQTsZH_mgr4Nnx5QFJw4KcjU3lZlJVKf",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L10_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+  "prev_scene": "ACT01_L09_S05",
+  "next_scene": "ACT01_L10_S02",
+  "historical_date": "1881年11月19日 20:30–21:45",
+  "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+  "bgm_id": "bgm_fog_street_tension",
+  "tooltips": [
+    {
+      "term": "贝克街小分队雏形",
+      "category": "势力与暗线",
+      "protagonist_note": "东区流浪儿头目威金斯领衔的报童网。今晚被我用半枚先令与街头规矩提前收拢，成了我手下第一批廉价而致命的底层耳目。"
+    },
+    {
+      "term": "莱姆豪斯祸水东引",
+      "category": "前情衔接",
+      "protagonist_note": "今天下午我在莱姆豪斯三号码头塞进伪造分赃存根，把哈格里夫斯杀警案的祸水引向走私帮，才换得雷斯垂德暂时松口，让我有喘息之机赶来221B收网。"
+    },
+    {
+      "term": "特里奇诺波利雪茄与窄轮辙",
+      "category": "血字案表层线索",
+      "protagonist_note": "夏洛蒂从劳里斯顿花园剖出的铁证，结合磨损褐色厚大衣与主动脉瘤引起的面色潮红，是锁定车夫杰斐逊·霍普的唯一标尺。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L10_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十一月十九日，晚八点三十分。阴冷的冰雨渐歇，黄灰色浓雾将贝克街拐角的煤油路灯裹成一团病态晕黄。",
+      "next": "L10_S01_SFX01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "呜——冷风灌过排水管，铁皮招牌咯吱作响。",
+      "next": "L10_S01_N002",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低破软呢帽檐停在路灯暗影里，右手捏皱口袋里刚收到的急召纸条与半枚先令，垂在身侧的残废左手在黑皮手套里阵阵抽痛。",
+      "next": "L10_S01_N002A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_N002A",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "斗篷下摆还沾着莱姆豪斯三号码头的湿煤泥和火药味。下午我借那批伪造分赃铁证，总算把哈格里夫斯杀警案的祸水精准引向了码头走私帮，换得雷斯垂德暂时松口，把全城巡警全撒向了东区码头。",
+      "next": "L10_S01_N003",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L10_S01_N003",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "脖子上的绞索刚松半寸，二二一B的小报童就送来了夏洛蒂的急召纸条——斯坦格森前天凌晨在哈利迪私人旅馆遇害后，夏洛蒂用老犬试药确认了毒丸，血字案终于要收网了。她却把午夜前锁死四轮马车夫的苦差甩给了我。",
+      "next": "L10_S01_N003A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_N003A",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "肋下那枚编号P-137的黄铜筹码和半张素数残账贴着皮肤发凉。光靠我这两条腿，午夜前绝不可能翻遍城西和河岸区——只能按纸条上的暗号，先叫出贝克街那群钻墙缝的小流浪儿。",
+      "next": "L10_S01_N004",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我摸出短匕木柄，照着夏洛蒂纸条里画的暗号，用刀柄尾端在铸铁灯柱铁环上轻敲三短一长。",
+      "next": "L10_S01_SFX02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L10_S01_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "笃、笃、笃——铛！金属轻响穿透浓雾，滚进对面暗巷。",
+      "next": "L10_S01_N005",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十秒钟后，雾墙边缘无声滑出一道矮小瘦削的少年身影。",
+      "next": "L10_S01_N006",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十三四岁的男孩斜扣破鸭舌帽，踩着大一号的旧皮靴从灯晕外钻了出来，野狼崽似的眼睛滴溜溜扫过我手里那半枚先令。",
+      "next": "L10_S01_N007",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N007",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "准时得很嘛，克劳先生！刚过两钟头您倒真按小姐纸条上的暗号敲铁环来了。不过丑话说在前头，刚才递纸条是一码事，这深更半夜顶着冰雾满伦敦追四轮马车，可又是另一码事！",
+      "next": "L10_S01_N008",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手拇指一弹，将夏洛蒂给的半枚先令晃过灯光，又稳稳按回掌心。",
+      "next": "L10_S01_N009",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L10_S01_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "少跟我绕弯子，威金斯。刚才在街口收了纸条我就说过，八点半拐角见。贝克街到东区的报童网全归你管，人手都带齐了没有？",
+      "next": "L10_S01_N010",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L10_S01_N010",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "人手当然齐活，从白教堂烂泥塘到斯特兰德大街，伦敦城里没有我摸不透的马车棚和野酒馆。可克劳先生，大晚上把弟兄们从暖和草垛里拽出来干苦差，光靠您口袋里那半枚先令可打发不了！",
+      "next": "L10_S01_N011",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N011",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "您刚才身上那股莱姆豪斯码头的煤灰味儿虽然洗掉了大半，可斗篷下摆还沾着东区湿泥，左袖管里又垂着一只使不上劲的废手——这趟差事，明摆着比白天跑腿凶险十倍！",
+      "next": "L10_S01_N012",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N012",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "好毒的眼力，刚才递纸条时就盯过我的左手，这会儿倒趁机拿它来抬价。难怪夏洛蒂会器重这小鬼。",
+      "next": "L10_S01_N013",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_N013",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐给的这半枚先令只是定金。二二一B结账的老规矩你我都懂——午夜前筛出车牌号，另赏足色先令，外加帕丁顿街角面包房刚出炉的热肉派。够不够实在？",
+      "next": "L10_S01_N014",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L10_S01_N014",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "嘿，帕丁顿面包房的热肉派固然香，可小姐向来只派白天的活儿，今儿个大雾夜里急着追那个美国连环凶手，准沾着人命血腥气吧？",
+      "next": "L10_S01_N015",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N015",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "沾不沾血，取决于你们的腿脚够不够快、嘴巴够不够严。威金斯，我现在要在午夜前摸清一辆四轮马车和它车夫的底细，这活儿急得很，你接还是不接？",
+      "next": "L10_S01_N016",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_N016",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "找一辆四轮马车？先生，全伦敦挂牌跑夜班的四轮马车没有两千也有一千八！大冷天您拿半枚先令当定金，想买断我们哥几个大半夜的觉，还得防着苏格兰场巡警抽警棍，这价码可不够看。",
+      "next": "L10_S01_N017",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N017",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "再说了，您自个儿左手不灵便，真撞上亡命徒您可护不住我们这帮半大孩子。万一车夫手里藏着刀子或者洋枪，半枚先令连买口薄皮棺材都不够呢！",
+      "next": "L10_S01_N018",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我瞥见威金斯右手在裤缝边轻敲两下，对面门洞阴影里立刻传来极轻的鞋底擦地声。",
+      "next": "L10_S01_N019",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_N019",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别拿棺材板吓唬我，小子。我打小在白教堂挨饿的时候，你还在泰晤士河泥滩里捡煤核呢。暗处藏着三个喘气声这么重的小鬼，真当我聋了？",
+      "next": "L10_S01_N020",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L10_S01_N020",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "哟呵！耳力还真不赖！没错，我带了三个最机灵的兄弟蹲在门洞里。先生，您今天不把规矩和价码拍实在了，我们哥四个可就钻回暖和草垛睡大觉去了。",
+      "next": "L10_S01_C1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "威金斯仗着人多地熟，在浓雾里跟你讨价还价，试探你的底气与筹码。你决定如何收服这位东区流浪儿头目：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "不装绅士，直接把半枚先令抛过去，用街头硬通货和干脆利落的赏罚规矩定下契约——先给定金，午夜前核实车牌再付全款。",
+          "next": "L10_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷笑一声亮出二二一B的招牌，顺口点破威金斯这帮小子冬天全靠贝克街讨生活，软硬兼施地逼他接下这单急活。",
+          "next": "L10_S01_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "先夸他眼尖能看出我左手有伤，再许诺除了寻车赏金外，若谁顺带瞧见穿体面黑大衣的暗线，额外再加一枚先令。",
+          "next": "L10_S01_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手拇指一弹，半枚先令划出银亮弧线，精准落在威金斯胸前。",
+      "next": "L10_S01_C1_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L10_S01_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我也是东区泥坑里爬出来的，不跟你玩老爷们那套空口画饼。这半枚先令现在归你，买你们四个两个钟头的腿脚。",
+      "next": "L10_S01_C1_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L10_S01_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "谁先给我摸清那辆四轮马车的铁牌编号和落脚点，我当场再拍两枚足色先令，外加一顿管饱的热肉派。要是只拿钱不出力，明天起贝克街这条肥差线我就换白教堂另一帮小子来跑。",
+      "next": "L10_S01_C1_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "当啷——足色真银！痛快！先生，我就喜欢跟懂街头规矩、说话算话的狠人打交道。两枚先令加四份热肉派，够我们哥几个舒舒服服熬过这礼拜的寒潮了！",
+      "next": "L10_S01_C1_A5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_C1_A5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那就别废话，把门洞里那三个小猴崽子全叫出来听令。",
+      "next": "L10_S01_CONV1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L10_S01_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我往前逼近半步，用阴影罩住矮小的威金斯，右手慢条斯理地把半枚先令攥回掌心。",
+      "next": "L10_S01_C1_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L10_S01_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "威金斯，别跟我耍东区那套坐地起价的把戏。今年伦敦冷得邪门，贝克街这一片肯给你们赏银子的体面主顾，除了二二一B那位小姐还能有谁？",
+      "next": "L10_S01_C1_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L10_S01_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐午夜前急着要这个车夫的命门。我要是空手回去，只消在她耳边吹一句「威金斯这帮小子收了黑钱拿乔」，你猜明天起你们还能不能在西区卖出一份报纸？",
+      "next": "L10_S01_C1_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "……算您狠，先生！您比二二一B那位小姐说话还毒三分。咱哥几个冬天确实指着西区讨口饭吃，把定金抛过来吧，这单急活我们接了，绝不误您的事！",
+      "next": "L10_S01_C1_B5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "早这么识相不就省事了？接着定金，把藏着的三个人叫出来，办成了我照样给你补足两枚先令的尾款。",
+      "next": "L10_S01_CONV1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L10_S01_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我顺着他的视线垂眼瞥了瞥自己戴黑皮手套的左手，右手爽快地抛出了那半枚先令。",
+      "next": "L10_S01_C1_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L10_S01_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "眼力够毒，威金斯。我这只左手前年冬天被人挑断了手筋，拿不动重家伙，所以我才花钱买你们这群全伦敦跑得最快的腿。两枚先令尾款，午夜前见牌给钱。",
+      "next": "L10_S01_C1_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L10_S01_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "另外再加一桩外快：今晚谁在城西或河岸区撞见穿笔挺黑大衣、提着硬壳黑皮箱、不像巡警却鬼鬼祟祟盯梢的家伙，记清他的去向报给我，额外再赏一枚先令。",
+      "next": "L10_S01_C1_C4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "穿黑大衣、提黑皮箱的鬼祟老爷？哈，先生您出手阔绰，防备心也够密实！行，看在双倍肥差的份上，我威金斯替兄弟们接下了！",
+      "next": "L10_S01_C1_C5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_C1_C5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "记住，只看人，别凑近。把你那三个尖子叫出来吧。",
+      "next": "L10_S01_CONV1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_CONV1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "威金斯把两根脏手指塞进嘴里，吹出一声短促尖利的雀哨。",
+      "next": "L10_S01_SFX03",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "啾——！对面门洞和煤渣箱后立刻钻出三个瘦猴般的小报童，猫着腰蹿进煤油灯晕。",
+      "next": "L10_S01_N021",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N021",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "先生，这仨都是我手底下腿最快、记性最死的小弟。高个儿叫小汤姆，城西马车行没有他钻不进的篱笆；敦实点儿的叫比利，专跑斯特兰德大街和河岸区；最小的叫皮普，识字认数比神父还溜！",
+      "next": "L10_S01_N022",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N022",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童小汤姆",
+      "text": "先生好！威金斯哥说今晚有热肉派和足色银币赚，咱们要找谁？只要那人还在伦敦城里喘气，午夜前准给您把底裤都扒出来！",
+      "next": "L10_S01_N023",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N023",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童比利",
+      "text": "就是就是！大雾天巡警老爷们都缩在警亭里烤火呢，正是咱们兄弟撒欢儿的好时候！",
+      "next": "L10_S01_N024",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N024",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童皮普",
+      "text": "先生放心，不管是铁牌还是铜牌，哪怕糊满了马粪和煤灰，我凑近扫一眼就能把四个数字倒背如流！",
+      "next": "L10_S01_N025",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N025",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "三个十二岁上下的野小子加上威金斯，这就是未来名震伦敦的「贝克街小分队」雏形了。苏格兰场出动五十名巡警，还没这四只钻墙缝的老鼠管用。",
+      "next": "L10_S01_N026",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L10_S01_N026",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "都给我闭嘴听清楚，漏掉一个特征就别想拿尾款。我们要找的是个挂牌四轮马车夫，男的，个子极高，站直了超过六英尺，身上披着一件磨损发旧的褐色厚大衣。",
+      "next": "L10_S01_N027",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_N027",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "最显眼的是他的脸——脸色潮红发紫，不是灌了廉价杜松子酒那种浮肿红，而是常年风吹日晒外加胸口有重病憋出来的暗红，动不动会按着左胸剧烈咳嗽。",
+      "next": "L10_S01_N028",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_N028",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童比利",
+      "text": "超过六英尺的高个子、磨损褐色厚大衣、脸色潮红还爱捂胸咳嗽？嘿，这种长相放在夜班车夫堆里就像黑炭堆里的红灯笼，扎眼得很！",
+      "next": "L10_S01_N029",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N029",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "还没完。他抽一种廉价的特里奇诺波利雪茄，烟灰掉下来是一片片碎鳞，不是普通灰粉。他驾的那辆老式四轮马车轮辙偏窄，拉车的马右前蹄铁刚换过不久，踩在石板路上声音偏脆。",
+      "next": "L10_S01_N030",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_N030",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童小汤姆",
+      "text": "好家伙，连马蹄铁和雪茄灰都摸清了！先生，您这本事跟二二一B那位福尔摩斯小姐简直是一个模子刻出来的！那车夫莫非就是今晚报纸印前风传的连环血字凶手？",
+      "next": "L10_S01_N031",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N031",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不该问的别问，知道多了容易短命！都给我记死一条铁律：只许远远盯着，看清他马车侧面挂着的编号铁牌，摸清他在哪条街兜圈，绝不许上前搭话，更不许拦他的车！",
+      "next": "L10_S01_N032",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_N032",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "听见没有？谁要是手痒去拉马缰绳丢了小命，我可不替他收尸！现在分片包干——小汤姆，你立刻扫一遍城西牛津街到马里波恩的所有挂牌四轮马车行，问清夜班未归的车号！",
+      "next": "L10_S01_N033",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N033",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "比利，你带腿脚直奔斯特兰德大街和河岸区，重点盯各大旅馆外围的夜班候客点！皮普，你去尤斯顿车站和查令十字的马厩棚子抄牌子，专记今晚还没回槽的褐色大衣车夫！",
+      "next": "L10_S01_N034",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N034",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "等等，加一个死目标。比利、皮普，你们跑河岸区和斯特兰德大街的时候，把眼睛死死钉在「哈利迪私人旅馆」外围三条街！",
+      "next": "L10_S01_N035",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_N035",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童比利",
+      "text": "哈利迪私人旅馆？就是前天凌晨死美国秘书那家旅馆！听说雷斯垂德和格雷格森今晚又带人去旅馆复查，门口还架着提灯吵个不停！",
+      "next": "L10_S01_N036",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N036",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "正是那儿。苏格兰场今晚又带人把旅馆正门封了复查，可那种亡命徒往往有回现场确认风声的毛病。如果那辆穿褐色大衣的四轮马车还在外围打转，立刻记下车牌号向威金斯汇合！",
+      "next": "L10_S01_N036A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_N036A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童皮普",
+      "text": "先生，尤斯顿车站和查令十字的马厩棚子半夜锁着半扇木门，守夜老头儿脾气臭得很，要是他拿马鞭赶人，咱们怎么核对铁牌号？",
+      "next": "L10_S01_N036B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N036B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "蠢话！你们不用正门闯进去。伦敦的夜班马车棚全在后墙留着排马尿的木栅栏，凑近听马蹄铁声、数车厢侧面油漆刷白或者铜字打底的编号牌。只要看见轮距明显窄一圈的老式四轮车，立刻记下四位数字。",
+      "next": "L10_S01_N036C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_N036C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童小汤姆",
+      "text": "城西牛津街和马里波恩那几家车行我熟门熟路！那里的车夫半夜爱聚在热栗子摊边抽烟打牌，我装成卖早报的混过去听两耳朵，保准能套出哪个穿褐色大衣的生面孔今夜没归槽！",
+      "next": "L10_S01_N036D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N036D",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童比利",
+      "text": "那要是我和皮普在哈利迪私人旅馆外围真撞见那辆车正在跑呢？大雾里马车跑起来快得很，万一追丢了怎么办？",
+      "next": "L10_S01_N036E",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N036E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "伦敦的浓雾里四轮马车跑不快，马匹怕滑倒，顶多比快走快一截。你们别傻乎乎顺着大马路追，专抄伦敦的小穿堂巷子截他的转角。记住了，只要看清车牌号和车夫去向，立刻吹雀哨找威金斯接力！",
+      "next": "L10_S01_N036F",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_N036F",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "听见先生的排兵布阵没有？这可比咱们平时瞎跑强多了！大伙儿记死规矩：见牌不拦车、抄巷不走明路、遇警哨就散开。半个钟头一碰头，谁先锁死车号，热肉派归他挑最大块儿的！",
+      "next": "L10_S01_N036G",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N036G",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童皮普",
+      "text": "好嘞！我眼尖腿快，这回第一份热肉派准是我的！先生，您就等着听咱们的好消息吧！",
+      "next": "L10_S01_N037",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N037",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童小汤姆",
+      "text": "明白！哥几个，为了热肉派和足色先令，散开！",
+      "next": "L10_S01_N038",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N038",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "三个小报童朝我齐刷刷行了个滑稽却认真的抚帽礼，转身钻进浓雾，眨眼没了踪影。",
+      "next": "L10_S01_SFX04",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "啪嗒、啪嗒——三串轻快脚步声迅速散向伦敦夜雾深处。",
+      "next": "L10_S01_N038A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N038A",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "街角煤炉旁，一名裹着油布披风的老马车夫正捧着铁皮杯啜饮劣质杜松子酒。威金斯朝他努了努嘴。",
+      "next": "L10_S01_N038B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N038B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "先生，那是守贝克街夜班车位的老马丁，干了三十年四轮马车行。既然咱们要筛城西和河岸区的挂牌车行，何不花两个铜板先向他摸摸底？",
+      "next": "L10_S01_N038C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N038C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "有点脑子。走，过去问两句，你替我递话，别提二二一B。",
+      "next": "L10_S01_N038D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L10_S01_N038D",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老车夫马丁",
+      "text": "咳咳……大冷天不回家钻被窝，威金斯你个小兔崽子又带着生面孔来打听什么？这雾浓得连马耳朵都看不见，老子今晚可不拉客！",
+      "next": "L10_S01_N038E",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N038E",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "马丁大叔，不是雇您的车！这位爷刚丢了件紧要包裹，说是落在一辆老式四轮马车上了。赶车的是个超过六英尺的高个子，穿件磨损褐色厚大衣，脸色发紫红，说话还带着股海外口音，您这几天在城西见过这号生面孔没？",
+      "next": "L10_S01_N038F",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N038F",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手弹过去两枚铜便士，稳稳落在老马丁粗糙的油布膝头。",
+      "next": "L10_S01_N038G",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L10_S01_N038G",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老车夫马丁",
+      "text": "哟，还挺懂行！你说那个穿磨损褐色厚大衣的大高个儿？嘿，我还真撞见过一回！约莫半个月前，那家伙不知从哪儿掏钱在托特纳姆法院路那边租了辆淘汰下来的窄轮四轮马车，专门盯着车站和河岸区的大旅馆拉夜活儿！",
+      "next": "L10_S01_N038H",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N038H",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "托特纳姆法院路租的车？他不是正经马车行的老车夫？那他车牌号是多少，平时爱停在哪个车位歇脚？",
+      "next": "L10_S01_N038I",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_N038I",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老车夫马丁",
+      "text": "鬼才记得清生面孔的铁牌号！不过我记得那家伙怪得很——别的车夫拉完一趟就钻酒馆暖身子，他倒好，整宿整宿把马车停在斯特兰德大街和尤斯顿车站暗处干等，手里老夹着根臭烘烘的特里奇诺波利雪茄，活像在蹲仇人！",
+      "next": "L10_S01_N038J",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N038J",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "好一个「蹲仇人」……马丁大叔，多谢您的准信儿。您继续烤火，咱们走了。",
+      "next": "L10_S01_N038K",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L10_S01_N038K",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "嘿，托特纳姆法院路租的窄轮四轮车，又常在斯特兰德大街蹲点！先生，这下比利和皮普他们准能一网兜住他，连跑冤枉路的功夫都省了一半！",
+      "next": "L10_S01_N039",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N039",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "离开煤炉几步后，威金斯忽然放慢脚步，回头望了眼贝克街221B的方向，压低鸭舌帽凑近半步。",
+      "next": "L10_S01_N040",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N040",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "先生，趁这会儿四下没人，还有件邪门事儿我得先跟您透个底——免得待会儿撞上硬茬子，连自己怎么栽的都不知道。",
+      "next": "L10_S01_N041",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N041",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手悄然按住腰侧短匕，目光骤然一冷。",
+      "next": "L10_S01_N042",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_N042",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "说。你在贝克街221B外头看见什么了？",
+      "next": "L10_S01_N043",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_N043",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "大概半个钟头前，就在您从街口往这边走那会儿，对面裁缝铺屋檐下站着个高瘦男人。穿一件剪裁极讲究的黑呢大衣，左手提着只发亮的硬壳黑皮箱，指间夹着半截高档雪茄。",
+      "next": "L10_S01_N044",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N044",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "那家伙既不像东区黑帮，也不像苏格兰场便衣。他盯着二二一B二楼窗户的眼神，冷得就像屠夫在挑案板上的肥羊。见街口有马车拐进来，他没多留，沿着暗巷直奔斯特兰德大街去了！",
+      "next": "L10_S01_N045",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N045",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "果然是莱姆豪斯那群素数暗网的「清道夫」！他们不仅摸到了221B，此刻正赶往哈利迪私人旅馆——不是想抢在苏格兰场前抹掉暗账，就是打算半路截杀霍普灭口！",
+      "next": "L10_S01_N046",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L10_S01_N046",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "先生，您脸色一下子发青了。那个提黑皮箱的冷面老爷，跟您要找的褐色大衣车夫是一伙的吗？要是兄弟们在旅馆附近碰上他，是躲着走还是顺道盯着？",
+      "next": "L10_S01_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "威金斯无意间撞破了暗网「清道夫」的动向。你心里清楚那是随时会要命的狠角色，面对威金斯的询问，你决定如何交代：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "面不改色地按下惊悸，叮嘱他那人是高阶层惹不起的麻烦，让孩子们只盯褐色大衣车夫，别拿小命去碰黑皮箱。",
+          "next": "L10_S01_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "暗暗发狠，再抛给他一枚便士当眼线费，叫他在找车夫的同时，只要瞥见提黑皮箱的人钻进哪条巷子，立刻报给我。",
+          "next": "L10_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "沉声警告他那黑大衣极危险，一旦在旅馆附近撞见，立刻远远引向巡警的巡逻路线，别留下任何牵扯到我们的痕迹。",
+          "next": "L10_S01_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不是一伙的。提黑皮箱的那种人物，宰你们比踩死阴沟里的老鼠还利索。听好了，你们只管盯死穿褐色大衣的四轮马车夫，看见黑大衣就立刻贴着墙根绕道，连眼神都别对上。",
+      "next": "L10_S01_C2_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L10_S01_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "嘿，听您这口气，倒比西区那些只顾自己发财的老爷讲点道义，没把我们往死坑里推。成，那黑大衣的晦气我们兄弟几个绝不沾边！",
+      "next": "L10_S01_C2_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别给我戴什么仁义高帽。我是怕你们第一晚就被人割了喉咙，以后没人替我跑腿罢了。快去干活！",
+      "next": "L10_S01_CONV2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手又摸出一枚铜便士弹进威金斯掌心，眼神森冷。",
+      "next": "L10_S01_C2_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L10_S01_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那家伙不是车夫同伙，是冲着灭口来的。威金斯，帮我多长一双眼睛——别靠近，只要隔着半条街瞧见那只黑皮箱钻进了哈利迪旅馆哪条后巷，立刻一并报给我！",
+      "next": "L10_S01_C2_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L10_S01_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "冲着灭口来的？！先生，您这趟浑水可够深的……成，看在银子和铜板的份上，我就远远吊他半条街，绝不露半根头发丝儿！",
+      "next": "L10_S01_C2_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "聪明。在这座雾都里，先看见刀子的人才能活到天亮。",
+      "next": "L10_S01_CONV2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L10_S01_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那个提黑皮箱的男人手上沾着大把人命。如果在旅馆外围撞见他鬼鬼祟祟，别自己出头，顺手朝附近巡警吹一声假警哨，把苏格兰场的警犬引过去就行，绝别留下跟我们有关的痕迹。",
+      "next": "L10_S01_C2_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "借苏格兰场的蠢巡警去咬黑大衣？妙啊！这招「借刀赶狗」咱们东区小子最拿手，保证神不知鬼不觉，连警长都以为是热心市民报信！",
+      "next": "L10_S01_C2_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "巡警平时笨得像木桩，用来惊走见不得光的杀手却最顺手。记牢了，别玩砸了。",
+      "next": "L10_S01_CONV2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L10_S01_CONV2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "去吧，威金斯。九点五十之前，我在斯特兰德大街西口那座干涸的石喷泉阴影里等消息。记住，只认我这张脸，半个字也不许漏给苏格兰场的人。",
+      "next": "L10_S01_N047",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_N047",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "放心吧先生！只要那辆褐色大衣的四轮马车还在伦敦地界上滚轮子，九点五十前，我把他的车牌号原封不动送到您手里！",
+      "next": "L10_S01_N048",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N048",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "威金斯将银币塞进贴身破褂，压低鸭舌帽转身扎进浓雾，转瞬消失在湿滑的石板街尽头。",
+      "next": "L10_S01_N049",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S01_N049",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我试着动了动垂在身侧的左手，依旧像截泡烂的朽木使不上三分力。等会儿真要撞上那个提黑皮箱的清道夫，能救命的只有右手短匕和满肚子的下作阴招。",
+      "next": "L10_S01_N050",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S01_N050",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "晚九点四十五分，浓雾沉沉压在泰晤士河岸上。我拉高磨损衣领，沿着墙根阴影悄无声息地向斯特兰德大街西口摸去。",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦西区・贝克街拐角煤油灯与221B外暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

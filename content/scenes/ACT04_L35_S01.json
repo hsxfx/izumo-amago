@@ -1,0 +1,2383 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT04_L35_S01",
+  "volume_id": "ACT04_LOOP35",
+  "title": "雾中茶室：十四分钟毒饵与旧官墨",
+  "source_file": "loop_35_v2_fixed.json",
+  "source_drive_id": "1HD07bjphxZr4UGaXQ9izik2vxUe-VJ34",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L35_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+  "prev_scene": "ACT04_L34_S04",
+  "next_scene": "ACT04_L35_S02",
+  "historical_date": "1881年12月13日（星期二）09:15–11:10",
+  "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+  "bgm_id": "bgm_thames_morning_fog",
+  "tooltips": [
+    {
+      "term": "十四分钟时间偏移",
+      "category": "欺骗核心",
+      "protagonist_note": "与昨夜梅菲尔密室中M-167暗账篡改的数据严丝合缝咬合，旨在借三阶迭代推算放大误差。"
+    },
+    {
+      "term": "铁胆旧官墨",
+      "category": "伪造工艺",
+      "protagonist_note": "苏格兰场常用公文墨水，兑淡茶碱并用粗棉吸墨纸滚压后，边沿呈现旧档特有的微褐色。"
+    },
+    {
+      "term": "左手黑皮手套",
+      "category": "物理约束",
+      "protagonist_note": "一八七九年冬白教堂留下的旧伤，五指无法抓握发力，只借死重量轻压左纸角。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L35_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十二月十三日星期二清晨九点十五分，泰晤士河北岸被铅灰色的冻雾裹得水泄不通，煤烟贴着湿砖墙低低翻滚。",
+      "next": "L35_S01_SFX01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S01_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "远处河道传来一声沉闷的蒸汽驳船汽笛，像冻僵的兽喉在雾里拖长哀鸣。",
+      "next": "L35_S01_N002",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我停在暗巷潮湿的拱门下，裸露的右手按正黑色丝绸高礼帽帽檐，戴着磨损黑皮手套的左手垂在呢子大衣侧袋旁。",
+      "next": "L35_S01_N003",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L35_S01_N003",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "昨晚在梅菲尔那间密室里埋下的十四分钟偏移，还只是纸上一根细针。要让那位高踞数学神坛的女人信服，今天必须喂进一份连苏格兰场自己都挑不出毛病的真原件。",
+      "next": "L35_S01_N004",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L35_S01_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "巷口石板传来急促却极力压轻的短靴脚步声，一个披着深灰羊毛披肩的纤细身影穿过黄雾。",
+      "next": "L35_S01_N005",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S01_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉系着严实家规下的蕾丝束带软帽，怀里挎着一只蒙着白麻布的藤篮，脚步几乎贴着砖缝滑到我面前。",
+      "next": "L35_S01_N006",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L35_S01_N006",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "克劳先生，您比纸条上写的时间早了七分钟。我绕着维多利亚堤岸走了两圈，身后没有穿便衣的尾巴。",
+      "next": "L35_S01_N007",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_devoted"
+    },
+    {
+      "id": "L35_S01_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "冷天容易让追踪者犯懒，但也容易让熟人起疑。你父亲出门前有没有看一眼你手里的藤篮？",
+      "next": "L35_S01_N008",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L35_S01_N008",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "他以为里面只是给孤儿院裁缝送的旧羊毛毯。我连针线盒和顶针都塞在最上面了，他甚至夸我比上个月懂事。",
+      "next": "L35_S01_N009",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_shy"
+    },
+    {
+      "id": "L35_S01_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "懂事得让他睡不着觉的时候，才真正有用。走吧，别在河岸的风口久站，圣詹姆士公园外侧那间茶室二楼还空着。",
+      "next": "L35_S01_N010",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L35_S01_N010",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "好，您走前面三步。只要看见您的礼帽帽檐压低，我就立刻拐进旁边卖煤炭的小弄堂。",
+      "next": "L35_S01_N011",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L35_S01_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不必等帽檐。你记住这条规矩：真碰上警棍敲石板，别回头找我，把藤篮里的布卷丢进下水道栅栏。",
+      "next": "L35_S01_N012",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L35_S01_N012",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我不会丢的。那是先生昨夜亲自开口要的东西，就算被巡警按在泥里，我也会先把那张纸咽进肚子里。",
+      "next": "L35_S01_N013",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_yandere"
+    },
+    {
+      "id": "L35_S01_N013",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "自打上回亲手帮她拔掉父亲宅邸里那枚讨厌的眼线后，这只原本只会发抖的笼中雀，眼神里已经长出一种让人发凉的狠劲。",
+      "next": "L35_S01_N014",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L35_S01_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十分钟后，两人穿过圣詹姆士公园外侧无人问津的窄门，踏上茶室散发潮木气味的狭小楼梯。",
+      "next": "L35_S01_SFX02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S01_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "二楼包间的橡木门被推开又轻轻带上，黄铜插销滑进锁槽发出一声脆响。",
+      "next": "L35_S01_N015",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S01_N015",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "跨入包间后，我单用裸露的右手摘下黑色丝绸高礼帽，稳稳反扣在靠墙的帽架托盘上，微凉的头发贴回额角。",
+      "next": "L35_S01_N016",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉随后解开下巴下的蕾丝丝带，摘下闺秀软帽搁在茶壶旁，乌黑发髻在煤气灯的昏黄火苗里泛着冷光。",
+      "next": "L35_S01_N017",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L35_S01_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "坐吧。门缝我用折起来的报纸塞住了，楼下老板只收金币，不问客人的姓氏。",
+      "next": "L35_S01_N018",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_N018",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "谢谢先生。楼道太冷，您的左手一定又在疼了……您别动，我先把藤篮里的东西取出来。",
+      "next": "L35_S01_N019",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L35_S01_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她掀开白麻布和旧羊毛毯，双手捧出一只用油纸层层裹紧的扁平信封，像献祭一样轻放在桌面中央。",
+      "next": "L35_S01_N020",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L35_S01_N020",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "泰晤士河口冬季联防与换岗真表。我趁父亲昨晚喝醉在书房打鼾，用薄棉纸逐行拓下来，又照着官样誊写了一遍。",
+      "next": "L35_S01_N021",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L35_S01_N021",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "他书桌第二个抽屉的黄铜锁其实已经松了。我抄完之后连灰尘和钢笔朝向都按原样放回去，他今早出门一点也没察觉。",
+      "next": "L35_S01_N022",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_shy"
+    },
+    {
+      "id": "L35_S01_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "连钢笔朝向都留意到了？上次你进那间书房时，还吓得差点打翻镇纸。",
+      "next": "L35_S01_N023",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L35_S01_N023",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "以前我怕父亲，怕苏格兰场的徽章，怕别人看我像看一只偷米的老鼠。可自从替先生剪掉那根多余的耳朵之后，我忽然明白了。",
+      "next": "L35_S01_N024",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L35_S01_N024",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "只要我替先生办事，我就不再是挂在他警徽下的摆设。哪怕他们哪天发觉了，只要先生还要我……我就能一直站在您这边。",
+      "next": "L35_S01_N024A",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L35_S01_N024A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "宅子里新来的女仆最近有没有乱翻你的针线篮？",
+      "next": "L35_S01_N024B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_N024B",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "没有。自从上个月那个多嘴的眼线莫名其妙发了高烧被辞退之后，全宅子的佣人连跟我对视都先低半寸头。",
+      "next": "L35_S01_N024C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L35_S01_N024C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "很好。记住，真正让佣人闭嘴的不是尖叫，而是你在餐桌上微笑着给父亲盛汤时，连汤匙都不会碰响瓷碗。",
+      "next": "L35_S01_N024D",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L35_S01_N024D",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我每天早上都对着镜子练十遍。只要先生觉得我有用，我连睡梦里都不会说漏半个名字。",
+      "next": "L35_S01_N024E",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L35_S01_N024E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "把这股清醒留着。今天去苏格兰场，比你在宅邸书房里难十倍。",
+      "next": "L35_S01_N025",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L35_S01_N025",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "多么顺手的一把小刀。不用威逼，不用利诱，只要给她一点被需要的幻觉，她自己就会把父亲的整座衙门拆下来奉到我面前。",
+      "next": "L35_S01_C1",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L35_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉满眼炽热地将偷抄的联防真表推到桌前，等待我第一句评判。我该如何回应这份带着病态依附的献祭：",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "温声肯定她的细心，单用右手把抄件展开，直接点出需要校核的河口换岗栏。",
+          "next": "L35_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "先冷冷检查油纸封口和字迹污渍，提醒她一丁点疏漏就会让两人同上绞刑架。",
+          "next": "L35_S01_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "单用裸露右手替她斟半杯热茶，低声告诉她全伦敦只有她能替我完成今天这步棋。",
+          "next": "L35_S01_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S01_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "做得比我预想的更干净。你没有只抄正面，连页脚那串河口驳船的编号也一并带回来了。",
+      "next": "L35_S01_C1_A2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "因为我记得先生提过，码头潮汐的时刻最要紧。只要能省您半分力气，我多抄三页也愿意。",
+      "next": "L35_S01_C1_A3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L35_S01_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这份耐心留到下午再用。现在把你带来的空白官样纸摊平，我们得赶在十一点前把戏做足。",
+      "next": "L35_S01_N030",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L35_S01_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "油纸边角折了两道，万一蹭到桌上的茶水，整份表格的墨迹都会晕开。别拿命去赌侥幸，克拉拉。",
+      "next": "L35_S01_C1_B2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L35_S01_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "对不起，先生……是我太急着想赶来见您。下次我一定在油纸里再垫一层厚蜡纸，绝不会再有折痕。",
+      "next": "L35_S01_C1_B3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "L35_S01_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "记住你的害怕，害怕能让你在下午那间办公室里少眨两次眼。把纸给我，现在开始干活。",
+      "next": "L35_S01_N030",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L35_S01_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露右手提起粗陶茶壶，替她斟了半杯冒着白气的红茶，轻轻推到她指尖前方。",
+      "next": "L35_S01_C1_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L35_S01_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "暖暖手吧。整个伦敦的暗巷里，敢走进雷斯垂德书房还带走这张纸的人，从头到尾只有你一个。",
+      "next": "L35_S01_C1_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "先生……只要您还这么说，就算那间屋子里坐满十个巡警，我也会替您把东西偷出来。",
+      "next": "L35_S01_N030",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L35_S01_N030",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我拉开随身带的小皮囊，用裸露的右手依次取出两支旧钢笔尖、一小瓶偏褐的铁胆旧官墨，以及一张印着苏格兰场暗纹的空白公文纸。",
+      "next": "L35_S01_N031",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L35_S01_N031",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "先生，这张纸的水印纹路……竟然和父亲抽屉里锁着的冬季联防原件一模一样。",
+      "next": "L35_S01_N032",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L35_S01_N032",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "伦敦最不缺的，就是在印刷厂里拿半先令就能多领十张废纸的夜班学徒。难的是怎么把纸上的字写得像真的。",
+      "next": "L35_S01_N033",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L35_S01_N033",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "纸面在煤气灯下微微卷曲。我沉下左肩，只借戴着黑皮手套的残废左手垂下的死重量轻压在左纸角上，五指一动不动。",
+      "next": "L35_S01_N034",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_N034",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "先生，您的左手连按一下纸角都这么吃力……要不要我替您按住左边？",
+      "next": "L35_S01_N035",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_shy"
+    },
+    {
+      "id": "L35_S01_N035",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不用。从一八七九年冬天白教堂那一刀之后，它就只剩下这点压纸的分量。你站在我右肩后头看清笔锋就行。",
+      "next": "L35_S01_N035A",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L35_S01_N035A",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "先生……您昨晚是不是又去了西边很冷的地方？您的袖口上有一股淡淡的冷粉笔灰味，还有一点点陌生的花香。",
+      "next": "L35_S01_N035B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_shy"
+    },
+    {
+      "id": "L35_S01_N035B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你的鼻子倒比你父亲警署里的猎犬还灵。",
+      "next": "L35_S01_N035C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L35_S01_N035C",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我不是想打探您的行踪……我只是怕外面有别的女人，也像我一样替您递纸、替您瞒天过海。",
+      "next": "L35_S01_N035D",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L35_S01_N035D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "昨晚我确实见了一个算账的人，冷得像块冰雕。至于递纸这件事——整个伦敦，敢走进雷斯垂德书房偷表的，只有你一个。",
+      "next": "L35_S01_N035E",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L35_S01_N035E",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "那就好……只要这份差事永远是我的，哪怕那股花香再冷、再贵气，也比不上我手里这支蘸了旧官墨的钢笔。",
+      "next": "L35_S01_N035F",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L35_S01_N035F",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "聪明。别把嫉妒带进苏格兰场的走廊，把注意力留在纸上。接下来看清我右手怎么落第一笔。",
+      "next": "L35_S01_N036",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_N036",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "左手废了也好，至少压在纸上稳如一块冷铁。真正能要命的，从来都是我这只裸露在空气里的右手。",
+      "next": "L35_S01_SFX03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L35_S01_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "蘸水钢笔尖划过微糙的公文纸，发出细密、均匀而令人脊背发凉的沙沙声。",
+      "next": "L35_S01_N037",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S01_N037",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "前六行……河口灯塔、海关码头、黑墙船闸的巡逻时刻，您全都照着父亲的真表一字不差抄下来了？",
+      "next": "L35_S01_N038",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L35_S01_N038",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "当然。如果一个人想往水里下毒，头九口必须是最甘甜的井水。只有先让验算的人在九个点上全部对上号，第十个点才能滑进他的喉咙。",
+      "next": "L35_S01_N039",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_N039",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "那您停在第七行做什么？这里是……泰晤士河口涨潮驳船换轨，还有重案组预备队的调防时间。",
+      "next": "L35_S01_N040",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L35_S01_N040",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "昨晚我交出去的那本账册里，已经悄悄把河口驳船的换轨窗往后挪了十四分钟。今天这一行，必须和昨晚严丝合缝地咬上。",
+      "next": "L35_S01_N041",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L35_S01_N041",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "十四分钟？可苏格兰场的船长们天天都在河上转，难道不会有人一眼看出不对劲吗？",
+      "next": "L35_S01_N042",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "L35_S01_N042",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "十四分钟在雾天里刚好是一场小碰撞、或者一盏信号灯被煤烟糊住的误差。底层警长只会骂一句该死的伦敦天气，绝不会怀疑账本。",
+      "next": "L35_S01_N042A",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L35_S01_N042A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你看格林尼治的雾钟、伍尔维奇的船坞铁栅，还有米尔沃尔的驳船滑道——这三个点我全保留原时刻，一秒都没动。",
+      "next": "L35_S01_N042B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_N042B",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "因为任何一个水警随便抽查哪一处，对上的都是真实的换岗敲钟声？",
+      "next": "L35_S01_N042C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L35_S01_N042C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "没错。只要前头三个点对上了，审账的人大脑就会自己替我补完后面的信任。等到第四个点悄悄偏了十四分钟，他只会怀疑自己的怀表走快了。",
+      "next": "L35_S01_N042D",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L35_S01_N042D",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "就像先生平时教我撒谎一样……九句真话里藏半句假的，连父亲听了都会替我自己圆场。",
+      "next": "L35_S01_N042E",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L35_S01_N042E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "而且不只是圆场。当梅菲尔区那位把昨晚的账册和今天的布防表叠进同一套推算里时，这两个十四分钟会自己相乘。",
+      "next": "L35_S01_N043",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_N043",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "可放在梅菲尔区那面写满公式的大黑板上，十四分钟就够在三层推算里滚成一场足以把整盘棋掀翻的雪崩。",
+      "next": "L35_S01_N044",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L35_S01_N044",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "梅菲尔区……您要对付的，是比父亲和苏格兰场还要高得多的大人物吗？",
+      "next": "L35_S01_N045",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L35_S01_N045",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不该问的名字别问。你只需要知道，如果她相信了这张纸，你父亲年底之前都不用担心丢掉乌纱帽；如果她没信，第一个沉进河底的就是我。",
+      "next": "L35_S01_N046",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L35_S01_N046",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我绝不会让先生沉进河底。要是有人敢拆穿这张纸，我就把父亲抽屉里真正的底稿烧成灰，死咬着说他本来就写错了！",
+      "next": "L35_S01_N047",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L35_S01_N047",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "烧成灰只会招来更多查账的鼻子。我们要做的不是掩盖，是让假表长得比真表更像官方刚修订过的定稿。",
+      "next": "L35_S01_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L35_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "钢笔尖悬在「涨潮驳船换轨与重案组预备队延迟」那一行上方。要让这份掺毒原件既瞒过苏格兰场的文书，又彻底骗过梅菲尔的二次校核，该怎么落笔：",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "九处真哨点一字不动，仅把河口换轨窗整体后移十四分钟，并在页边补一行极小的「参照M-167号货运备注」假注脚。",
+          "next": "L35_S01_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 5
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "除十四分钟偏移外，再在末尾多插一条虚构的煤船临时靠泊条款作烟雾弹，把校核者的注意力引向无关紧要的细节。",
+          "next": "L35_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "在改动后的数字旁故意留一处极浅的笔尖停顿污点，教克拉拉若被盘问就推说是父亲昨夜醉酒赶改留下的笔误。",
+          "next": "L35_S01_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 5
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S01_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露右手落下最后一笔，墨迹在「00:34」与「00:48」之间切出一道极其冷静的缝隙，又在页边添上一行蝇头注脚。",
+      "next": "L35_S01_C2_A2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "看着这个小注脚。只要梅菲尔那边把昨晚的账册和今天的布防表并排摆在一起，这两处数字就会像咬合的齿轮一样严丝合缝。",
+      "next": "L35_S01_C2_A3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L35_S01_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "连字体都和父亲急着下班时向右倾的角度一模一样……先生，您以前一定模仿过无数人的笔迹。",
+      "next": "L35_S01_N060",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L35_S01_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手迅速补完十四分钟的错位数字，又顺势在表格最下方加了一行关于煤船停靠的灰色小字。",
+      "next": "L35_S01_C2_B2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L35_S01_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "越是聪明的人，越喜欢抓小辫子。他们一眼就会挑出底下那条煤船记录有点蹊跷，反倒会放心地吞下中间那十四分钟的毒饵。",
+      "next": "L35_S01_C2_B3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L35_S01_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "就像我在走廊上故意碰响茶盘，好让女仆只顾着责怪我手笨，根本没注意我袖口里藏了钥匙。",
+      "next": "L35_S01_N060",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L35_S01_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "写完「00:48」最后一个弯钩时，我刻意让钢笔尖在纸面上多停了半秒，洇出一个针眼大的微褐墨点。",
+      "next": "L35_S01_C2_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L35_S01_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "太完美的伪造品反而刺眼。留这一点醉酒后的停顿，要真有人起疑，你就哭着说是父亲昨晚喝多了麦芽威士忌亲手改的数字。",
+      "next": "L35_S01_C2_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L35_S01_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我连眼泪都能在三秒钟内掉下来。只要能替先生护住这张纸，让父亲背这点小黑锅算得了什么。",
+      "next": "L35_S01_N060",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L35_S01_N060",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "茶室窗外的煤气灯在上午十点半依然亮着，浓雾把玻璃窗糊成一块灰黄的毛石。",
+      "next": "L35_S01_N061",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S01_N061",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露右手捏起一张粗糙的旧吸墨纸，没有用力擦抹，只是顺着纸纹极轻地滚压了一遍。",
+      "next": "L35_S01_N062",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_N062",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "过来学着点，克拉拉。新墨水太亮，放在光线底下会泛蓝紫光泽。旧官墨兑了三分淡茶碱，用粗棉吸墨纸滚过去，边沿就会发褐。",
+      "next": "L35_S01_N063",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_N063",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她屏住呼吸凑近桌面，微微发凉的发丝几乎擦过我的右袖口，眼睛一眨不眨地盯着我指间的动作。",
+      "next": "L35_S01_N064",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L35_S01_N064",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "真的……像已经在铁皮文件柜里锁了整整一个礼拜。连那股酸涩的旧墨水味都和父亲书房里一模一样。",
+      "next": "L35_S01_N064A",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_shy"
+    },
+    {
+      "id": "L35_S01_N064A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "纸边也不能太齐。苏格兰场的档案文书每天拿黄铜镇纸压卷宗，右上角总会留一道极浅的弧形折痕。",
+      "next": "L35_S01_N064B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_N064B",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我父亲每次翻表之前，都习惯用大拇指先抹一下右上角。要是太挺括，他一眼就会觉得像是新领的空白纸。",
+      "next": "L35_S01_N064C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L35_S01_N064C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "连他翻纸的拇指习惯你都记得这么清。来，用你的右手食指和拇指在右上角轻轻搓两下，别搓破纤维。",
+      "next": "L35_S01_N064D",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L35_S01_N064D",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "像这样吗，先生？我小时候总爱站在书房门口数他搓纸角的次数，数到第七下，他就会抬头骂我别偷看公文。",
+      "next": "L35_S01_N064E",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L35_S01_N064E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "现在他不会再抬头骂你了。只要你手不抖，今天下午他甚至会笑着感谢你送来的热牛肉汤。",
+      "next": "L35_S01_N064F",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L35_S01_N064F",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "对了，他的黄铜印章平时擦不擦？要是印槽里积着陈年旧漆屑，新盖出来的纹路会缺半个狮子爪。",
+      "next": "L35_S01_N064G",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_N064G",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "他每天早上都拿一小块旧法兰绒布擦两遍印面，所以印出来的徽章边缘总是锋利得很。",
+      "next": "L35_S01_N064H",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L35_S01_N064H",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那就省事了。盖之前先哈一口热气，落印时垂直压实，苏格兰场的真狮子爪就会替我的假数字作担保。",
+      "next": "L35_S01_N064I",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L35_S01_N064I",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "让父亲最引以为傲的那枚铜印，亲手替先生的谎话盖章……先生，一想到那个画面，我指尖都在发烫。",
+      "next": "L35_S01_N065",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L35_S01_N065",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "接下来是火漆。我把这半块苏格兰场常用的暗红旧火漆放在你篮子里。午后进了你父亲办公室，千万别用火苗直烤漆芯。",
+      "next": "L35_S01_N066",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_N066",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "要在酒精灯焰外半寸慢慢烤软，滴在信封折口时不能冒黑烟。等漆面微微起一层细雾，立刻用你父亲桌上的黄铜真印章垂直压下去。",
+      "next": "L35_S01_N067",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L35_S01_N067",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "垂直压住，数三下，再利落地提起来，绝不能左右晃动。对吗？",
+      "next": "L35_S01_N068",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L35_S01_N068",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "对。而且我们要做的是两件事，你必须分清先后。第一件，把你父亲抽屉最底下的真原件悄悄抽出来藏好，换上我手里这份一模一样的掺毒副本。",
+      "next": "L35_S01_N069",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L35_S01_N069",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "第二件，用他的真黄铜印章，给这封准备交给我的掺毒正本盖上真火漆。这样一来，苏格兰场柜子里的和今晚摆上梅菲尔桌子的，就是同一份谎话。",
+      "next": "L35_S01_N070",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L35_S01_N070",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "哪怕有人突然派信差去苏格兰场查验，也会发现两份布防表连错别字都毫厘不差……先生，我真想亲眼看看那帮人的脸色。",
+      "next": "L35_S01_N071",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L35_S01_N071",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "记牢时间表。今天下午一点半，我会在苏格兰场外围侧巷安排两个拿了银币的混混吵架闹事，引开守侧门的巡警。",
+      "next": "L35_S01_N072",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_N072",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一点三十五分，你提着装有热牛肉汤和羊毛围巾的篮子走侧门进去。你是雷斯垂德警长的女儿，门房不会拦你。",
+      "next": "L35_S01_N073",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_N073",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我把汤碗放在他桌角，借着帮他理围巾的时候打开卷宗夹。要是白厅或者重案组刚好有人在旁边呢？",
+      "next": "L35_S01_N074",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L35_S01_N074",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "要是屋里有人，就站在屏风后头等他转身看地图的一刹那。记住，只要火漆一干，哪怕他突然回头，你也只能笑着劝他趁热喝汤。",
+      "next": "L35_S01_N074A",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L35_S01_N074A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "现在对一遍词。要是门口那个花白胡子的值班书记员拦住你，问你篮子里为什么有一股酒精灯和松香火漆味，你怎么答？",
+      "next": "L35_S01_N074B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_N074B",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我就把篮盖掀开一半，笑着说给父亲缝羊毛围巾时顺手带了块旧松香，怕他办公室窗户漏风，还点了个小暖手炉。",
+      "next": "L35_S01_N074C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L35_S01_N074C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "很好。要是你父亲桌上的黄铜印章不在笔筒旁边，而是压在一叠旧电报底下呢？",
+      "next": "L35_S01_N074D",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L35_S01_N074D",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我绝不去翻他的电报。先假装擦掉桌角洒出来的两滴热汤，借着手帕遮挡扫一眼桌面，实在找不着，就只换抽屉里的抄本，把真火漆留到下回。",
+      "next": "L35_S01_N074E",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L35_S01_N074E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "记牢了。宁可空手出来，也别把一张没盖完印的半成品留在苏格兰场桌子上。",
+      "next": "L35_S01_N074F",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L35_S01_N074F",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "可今天我一定能盖上。我已经背熟了父亲办公桌上的每一个角落，就算闭着眼睛也能摸到那枚冷冰冰的黄铜印。",
+      "next": "L35_S01_N075",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L35_S01_N075",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "先生，如果……我是说如果，我在里面听见他们提到了您，或者提到了贝克街，我能不能多留五分钟替您偷听完？",
+      "next": "L35_S01_N076",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L35_S01_N076",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这丫头的胆子膨胀得太快了。盲目的献祭有时候比背叛更麻烦，如果她在雷斯垂德眼皮底下多喘一口气，整盘局就会裂开。",
+      "next": "L35_S01_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L35_S01_C3",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉眼底闪着近乎狂热的试探，主动要求在父亲办公室里多留五分钟替我刺探情报。我该如何稳住这把随时可能过火的刀：",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "严厉划出红线：换完纸、盖完章立刻走人，绝不许擅自偷听，否则我就彻底切断和她的联系。",
+          "next": "L35_S01_C3_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "放缓语调压住她的狂热：告诉她全须全尾把盖着真火漆的原件带回侧廊，才是对我唯一有用的证明。",
+          "next": "L35_S01_C3_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 5
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "教她一套撤退暗号：如果察觉门外局势不对，只要听见侧巷响起两声短促哨音，就立刻放弃盖章从后窗脱身。",
+          "next": "L35_S01_C3_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S01_C3_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不许自作主张。你多留的每一秒，都可能让苏格兰场多抓到一条线头。换纸、盖印、出来，就这么三步。",
+      "next": "L35_S01_C3_A2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L35_S01_C3_A2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "别……别切断和我的联系。我听您的话，先生，我一步都不敢多留，盖完印立刻去侧廊找您。",
+      "next": "L35_S01_C3_A3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "L35_S01_C3_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这样才像话。三点整，侧廊煤气灯下面，别停脚步，擦身时塞进我右手。",
+      "next": "L35_S01_N088",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_C3_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我不需要一个被扣在警署里的烈士。对我而言，只有安然无恙把真火漆原件交到我右手的克拉拉，才是无可替代的。",
+      "next": "L35_S01_C3_B2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L35_S01_C3_B2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "无可替代……好，我记住了。为了您这四个字，我连呼吸都会数着拍子，绝不会出半点岔子。",
+      "next": "L35_S01_C3_B3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L35_S01_C3_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "记住三点整的侧廊。把信封折好，别让羊毛围巾的热气熏软了火漆。",
+      "next": "L35_S01_N088",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_C3_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "听好退路。我会在外围巷口盯着动静。要是我吹了两声急哨，不管章盖没盖完，立刻把纸塞回篮底走人。",
+      "next": "L35_S01_C3_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_C3_C2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "两声急哨……我听明白了。先生在外面守着我，我一点也不怕。",
+      "next": "L35_S01_C3_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L35_S01_C3_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "把这枚小铜哨藏好。三点整我们在侧廊擦身交接，别回头看。",
+      "next": "L35_S01_N088",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L35_S01_N088",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露右手把两份掺毒纸张仔细折成官方公文大小，递到她面前。她双手接过，小心翼翼地压进了羊毛围巾的最夹层。",
+      "next": "L35_S01_N089",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_N089",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "先生，那我先回宅子里煮热牛肉汤了。十一点五十出门去买两卷白棉布，一点半准时绕到苏格兰场侧巷。",
+      "next": "L35_S01_N089A",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L35_S01_N089A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "记住，牛肉汤里别放太重胡椒，你父亲嗅觉迟钝，可那个穿灰大衣的官僚如果刚好在屋里，太冲的味道会让他捂着鼻子把你撵出来。",
+      "next": "L35_S01_N089B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_N089B",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我只放两片月桂叶和一点点海盐，闻起来温和又家常，连最挑剔的老爷也会放松警惕。",
+      "next": "L35_S01_N089C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L35_S01_N089C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "还有，下楼经过茶室柜台时，别抬头看那个擦杯子的独眼老板。把一枚先令轻轻滑在账本边上就行。",
+      "next": "L35_S01_N089D",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L35_S01_N089D",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "如果他故意问我是不是跟楼上那位高礼帽绅士一起来谈婚事的呢？",
+      "next": "L35_S01_N089E",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L35_S01_N089E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那你就低头笑一下，脸红半秒钟，一句话也别回。在伦敦，羞涩的小姐比任何通行证都管用。",
+      "next": "L35_S01_N089F",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L35_S01_N089F",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "先生……真要那样问，我大概用不着装，脸也会自己红起来的。",
+      "next": "L35_S01_N090",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_shy"
+    },
+    {
+      "id": "L35_S01_N090",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "去吧。走前门下楼，别忘了给柜台留一枚先令小费。",
+      "next": "L35_S01_N091",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L35_S01_N091",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉提起藤篮，站在门框内侧重新戴上蕾丝束带软帽，仔细系好缎带蝴蝶结，神色瞬间恢复成温顺怯懦的警长千金。",
+      "next": "L35_S01_N092",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L35_S01_N092",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "等楼梯口的脚步声完全消失在雾里，我才单用裸露右手拿起帽架上的黑色丝绸高礼帽，稳稳戴回头上，吹灭煤气灯。",
+      "next": "L35_S01_N093",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L35_S01_N093",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "上午十一点十分，我独自走下茶室木梯，转身没入通往白厅方向的寒雾之中。",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "泰晤士河北岸雾中暗巷（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat）→ 圣詹姆士公园外侧隐蔽茶室二楼包间（显式摘帽：我hatless_dark，克拉拉dark_hatless）→ 11:10戴帽分离",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

@@ -1,0 +1,774 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT02_L13_S04",
+  "volume_id": "ACT02_LOOP13",
+  "title": "科文特花园夜雾：嫁祸与暗影凝视",
+  "source_file": "loop_13.json",
+  "source_drive_id": "1lshAfWb5MiYdqqOUW4XzVOXi8fTGBX3p",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L13_S04_N001",
+  "default_background": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+  "prev_scene": "ACT02_L13_S03",
+  "next_scene": "ACT02_L13_S05",
+  "historical_date": "1881年11月23日 21:25–22:15",
+  "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+  "bgm_id": "bgm_covent_garden_fog_stalk",
+  "tooltips": [
+    {
+      "term": "波街巡警与黑锚酒馆",
+      "category": "地理与局势",
+      "protagonist_note": "波街警署紧邻科文特花园，黑锚酒馆则是东区地痞与扒手暗哨的聚集地。把高傲的波西米亚使团随从塞进这两拨人中间，比动刀子干净一百倍。"
+    },
+    {
+      "term": "雾中掐表的数学观测者",
+      "category": "暗网势力",
+      "protagonist_note": "自称奉‘教授’之命记录时间偏差的冷血眼线。他们不急着灭口，却用算式俯视全城，连七号包厢的素数编号都出自这张蛛网——这才是伦敦夜雾下最可怕的掠食者。"
+    },
+    {
+      "term": "提前四十三秒的偏差",
+      "category": "心理博弈",
+      "protagonist_note": "我靠临时起意的阴损嫁祸打乱了对方的推演节拍。他们把我当成无关痛痒的微小误差，却不知道底层恶棍最擅长的，就是往精密齿轮里一把一把地掺沙子。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L13_S04_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "晚上九点二十五分，科文特花园的秋雾浓得像泼翻的灰牛奶。皇家歌剧院石柱廊外的煤气灯在湿冷雾气里晕开一团团昏黄光斑，马车夫缩着脖子打盹。",
+      "next": "L13_S04_SFX01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "远处的报时钟声闷闷传来，湿滑石板路上回荡着马蹄与巡夜警靴的零星敲击。",
+      "next": "L13_S04_N002",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我凭四十七号黄铜牌从衣帽间取回物件，迈出剧院侧门的瞬间，单用右手将黑丝绸高礼帽稳稳压回眉骨，乌木手杖点地。",
+      "next": "L13_S04_N003",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L13_S04_N003",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一走出大门，冷雾立刻灌进领口。礼帽重新扣在头上，这身装腔作势的壳子才算完整。靴底踩过歌剧院侧阶的潮湿白石板，细碎的白灰黏在鞋边，没工夫擦了。",
+      "next": "L13_S04_N004",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L13_S04_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我故意放慢步子，借着路边烟草店橱窗玻璃的昏暗反光朝斜后方扫了一眼。",
+      "next": "L13_S04_N005",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L13_S04_N005",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "果然来了。三十步外的石柱阴影里，两道裹着厚毛呢大衣的魁梧黑影立刻跟了上来——正是八号包厢那两个戴双尾狮袖扣的波西米亚蠢货。",
+      "next": "L13_S04_N006",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L13_S04_N006",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "波西米亚随从甲",
+      "text": "（浓雾后方压低嗓音的德语）就是他，海因里希！戴黑高礼帽、只用右手拄手杖的那个英国小杂种！别在歌剧院正门动手，等他拐进波街北侧的无灯暗巷再按住他！",
+      "next": "L13_S04_N007",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_N007",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "波西米亚随从乙",
+      "text": "明白！这回绝不能让他跑了，把七号包厢的回执和他身上所有纸片都搜出来，大公阁下的耐心已经耗光了！",
+      "next": "L13_S04_N008",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_N008",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我这只残废左手连一根门闩都掰不动，真要被两个波西米亚壮汉堵进死巷，就算右手握着乌木手杖也只够挨一顿闷棍。想脱身，就得用伦敦最便宜也最管用的武器——借刀与嫁祸。",
+      "next": "L13_S04_N009",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L13_S04_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我拐进科文特花园市场边缘的窄巷，借着一堆散发烂菜叶味的木筐遮挡，右手飞快从衣袋摸出一截炭笔头和一张空白收据纸，抵在砖墙上潦草涂了几行。",
+      "next": "L13_S04_N010",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L13_S04_N010",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "波街警署就在两百码外，这条街尾的‘黑锚’廉价酒馆后门又常年蹲着东区扒手帮的暗哨和便衣巡警。只要让这两条洋疯狗一头撞进去，今晚这出戏就热闹了。",
+      "next": "L13_S04_C1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L13_S04_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "身后两双沉重的皮靴正踩着湿石板迅速逼近，拐角处雾气弥漫。你决定用哪种阴损法子甩掉波西米亚随从？",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "将写着伪造素数编号“P-163 尾款交接·黑锚酒馆后门”的假字条故意掉在雾灯下，再朝波街警署方向吹一声尖锐口哨惊动巡警。",
+          "next": "L13_S04_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "甩给巷口卖火柴的街头野童一枚先令，让他冲上去把伪造字条塞给波西米亚人并大喊“有外国佬抢劫”，直接把巡警和黑道耳目全引过去。",
+          "next": "L13_S04_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我将那张揉皱的假字条故意遗落在黑锚酒馆后门旁的煤气灯柱下，旋即右手抄起一块碎砖砸向酒馆暗哨的铁皮窗，自己则贴着对街阴影闪身隐没。",
+      "next": "L13_S04_C1_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L13_S04_C1_A2",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "咣当一声铁皮巨响炸开，紧接着酒馆后门猛地踹开，三名骂骂咧咧的东区打手拎着木棒冲进雾里。",
+      "next": "L13_S04_C1_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "东区暗哨头目",
+      "text": "哪来的狗娘养的砸老子的窗？站住！那两个穿洋大衣的蠢货，刚才是不是你们在门外鬼鬼祟祟摸卡片？给老子把口袋掏出来！",
+      "next": "L13_S04_C1_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "波西米亚随从甲",
+      "text": "滚开，下贱的伦敦乞丐！我们是来找 P-163 的接头的——别碰我的大衣！啊！谁在吹警哨？！",
+      "next": "L13_S04_C1_A5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_C1_A5",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "波街巡警",
+      "text": "（尖锐的铜哨声刺破夜雾）都别动！波街巡逻队！又是外国人深夜在酒馆后门持械斗殴？全部按住带回警署录口供！",
+      "next": "L13_S04_M1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "喂，小鬼，想不想赚一枚亮闪闪的先令？看见后头那两个穿厚毛呢大衣的外国老爷没？把这张纸条塞进他们手里，然后指着黑锚酒馆后门喊‘偷钱包的洋鬼子往那儿跑了’。",
+      "next": "L13_S04_C1_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L13_S04_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "雾夜野童",
+      "text": "嘿嘿，谢了老爷！这种顺手拿钱的活儿我最拿手！您瞧好吧——抓小偷啦！两个说怪话的外国佬抢了绅士的怀表，正往黑锚酒馆后门钻呢！",
+      "next": "L13_S04_C1_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_C1_B3",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "野童一溜烟钻进菜筐缝隙，紧接着酒馆后门冲出的黑道耳目与拐角闻声赶来的两名波街巡警瞬间把那两个波西米亚人堵了个严严实实。",
+      "next": "L13_S04_C1_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "波西米亚随从乙",
+      "text": "混账东西！我们没有偷表！这张字条是假的——海因里希，那群伦敦地痞扑上来了！别亮枪，巡警过来了！",
+      "next": "L13_S04_C1_B5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "波街巡警",
+      "text": "还敢在波街地界上掏家伙？！吹响增援哨，把这两个满嘴洋话的嫌疑人全都拷起来！",
+      "next": "L13_S04_M1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我拉低黑丝绸高礼帽的帽檐，右手轻转乌木手杖，迎着身后混乱不堪的德语咆哮与铜哨声，大步拐入北侧安静的煤气灯雾巷。",
+      "next": "L13_S04_N011",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L13_S04_N011",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "听听这阵鸡飞狗跳的动静。波西米亚使团最怕丑闻见报，今夜在波街警署里扯皮两个钟头，足够我安安稳稳回到贝克街睡上一觉了。",
+      "next": "L13_S04_N012",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L13_S04_N012",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "以前在白教堂，我连撞见巡警都要吓得贴墙发抖；现在倒好，三言两语就能让巡警和黑道替我咬住王室的走狗。这种把蠢货玩弄于股掌之间的滋味……确实比廉价杜松子酒上头得多。",
+      "next": "L13_S04_N013",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L13_S04_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "就在我穿过十字路口、踏入下一盏煤气灯昏黄光圈的瞬间，巷口报亭的阴影里忽然传来一声极其微弱却规律的金属轻响。",
+      "next": "L13_S04_SFX02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "咔哒——精密怀表秒针跳动与表盖轻扣的脆响，在死寂的浓雾里清晰得令人头皮发麻。",
+      "next": "L13_S04_N014",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我的脚步猛地钉死在湿冷石板上，右手下意识攥紧乌木手杖的银头，目光骤然射向二十步外的报亭阴影。",
+      "next": "L13_S04_N015",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L13_S04_N015",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "浓雾如纱，勉强勾勒出一名身形瘦削的男性轮廓。他戴着一顶毫无特征的黑色圆顶礼帽，穿着扣到最顶一颗纽扣的深灰长外套，正低头凝视着掌中摊开的银色秒表。",
+      "next": "L13_S04_N016",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_N016",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "雾中观测者",
+      "text": "（隔着浓雾极轻的自语，冰冷平稳得不像活人）……从歌剧院东侧门离场至波街北口脱身，耗时四分一十七秒。较原定概率曲线提前四十三秒，异常变量介入。",
+      "next": "L13_S04_N017",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_N017",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "他在记秒？！不是波西米亚使团，也不是苏格兰场——谁会在晚上九点半的浓雾街头，拿一块精密秒表冷静地记录我脱身的时间差？！",
+      "next": "L13_S04_N018",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L13_S04_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这位先生，大雾天站在报亭阴影里替陌生人掐表，是帕尔马尔街哪家俱乐部的新消遣？",
+      "next": "L13_S04_N019",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L13_S04_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "报亭阴影里的男人缓缓抬起头。帽檐遮住了他大半张脸，只露出一双毫无温度、宛如冷冰冰算盘珠般的灰眸，静静扫过我的黑高礼帽与垂在身侧的黑羊皮左手。",
+      "next": "L13_S04_N020",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_N020",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "雾中观测者",
+      "text": "克劳先生不必紧张。我们今晚不对您采取任何清除措施——教授只要求记录七号包厢回执流向，以及非标准棋子对既定轨迹造成的微小偏差。",
+      "next": "L13_S04_N021",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "教授？七号包厢的素数编号，P-157 和 P-163，全都是你们那位主子的手笔？",
+      "next": "L13_S04_N021A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L13_S04_N021A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "既然您那位‘教授’连我几点几分拐出波街都能算得清清楚楚，又何必多此一举派人站在冷雾里亲自掐表？莫非他的方程里，也会漏算几只不听话的野狗？",
+      "next": "L13_S04_N022",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L13_S04_N022",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "雾中观测者",
+      "text": "您很敏锐，也足够狡猾，居然懂得借波街巡警的哨子替自己解围。可惜，再狡猾的耗子，跑动时的每一秒偏移，终究会被重新写进新的方程里。",
+      "next": "L13_S04_N022A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_N022A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那烦请转告您那位喜欢在黑板上写字的主子——今晚七号包厢的茶几上只剩一张空便条，而波西米亚使团正蹲在波街警署里喝冷茶。这道题的下一行，未必按他的草稿走。",
+      "next": "L13_S04_N023",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L13_S04_N023",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "雾中观测者",
+      "text": "替我向贝克街的炉火问好吧，克劳先生。今晚的观测结束了。",
+      "next": "L13_S04_SFX03",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "啪——银质怀表盖干脆利落地合拢，那道瘦削的灰影向后退入浓雾，不过三步便彻底融进漆黑夜色，连一声脚步都没留下。",
+      "next": "L13_S04_N024",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S04_N024",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我在原地僵立了足足十秒，才觉察后背的贴身衬衣已经被冷汗浸透，戴着黑手套的左手掌心一阵隐隐发麻。",
+      "next": "L13_S04_N025",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L13_S04_N025",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "‘教授’……‘异常变量’……‘新的方程’。伦敦阴影底下果然盘踞着一张把所有人当算式来推演的庞大蛛网，连我在歌剧院演的这出戏，都差点被算死了秒数。",
+      "next": "L13_S04_N026",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L13_S04_N026",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "刚才那股把波西米亚蠢货玩弄在手心的得意瞬间凉透了半截。对方知道我的姓氏，知道我住贝克街，甚至连我的左手都扫进了眼里，却懒得今晚就捏死我——因为我只是个还没资格上主桌的‘微小偏差’。",
+      "next": "L13_S04_N027",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L13_S04_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我深吸一口呛人的煤烟冷雾，单用右手按了按马甲内袋里那枚冰凉的黄铜后台徽记，又抬手正了正黑丝绸高礼帽，嘴角慢慢扯出一抹阴狠的冷笑。",
+      "next": "L13_S04_N028",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L13_S04_N028",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "微小偏差？好啊。等哪天这点偏差滚成掀翻你们整张黑板的雪崩，我倒要看看，躲在幕后掐秒表的‘教授’还能不能笑得出来。先回贝克街二二一B——那位真正难缠的女侦探，恐怕还点着灯等我呢。",
+      "next": "L13_S04_N029",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L13_S04_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手扬起乌木手杖拦下一辆路过的双轮轻便马车，报出贝克街路口，钻进昏暗摇晃的车厢。",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦科文特花园外街与波街暗巷・浓雾煤气灯夜",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    }
+  ]
+}

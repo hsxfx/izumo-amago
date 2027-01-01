@@ -1,0 +1,1019 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L05_S04",
+  "volume_id": "ACT01_LOOP05",
+  "title": "灰雀烟馆夜袭与第一次带血反杀",
+  "source_file": "loop_05_v3_final.json",
+  "source_drive_id": "1xJq_Qojx9fJz3hSkmqdInpX7gLsyoASa",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L05_S04_N001",
+  "default_background": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+  "prev_scene": "ACT01_L05_S03",
+  "next_scene": "ACT01_L05_S05",
+  "historical_date": "1881年11月16日 晚间21:15–22:25",
+  "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+  "bgm_id": "bgm_whitechapel_raid_blood",
+  "tooltips": [
+    {
+      "term": "雷斯垂德警长",
+      "category": "苏格兰场",
+      "protagonist_note": "急功近利的瘦削重案组警长。他急着在格雷格森面前抢功、又怕扯出黑警丑闻，正是这副官僚心肠让我今晚的栽赃顺滑无比。"
+    },
+    {
+      "term": "十四号 23:00 灰雀烟馆伪证",
+      "category": "不在场证明",
+      "protagonist_note": "老巴纳比为了保住地窖私烟不被抄家，吓破了胆也要咬死我十四号前天夜里十一点整在烟馆烤火喝杜松子酒。利益绑出来的伪证比良心靠谱一百倍。"
+    },
+    {
+      "term": "第一次带血反杀",
+      "category": "反向黑化",
+      "protagonist_note": "看着莫蒂默戴上手铐被推进囚车，我手心还渗着害怕西区报复的冷汗，却又止不住泛起一丝阴暗快意——原来把别人推去挡绞刑架换命的滋味，既可怕又令人上瘾。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L05_S04_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十一月十六日晚间九点十五分，冷雨倾盆冲刷白教堂窄巷。刺耳警哨骤然撕破灰雀烟馆门外的死寂。",
+      "next": "L05_S04_N002",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我换上旧黑斗篷，顺着后巷吱呀作响的木梯摸上烟馆斜对面二楼废弃阁楼，藏在破窗框后的阴影里，右手抵住朽木窗台冷眼俯瞰下方。",
+      "next": "L05_S04_N003",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S04_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雷斯垂德警长掀开黑雨披跨出马车。这位瘦削精明、留着短髭的男人压低硬檐礼帽，挥手率队合围烟馆。",
+      "next": "L05_S04_N004",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L05_S04_N004",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "把前门和后巷排水口全堵死！谁敢翻墙直接敲断腿骨！给我踹开灰雀烟馆那扇破门，今晚一只耗子也不许放跑！",
+      "next": "L05_S04_N005",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L05_S04_N005",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "苏格兰场巡警",
+      "text": "长官！烟馆里头翻了个底朝天，只有七八个抽迷糊的水手，没搜出带血凶器，也没见着那名左手戴黑手套的跑腿小子！老板老巴纳比已经揪出来了！",
+      "next": "L05_S04_N006",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老巴纳比被两名巡警拖进雨地，只穿件油腻汗衫，吓得魂飞魄散直打哆嗦。",
+      "next": "L05_S04_N007",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N007",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "警长老爷饶命啊！雷斯垂德老爷！小的这儿就是个混口饭吃的破烟摊，每月治安捐一便士没少交，您这是发的哪门子无名火啊？！",
+      "next": "L05_S04_N008",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N008",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "少跟我装糊涂，老巴纳比！前天夜里十四号晚上，克勒肯维尔死了一名当值巡警！你手底下那个左手残废的吉迪恩·克劳，昨天早上在拱廊问讯棚一口咬定十四号晚十一点整在你这儿烤火喝酒——今晚我带队突击复核，他到底有没有花钱买通你作伪证？",
+      "next": "L05_S04_N009",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L05_S04_N009",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "冤枉啊警长老爷！小的哪敢替杀警犯圆谎！十四号前天夜里十一点整，克劳那小子清清楚楚就缩在我烟馆后屋里，半步都没踏出过门槛！",
+      "next": "L05_S04_N010",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N010",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "哼，一口咬死十四号晚十一点整？你这老烟鬼连自己昨天灌了几盎司劣质金酒都记不住，倒把个穷跑腿的钟点背得这么熟？说清楚，那天十一点整他在后屋干什么，谁能作证！",
+      "next": "L05_S04_N011",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L05_S04_N011",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "真的，老爷，我拿我死去老娘的坟头起誓！十四号夜里十一点整，白教堂钟楼刚敲完十一下，克劳就在后屋灶台边烤火喝杜松子酒，一直坐到半夜十二点半才趴下打盹！",
+      "next": "L05_S04_N011A",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N011A",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "烤火喝杜松子酒？昨天早上在拱廊里他也是这么跟我胡诌的！少拿一套串通好的词糊弄苏格兰场——除了你这张烂嘴，还有谁能替那瘸手小子担保？",
+      "next": "L05_S04_N011B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L05_S04_N011B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "守门的独眼汤姆，还有常来歇脚的两个码头搬运工都能作证！十四号晚十一点整那会儿克劳还跟搬运工拌了两句嘴，嫌他们湿靴子踩脏了灶台前的煤灰！老爷您尽管去查！",
+      "next": "L05_S04_N012",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N012",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "再说他那只左手前年冬天就废了，连半桶冷水都拎不起来，哪有力气去克勒肯维尔敲死个巡警？老爷您要抓真正敢动枪的狠角色，该去瞧瞧紧挨着我后墙那间砖窑巷中转暗仓啊！",
+      "next": "L05_S04_N013",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N013",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "砖窑巷中转暗仓？老东西少在这儿东拉西扯想替烟馆脱罪——",
+      "next": "L05_S04_N014",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L05_S04_N014",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "苏格兰场便衣",
+      "text": "报告雷斯垂德警长！您快过来瞧瞧！我们在后巷转角、紧挨着砖窑巷暗仓铁门底下的石槽里，捡到一只涂了松香蜡的锡皮烟盒，旁边还有灰雀烟馆的碎封条！",
+      "next": "L05_S04_N015",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N015",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雷斯垂德一把抢过锡皮烟盒凑在提灯下细看，随即猛地抬头盯住十步外紧闭的锈铁门。",
+      "next": "L05_S04_N016",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L05_S04_N016",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "松香蜡封口、沾着东区烟馆的黑膏碎屑，还刻着莱姆豪斯三号仓的转运暗记……门缝里居然还飘出烧纸的焦糊味！所有人都跟我过去，把这间暗仓的铁门给我撬开！",
+      "next": "L05_S04_N016A",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L05_S04_N016A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "苏格兰场便衣",
+      "text": "警长，这间砖窑巷货仓挂着东区商行中转仓的租契牌子，咱们的搜查令上只写了白教堂灰雀烟馆，直接撬门会不会让上头挑刺儿？",
+      "next": "L05_S04_N016B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N016B",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "挑刺儿？门缝里都在烧账毁证了，还要等文官老爷签第二张纸吗！格雷格森那蠢货巴不得我空手回去丢人现眼！出了事我雷斯垂德一力担着，给我砸！",
+      "next": "L05_S04_N016C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L05_S04_N016C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "苏格兰场巡警",
+      "text": "遵命，警长！铁撬准备——一、二、三，给我撬开它！",
+      "next": "L05_S04_N017",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N017",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "咬钩了！门里头的莫蒂默管事正忙着烧账，这下刚好撞在雷斯垂德的枪口上！",
+      "next": "L05_S04_N018",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L05_S04_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "撬棍崩断铁闩，锈铁门轰然洞开。十余道牛眼提灯雪亮光柱齐刷刷刺进阴暗潮湿的仓库院落！",
+      "next": "L05_S04_N019",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N019",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "账网白手套管事",
+      "text": "你们是什么人？！谁准你们私闯商行中转货仓的！把灯挪开，我有正规商行租赁契约，货也是从莱姆豪斯三号码头合法转运来的——",
+      "next": "L05_S04_N020",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N020",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "闭嘴！苏格兰场重案组办案！你脚边火盆里正在烧的是什么？还有旁边那个瘸腿混混手里拔出来的韦伯利左轮——全给我按在地上缴械！",
+      "next": "L05_S04_N021",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L05_S04_N021",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "东区打手",
+      "text": "啊——我的手腕！管事救我！我就说那个左手残废的小畜生把雷斯垂德引过来了！他下午在莱姆豪斯码头没死，他把咱们全卖了！",
+      "next": "L05_S04_N022",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N022",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "苏格兰场巡警",
+      "text": "警长！从火盆里抢出半本没烧完的私货账页，箱子里全是印着莱姆豪斯三号仓编号的未税走私烟土和烈酒，还有这把刚开过火的韦伯利左轮，枪管里还残留着今天的硝烟味！",
+      "next": "L05_S04_N023",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N023",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "人赃并获！私藏未税烟土、抗拒执法动枪、当场销毁非法账目！格雷格森那个蠢货还在布里克斯顿兜圈子，今晚这桩东区走私暗仓大功归我雷斯垂德了——明早报纸头版看他还怎么抢风头！",
+      "next": "L05_S04_N023A",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L05_S04_N023A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "账网白手套管事",
+      "text": "雷斯垂德警长，劝你想清楚后果再戴这副手铐！这间货仓的租金和关税背后牵着西区体面人的体面，你今晚把铁门砸了，明天内政部就能撤你的职！",
+      "next": "L05_S04_N023B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N023B",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "呵，拿内政部压我？前天夜里死了当值巡警，今早全伦敦报纸都在骂苏格兰场无能！你院子里堆着走私烟土、手下拿枪指着皇家警员，天王老子来了你也得先按走私重犯进牢房！",
+      "next": "L05_S04_N024",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L05_S04_N024",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "账网白手套管事",
+      "text": "荒谬！我是被人栽赃的！雷斯垂德警长，铁门下那只松香蜡烟盒根本不是我们的！是个白教堂左手残废的贱种设的局——你抓错了人，背后那位大人物绝不会放过你！",
+      "next": "L05_S04_N025",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N025",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "少拿什么狗屁大人物吓唬苏格兰场！全伦敦进局子的贼都喊冤。给我戴上精钢手铐，把这俩家伙连同赃物一起押上囚车，送进地下牢房慢慢审！",
+      "next": "L05_S04_N026",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L05_S04_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "咔嚓脆响，精钢手铐死死锁住了白手套管事体面干净的手腕。巡警推搡着他与瘸腿打手，将两人粗暴塞进巷口的黑色铁栅囚车。",
+      "next": "L05_S04_N027",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N027",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "看着莫蒂默被按进囚车，我手心还渗着后怕西区报复的冷汗，可胸口却诡异地涌起一阵压不住的阴暗快感——原来把别人推去顶罪换自己活命，既让人脊背发凉，又该死地让人上瘾！",
+      "next": "L05_S04_C1",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L05_S04_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "囚车合上铁门，莫蒂默管事正隔着铁栅疯狂寻找栽赃者；巷口老巴纳比瘫在雨地里瑟瑟发抖。在这第一次品尝带血反杀甜头的时刻，你决定：",
+      "next": "",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "从二楼破窗阴影里微微探身，故意让煤气灯照亮自己右手压正帽檐的剪影，让囚车里的替罪羊看清究竟是谁送他上路。",
+          "next": "L05_S04_B1_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "彻底隐在破窗阴影里纹丝不动，只在袖中用右手冰冷摩挲那枚 P-137 黄铜筹码，暗自复盘如何彻底洗净杀警嫌疑。",
+          "next": "L05_S04_B2_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "等雷斯垂德带队押车驶离后，从二楼破窗口用右手屈指弹下一枚旧铜便士精准砸在老巴纳比脚边的铁桶上，无声敲打老烟鬼守死伪证。",
+          "next": "L05_S04_B3_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_B1_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我缓缓直起脊背，借着惨白煤气灯光用右手按了按破软呢帽檐，朝囚车铁栅后那张惨白的脸微微颔首。",
+      "next": "L05_S04_B1_2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L05_S04_B1_2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "账网白手套管事",
+      "text": "是他！雷斯垂德警长，看对面二楼破窗口！那个矮个子杂种就在上面看着我们——快开枪抓住他！！",
+      "next": "L05_S04_B1_3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_B1_3",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "破窗口只有风吹动的烂麻布！车夫，扬鞭出发，别听这走私犯满嘴喷粪！",
+      "next": "L05_S04_CONV",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L05_S04_B2_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我克制住炫耀的冲动，把整张脸彻底埋进阁楼阴影，右手在暗袋里冰冷转着 P-137 黄铜筹码。",
+      "next": "L05_S04_B2_2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S04_B2_2",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "留两个巡警贴上封条看守这间砖窑巷暗仓，其余人收队！老巴纳比，警告你安分守己，再让我听见灰雀烟馆闹事连你一起关进去！",
+      "next": "L05_S04_B2_3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L05_S04_B2_3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "是、是！小的再也不敢了，警长老爷慢走，慢走啊！",
+      "next": "L05_S04_CONV",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_B3_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "待囚车铁轮驶过街角，我屈指弹下一枚铜便士，「当」地脆响精准砸在老巴纳比脚边的雨水铁桶上。",
+      "next": "L05_S04_B3_2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L05_S04_B3_2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "谁？！哎哟我的妈呀——吉迪恩，你这小祖宗一直在对面二楼废弃阁楼盯着呢？！",
+      "next": "L05_S04_B3_3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_B3_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "嘘，老巴纳比，别喊那么大声。我怕你淋了雨记性不好，替你提个醒罢了。",
+      "next": "L05_S04_CONV",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L05_S04_CONV",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "警哨与马蹄声消散在滂沱夜雨中。砖窑巷暗仓铁门上贴着惨白封条，我右手扶着潮湿扶手走下吱呀作响的木梯，踱步走到老巴纳比面前。",
+      "next": "L05_S04_N040",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N040",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "吉迪恩，你今晚差点把老头子的魂儿都吓飞了！砖窑巷这间分货暗仓连着莱姆豪斯三号仓，那帮人连巡警都敢摆平，你居然真把莫蒂默管事送进了苏格兰场？！",
+      "next": "L05_S04_N041",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N041",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "怎么，巴纳比老板，你不该谢谢我吗？莫蒂默进了大牢，下个月灰雀烟馆那十二英镑暗渠规费不就省下来了？再说，你今晚替我咬死十一点整的伪证，表现得可真体面。",
+      "next": "L05_S04_N042",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L05_S04_N042",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "体面个屁！我要是不咬死你十四号夜里在后屋烤火喝杜松子酒，雷斯垂德顺藤摸瓜翻出我地窖里那些没交税的烟膏，我这把老骨头就得烂在纽盖特！吉迪恩，你什么时候变得这么狠毒了？",
+      "next": "L05_S04_N043",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N043",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "从我发现光靠磕头活不下去的那天起。老巴纳比，你今晚替我守住了十一点的口风，我也替你端掉了骑在你头上收规费的莫蒂默，咱们俩现在才算真正一条绳上的蚂蚱。",
+      "next": "L05_S04_N044",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S04_N044",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "可莫蒂默背后那些西区大人物要是派人来查呢？万一他们查出是我给雷斯垂德指的路，我这破烟馆明晚就得被人点天灯！",
+      "next": "L05_S04_N045",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N045",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "怕什么？苏格兰场是在砖窑巷暗仓铁门下自己捡到的松香蜡烟盒，跟你老巴纳比有什么干系？你只管闭紧臭嘴，把「十四号夜里十一点整吉迪恩在烟馆烤火喝杜松子酒」背到进棺材。",
+      "next": "L05_S04_N045A",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L05_S04_N045A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "况且，暗仓火盆里烧剩下的半本账页已经落进苏格兰场手里，西区那帮人自顾不暇，哪有闲工夫来找你一个破烟馆老板撒气？你只要乖乖听我安排，咱们都能躲过这一劫。",
+      "next": "L05_S04_N045AA",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S04_N045AA",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "平安无事？吉迪恩，你小子连莫蒂默管事都敢往死里坑，我这把老骨头真跟着你混，哪天会不会也成了你的替死鬼？",
+      "next": "L05_S04_N045AB",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N045AB",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "放心，老巴纳比。莫蒂默拿枪指过我的后脑勺，你却给了我十一点的活命口供，我向来恩怨分明。再说，如今替咱们撑腰的是贝克街那位，你怕什么？",
+      "next": "L05_S04_N045B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L05_S04_N045B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "听、听你的……行，我这把老骨头算栽在你小子手里了。你深更半夜浑身湿透跑过来，不会光是为了夸我嘴严吧？",
+      "next": "L05_S04_N046",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N046",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "聪明。去把你地窖最里头那盒压箱底的上等印度黑膏拿一小包给我——要最干净、没掺半点石灰和劣质糖浆的那种，油纸包两层，一滴雨水也不许沾。",
+      "next": "L05_S04_N047",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S04_N047",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "都快晚上十点半了，外面雨下得跟天塌了一样，你还要上等印度黑膏干什么？又是替西区贝克街那位阔主顾跑腿？",
+      "next": "L05_S04_N048",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N048",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不该问的别问。快去拿，顺便把后门重新钉死。咱俩如今拴在一根绳上，谁漏了风声都得一块儿进纽盖特，老巴纳比，你比我更清楚轻重。",
+      "next": "L05_S04_N049",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L05_S04_N049",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老巴纳比被我帽檐下冰冷的眼神盯得不敢吭声，连滚带爬钻进暗屋取来油纸小包递给我。",
+      "next": "L05_S04_N050",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S04_N050",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手将两层油纸裹紧的上等印度黑膏塞进内袋，紧挨着 P-137 黄铜筹码与油纸走私货单，强压下微微发抖的指尖，转身步入倾盆大雨。",
+      "next": "L05_S04_N051",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S04_N051",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "后背还在发凉，可胸口却烧得发烫。白教堂这局算险险赢了一回——现在得赶紧雇辆四轮马车赶去贝克街221B，把第一份投名状递到福尔摩斯小姐面前。",
+      "next": "L05_S04_N052",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L05_S04_N052",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "身后灰雀烟馆昏黄的灯火被雨幕揉碎。驶向西区的午夜暴雨深处，贝克街221B正隐在一片反常的漆黑静默之中。",
+      "next": "",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂灰雀烟馆对面二楼废弃阁楼 → 邻近砖窑巷中转暗仓铁门",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

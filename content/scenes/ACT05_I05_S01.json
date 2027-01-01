@@ -1,0 +1,2033 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT05_I05_S01",
+  "volume_id": "ACT05_INTERLUDE05",
+  "title": "雾夜报摊与炉火灰烬：彻底注销的旧名",
+  "source_file": "interlude_05.json",
+  "source_drive_id": "1NuOhZa-jWHV3mou6e_D1qjltHNEDkX6m",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "I05_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+  "prev_scene": "ACT05_L53_S04",
+  "next_scene": "ACT05_I05_S02",
+  "historical_date": "1882年1月22日（星期日）19:00–20:30",
+  "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+  "bgm_id": "bgm_fog_newsstand_ember",
+  "tooltips": [
+    {
+      "term": "《海滨杂志》首期《探案集》",
+      "category": "舆论铁案",
+      "protagonist_note": "琼·华生执笔的传世版本将夏洛蒂塑造成孤身破局的传奇，莫里亚蒂葬身瀑布成定局，而我的名字被彻底抹除。"
+    },
+    {
+      "term": "1879冬白教堂旧档残页",
+      "category": "清算证物",
+      "protagonist_note": "记着我左手肌腱断裂那场雨夜的最后一张残片，今夜在壁炉灰烬里彻底化作无迹可寻的黑灰。"
+    },
+    {
+      "term": "苏格兰场总索引注销回单",
+      "category": "警政暗线",
+      "protagonist_note": "克拉拉借父亲保住报上体面名声的心理，不动声色让旧案附注永久并入失踪卷宗，斩断最后一条追查尾巴。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "I05_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年一月二十二日星期日傍晚七点，冻雾压在贝克街的煤气灯罩上，湿冷石板路泛着油墨与煤烟混杂的暗光。",
+      "next": "I05_S01_SFX01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "街角报童撕开嗓子的吆喝穿过薄雾，伴着马车铁轮碾过碎冰的咔哒声由远及近。",
+      "next": "I05_S01_N002",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我停在报摊木棚的斜影里，黑丝绸高礼帽压低帽檐挡住眉眼，裹着磨损黑皮手套的左手静垂在呢大衣左侧。",
+      "next": "I05_S01_N003",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "I05_S01_N003",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童",
+      "text": "号外！海滨杂志首期探案集加印到街啦！看最后一案与空屋归来，福尔摩斯先生破雾重生的独家铁证！六便士一册！",
+      "next": "I05_S01_N004",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_N004",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "围观绅士甲",
+      "text": "快给我拿两册！昨儿晚上我在俱乐部里听人念了两页，那位女医生写莱辛巴赫瀑布那一段，简直让人喘不过气来！",
+      "next": "I05_S01_N005",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_N005",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "围观绅士乙",
+      "text": "可不是么。谁能想到那位算尽天下的莫里亚蒂教授真就葬身水雾里了，伦敦城总算能安稳睡几个好觉。",
+      "next": "I05_S01_N006",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_N006",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "围观绅士甲",
+      "text": "说起来，那本探案集里从头到尾都没提苏格兰场有什么线人，全凭福尔摩斯先生孤身力挽狂澜，这才叫不朽的传奇！",
+      "next": "I05_S01_N007",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_N007",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "围观绅士乙",
+      "text": "嘿，雷斯垂德警长倒是沾了光，报上夸他配合得体。至于那些暗巷里的鼠辈，连名字都不配印在这么干净的铜版纸上！",
+      "next": "I05_S01_N007A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_N007A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "围观绅士甲",
+      "text": "话可不能这么说，我表兄在皇家银行办事，前天还悄悄议论，白教堂那几宗旧案怎么突然一点风声都没有了？",
+      "next": "I05_S01_N007B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_N007B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "围观绅士乙",
+      "text": "能有什么风声！有福尔摩斯先生镇着伦敦，那些腌臜东西自然早就自己缩回阴沟里烂透了。何必扫了咱们读好故事的兴致？",
+      "next": "I05_S01_N007C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_N007C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童",
+      "text": "老爷们说得一点没错！方才有位报馆的排字师傅路过，还说这期卖得太火，印厂的油墨桶都见底了，连学徒都通宵没合眼呢！",
+      "next": "I05_S01_N007D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_N007D",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "围观绅士甲",
+      "text": "哈哈，这六便士花得值！待会儿回俱乐部，我定要先把空屋那一段念给那群整天吹牛的骑兵军官听听。",
+      "next": "I05_S01_N007E",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_N007E",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "围观绅士乙",
+      "text": "念吧念吧，顺便把莫里亚蒂跌进瀑布那幅插画折起来给他们瞧瞧，省得那帮家伙总怀疑帝国治安不稳。",
+      "next": "I05_S01_N008",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_N008",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "连名字都不配印在铜版纸上。华生那支沾满愧疚与温柔的钢笔，果然比白厅的火漆印章还要好用得多。",
+      "next": "I05_S01_N009",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I05_S01_N009",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一周前清样定稿，今天整座伦敦都在为她改写的神话举杯。死去的莫里亚蒂成了铁案，活着的福尔摩斯成了圣徒，而我彻底化作空气。",
+      "next": "I05_S01_N010",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I05_S01_N010",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童",
+      "text": "先生，您也来一册吗？这摞只剩最后三本了，错过今夜这趟，明儿早晨报摊可就要涨到八便士啦！",
+      "next": "I05_S01_N011",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手从马甲袋里摸出六便士硬币，轻轻压在潮湿的木柜台上，单手抽起最底下那册新印的杂志。",
+      "next": "I05_S01_N012",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I05_S01_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不用找了。帮我再问一句，西区往肯辛顿方向今晚也卖得这么快？",
+      "next": "I05_S01_N013",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I05_S01_N013",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童",
+      "text": "快得很哩！方才有个穿灰呢大衣的管家一口气买了十册，说是老爷要在壁炉边念给家眷听。先生您拿好，小心别蹭花了新墨！",
+      "next": "I05_S01_N013A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_N013A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "既然卖得这么紧俏，就没有哪个挑剔的客人，抱怨里头少了些什么人或者什么案子么？",
+      "next": "I05_S01_N013B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I05_S01_N013B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童",
+      "text": "哪儿有人抱怨呀！大伙儿只嫌华生医生写得太短，巴不得明天就出第二期呢！谁还管那些没印上去的闲人！",
+      "next": "I05_S01_N014",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_N014",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "多谢。新墨确实香，闻着像刚刷过白漆的旧墓碑。",
+      "next": "I05_S01_N015",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I05_S01_N015",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一八七九年冬天白教堂泥泞里的那只手套，换来今天铜版纸上一个干干净净的空白。值不值，只有活下来的人才算得清。",
+      "next": "I05_S01_N016",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "I05_S01_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手将杂志收进呢大衣右侧内袋，转身迈出阴影，抬手拦下一辆刚卸完客的黑色双轮马车。",
+      "next": "I05_S01_N017",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I05_S01_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "肯辛顿西郊，走小路，不必敲铃。多给你一先令。",
+      "next": "I05_S01_N017A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I05_S01_N017A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "马车夫",
+      "text": "得嘞，先生！今晚全城都在聊海滨杂志，连车马行里的伙计都抢着借阅呢，您这册新刊怕是刚出炉的吧？",
+      "next": "I05_S01_N017B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_N017B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "刚买到手。路上要是有人问起拉的是谁，你就说是个赶回家烤火的普通书商。",
+      "next": "I05_S01_N017C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I05_S01_N017C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "马车夫",
+      "text": "嘿，拿了您这一先令，我连贝克街拐角哪盏灯亮着都忘了，只管安稳送您到门前！",
+      "next": "I05_S01_N017D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_N017D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "聪明人总能在伦敦的雾里多活几年。走吧。",
+      "next": "I05_S01_SFX02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I05_S01_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "马车在肯辛顿西郊寂静的铁艺大门前刹住，铁门无声滑开又合拢，隔绝了远处伦敦城沸腾的喧嚣。",
+      "next": "I05_S01_N018",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "二十分钟后，伦敦西郊私宅玄关弥漫着松木暖气与雪松木地板的干燥香气，窗外飘起了零星的细雪。",
+      "next": "I05_S01_N019",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我迈入玄关并反手掩上门栓，用裸露的右手摘下黑丝绸高礼帽，掸去檐角潮气，稳稳搁在胡桃木帽架上，左手仍旧裹着黑皮手套垂在身侧。",
+      "next": "I05_S01_N020",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I05_S01_N020",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "出了这扇门，我是伦敦街角里一个不起眼的暗影；进了这扇门，帽檐卸下的这一刻，整座城市的暗账都在我脚下摊开。",
+      "next": "I05_S01_SFX03",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I05_S01_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一楼密室壁炉里的无烟炭轻轻爆出一粒橘红火星，映亮了地毯上两道静候多时的身影。",
+      "next": "I05_S01_N021",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_N021",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳·艾德勒斜倚在暗红丝绒扶手椅里，早已卸下礼帽的深色长发松垂肩侧，修长指尖轻点着茶几上一叠烫金折页。",
+      "next": "I05_S01_N022",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "I05_S01_N022",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉·雷斯垂德端坐在壁炉右侧的矮凳上，室内无帽的黑发整齐挽在耳后，膝头稳稳放着一只封了苏格兰场暗红火漆的硬纸夹。",
+      "next": "I05_S01_N023",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "I05_S01_N023",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "总算舍得从你的新神话街角回来了，克劳先生？我以为你要在报摊阴影里站到明天早报印出来呢。",
+      "next": "I05_S01_N024",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I05_S01_N024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "听全伦敦帮我们背书，总比自己对着镜子念台词省力得多。再说，这趟去贝克街也是替二位带回最新的战利品。",
+      "next": "I05_S01_N025",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I05_S01_N025",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我走到茶几旁落座，只用裸露的右手从内袋抽出那册还带着油墨余温的杂志，推到两人面前的台灯圈里。",
+      "next": "I05_S01_N026",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I05_S01_N026",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "封面印得真漂亮……连雾气里的猎鹿帽轮廓都画得那么像真的。只是，吉迪恩先生，书里真的半个字也没提到您。",
+      "next": "I05_S01_N027",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_shy"
+    },
+    {
+      "id": "I05_S01_N027",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "没提到才叫圆满。把自己的名字刻进别人的功劳簿里，那是蠢货的做法；把名字抽干净，整本书才归我们调度。",
+      "next": "I05_S01_N028",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I05_S01_N028",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "说得倒是漂亮。不过你今晚要听的好消息可不止这一件——看看我手里的印厂回执吧。",
+      "next": "I05_S01_N029",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "I05_S01_N029",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "截至今晚六点半，海滨杂志首期三万册已经卖空两万七千册，印刷厂正连夜赶印第二批两万册，连牛津与曼彻斯特的专列都在等货。",
+      "next": "I05_S01_N030",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I05_S01_N030",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "全城上流沙龙都在传颂夏洛蒂如何独自推演破局，而华生医生的稿费账面已经翻了两倍。你猜，那些曾经想查白厅旧账的老爷们还敢提一个字么？",
+      "next": "I05_S01_N030A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I05_S01_N030A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "舰队街那几位主笔向来只认发行量，不认死人骨头。只要第二批两万册还能卖断货，他们只会催着华生医生再编三篇更热闹的。",
+      "next": "I05_S01_N030B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I05_S01_N030B",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "更妙的是皇家歌剧院包厢里的太太们。昨晚幕间休息时，连首相夫人都在小声赞叹，说福尔摩斯小姐果然是帝国体面的盾牌。",
+      "next": "I05_S01_N030C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "I05_S01_N030C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "把脏水泼进泰晤士河底，再把盾牌擦亮了举给贵妇们看。艾琳，你那些散布谣言的报馆掮客，今晚可以加一份赏金了。",
+      "next": "I05_S01_N030D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I05_S01_N030D",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "赏金倒不急，倒是莫兰那边传回一点怪风声——自从瀑布消息见报，他手下那几个留在南岸码头的旧枪手，一夜之间全停了联系。",
+      "next": "I05_S01_N030E",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I05_S01_N030E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "莫兰是聪明人，主帅都葬身水雾了，再留在伦敦替一个死人卖命，不过是等着被苏格兰场拿去祭旗。由他去吧，他翻不起浪。",
+      "next": "I05_S01_N031",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I05_S01_N031",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "大众越爱听英雄故事，就越容不下有人掀开底板去看老鼠。艾琳，你在报业与歌剧院那头塞的几篇剧评，火候拿捏得刚刚好。",
+      "next": "I05_S01_N032",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I05_S01_N032",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "我向来擅长替观众决定该为谁鼓掌。不过克劳先生，加印喜报是我的份内事，真正的收尾大礼在雷斯垂德小姐怀里呢。",
+      "next": "I05_S01_N033",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_seductive"
+    },
+    {
+      "id": "I05_S01_N033",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉闻言挺直脊背，小心翼翼地用双手解开膝头纸夹的棉线，将一张盖满铅印骑缝章的注销回单双手呈向我右侧。",
+      "next": "I05_S01_N034",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "I05_S01_N034",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "吉迪恩先生，父亲今天下午亲自签发了年终旧档归并令。白厅档案室与苏格兰场总索引库里，一八七九至一八八一年的旧案附注已全部永久注销。",
+      "next": "I05_S01_N035",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "I05_S01_N035",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "白教堂那几条暗巷的笔录被并入了普通失踪卷，连当年经手的书吏也调去了朴茨茅斯港。今后不会再有任何一张索引卡片指向这里。",
+      "next": "I05_S01_N036",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "I05_S01_N036",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "雷斯垂德警长没有起疑？以他对福尔摩斯的敬畏，不至于连副卷去向都不多问一句吧。",
+      "next": "I05_S01_N037",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I05_S01_N037",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "父亲现在满脑子都是如何保住报上那个配合得体的好名声。我只是替他端上温茶时顺口提醒了一句，旧索引留着容易招来记者翻查，他便立刻画押了。",
+      "next": "I05_S01_N037A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "I05_S01_N037A",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "其实落笔前他也停了整整十秒，盯着一八七九年冬天那个红圈发愣。我只是轻轻替他把报纸翻到了夸奖他的那一页，他的手立刻就不抖了。",
+      "next": "I05_S01_N037B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "I05_S01_N037B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "人到中年，最舍不得的不是真相，而是终于挣到手的那点体面。克拉拉，你比苏格兰场任何一位总督察都懂怎么拿捏人心。",
+      "next": "I05_S01_N037C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I05_S01_N037C",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "都是跟着吉迪恩先生学的……您说过，只要让人看见自己最怕失去的东西，他就会亲手把门锁死。",
+      "next": "I05_S01_N038",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_shy"
+    },
+    {
+      "id": "I05_S01_N038",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "瞧瞧，我们这位警长千金学得多快。不声不响就替父亲挑好了最体面的墓坑，还笑得像刚修剪完花园的淑女。",
+      "next": "I05_S01_N039",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I05_S01_N039",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "艾德勒小姐，请不要那样说……我只是不想让任何脏东西再沾到吉迪恩先生的衣角。",
+      "next": "I05_S01_N039A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "I05_S01_N039A",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "别装得像朵怕冷的百合花，雷斯垂德小姐。你把父亲亲手签字的注销单捧进这间密室的时候，心里怕是比我还痛快呢。",
+      "next": "I05_S01_N039B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I05_S01_N039B",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "那又怎么样？至少我给了先生一把永远不会生锈的钥匙，不像某些人，还总想着在歌剧院后台留一扇后门。",
+      "next": "I05_S01_N040",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "I05_S01_N040",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "够了，两位。火炉边不是用来互咬的地方，今晚是把最后一把锁拧死的日子。",
+      "next": "I05_S01_N041",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I05_S01_N041",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一个替我握紧外城的舆论喉舌，一个替我守死内城的警政档案锁孔。这两人彼此越是忌惮，拴在我手里的绳子反而越紧。",
+      "next": "I05_S01_N042",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I05_S01_N042",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "既然白厅和苏格兰场都闭上了嘴，那你手里那份双盲暗账的收尾章程，也该给个准话了。",
+      "next": "I05_S01_C1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I05_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳摊开印厂加印回执，克拉拉捧着苏格兰场旧案注销单，两人目光同时落在桌边。该如何敲定这最后一道封口契约：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "将注销单的骑缝副联交给艾琳保管，印厂的暗账底页则锁进克拉拉的私匣，让两人互为制衡。",
+          "next": "I05_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "公开夸奖克拉拉的果断，却把新刊加印的头一份红利分给艾琳，用恩威并施按住暗涌。",
+          "next": "I05_S01_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷声宣告所有原件一律归入我的密室暗柜，只给她们各留一句口头暗号，彻底收拢唯一权柄。",
+          "next": "I05_S01_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "注销单的骑缝副联归艾琳，印厂暗账的底页归克拉拉。谁想独自掀桌，先得问问对面手里攥着什么。",
+      "next": "I05_S01_C1_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I05_S01_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "真是老辣的生意人做法。好，这份骑缝联我收下了，只要雷斯垂德小姐不乱翻她的私匣，我就永远替你守口如瓶。",
+      "next": "I05_S01_C1_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "I05_S01_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我听吉迪恩先生的。只要能替先生看好这半边锁孔，我绝不会让外人碰那只匣子半根手指。",
+      "next": "I05_S01_C1_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "I05_S01_C1_A4",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "相互牵制才是最便宜的铁链，连锁匠的工钱都省了。",
+      "next": "I05_S01_M1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I05_S01_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "克拉拉今天立了头功，这份注销令替我们省了十年麻烦。至于加印的头一份暗盘收益，就按旧例拨进艾琳的歌剧院户头。",
+      "next": "I05_S01_C1_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I05_S01_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "先生……您能记得我的功劳就够了，那些银钱本来也用不着分给我。",
+      "next": "I05_S01_C1_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_shy"
+    },
+    {
+      "id": "I05_S01_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "用虚名哄着小姑娘，用真金白银拴着老狐狸。克劳先生，你算盘打得连炭火都要跟着颤三颤呢。",
+      "next": "I05_S01_C1_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_seductive"
+    },
+    {
+      "id": "I05_S01_C1_B4",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "各自拿自己最渴望的东西，才会甘心在笼子外面替我站岗。",
+      "next": "I05_S01_M1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I05_S01_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "原件一页也不外流，全部锁进我这间密室的暗柜。你们只需记住各自的应急暗号，真到用得着的那天，我自然会派人来取。",
+      "next": "I05_S01_C1_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I05_S01_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "胃口越来越大了啊，克劳先生。连一点互留退路的纸片都不肯赏，看来你真打算一个人坐死在幕后了。",
+      "next": "I05_S01_C1_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_cornered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_cornered"
+    },
+    {
+      "id": "I05_S01_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "这样最好不过……所有东西都只在先生一个人手里，谁也别想偷偷藏起什么来要挟您。",
+      "next": "I05_S01_C1_C4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "I05_S01_C1_C4",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "秘密分散在两个人手里叫把柄，攥在自己手里才叫王座。",
+      "next": "I05_S01_M1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "I05_S01_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我起身走到壁炉前，单用裸露的右手拉开茶几暗格，捏起一张边缘卷曲、浸着陈旧煤灰与暗褐污渍的泛黄残页。",
+      "next": "I05_S01_M2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I05_S01_M2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "残页上只剩半行模糊的钢笔记录，日期赫然停在一八七九年冬天，白教堂雨夜那一桩被彻底抹去的旧伤旧案。",
+      "next": "I05_S01_M3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_M3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "那是最后一张了？我还以为前年冬天你早就在码头炉膛里烧干净了。",
+      "next": "I05_S01_M4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I05_S01_M4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一直留着，是怕自己哪天坐得太舒服，忘了当初从泥水里爬出来时是什么滋味。",
+      "next": "I05_S01_M4A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I05_S01_M4A",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "听起来倒像是苦行僧的习惯，克劳先生。可惜全伦敦没有哪个苦行僧会住在肯辛顿的暖宅里喝上好红茶。",
+      "next": "I05_S01_M4B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I05_S01_M4B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "所以今晚它该退场了。泥水里的东西留得太久，会把波斯地毯也染出一股煤灰味。",
+      "next": "I05_S01_M5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I05_S01_M5",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "吉迪恩先生，您的左手……每到下雪的夜里，旧伤还是会发冷吧？",
+      "next": "I05_S01_M6",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_shy"
+    },
+    {
+      "id": "I05_S01_M6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "习惯了。隔着这层磨损的黑皮手套，倒还能提醒我哪只手该用来做脏活，哪只手早已经替我付完了账。",
+      "next": "I05_S01_M6A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I05_S01_M6A",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "当年那个在白教堂雨夜里动刀的凶手，后来再也没有出现在苏格兰场的通缉榜上……是不是早就不在了？",
+      "next": "I05_S01_M6B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "I05_S01_M6B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "前年泰晤士河涨潮的时候，有些人的靴子沉得比石头还快。这笔账，不需要警察替我记。",
+      "next": "I05_S01_M6C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I05_S01_M6C",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "真是干脆利落。怪不得夏洛蒂宁可把满城掌声留给纸上的影子，也不肯让你离开她的视线半步。",
+      "next": "I05_S01_M7",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "I05_S01_M7",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我俯下身，仅凭裸露的右手将那张泛黄残页精准地递进壁炉深处的无烟炭火，左手始终一动不动地垂在大衣侧缝旁。",
+      "next": "I05_S01_SFX04",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "I05_S01_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "干脆的火舌瞬间舔上纸角，橙红焰光沿着墨迹向内卷缩，几秒之内便化作一缕极轻的黑灰落进炭盆。",
+      "next": "I05_S01_M8",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_M8",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一八七九年冬天白教堂的寒风、断掉的肌腱、烂泥里的咳嗽声，全在这一簇火苗里烧成灰了。从此世上再无过去的吉迪恩·克劳。",
+      "next": "I05_S01_M9",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I05_S01_M9",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "火光映在你脸上可真冷清，一点也不像刚把整个伦敦玩弄于股掌之间的赢家。",
+      "next": "I05_S01_M10",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I05_S01_M10",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "赢家才忙着站到台前接受掌声，像我这种人，只需要壁炉够暖、炭火够稳就够了。",
+      "next": "I05_S01_M11",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I05_S01_M11",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "火烧得真干净……以后谁再敢翻旧账，连灰烬都找不到半片了。",
+      "next": "I05_S01_M11A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "I05_S01_M11A",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "别太早放松，雷斯垂德小姐。纸烧干净了，可人心里的记忆不会自己变成灰。",
+      "next": "I05_S01_M11B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I05_S01_M11B",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "只要我还待在父亲书房里替先生看着卷宗柜，那些想记起旧事的人，就永远找不到第一张纸。",
+      "next": "I05_S01_M11C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "I05_S01_M11C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "记住这句话。伦敦很大，只要我们这间屋子里的三把钥匙不乱，外面再怎么翻腾也烧不到地毯上来。",
+      "next": "I05_S01_M12",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I05_S01_M12",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "说起旧账，外头雪下大了。你的那位教授先生——不对，现在该叫地下暗室里的那位客人——今晚也该听见杂志卖空的消息了吧？",
+      "next": "I05_S01_M13",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I05_S01_M13",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "吉迪恩先生，您真的要亲自带这本杂志下去？那里面印着她坠落悬崖的插图，她看了会不会……",
+      "next": "I05_S01_M14",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "I05_S01_M14",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "正因为印着她的死讯，才更要让她亲手摸一摸油墨。一个在史书里已经死透的人，才会安安静静地待在地下替我算账。",
+      "next": "I05_S01_M15",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I05_S01_M15",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "真狠啊。换作是我，宁可在舞台上吃颗枪子，也不愿捧着自己的讣告喝红茶。",
+      "next": "I05_S01_M15A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "I05_S01_M15A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "所以艾琳你才能继续留在台上戴着珠宝唱你的歌剧，而她只能留在地下室里，陪我喝没有加糖的锡兰红茶。",
+      "next": "I05_S01_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I05_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "壁炉余烬渐渐暗下，准备起身前往地下暗室前，面对眼前的两位共谋者，该如何打发这短暂的离席时刻：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "让艾琳先回西区准备明晚的沙龙风向，留克拉拉在壁炉边温好一壶红茶替我守着一楼大门。",
+          "next": "I05_S01_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "将刚烧剩的那点黑灰用火钳拨散，冷淡吩咐两人各自乘暗车撤离，今晚地下室不必任何人旁听。",
+          "next": "I05_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "刻意敲打艾琳顺手留意迈克罗夫特派出的马车动向，再轻声安抚克拉拉不必畏惧地下室的沉默。",
+          "next": "I05_S01_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": -2
+            },
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "I05_S01_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "艾琳，明晚西区沙龙里肯定有人要追问华生的续稿，你提前去把口风引开。克拉拉，麻烦你在炉边再温一壶红茶，替我看着玄关。",
+      "next": "I05_S01_C2_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I05_S01_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "偏心倒挺明显。行吧，脏活累活归我跑腿，端茶守门归小姑娘。晚安了，克劳先生，祝你和地下室那位叙旧愉快。",
+      "next": "I05_S01_C2_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I05_S01_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "是，我这就把水壶挪到炭边。不管先生在下面待多久，上来时茶一定是滚烫的。",
+      "next": "I05_S01_C2_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "I05_S01_C2_A4",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "越是安静的守门人，耳朵越是灵光。她会替我盯死楼梯口上方每一丝风吹草动。",
+      "next": "I05_S01_END1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I05_S01_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手抄起铜火钳，把炉膛里那撮残页黑灰彻底搅进白灰深处，直到再也辨不出半分纸屑痕迹。",
+      "next": "I05_S01_C2_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I05_S01_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "今晚的事情到这里就结束了。后门备好了两辆无灯马车，二位各自回去休息，地下室的对话不需要第三双耳朵。",
+      "next": "I05_S01_C2_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I05_S01_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "识趣这点我一向比旁人强。走了，雷斯垂德小姐，别在主人家留太晚，免得雪大滑脚。",
+      "next": "I05_S01_C2_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "I05_S01_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "好……我这就回宅邸去。先生夜里冷，记得多添些炭。",
+      "next": "I05_S01_END1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_shy"
+    },
+    {
+      "id": "I05_S01_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "艾琳，明早替我盯一下第欧根尼俱乐部外那两辆黑马车，迈克罗夫特越安静，我越想知道他在看哪本账。",
+      "next": "I05_S01_C2_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I05_S01_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "放心，他那位老车夫每周一都喜欢在剧场后巷买烟叶，两枚银币就能套出他的行车路线。",
+      "next": "I05_S01_C2_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I05_S01_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "克拉拉，别怕下面那位教授。失去帽子、失去姓名的人，比谁都清楚该怎么安稳活下去。",
+      "next": "I05_S01_C2_C4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I05_S01_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "嗯……只要是先生安排好的，我就不怕。",
+      "next": "I05_S01_END1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "I05_S01_END1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "客厅重新归于寂静后，我只用裸露的右手拿起茶几上那册《海滨杂志》与一壶刚沏好的热红茶，稳步走向通往地下暗室的暗门。",
+      "next": "I05_S01_END2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I05_S01_END2",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上面那层雾气已经被我们粉刷得干干净净，现在该去看看，地下那盏不灭的煤气灯底下，还藏着怎样的春潮暗流。",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街报摊雾夜街角→伦敦西郊私宅玄关与一楼密室（室外我gentleman_tophat；入室玄关摘帽为hatless_dark；室内艾琳backstage_hatless、克拉拉dark_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    }
+  ]
+}

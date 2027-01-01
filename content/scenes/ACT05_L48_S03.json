@@ -1,0 +1,2090 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT05_L48_S03",
+  "volume_id": "ACT05_LOOP48",
+  "title": "卡姆登空屋二楼暗窗与蜡像死局",
+  "source_file": "loop_48_v2_fixed.json",
+  "source_drive_id": "1BgGKcHSX-WsOsgm6Q8wYGzviTLFBFBT0",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L48_S03_N001",
+  "default_background": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+  "prev_scene": "ACT05_L48_S02",
+  "next_scene": "ACT05_L48_S04",
+  "historical_date": "1881年12月28日（星期三）20:30–22:15",
+  "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+  "bgm_id": "bgm_empty_house_ambush",
+  "tooltips": [
+    {
+      "term": "冯·赫德气枪",
+      "category": "核心诡计",
+      "protagonist_note": "由德国盲眼枪匠打造的压缩空气步枪，无硝烟、无火光、声响极低，射程足以从卡姆登空屋穿透221B玻璃窗击碎蜡像。"
+    },
+    {
+      "term": "单手制敌与暗窃徽记",
+      "category": "人物限制",
+      "protagonist_note": "我左手因1879年白教堂旧伤残废无法抓握发力，全靠右脚拌绊、右手推肩击肘配合夏洛蒂夺枪，并暗中抹走莫兰身上指向伦敦地下暗室的线索。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L48_S03_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十二月二十八日晚八点三十分，贝克街对面卡姆登空屋二楼。浓雾贴着碎裂的窗框翻涌，正对街的221B二楼窗帘后亮起一盏孤灯，映出侧坐的修长蜡像剪影。",
+      "next": "L48_S03_SFX01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L48_S03_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "空屋走廊传来干涩的木板轻响，楼下街心马车铁轮滚过湿石板路，很快又被厚重黄雾吞没。",
+      "next": "L48_S03_N002",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L48_S03_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手按紧黑色丝绸高礼帽的帽檐，残废的左手裹在黑皮手套里垂在旧大衣侧袋旁，背靠霉湿的壁纸暗角压低呼吸。",
+      "next": "L48_S03_N003",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L48_S03_N003",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "迈克罗夫特的封存令副联还贴在我胸口内袋里。正午一过，东侧与北侧的白厅暗哨果然撤走一半，只留两个远远打瞌睡的巡逻影。这间废屋此刻就是一座专为恶狼腾出来的屠宰场。",
+      "next": "L48_S03_N004",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L48_S03_N004",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "蜡像头颅比我本人低了半英寸，哈德森太太每隔十五分钟会俯身爬过去牵一下细绳让它微微前倾。从街对面看，那就是个正在整理笔记的死鬼。",
+      "next": "L48_S03_N005",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L48_S03_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "连你那顶标志性的猎鹿帽阴影都做进去了。迈克罗夫特刚把你写进白厅死亡档案，你却在贝克街对面给自己摆了个活靶子。",
+      "next": "L48_S03_N006",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L48_S03_N006",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "格勒诺布尔的默尼耶先生手艺不错，光凭我的照片就把鼻梁和下颌的棱角塑得八九不离十。再垫上我那件旧晨衣，足以骗过五十步外的老猎人。",
+      "next": "L48_S03_N007",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L48_S03_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哈德森太太倒也真听你的话，居然肯在窗帘底下跪着挪动木架，就不怕一颗流弹真擦着她的发髻过去？",
+      "next": "L48_S03_N008",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L48_S03_N008",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "莫兰是全伦敦最骄傲的狙击手，打不准脑袋他宁可不扣扳机。而且哈德森太太只碰地面那根麻绳，弹道在她头顶两英尺以上。",
+      "next": "L48_S03_N009",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L48_S03_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "连白厅的暗哨换防时间都对上了——克拉拉从雷斯垂德书房偷抄的那张值守表果然没差一分钟，街东口现在连只野狗都没有。",
+      "next": "L48_S03_N010",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L48_S03_N010",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "雷斯垂德那个傻警长还在以为自己女儿只是个只会绣花喝茶的闺秀。若不是你把她推到苏格兰场的机密夹层前，我们今晚连布防盲区都算不准。",
+      "next": "L48_S03_N011",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L48_S03_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "人各有价，福尔摩斯小姐。苏格兰场的警长想要功劳，迈克罗夫特想要体面，至于莫兰上校——他只想要你的命。",
+      "next": "L48_S03_N012",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L48_S03_N012",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "巴格特街牌桌上的那桩命案也是他的手笔。阿代尔那年轻人不过是怀疑他在高额扑克局里作弊，当晚就被一粒无声铅弹从窗外打穿了头骨。",
+      "next": "L48_S03_N013",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L48_S03_N013",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "看来这位退伍军官既贪财又记仇。印度打老虎练出来的稳手，配上德国瞎子枪匠造的冯·赫德气枪，难怪苏格兰场连火药味都闻不见。",
+      "next": "L48_S03_N014",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L48_S03_N014",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "压缩空气推进的铅弹击穿玻璃时连火星都不会冒。所以我才需要你守住门框右侧——记住，你的左手废着，别硬迎他的肘击。",
+      "next": "L48_S03_N015",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L48_S03_N015",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "放心，一八七九年白教堂那场旧伤早就教会我怎么用一只右手活着。等他扣完扳机卸力的一瞬，我自会替你卡死他的退路。",
+      "next": "L48_S03_N016",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L48_S03_N016",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "倒是我看你今天精神好得出奇，克劳。从第欧根尼俱乐部回来以后，你的眼神就冷得像刚淬过火的剃刀。",
+      "next": "L48_S03_N017",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L48_S03_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "能亲手把帝国影子政府的头子耍得团团转，替全伦敦最聪明的大侦探拿回一张死亡通行证，这种买卖换谁来做都会睡得香甜。",
+      "next": "L48_S03_N018",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L48_S03_N018",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "哼，别高兴得太早。刚才上楼时我看见你指节发白——莫非是我听错了，还是你也怕这老军痞回身反扑？",
+      "next": "L48_S03_N019",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L48_S03_N019",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我怕的不是莫兰，我怕的是你这副发抖的身子。刚才在后巷我就发现你呼气发短，戒断冷颤还没过去？",
+      "next": "L48_S03_N020",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L48_S03_N020",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "闭嘴，克劳。我现在连咽唾沫都像在吞碎冰，但抓一条疯狗，靠的不是体温，是算计和时机。",
+      "next": "L48_S03_N021",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_withdrawal"
+    },
+    {
+      "id": "L48_S03_N021",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她仍压着深灰猎鹿帽，帽檐遮住苍白的额角，修长的右手却悄然摸进斗篷内袋，指腹极快地碰了碰那枚干瘪的锡盒轮廓。",
+      "next": "L48_S03_N022",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L48_S03_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "撑住这半个小时。等把莫兰送进苏格兰场的囚车，回221B关上门，我自然会用炉火把你那点冷气一点点烤化。",
+      "next": "L48_S03_N023",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L48_S03_N023",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "收起你那种像在安抚病猫的腔调。听——楼梯拐角第三级木板响了。",
+      "next": "L48_S03_SFX02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L48_S03_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门外响起极其克制的靴底摩擦声，紧接着是布包拉带滑开、黄铜气室旋紧的细微金属咬合声。",
+      "next": "L48_S03_N024",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L48_S03_N024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "来了。比预计早了二十分钟。他连后窗的细铜丝都没去碰，直接走了涂过薄蜡的正面楼梯。",
+      "next": "L48_S03_N025",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L48_S03_N025",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "别出声。老派猎人闻得见活人的心跳。退到五斗柜后面的影子里，等那盏油灯的影子晃过第二遍。",
+      "next": "L48_S03_N026",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L48_S03_N026",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你记得待会别让他开出第二枪。万一哈德森太太在对面受惊露了头，整场假死好戏就全砸了。",
+      "next": "L48_S03_N027",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L48_S03_N027",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "他没有第二次机会。一旦气阀泄压，他就只剩一条老命和一对笨拙的拳头。",
+      "next": "L48_S03_E01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L48_S03_E01",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "说起来，那尊蜡像摆在二楼窗前的时候，街角那个卖报童盯着看了足足半分钟。幸亏天色暗，没让他瞧出蜡质反光。",
+      "next": "L48_S03_E02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L48_S03_E02",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "我用烟煤粉扫过蜡像颧骨，又借着灯罩上的旧油纸把光晕压软了。别说报童，就算迈克罗夫特亲自举着望远镜看，也得犹豫三秒。",
+      "next": "L48_S03_E03",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L48_S03_E03",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你哥哥若真举着望远镜，现在大概已经在波尔摩尔街摔碎了第二只瓷杯。只可惜他太迷信自己手里的白厅档案了。",
+      "next": "L48_S03_E04",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L48_S03_E04",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "他总是这样，把所有活人都拆成一行行冰冷的收支条目。只要档案上盖了火漆，他就以为我已经永远安静下来了。",
+      "next": "L48_S03_E05",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L48_S03_E05",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "死掉的妹妹省心，活着的妹妹太扎手。莫兰上校倒是替我们帮了大忙——他一枪打碎那尊蜡像，正好替你把这场假死戏演得无懈可击。",
+      "next": "L48_S03_E06",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L48_S03_E06",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "哼，连你这种满肚子坏水的小人都能算到这一层，莫兰上校却还以为自己是个替天行道的复仇者。",
+      "next": "L48_S03_E07",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L48_S03_E07",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "复仇者最容易死在自己的自负里。当年在白教堂暗巷里，那个想拿警棍砸断我肋骨的黑警也是这副表情。",
+      "next": "L48_S03_E08",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L48_S03_E08",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "……别提白教堂。每次你一提那个地方，眼神就像要咬断什么人的喉咙。",
+      "next": "L48_S03_E09",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L48_S03_E09",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "放心，今晚我想咬断的不是你的喉咙。我只要莫兰老老实实钻进苏格兰场的笼子，替我们把所有脏水都背到死。",
+      "next": "L48_S03_E10",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L48_S03_E10",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "好。那就收起多余的废话，把帽子压低一点。黄雾快漫过二楼窗台了。",
+      "next": "L48_S03_N028",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L48_S03_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门轴发出几乎不可闻的呻吟。塞巴斯蒂安·莫兰上校侧身闪入暗屋，军大衣领口竖得很高，硬帽檐压着一双鹰隼般冷酷的眼睛。",
+      "next": "L48_S03_N029",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L48_S03_N029",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "……白厅那帮蠢货果然撤走了大半。波尔摩尔街的封存风声连牌桌上的酒鬼都知道了，可老子偏不信那女鬼真的摔死在瑞士。",
+      "next": "L48_S03_N030",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L48_S03_N030",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "昨夜街角巡警换班慢得像乌龟，今天就只剩两个打瞌睡的废物。迈克罗夫特·福尔摩斯，你替妹妹盖棺材板未免太急了点。",
+      "next": "L48_S03_N031",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_mock"
+    },
+    {
+      "id": "L48_S03_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "他单膝跪在蒙满灰尘的窗台边，动作熟练得像在印度丛林伏击猛虎。一截漆黑的枪管从帆布匣中抽出，旋入黄铜压缩气阀，咔哒一声锁死在托架上。",
+      "next": "L48_S03_N032",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_calm"
+    },
+    {
+      "id": "L48_S03_N032",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那就是德国瞎子枪匠造的冯·赫德气枪。没有硝烟，没有爆鸣，连街口巡警打哈欠的声音都比它响。莫里亚蒂留下的这条老猎犬，真是把复仇做成了机器。",
+      "next": "L48_S03_N033",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L48_S03_N033",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "好一个标准的侧影……哈，连手里拿着笔记低头的习惯都没改。福尔摩斯小姐，你哥哥替你立了墓碑，我却要亲手替教授补上这一枪。",
+      "next": "L48_S03_N034",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_mock"
+    },
+    {
+      "id": "L48_S03_N034",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "等你脑浆溅满那面窗帘，我看整个伦敦还有谁敢在夜里念叨你那个可笑的名字。",
+      "next": "L48_S03_N035",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L48_S03_N035",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "他缓缓抬起气枪，抵住右肩，将准星稳稳压向对面221B二楼窗帘后那尊微微晃动的蜡像额角。",
+      "next": "L48_S03_N036",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_calm"
+    },
+    {
+      "id": "L48_S03_N036",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "他在等街心马车驶过窗下……三、二——",
+      "next": "L48_S03_SFX03",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L48_S03_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "噗的一声沉闷气爆！紧接着对面街传来窗玻璃碎裂的脆响，以及石膏般脆硬物体被击穿的闷音。",
+      "next": "L48_S03_N037",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L48_S03_N037",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "正中太阳穴！连半声哼唧都没漏出来——教授，这笔账老子替你结清了！",
+      "next": "L48_S03_N038",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_mock"
+    },
+    {
+      "id": "L48_S03_N038",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "就是现在，别让他再压进第二发铅弹！",
+      "next": "L48_S03_C1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L48_S03_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰上校刚刚开完枪、气阀余音未散，正要退回暗处收枪。我残废的左手绝不能发力抓握，该用哪种方式配合夏洛蒂抢占先机：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "用右脚踢翻脚边松动的腐木板制造响动，同时以右手狠狠推向莫兰右肩，将他撞进夏洛蒂的钳制范围。",
+          "next": "L48_S03_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "右手猛然擦亮藏在掌心的硫磺火柴晃向他眼眸，借着瞬时刺光让夏洛蒂贴身夺走气枪。",
+          "next": "L48_S03_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 5
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "低伏身形借五斗柜遮护，等夏洛蒂先扑向枪管后，再用右手掌根斜击莫兰持枪手肘内侧。",
+          "next": "L48_S03_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -2
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L48_S03_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右脚狠狠踹开地板缝里翘起的腐木，木屑飞溅的同时欺身切入死角，裸露的右手五指如铁钩般抵住莫兰右肩猛力向前一推。",
+      "next": "L48_S03_C1_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L48_S03_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "谁？哪个鼠辈敢在老子背后——呃！",
+      "next": "L48_S03_C1_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L48_S03_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "时机掐得真准，克劳。他的重心全偏到右边了，接下来交给我。",
+      "next": "L48_S03_C1_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L48_S03_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别跟他拼蛮力，卸了他的气枪弹簧，这老军痞比疯牛还难摁住。",
+      "next": "L48_S03_M1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L48_S03_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我的右手拇指早已扣紧磷头，在黑暗里嗤地划出一道刺眼的橘白火光，径直晃向莫兰刚刚适应夜色的瞳孔。",
+      "next": "L48_S03_C1_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L48_S03_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "该死！这屋里藏了人——我的眼睛！",
+      "next": "L48_S03_C1_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_fear"
+    },
+    {
+      "id": "L48_S03_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "卑鄙却管用的下三滥把戏。枪管归我了，上校，别动你的右肘！",
+      "next": "L48_S03_C1_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L48_S03_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "对付躲在暗处放冷枪的刽子手，讲绅士规矩的人早就躺在墓地里了。",
+      "next": "L48_S03_M1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L48_S03_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低身子藏在柜影里纹丝不动，等夏洛蒂的深灰斗篷如暗夜猎鹰般扑上枪管，我才暴起贴近，右手掌根狠准地凿向莫兰右肘麻筋。",
+      "next": "L48_S03_C1_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L48_S03_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "嘶——好狠的阴招！整条右臂都麻透了！",
+      "next": "L48_S03_C1_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_pain"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_pain"
+    },
+    {
+      "id": "L48_S03_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "干净利落。连你的残废左手都没有露出一丝破绽，克劳，你越来越像个精密的共犯了。",
+      "next": "L48_S03_C1_C4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L48_S03_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "能靠一只右手解决的事，绝不浪费半点力气。先把枪踢出三步远。",
+      "next": "L48_S03_M1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L48_S03_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂双指如钳扣住黄铜气阀，借着转身之势猛然一拧，沉重的冯·赫德气枪轰然滑脱，叮当砸在积满灰尘的木板上。",
+      "next": "L48_S03_M1_N02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L48_S03_M1_N02",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "夏洛蒂·福尔摩斯？！你——你不是摔碎在莱辛巴赫底下了吗！这不可能！",
+      "next": "L48_S03_M1_N03",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_fear"
+    },
+    {
+      "id": "L48_S03_M1_N03",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "让你失望了，莫兰上校。摔进瀑布底下的只有你的主子，而刚才被你一枪打碎脑袋的，不过是一尊上好的蜡像。",
+      "next": "L48_S03_M1_N04",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L48_S03_M1_N04",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "一尊蜡像……你这个狡猾的魔鬼！你居然连自己的哥哥都瞒过了，设下这种下作圈套等我钻进来！",
+      "next": "L48_S03_M1_N05",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L48_S03_M1_N05",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "圈套好不好用，不在于高雅与否，而在于像你这样的老猎犬会不会急着来咬饵。阿代尔那桩案子，你也该在绞刑架下偿清了。",
+      "next": "L48_S03_M1_N06",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L48_S03_M1_N06",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰红着眼还想扑起反咬，却被夏洛蒂反剪右臂死死抵在窗台砖棱上，大衣前襟在扭打间崩开两粒铜扣，一枚沾着蜡印的扁平铜牌半露出来。",
+      "next": "L48_S03_M1_N07",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L48_S03_M1_N07",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那是……莫里亚蒂暗网在伦敦旧码头的暗室联络徽记！纸条折角上还露着泰晤士河西岸的潮汐暗号。如果雷斯垂德搜出它，顺藤摸瓜就会查到我藏着朱迪丝的那座私宅地窖！",
+      "next": "L48_S03_M1_N08",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L48_S03_M1_N08",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我装作上前按住莫兰肩膀防他挣扎，残废的左手始终藏在黑皮手套里垂在身侧不曾发力，仅凭裸露的右手极快地探入他大衣裂襟，将那枚铜牌与纸签无声无息地攥进掌心滑入内袋。",
+      "next": "L48_S03_M1_N09",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L48_S03_M1_N09",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "你……你这矮个子混蛋刚才从我怀里摸走了什么！别碰那东西，那是留着找教授的——",
+      "next": "L48_S03_M1_N10",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L48_S03_M1_N10",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "少在这儿胡言乱语了，上校。我不过是替你拽紧大衣免得你着凉。你自己的教授早就沉进阿尔卑斯冰水里了，难不成还指望她爬回伦敦救你？",
+      "next": "L48_S03_M1_N11",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L48_S03_M1_N11",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "你胡说！教授绝不可能就那样死了！她留给伦敦的暗记从来不会失灵——",
+      "next": "L48_S03_M1_N12",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L48_S03_M1_N12",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "（压低嗓音，灰眸冷扫我一眼）你的右手动作太快了，克劳。等警长走后，你最好能把刚藏进袖口的东西解释清楚。",
+      "next": "L48_S03_M1_N13",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L48_S03_M1_N13",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不过是一张发霉的赌坊欠条，免得脏了苏格兰场的档案袋。你真以为这种亡命徒怀里能藏什么值钱玩意儿？",
+      "next": "L48_S03_M1_N14",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L48_S03_M1_N14",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "是不是欠条，你心里最清楚。别急，今晚账本很长，我们回221B关起门来慢慢算。",
+      "next": "L48_S03_M1_N15",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L48_S03_M1_N15",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "随时奉陪。听楼下——哨声响了，雷斯垂德警长比我想象的还要守时。",
+      "next": "L48_S03_SFX04",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L48_S03_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "街对面传来急促尖锐的铜哨声，紧接着三四双沉重的警靴咚咚踏上空屋吱呀作响的木梯。",
+      "next": "L48_S03_M1_N16",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L48_S03_M1_N16",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "房门被猛地撞开，雷斯垂德警长提着牛眼提灯当先冲入，警帽压得很低，昏黄光束立刻扫过地上瘫坐的莫兰与窗前的气枪。",
+      "next": "L48_S03_M1_N17",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L48_S03_M1_N17",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "都别动！苏格兰场办案！——天哪！福尔摩斯小姐，你……你当真还活着？！全伦敦的报纸都在替你写讣告呢！",
+      "next": "L48_S03_M1_N18",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_fear"
+    },
+    {
+      "id": "L48_S03_M1_N18",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "小声点，警长。如果你想独占这份活捉莫里亚蒂党羽二号人物的头功，最好把你刚才看见的一切写得像一场传奇。",
+      "next": "L48_S03_M1_N19",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L48_S03_M1_N19",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "塞巴斯蒂安·莫兰上校！果然是这家伙！前几个月街角那几桩无声狙击案总算抓到正主了！",
+      "next": "L48_S03_M1_N20",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L48_S03_M1_N20",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "还有阿代尔那个可怜的小伙子——这回连内政大臣都得亲自替我记上一大功！",
+      "next": "L48_S03_M1_N21",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L48_S03_M1_N21",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "笑话！你们以为抓住我就赢了？教授的帝国不会断绝！哪怕是迈克罗夫特·福尔摩斯——",
+      "next": "L48_S03_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L48_S03_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰上校被铐住前仍想扯出迈克罗夫特与朱迪丝的下落搅乱局势，雷斯垂德正竖着耳朵记笔录。我该如何封住他的嘴并撇清自己：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "亮出一角白厅火漆封存令的边缘暗示莫兰闭嘴，顺势让夏洛蒂独揽“假死归来擒凶”的传奇光环。",
+          "next": "L48_S03_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": -4
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "用右手恭敬拾起气枪残件交给雷斯垂德，把自己伪装成恰巧报信的普通线人以压低苏格兰场怀疑。",
+          "next": "L48_S03_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -6
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "借着侧身掩护贴近莫兰耳边低语“教授的瑞士退路早就锁死了”，彻底击碎他最后的指望。",
+          "next": "L48_S03_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L48_S03_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我站在雷斯垂德视线背角，右手故意撩开大衣内襟半寸，让莫兰清清楚楚看见那枚殷红的白厅火漆印章。",
+      "next": "L48_S03_C2_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L48_S03_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "……那是第欧根尼俱乐部的印！连白厅也把她算成死人了？你这卑鄙小人究竟在演哪一出！",
+      "next": "L48_S03_C2_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_fear"
+    },
+    {
+      "id": "L48_S03_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "够了，上校。在法官面前多提一句不相干的名字，只会让你提前三天走上绞刑架。",
+      "next": "L48_S03_C2_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L48_S03_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长只管押人便是。至于白厅那边，自然不会让一个疯子的胡话脏了《泰晤士报》的版面。",
+      "next": "L48_S03_M2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L48_S03_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我微驼脊背做出底层市民恰如其分的谦卑姿态，单用裸露的右手拎起气枪护木一角，小心翼翼递进雷斯垂德警长手里。",
+      "next": "L48_S03_C2_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L48_S03_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "嗯，克劳先生，这次你立了不小的功！克拉拉昨晚还跟我念叨你是个懂规矩的热心人呢。",
+      "next": "L48_S03_C2_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L48_S03_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "雷斯垂德警长过奖了。小人哪敢居功，不过是恰巧路过贝克街听见异常响动，怕凶徒伤及无辜罢了。",
+      "next": "L48_S03_C2_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L48_S03_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "（低声嗤笑）懂规矩的热心人？如果警长知道他女儿早把书房钥匙塞给过你，不知道会不会当场晕过去。",
+      "next": "L48_S03_M2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L48_S03_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "在两名警员扭起莫兰的瞬间，我假装蹲身系紧大衣下摆，凑近他耳侧用只有两人能听见的音量吐出几句冷话。",
+      "next": "L48_S03_C2_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L48_S03_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别再等她了，上校。她在瑞士的银行密钥早就换成了废铁，如今这世上再也没有什么莫里亚蒂教授能救你。",
+      "next": "L48_S03_C2_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L48_S03_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "你……你说什么？！不可能！她的数学模型从来不会出错——",
+      "next": "L48_S03_C2_C4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_fear"
+    },
+    {
+      "id": "L48_S03_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "模型算得尽帝国，却算不进一只藏在阴影里咬断缰绳的老鼠。安分去吃牢饭吧。",
+      "next": "L48_S03_M2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L48_S03_M2",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "手铐锁紧了！来两个人把他押上囚车，直接送回苏格兰场重案组地牢！这回够那帮老顽固闭嘴整整一年了！",
+      "next": "L48_S03_M2_N02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L48_S03_M2_N02",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "福尔摩斯小姐，明天一早我就把报告呈上去——不过话说回来，你哥哥那边真不用我替你递个平安信？",
+      "next": "L48_S03_M2_N03",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L48_S03_M2_N03",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "不必了，警长。对外只写我侥幸生还、顺手替苏格兰场捉住了空屋凶徒。至于我哥哥——他只相信压了火漆印的公文。",
+      "next": "L48_S03_M2_N04",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L48_S03_M2_N04",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "嘿，你们兄妹俩的心思我这粗人可猜不透。行，那我先带人走，克劳先生今晚也辛苦了！对了，千万别把这里的事到处乱说。",
+      "next": "L48_S03_M2_N05",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L48_S03_M2_N05",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长放心，小人知道什么话该烂在肚子里。祝您明天在苏格兰场风光无限。",
+      "next": "L48_S03_E11",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L48_S03_E11",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "等一下，雷斯垂德警长。明天见报的时候，你打算怎么写这场空屋伏击的细节？",
+      "next": "L48_S03_E12",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L48_S03_E12",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "那当然是写苏格兰场重案组早就布下天罗地网，多亏福尔摩斯小姐死里逃生协助辨认，一举拿获悍匪莫兰上校！",
+      "next": "L48_S03_E13",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L48_S03_E13",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "记住一点，警长——千万别在报道里提第欧根尼俱乐部，也别提波尔摩尔街的白厅封存令。",
+      "next": "L48_S03_E14",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L48_S03_E14",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "哎哟，我可不敢招惹白厅那帮大老爷。只要能把阿代尔案子风风光光结掉，提不提他们都无所谓！",
+      "next": "L48_S03_E15",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L48_S03_E15",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "聪明。把风头全留给警长您和传奇的侦探小姐，至于小人我——名字最好连墨水都别沾。",
+      "next": "L48_S03_E16",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L48_S03_E16",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "克劳先生果然识大体！回头我让克拉拉给你捎盒上好的雪茄，虽然比不上俱乐部里的尖货，也算我的一点谢意！",
+      "next": "L48_S03_E17",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L48_S03_E17",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "（微微侧过脸低语）你连雷斯垂德的感恩都能算得这么便宜，克劳，你这只老鼠迟早要把整座伦敦城啃空。",
+      "next": "L48_S03_E18",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L48_S03_E18",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "啃空倒不至于，我不过是提前给自己留几条不容易塌陷的地道罢了。",
+      "next": "L48_S03_M2_N06",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L48_S03_M2_N06",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "重重的脚步声与莫兰压抑的咒骂逐渐远去，直到楼下囚车的铁门哐当合上，马蹄声彻底融进伦敦浓雾之中。",
+      "next": "L48_S03_M2_N07",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L48_S03_M2_N07",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "空屋再次跌回死寂。夏洛蒂站在窗前凝视着对面221B那尊被打碎脑袋的蜡像，一直紧绷的肩线突然剧烈地晃了一下。",
+      "next": "L48_S03_M2_N08",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L48_S03_M2_N08",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "戏台清空了，福尔摩斯小姐。莫兰进了地牢，迈克罗夫特的封存令就在我口袋里。从今往后，你是个拥有自由的死人。",
+      "next": "L48_S03_M2_N09",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L48_S03_M2_N09",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "……对面窗台上那尊蜡像碎了半边脸。真像我哥哥希望我拥有的结局——安静、体面，绝不给他惹麻烦。",
+      "next": "L48_S03_M2_N10",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_withdrawal"
+    },
+    {
+      "id": "L48_S03_M2_N10",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "可惜你活下来了，而且是靠着我这双脏手活下来的。走吧，风灌进来更冷了。",
+      "next": "L48_S03_M2_N11",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L48_S03_M2_N11",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "……带我回去，克劳。221B的门锁着。我冷得……快站不住了。",
+      "next": "L48_S03_M2_N12",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_withdrawal"
+    },
+    {
+      "id": "L48_S03_M2_N12",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "好。走后巷绕过煤气灯，别让最后一个远远打瞌睡的白厅暗哨瞧见我们两张活人的脸。",
+      "next": "L48_S03_M2_N13",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L48_S03_M2_N13",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "猎物落网，枷锁斩断。对外是福尔摩斯假死归来擒凶的完美传奇，对内却是白厅永远失去缰绳。现在，该回221B看看这位高高在上的神探，在亢奋退潮后究竟能脆弱到什么地步了。",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "贝克街对面卡姆登空屋二楼暗窗（室外/废屋暗伏：我gentleman_tophat；夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    }
+  ]
+}

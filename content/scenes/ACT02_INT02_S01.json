@@ -1,0 +1,1444 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT02_INT02_S01",
+  "volume_id": "ACT02_INTERLUDE02",
+  "title": "警长书房的蜡模与白厅密电",
+  "source_file": "interlude_02_v2_fixed.json",
+  "source_drive_id": "13xEypB4qLcRj-ZXLJiTKVrB09wv2OX2x",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "INT02_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+  "prev_scene": "ACT02_L21_S05",
+  "next_scene": "ACT02_INT02_S02",
+  "historical_date": "1881年12月4日 15:30–17:00",
+  "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+  "bgm_id": "bgm_lestrade_study_velvet_shadow",
+  "tooltips": [
+    {
+      "term": "第二套机密柜黄铜钥匙蜡模",
+      "category": "物证",
+      "protagonist_note": "用蜂蜡混松香与铅白压出的苏格兰场重案组铁柜备用钥匙阴模。只要交给白教堂的老锁匠浇铸修齿，就算我人远在德文郡，苏格兰场最核心的档案柜在我面前也形同虚设。"
+    },
+    {
+      "term": "白厅隐蔽密电抄件",
+      "category": "情报",
+      "protagonist_note": "迈克罗夫特·福尔摩斯发往苏格兰场的加急暗电抄本。伦敦各大港口已悄悄套上海关滞留的铁索，连德文郡巴斯克维尔庄园的旧档都被列入了白厅密查名单，留给我在伦敦腾挪的时间不多了。"
+    },
+    {
+      "term": "吸墨纸镜像与火漆白霜",
+      "category": "诡计",
+      "protagonist_note": "书房盗档最容易露馅的从来不是锁眼，而是铁胆墨水留在粉色吸墨纸上的反字、蒸汽重封火漆留下的受热白霜，以及桌案器物偏离原位的那一寸误差。"
+    },
+    {
+      "term": "老伯恩斯旧书铺第六十四页",
+      "category": "联络",
+      "protagonist_note": "布卢姆斯伯里一家不起眼的旧书铺，老板只认先令不问来客。我离京赴德文郡期间，克拉拉抄录的苏格兰场密报都将通过这处死信箱源源不断送进我的暗网。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "INT02_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十二月四日，午后三点半。布卢姆斯伯里浓雾沉沉，雷斯垂德宅邸后廊空无一人，唯书房百叶窗缝漏出一线昏黄煤气灯光。",
+      "next": "INT02_S01_SFX01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S01_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "指节在涂漆松木侧门上轻叩两短一长，门内传来急促却极力放轻的裙裾擦地声，黄铜插销随即无声退开。",
+      "next": "INT02_S01_N002",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我站在外廊阴影里，帽檐凝着一层细密的湿雾。残废的左手插在大衣兜里纹丝不动，我单用右手捏住黑色丝绸高礼帽的硬檐，侧身挤进半开的门缝，顺手将礼帽摘下挂在玄关铜钩上。",
+      "next": "INT02_S01_N003",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "INT02_S01_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "脚跟轻轻抵上松木门板，室内的炭火余温夹杂着旧牛皮纸卷宗与铁胆墨水的微酸气味扑面而来。我拂了拂垂在额角的微湿碎发，将目光投向站在书桌旁的那道纤细身影。",
+      "next": "INT02_S01_N004",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S01_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉·雷斯垂德并未戴那顶令她窒息的蕾丝闺秀软帽，浅栗色长发仅用一根素黑丝带松松束在颈后。她身上穿着家居深灰毛呢裙，苍白的指尖死死攥着一方折叠整齐的冷油纸。",
+      "next": "INT02_S01_N005",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_shy"
+    },
+    {
+      "id": "INT02_S01_N005",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "克劳先生……您真的准时来了。我刚才听见外头马车碾过石板的声音，还以为是父亲临时折返，手心出了一层冷汗，差点没敢去拉门闩。",
+      "next": "INT02_S01_N006",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_shy"
+    },
+    {
+      "id": "INT02_S01_N006",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "放心，克拉拉小姐。雷斯垂德警长此刻正被苏格兰场总警司按在重案组档案室里写急报，圣约翰伍德那场黎明枪战死了人，又牵扯到码头走私帮与外籍枪手，傍晚六点前他脱不开身。",
+      "next": "INT02_S01_N007",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S01_N007",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "天刚亮那会儿，警局派来的传令巡警差点把大门拍碎。父亲连外套扣子都没扣齐，嘴里骂着黑锚帮疯了、居然敢在圣约翰伍德的雾巷里和外地来的亡命徒动枪，临走前连早茶都没喝一口。",
+      "next": "INT02_S01_N008",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "INT02_S01_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "所以您趁着女仆去牛津街采买炭精和针线的空档，自己拉上了书房的百叶窗。看来上回那页夹页之后，克拉拉小姐的胆子比我想象中长进得还要快。",
+      "next": "INT02_S01_N009",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S01_N009",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门廊外空无杂役，她把人支开得滴水不漏。昔日在雨夜里畏缩发抖的笼中雀，如今已懂得算准巡警与女仆的空档。",
+      "next": "INT02_S01_N010",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S01_N010",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "不是胆子大了，克劳先生……是您上次说过，与其缩在蕾丝帽后面等着被父亲安排嫁给某个乏味的警务文书，不如先学会看清这栋屋子里到底锁着什么。您看，我把东西都准备好了。",
+      "next": "INT02_S01_N011",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "INT02_S01_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉走到紫檀书桌前，摊开冷油纸，又从袖口抽出折成细条的蓝格信笺推到我面前，眼底燃着祈求认可的微光。",
+      "next": "INT02_S01_N012",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "INT02_S01_N012",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我将戴黑皮手套的左手垂在桌沿外侧，单用右手拨开油纸角。灯光落在淡黄蜂蜡饼上，双排钥匙齿槽阴模清晰如刻。",
+      "next": "INT02_S01_N013",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S01_N013",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "双排暗簧齿，柄端还有半圈浅凹的皇冠徽记……这是苏格兰场二楼重案组机密铁柜的第二套备用黄铜钥匙。雷斯垂德警长平时都把它锁在书房抽屉最里层的暗盒里，您居然连这个都摸出来了？",
+      "next": "INT02_S01_N014",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S01_N014",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "父亲今天走得太急，把书桌抽屉的铜钥匙落在了床头银盘里。我先用蜂蜡混了少许松香和铅白，隔着热水熏软了才敢压印，前后只花了不到四分钟，压完立刻用绸布擦净钥匙放回了原处。",
+      "next": "INT02_S01_N015",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_shy"
+    },
+    {
+      "id": "INT02_S01_N015",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "混松香增硬、掺铅白防变形，这法子连白教堂的老锁匠都要点头称赞。至于旁边这张蓝格纸条……让我猜猜，是今早苏格兰场派人送来、父亲来不及带走的加急公文？",
+      "next": "INT02_S01_N016",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S01_N016",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "是中午十二点半由一名不穿警服的瘦高信使亲自送到门上的，封口压着白厅外务部的暗红火漆，指名要父亲回府后亲启。我听见信使在门廊提了一句“福尔摩斯先生催得很急”，就……就多留了个心眼。",
+      "next": "INT02_S01_N017",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "INT02_S01_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "白厅里的福尔摩斯先生——那是夏洛蒂那位坐在第欧根尼俱乐部里就能挪动半个大英帝国的兄长，迈克罗夫特·福尔摩斯。把抄件给我看看，克拉拉小姐，您这一次捅到的可比警局旧账深得多。",
+      "next": "INT02_S01_N018",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S01_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手展开蓝格信笺，以左掌侧轻压纸角。纸上是克拉拉工整却急促的斜体字，透着白厅特有的冷酷。",
+      "next": "INT02_S01_N019",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S01_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "抄件篇幅不长，措辞冰冷简练：鉴于昨夜伦敦码头走私余波与圣约翰伍德外籍武装冲突，即日起泰晤士河各泊位、多佛尔及哈里奇渡口实施隐蔽海关滞留与离境人员核查。",
+      "next": "INT02_S01_N020",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S01_N020",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“凡涉及阿格拉货单批号及波西米亚外交滞留名单者，一律秘查扣押，不得惊动报界。”哼，白厅那位大人物动作真快，连一夜都没过，就把伦敦通往欧陆的水路全扎上了铁丝网。",
+      "next": "INT02_S01_N021",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S01_N021",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "克劳先生，还有下面那一段……我抄的时候觉得奇怪，伦敦码头的案子，怎么会扯到那么远的西南乡下？我怕漏掉紧要字眼，一个标点都没敢省。",
+      "next": "INT02_S01_N022",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "INT02_S01_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“另：着重留意近日自德文郡达特穆尔抵京之乡绅、医师及律政随员动向；凡携巴斯克维尔庄园旧档或涉查尔斯爵士猝死案者，其落脚处及会面对象一律密报白厅，严禁外泄。”",
+      "next": "INT02_S01_N023",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S01_N023",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "德文郡，巴斯克维尔。清晨艾琳刚递来德文郡医师赴贝克街的风声，白厅密电便已落到雷斯垂德桌上。迈克罗夫特的网收得极紧。",
+      "next": "INT02_S01_N024",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S01_N024",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "克劳先生，您的脸色沉下来了……这份抄件对您有用吗？如果不够，父亲书柜里还有前两周码头巡防的换岗表，我现在就能去——",
+      "next": "INT02_S01_N025",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_shy"
+    },
+    {
+      "id": "INT02_S01_N025",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "站住，别碰书柜。抄件和蜡模都极有用，克拉拉小姐，有用到足以救我的命。但在这之前，您若不想今晚六点就被雷斯垂德警长反锁在阁楼里审问，最好先低头看看您自己留下的三处破绽。",
+      "next": "INT02_S01_N026",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S01_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉脸上的微红霎时褪得一干二净。她僵在原地，指尖无意识地绞紧了毛呢裙摆，顺着我抬起的右手望向书桌，呼吸一下子变得短促起来。",
+      "next": "INT02_S01_N027",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "INT02_S01_N027",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "破……破绽？我明明把信封原样封回去了，钥匙也擦得干干净净，墨水瓶盖子也拧紧了……父亲怎么可能看出来？",
+      "next": "INT02_S01_N028",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "INT02_S01_N028",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "第一处，看书桌左角那张压在铜镇纸下的粉色吸墨纸。您抄写密电时用了雷斯垂德警长惯用的斯蒂芬斯蓝黑铁胆墨水，墨迹未干就急着合上吸墨纸，上面清晰印着反写的“白厅”与“德文郡”字样。",
+      "next": "INT02_S01_N029",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S01_N029",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "天啊……我、我只顾着把抄件折起来塞进袖口，竟然忘了吸墨纸上会留下字印！父亲每次坐下写报告前，都会随手翻看吸墨纸！",
+      "next": "INT02_S01_N030",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "INT02_S01_N030",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "第二处，看您用茶壶热气熏开的那封白厅密电。重封火漆时受热不均，封口左下缘泛起了一圈暗哑发乌的白霜；更要命的是，警长惯常把黄铜裁纸刀斜放在墨水瓶右侧一寸，您用完却随手搁在了左手边。",
+      "next": "INT02_S01_N031",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S01_N031",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "至于第三处，俯下身斜着迎向煤气灯看绿呢桌布的边角。您压印那枚陈年黄铜钥匙时，钥匙齿缝里积攒的微末铜绿混着温热蜂蜡蹭在了呢绒上，留下一块指甲盖大小的哑光油斑，在灯光下亮得扎眼。",
+      "next": "INT02_S01_N032",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S01_N032",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉俯身看清绿呢上那块极淡的油斑，整个人像被抽走了骨头似的轻晃了一下，眼眶瞬间泛红。胸口剧烈起伏间，一股混杂着自责、惊惶与渴望被严厉掌控的湿热情绪，顺着昏暗空气隐隐浮起。",
+      "next": "INT02_S01_N033",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "INT02_S01_N033",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "【裂隙低语】的共鸣如银针滑过耳膜。她怕的根本不是父亲的责罚，而是怕在我眼里显得愚蠢、失去共犯资格。这道裂缝，已足够我灌进滚烫铅水。",
+      "next": "INT02_S01_C1",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉因暴露三处破绽而陷入剧烈的恐慌与自我厌弃，正颤抖着等待我的宣判。我决定如何借机引导她抹平痕迹，并进一步重塑她对我的依附：",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "以冷静克制的导师口吻逐条拆解补救法，把她当成能够独立操盘的共犯，教她亲手抹平每一处痕迹。",
+          "next": "INT02_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "压低声音点破她心底那份害怕令我失望的隐秘渴求，命令她立刻将吸墨纸投入壁炉，用火焰烧断最后的退路。",
+          "next": "INT02_S01_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "将雷斯垂德平日的严苛轻蔑与她此刻的机敏对比，轻声提醒她：警长永远不会怀疑一贯温顺的女儿。",
+          "next": "INT02_S01_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S01_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "深呼吸，克拉拉小姐。慌乱才是窃贼最大的死穴。您能独自在四分钟内拓出这等成色的蜡模，已经胜过苏格兰场半数蠢材；眼下这三处小尾巴，只要按我的步骤做，三分钟内就能抹得干干净净。",
+      "next": "INT02_S01_C1_A2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S01_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "您……您没有觉得我笨手笨脚？好，我不抖了，克劳先生。您说怎么做，我每一句都记在心里，绝不再出错。",
+      "next": "INT02_S01_C1_A3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "INT02_S01_C1_A3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉用力吸了口气，抬手抹去眼角未落的湿意，脊背竟一点点挺直起来，那双原本怯生生的灰蓝眼眸里透出一种异样的专注。",
+      "next": "INT02_S01_N034",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "INT02_S01_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您在抖什么？您怕的根本不是雷斯垂德警长的责骂，而是怕我觉得您不够聪明、下次再也不肯推开这扇侧门，对不对？既然已经跨过了那道门槛，就别再拿乖女儿的眼泪来敷衍我。",
+      "next": "INT02_S01_C1_B2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "INT02_S01_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "……被您看穿了。是的，我宁可被父亲关进黑屋子，也不想看见您失望地转身离开。请您告诉我该怎么收拾残局，不管多脏的活，我都能亲手做干净。",
+      "next": "INT02_S01_C1_B3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "INT02_S01_C1_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "被彻底戳破心事后，克拉拉反而不再发抖。她唇角极轻地弯起一丝近乎病态的温顺弧度，径直伸手抓住了那张印着反字的粉色吸墨纸。",
+      "next": "INT02_S01_N034",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "INT02_S01_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别自己吓自己。雷斯垂德警长在苏格兰场摸爬滚打二十年，最瞎的地方就是永远以为自己的女儿只配待在蕾丝帽与红茶杯后面。只要我们把明面上的毛刺修平，他连怀疑的念头都不会生出来。",
+      "next": "INT02_S01_C1_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S01_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "是啊……在父亲眼里，我永远只是个连高声说话都不敢的摆设。可他永远不会知道，是谁在他书桌前悄悄翻开了白厅的密电。克劳先生，请教我怎么抹掉这些痕迹。",
+      "next": "INT02_S01_C1_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "INT02_S01_C1_C3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "提到父亲平日的轻慢，克拉拉眼底闪过一抹冰冷的讥诮。她迅速稳住手腕，转身面向书桌，静候我的指令。",
+      "next": "INT02_S01_N034",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "INT02_S01_N034",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "好。第一步，把那张用过的粉色吸墨纸整张抽出来，从抽屉底层换一张崭新的压在铜镇纸下，再用鹅毛笔随意点两滴淡墨在边角蹭开，伪造成警长昨夜随手试笔的旧痕。",
+      "next": "INT02_S01_N035",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S01_N035",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "旧吸墨纸别撕碎扔进废纸篓，用壁炉铁钳夹着烧成黑灰，拿拨火棍搅进最底下的煤渣里。记住，任何带字迹的纸灰，只要留下一片完整的边角，在行家眼里都是活口。",
+      "next": "INT02_S01_N036",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S01_N036",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉利落地抽出旧纸，夹在铁钳里凑近暗红炭火。淡蓝色火舌舔过纸面，“白厅”与“德文郡”的反写字印卷曲焦黑，她面无表情地用拨火棍将纸灰碾得粉碎，埋进灰堆深处。",
+      "next": "INT02_S01_SFX02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "INT02_S01_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "壁炉里传来细碎的纸张爆裂声，紧接着是铁拨火棍轻刮煤渣的闷响。",
+      "next": "INT02_S01_N037",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S01_N037",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "第二步，从壁炉边撮一丁点完全冷却的细白炉灰，撒在绿呢桌布那块蜂蜡油斑上，用您的干丝帕垫着指腹轻轻按压揉搓。炉灰能把残留油脂吸净，再拿软毛刷顺着呢绒纹理扫掉，灯光下绝看不出异样。",
+      "next": "INT02_S01_N038",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S01_N038",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "真的褪掉了……刚才那块发亮的油斑完全不见了，连那一点铜绿碎屑也被炉灰带了出来。克劳先生，连火漆封口上的白霜也能修吗？",
+      "next": "INT02_S01_N039",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "INT02_S01_N039",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "用您平日点封蜡的小银勺，在烛火上方一寸悬烤三息，别让黑烟熏黑勺底。拿温热的勺背贴着那圈白霜边缘极轻地一熨，蜡面就会重新泛出均匀光泽——最后，把黄铜裁纸刀放回墨水瓶右侧一寸，刀尖朝北。",
+      "next": "INT02_S01_N040",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S01_N040",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉照做完毕，直起身来端详着焕然如初的紫檀书桌。暗红火漆润泽完好，新换的吸墨纸看不出半点破绽，黄铜裁纸刀的角度与警长清晨离开时分毫不差。",
+      "next": "INT02_S01_N041",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "INT02_S01_N041",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "太神奇了……明明半个小时前这里还摆着偷印的蜡模和拆开的密电，现在看上去却像什么都没发生过。克劳先生，每次听您拆解这些细节，我都觉得这间屋子里的空气终于能喘得过气来了。",
+      "next": "INT02_S01_N042",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "INT02_S01_N042",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这世上的体面与清白，从来都不是靠不沾泥水守住的，而是靠把泥水擦得比别人更干净。您已经学会了最关键的一课：留下的每一道痕迹，都必须服务于您想让旁人看见的假象。",
+      "next": "INT02_S01_N043",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S01_N043",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "克劳先生，既然白厅的密电里专门提到了德文郡的巴斯克维尔庄园，还严令苏格兰场盯紧码头和离京的人……您是不是很快也要离开伦敦，去那个叫达特穆尔的地方？",
+      "next": "INT02_S01_N044",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "INT02_S01_N044",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "好敏锐的直觉。仅凭我在“德文郡”三字上的片刻停顿与港口封锁令，她便拼出了八成轮廓。卸下怯懦后，她聪慧得令人发冷。",
+      "next": "INT02_S01_N045",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S01_N045",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "伦敦的煤雾这几天太呛人了，白厅的大人物正拿放大镜照着泰晤士河每一艘货船。去西南乡下换换空气，顺便把几笔旧账彻底了结，未尝不是一桩好买卖。",
+      "next": "INT02_S01_N046",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S01_N046",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "您要走……那伦敦这边怎么办？父亲在苏格兰场里虽然嘴上抱怨福尔摩斯小姐抢风头，可他手里捏着重案组的全部卷宗和白厅发下来的密报。要是有人趁您不在，翻出您从前的旧账怎么办？",
+      "next": "INT02_S01_N047",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "INT02_S01_N047",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我从不把后背留给运气，克拉拉小姐。您今天拓下的这枚第二套机密柜钥匙蜡模，就是我留给苏格兰场的保险栓。只要钥匙配出来，档案室里多出什么、少了什么，就不全由您父亲说了算。",
+      "next": "INT02_S01_N048",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S01_N048",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉忽然向前迈了半步，离我近得几乎能嗅到她发间极淡的皂角与炉灰气息。她仰起苍白的脸，原本温顺柔和的眉眼在昏黄灯光下透出一股近乎执拗的灼热。",
+      "next": "INT02_S01_N049",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "INT02_S01_N049",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "您不用担心伦敦，克劳先生。只要您离开，我就替您守着这间书房。父亲带回来的每一份密电、苏格兰场派出去盯梢的每一个巡警名单，我都会一字不漏地抄给您。",
+      "next": "INT02_S01_N050",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "INT02_S01_N050",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "如果警局里真有哪个不长眼的探员顺着旧案查到您头上……您只要告诉我他的名字。父亲书柜里常备着给警犬配的安眠药粉，或者把他的调令卷宗换掉，我总能找到法子让他闭嘴。",
+      "next": "INT02_S01_N051",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "INT02_S01_N051",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "半个月前她还为偷看一页卷宗抖个不停，如今却面不改色地盘算着清除苏格兰场眼线。困在铁笼太久的鸟，一旦尝到拧断锁链的滋味，便愈发疯狂。",
+      "next": "INT02_S01_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉眼底的执拗与依附已近乎偏执，她甚至主动提出替我清除苏格兰场的潜在眼线。我决定如何收紧这枚留在伦敦的暗棋：",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "顺势委任她为我留在苏格兰场的唯一眼睛，定下布卢姆斯伯里旧书店的暗信接头规矩，将她牢牢锁在棋盘上。",
+          "next": "INT02_S01_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷静按住她的冲动，叮嘱她绝不可擅自下药冒险，越是风声紧越要扮好温顺千金，一切静候我从德文郡发回暗语。",
+          "next": "INT02_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "以戴着磨损黑手套的左手掌背极轻地贴靠她攥紧丝帕的手背外侧，低声夸赞她比贝克街那群侦探更懂阴影里的活法。",
+          "next": "INT02_S01_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S01_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "很好。我离京期间，您就是我留在苏格兰场最可靠的一双眼睛。每周二与周五午后，把抄录的紧要风声夹在布卢姆斯伯里老伯恩斯旧书铺最底层那本《伦敦教区年鉴》的第六十四页里，自然会有人转寄到我手上。",
+      "next": "INT02_S01_C2_A2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S01_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "每周二和周五，老伯恩斯旧书铺，《伦敦教区年鉴》第六十四页……我记牢了。克劳先生，只要您需要我，哪怕您远在德文郡的浓雾里，这栋屋子里的每一句密语也都会准时送到您耳边。",
+      "next": "INT02_S01_C2_A3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "INT02_S01_C2_A3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉将右手轻轻按在胸口，像是刚刚立下一场神圣而隐秘的誓约，苍白的脸颊浮起一抹奇异的绯红。",
+      "next": "INT02_S01_N052",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "INT02_S01_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "把安眠药粉的念头收起来，克拉拉小姐。下毒太蠢，一旦验尸官插手就会引火烧身。您现在最锋利的武器，恰恰是父亲眼中那个温顺怯懦的雷斯垂德小姐——什么都别擅自动手，只管看、只管记，等我从德文郡给您去信。",
+      "next": "INT02_S01_C2_B2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S01_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "是，我听您的。我不会自作主张坏了您的大事……在您发回暗语之前，我会像从前一样替父亲熨领结、倒红茶，把所有的锋芒都藏在蕾丝帽檐底下。",
+      "next": "INT02_S01_C2_B3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "INT02_S01_C2_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉乖顺地垂下眼睫，可垂在身侧的指尖却微微蜷起，那副温顺表象下藏着令人心悸的沉静。",
+      "next": "INT02_S01_N052",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "INT02_S01_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我微微垂眸，将残废的左手虚垂着未使半分力道，仅让磨损发凉的黑羊皮手套背面极轻地碰触她手背外侧。微凉皮革让她浑身一颤，却未退开半分。",
+      "next": "INT02_S01_C2_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "INT02_S01_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "记住今天这份冷静，克拉拉小姐。贝克街那些自诩高明的侦探，只会在聚光灯下卖弄聪明；而真正能活到最后的人，都像您我这样，懂得在漆黑的书房里安静地拧断锁芯。",
+      "next": "INT02_S01_C2_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "INT02_S01_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "……您的手套好冷，克劳先生。可我一点也不觉得冷。只要您还肯把这份黑暗分我一半，我就永远不会再做回从前那个任人摆布的木偶。",
+      "next": "INT02_S01_N052",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "INT02_S01_N052",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "院墙外传来下午五点整的教堂报时钟声，夹杂着远处大街上双轮马车驶过湿石板的轱辘声。",
+      "next": "INT02_S01_N053",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S01_N053",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "五点整了，采买的女仆差不多该回来了，雷斯垂德警长也会在晚饭前赶回。我得走了，今晚在考文特花园还有一场硬仗要打。",
+      "next": "INT02_S01_N054",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S01_N054",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手将包着黄铜钥匙蜡模的冷油纸叠成方寸大小，连同白厅密电抄件一起稳稳塞进大衣最贴身的内袋，扣好铜扣，转身步向玄关。",
+      "next": "INT02_S01_N055",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S01_N055",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "克劳先生……外面雾越来越大了，德文郡的冬天听说比伦敦还要湿冷。您一路小心，千万别让那只受过伤的手再冻着了。",
+      "next": "INT02_S01_N056",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_shy"
+    },
+    {
+      "id": "INT02_S01_N056",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "替我照顾好您父亲的书房，克拉拉小姐。等伦敦的雾散了，我会回来验收您的功课。",
+      "next": "INT02_S01_N057",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S01_N057",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手从玄关铜钩上取下黑色丝绸高礼帽，示意克拉拉退回阴影里，随即拉开门闩侧身步出松木侧门，反手将门轻轻合严。",
+      "next": "INT02_S01_N058",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S01_N058",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "踏上外廊石阶，我单用右手扣正黑色丝绸高礼帽。内袋里带着余温的蜂蜡模紧贴肋骨——苏格兰场的大门，已向我敞开一道致命的缝。",
+      "next": "INT02_S01_N059",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "INT02_S01_N059",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "暮色彻底吞没了布卢姆斯伯里的街角。我压低帽檐没入灰黄煤雾，招手拦下一辆驶向考文特花园的双轮马车，赶赴今晚皇家歌剧院后台的另一场博弈。",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西区・布卢姆斯伯里雷斯垂德宅邸书房外廊与书房室内",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

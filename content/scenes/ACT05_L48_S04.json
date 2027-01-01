@@ -1,0 +1,1838 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT05_L48_S04",
+  "volume_id": "ACT05_LOOP48",
+  "title": "贝克街221B熄灯密室与暗室铁钥",
+  "source_file": "loop_48_v2_fixed.json",
+  "source_drive_id": "1BgGKcHSX-WsOsgm6Q8wYGzviTLFBFBT0",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L48_S04_N001",
+  "default_background": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+  "prev_scene": "ACT05_L48_S03",
+  "next_scene": "ACT05_L49_S01",
+  "historical_date": "1881年12月28日（星期三）22:30–23:45",
+  "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+  "bgm_id": "bgm_221b_cold_hearth",
+  "tooltips": [
+    {
+      "term": "室内摘帽特征",
+      "category": "帽子语言",
+      "protagonist_note": "跨入221B门槛落锁后我摘下高礼帽（hatless_dark），夏洛蒂扯下猎鹿帽散落长黑发（indoor_hatless），象征卸防与心理失控。"
+    },
+    {
+      "term": "失温与唯一热源",
+      "category": "关系推进",
+      "protagonist_note": "摆脱迈克罗夫特枷锁的亢奋退潮后，戒断反应与失温击穿理性神探防线，使夏洛蒂在病态共生中彻底依附于我。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L48_S04_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十二月二十八日晚十点三十分，贝克街221B熄灯密室。窗帘拉得严严实实，壁炉里仅剩几块暗红炭块散发着将熄未熄的微光。",
+      "next": "L48_S04_SFX01",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L48_S04_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "厚重的橡木门在身后合拢，黄铜门栓滑入铁槽，发出清脆而绝望的落锁声，彻底隔绝了伦敦的夜雾与耳目。",
+      "next": "L48_S04_N002",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L48_S04_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "跨入门槛的瞬间，我抬起裸露的右手摘下头顶那顶黑色丝绸高礼帽，随手扣在门边的帽架上。残废的左手仍裹在黑皮手套里，轻轻垂在衣摆旁。",
+      "next": "L48_S04_N003",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S04_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂靠着门背滑坐下去，几乎耗尽了最后一点力气。她抬手扯下那顶深灰猎鹿帽任它滚落地毯，一头乌黑的长发瞬间散落下来，遮住了半张冷白失血的脸。",
+      "next": "L48_S04_N004",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L48_S04_N004",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "摘下帽子，她就再也不是全伦敦最不可一世的大侦探了。没有白厅的命令，没有莫兰的冷枪，甚至连华生都被我们刻意蒙在鼓里——这间熄灯的屋子只剩我和这具正在发冷的躯壳。",
+      "next": "L48_S04_N005",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S04_N005",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "……把炉子……再挑亮一点，克劳。不，别点灯，窗外可能会有巡警抬头……就让我靠在炭灰边上……",
+      "next": "L48_S04_N006",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L48_S04_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手捡起壁炉边的铁火钳轻轻拨动炭块，几缕微弱的橘红火苗舔舐着冷灰。她蜷缩在地毯上，双臂抱紧自己，牙齿抑制不住地轻声打颤。",
+      "next": "L48_S04_N007",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L48_S04_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这就是摆脱迈克罗夫特的代价？亢奋退潮之后，连贝克街221B的主人都冻成了一只瑟瑟发抖的流浪猫。",
+      "next": "L48_S04_N008",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_N008",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "你懂什么……这三天我一直靠着肾上腺素和那半粒冷药硬撑着。现在莫兰抓了，哥哥的封存令也签了……脑子里那根绷紧的弦忽然断掉了……",
+      "next": "L48_S04_N009",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L48_S04_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哈德森太太已经歇下了，明天一早她只会看见碎了一地的玻璃窗和被击穿的蜡像头颅。至于你——她也会照你的吩咐继续守口如瓶？",
+      "next": "L48_S04_N010",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S04_N010",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "她是个忠诚得让人愧疚的老太太……可就连忠诚也暖不热我的骨头。我现在连抬起右手都觉得酸麻。",
+      "next": "L48_S04_N011",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L48_S04_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "还有华生医生呢？她替你伪造了瑞士验尸摘要上的英文附注，却还被你蒙在鼓里，以为自己正替一具阿尔卑斯山谷的尸体收尾。",
+      "next": "L48_S04_N012",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_N012",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "别提华生……让她继续以为我死了，至少她还能干干净净地写她的《探案集》，不用跟着我一起烂在这间黑屋子里。",
+      "next": "L48_S04_N013",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L48_S04_N013",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你倒是把所有人都护得周周全全，唯独把自己丢进了冰窖。来，先看样东西，或许比炉火更让你清醒。",
+      "next": "L48_S04_N014",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L48_S04_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我从大衣内袋抽出迈克罗夫特刚压下火漆印章的“坠亡结案封存令”副联，用右手轻轻放在她触手可及的壁炉石沿上。",
+      "next": "L48_S04_N015",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S04_N015",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "看清楚了，红火漆还带着第欧根尼俱乐部的松香味道。你已经死了，福尔摩斯小姐。你哥哥亲手签下了你的死刑结案书。",
+      "next": "L48_S04_N016",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L48_S04_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她的灰眸呆呆盯着那张公文纸看了两秒，嘴角忽然扯出一丝极惨淡、极虚弱的弧度，随即剧烈地喘息起来，冰凉的指尖却猛地抓住了我的右袖口。",
+      "next": "L48_S04_N017",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L48_S04_N017",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "……我自由了。可为什么……自由起来比关在牢笼里还要冷？我感觉连手指都在变成石头，克劳……别走开……",
+      "next": "L48_S04_N018",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L48_S04_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "因为你已经习惯了在棋盘上被人盯着走棋。突然把绳子全剪断，你的大脑反而不知道该靠什么维持体温了。",
+      "next": "L48_S04_N019",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S04_N019",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "以前迈克罗夫特总派人站在街角盯着我，我恨透了那种视线，恨不得拿手枪打碎他的茶杯……可现在他真的签字不管我了，我却突然觉得……整个伦敦空得可怕。",
+      "next": "L48_S04_N020",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L48_S04_N020",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那就对了。自由从来不是什么浪漫的礼物，它只是一片没遮没挡的荒原。谁怕冷，谁就得学会往阴影里钻，往唯一还亮着火炭的脏老鼠怀里靠。",
+      "next": "L48_S04_E01",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_E01",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "……你说，迈克罗夫特要是知道我此刻就坐在221B的冷灰边上，还抓着一个白教堂小混混的袖口不肯松手，他会是什么表情？",
+      "next": "L48_S04_E02",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L48_S04_E02",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "他大概会先摘下单片眼镜擦上三遍，然后怀疑自己是不是喝了过期的波尔图红酒。毕竟在他眼里，他的妹妹是一块不会发冷的瑞士怀表。",
+      "next": "L48_S04_E03",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_E03",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "怀表……哈，真贴切的比喻。发条拧紧了就得替大英帝国报时，哪怕齿轮磨出了火星也不准停下来喘一口气。",
+      "next": "L48_S04_E04",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L48_S04_E04",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "可现在发条断了，钟表匠也亲自签了报废单。往后这世上只有我知道，那块看起来无坚不摧的怀表其实怕冷怕得要命。",
+      "next": "L48_S04_E05",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L48_S04_E05",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "……别说得好像你已经完全看透我了一样。我只是……太久没在黑暗里闭过眼睛了。",
+      "next": "L48_S04_E06",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L48_S04_E06",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那就闭一会儿。壁炉的余烬还能烧上两个钟头，伦敦雾厚，今晚连猫头鹰都不会从窗外飞过。",
+      "next": "L48_S04_E07",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S04_E07",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "不行。我一闭眼，脑子里全是迈林根瀑布震耳欲聋的水声……还有朱迪丝最后看我那一眼。她在坠下去之前，居然没有喊救命。",
+      "next": "L48_S04_E08",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L48_S04_E08",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那位数学女王骄傲了一辈子，宁可带着她的帝国一起摔进深渊，也不肯向任何人低头求饶。",
+      "next": "L48_S04_E09",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L48_S04_E09",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "……她没有求饶，所以我才睡不着。克劳，如果有一天我也输得一无所有，你会像对待一块废铁一样把我扔掉吗？",
+      "next": "L48_S04_E10",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L48_S04_E10",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "废铁？不，福尔摩斯小姐。像你这么精致的猎物，我只会用最好的炉火捂着，绝不会让你从我手里凉透。",
+      "next": "L48_S04_N021",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_N021",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "【裂隙低语】在黑暗里清晰得像耳边滴水。她的理性防线因为极度失温和烟土戒断彻底瓦解——此刻她不需要真理，也不需要正义，她只需要一个能把她捞出冰窟的唯一热源。",
+      "next": "L48_S04_N022",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S04_N022",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "锡盒……给我。我闻见你袖子上有那种苦甜的味道。别装作不知道，从我踏进空屋那一刻起，你口袋里就藏着温过的烟膏。",
+      "next": "L48_S04_N023",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L48_S04_N023",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "鼻子倒是比猎犬还灵。怎么，现在不嫌白教堂烟馆里流出来的脏东西玷污你的贵族嗅觉了？",
+      "next": "L48_S04_N024",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_N024",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "我现在什么都不嫌了……只求你别再用那种居高临下的眼神看我发抖。给我，哪怕只有半勺。",
+      "next": "L48_S04_N025",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L48_S04_N025",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我蹲下身与她平齐，裸露的右手缓缓探入怀中取出那只磨损的锡盒，又借着炉火边缘的余温烘烤着一只小巧的黄铜药匙。",
+      "next": "L48_S04_C1",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂散落长黑发蜷在炉火旁，失温与烟土戒断让她病态地紧攥住我的右袖。我该如何递出这份温热的烟膏：",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "右手稳稳烘热烟膏递到她颤抖的唇边，低声提醒她如今全伦敦只剩我这一个不会抛弃她的热源。",
+          "next": "L48_S04_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 8
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "flag",
+              "flag_id": "FLAG_OPIUM_SUPPLY_HOOK",
+              "op": "set",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "故意将温热药匙停在半寸外，逼她将冰冷的额头主动抵上我的右手腕骨，轻声承认她离不开我。",
+          "next": "L48_S04_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 10
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 7
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "把半份烟膏化入微温的红茶里单手递给她，再拽过桌边旧毛毯披上她战栗的双肩。",
+          "next": "L48_S04_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L48_S04_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "炭火把铜匙烘出一点温润光泽。我用右手轻轻捏起她的下颌一角，稳稳将温热的烟膏递至她发白的唇边，动作温柔得像在喂养一只绝望的困兽。",
+      "next": "L48_S04_C1_A2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "慢点咽。你哥哥嫌这味道肮脏，华生医生看见只会心疼劝你戒掉——只有我懂得，唯有这份脏东西才能替你留住一点活人的温度。",
+      "next": "L48_S04_C1_A3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L48_S04_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "……嗯。苦的，可是喉咙里终于烧起来了。克劳，你的右手为什么总是这么暖，明明心肠冷得像泰晤士河底的铁锚。",
+      "next": "L48_S04_C1_A4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L48_S04_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "因为老鼠生来就懂得怎么在下水道里找热乎的地方。靠着吧，今晚没人再逼你解题了。",
+      "next": "L48_S04_M1",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "那缕淡淡的甜苦烟气就在她鼻尖半寸外飘散，我却稳稳收住右手没有再往前送，只是静静注视着她剧烈起伏的苍白锁骨。",
+      "next": "L48_S04_C1_B2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L48_S04_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "……别折磨我了。我知道你想要听什么——高傲的侦探低下了头，求一只白教堂的老鼠赏她一口活命的热气……这样够了吗？",
+      "next": "L48_S04_C1_B3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L48_S04_C1_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她终于放弃了最后一点体面，微凉的额角轻轻抵在我裸露的右手腕骨上，急促的呼吸烫在我的皮肤表面。",
+      "next": "L48_S04_C1_B4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L48_S04_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "够了。张嘴吧，福尔摩斯小姐——往后这世上只要你觉得冷，就只能来敲我这扇门。",
+      "next": "L48_S04_M1",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手将残余烟膏缓缓搅入炉边微热的瓷杯中，待苦香化开后递到她手里，又顺势扯下椅背的厚呢毛毯裹紧她冰凉的肩背。",
+      "next": "L48_S04_C1_C2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S04_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "……连冲泡的水温都刚好。你到底是从什么时候开始，连华生照顾我的习惯都偷学了去？",
+      "next": "L48_S04_C1_C3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L48_S04_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生只会为你流眼泪，我却知道你需要多重的剂量才能稳住心跳。慢点喝，别烫着舌头。",
+      "next": "L48_S04_C1_C4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S04_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "可怕的共犯……明明我知道这杯茶是裹着蜜的绞索，却还是舍不得把它泼在地毯上。",
+      "next": "L48_S04_M1",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L48_S04_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "几分钟的寂静在炉火微爆声中流淌。暖意终于顺着血脉爬回夏洛蒂的指尖，她的颤抖渐渐平复，长发贴着苍白的脸颊微微起伏。",
+      "next": "L48_S04_M1_N02",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L48_S04_M1_N02",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "呼吸稳多了。看来我这味药，比迈林根的冰水和白厅的红茶都要管用得多。",
+      "next": "L48_S04_M1_N03",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_M1_N03",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "你把这称为救赎，我却觉得这更像是一种缓慢的溺水。不过算了……溺死在温暖的泥浆里，总比冻死在迈克罗夫特的档案柜里强。",
+      "next": "L48_S04_M1_N04",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L48_S04_M1_N04",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "失温退去了，病态的依赖却已牢牢生根。现在的她比我想象中更像一株缠在枯木上的藤蔓——可别高兴得太早，夏洛蒂·福尔摩斯终究是夏洛蒂·福尔摩斯。",
+      "next": "L48_S04_M1_N05",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S04_M1_N05",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "果然，原本涣散的灰眸骤然聚焦。她缓慢地偏过头，视线像两柄刚从冰水里拔出的手术刀，直直刺向我大衣内袋鼓起的那一角。",
+      "next": "L48_S04_M1_N06",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L48_S04_M1_N06",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "好了，克劳。温情剧演完了，现在该算今晚另一笔更脏的账。",
+      "next": "L48_S04_M1_N07",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L48_S04_M1_N07",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐刚缓过一口气，就又急着拿放大镜审问你的恩人了？",
+      "next": "L48_S04_M1_N08",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_M1_N08",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "第一，刚才在卡姆登空屋，莫兰大衣裂开时掉出一块黄铜暗牌，你的右手速度很快，却忘了你袖口沾了一点泰晤士河西岸特有的赤褐铁锈。",
+      "next": "L48_S04_M1_N09",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L48_S04_M1_N09",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "第二，你刚才喂我烟膏的时候，大衣领口散着一股极其微弱的松香和潮湿石灰味——那是伦敦旧式地下砖窖特有的味道。",
+      "next": "L48_S04_M1_N10",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L48_S04_M1_N10",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……鼻子和眼睛恢复得真快。我早该想到，这杯药只能温暖你的手指，却关不住你那颗可怕的脑袋。",
+      "next": "L48_S04_M1_N11",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S04_M1_N11",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "还有第三点。从二十五号晚上你离开瑞士起，你连提都没提过一次要去下游搜寻莫里亚蒂的遗骸——这太反常了。",
+      "next": "L48_S04_M1_N12",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L48_S04_M1_N12",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "以你这种绝不肯放过任何一丝后患的底层老鼠脾气，除非你早就确定了她的下落，否则你绝不会安安稳稳陪我坐在贝克街演戏。",
+      "next": "L48_S04_M1_N13",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L48_S04_M1_N13",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你还是那么令人讨厌，福尔摩斯小姐。就算连帽子都摘了、头发都乱了，还是能凭着三点尘埃把人心扒个精光。",
+      "next": "L48_S04_E11",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_E11",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "说起来，就算朱迪丝真的还活着，对你来说又有什么区别？对外界而言，你们两个都已经死在迈林根的悬崖底下了。",
+      "next": "L48_S04_E12",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S04_E12",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "区别很大。只要她还有一口气，这盘棋就没算彻底下完。我不能容许我的宿敌在我不知道的地方腐烂——或者被别人私藏起来。",
+      "next": "L48_S04_E13",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L48_S04_E13",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "私藏？福尔摩斯小姐，你用的这个词可真叫人心寒。我像那种喜欢在暗室里囤积活人的变态吗？",
+      "next": "L48_S04_E14",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_E14",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "你比变态更危险。变态只图一时痛快，而你，吉迪恩·克劳，你收集的是她们的破绽、愧疚、秘密和失控。",
+      "next": "L48_S04_E15",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L48_S04_E15",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "过奖了。能听见全伦敦最聪明的大脑给我下如此精准的判词，我简直受宠若惊。",
+      "next": "L48_S04_E16",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L48_S04_E16",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "少跟我打哈哈。刚才我说出私藏两个字的时候，你的右手食指压了一下内袋边缘——那里面除了白厅封存令，还有别的东西。",
+      "next": "L48_S04_E17",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L48_S04_E17",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……连我右手食指压扣子的习惯都记着。看来你这几天戒断发抖，倒是一点没耽误你盯着我算账。",
+      "next": "L48_S04_E18",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S04_E18",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "你是我在这间黑屋子里唯一的光源，也是唯一能刺伤我的暗礁。我当然要把你每一个动作都刻进脑子里。",
+      "next": "L48_S04_M1_N14",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L48_S04_M1_N14",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "别再拿瑞士电报局的废纸敷衍我了，克劳。莫兰刚才被押走前说的那句话，加上你身上的石灰铁锈味——",
+      "next": "L48_S04_M1_N15",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L48_S04_M1_N15",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "告诉我。在莱辛巴赫瀑布下游的漩涡里，朱迪丝·莫里亚蒂……究竟死了没有？",
+      "next": "L48_S04_M1_N16",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L48_S04_M1_N16",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "昏暗的炉火噼啪一响，将我们两人的影子长长投在满是烟熏痕的墙面上。我沉默了三秒，忽然极轻地笑了一声。",
+      "next": "L48_S04_M1_N17",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_M1_N17",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "瞒不住了，也没有必要再瞒。与其等她自己摸出泰晤士河西岸的那座私宅地窖，不如由我亲手把这把钥匙推进她掌心——让她成为朱迪丝彻底碎裂的见证者，甚至是帮凶。",
+      "next": "L48_S04_C2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S04_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂的灰眸死死锁住我的双眼，逼问莱辛巴赫下游的真相。我该如何揭开伦敦地下暗室的序幕：",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "坦白那位高傲的女王已经被夺走礼帽锁进我的地下暗室，并邀请夏洛蒂亲眼去看她心之壁崩塌。",
+          "next": "L48_S04_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 7
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 5
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "不置可否地压低声线，单用右手将暗室铁钥推到她膝前，让她自己决定是否踏进那扇门。",
+          "next": "L48_S04_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 7
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "低声提醒她如今暗室里只剩一具失去王冠的残骸，想要亲手审视这位宿敌，就必须继续留在我的阴影里。",
+          "next": "L48_S04_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 7
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L48_S04_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "她没死。瀑布水底的暗流把她冲进了我的下游暗网——如今那位高高在上的数学女王连暗紫礼帽都丢了，正安安静静待在我的私宅地窖里。",
+      "next": "L48_S04_C2_A2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L48_S04_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "……你疯了，克劳。你居然敢把莫里亚蒂活生生锁在伦敦的地下！",
+      "next": "L48_S04_C2_A3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L48_S04_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不是疯了，是替你留了一份最好的战利品。明天夜里，你想不想亲眼看看失去王冠的朱迪丝是什么模样？",
+      "next": "L48_S04_C2_A4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "你这个魔鬼……把你的脏手拿开，却又偏偏让我恨不得立刻冲下去看上一眼。",
+      "next": "L48_S04_M2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L48_S04_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "有些问题用嘴回答太廉价了，福尔摩斯小姐。你向来只相信亲眼看见的物证，不是吗？",
+      "next": "L48_S04_C2_B2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S04_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "少跟我卖关子。把你藏在口袋里的东西拿出来，否则今晚谁也别想离开这间屋子。",
+      "next": "L48_S04_C2_B3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L48_S04_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "既然你执意要知道答案，那就睁大眼睛看清楚——别后悔自己推开的这扇地窖门。",
+      "next": "L48_S04_C2_B4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "……我从来不后悔揭开任何一具死尸的裹尸布，哪怕里面裹着的是我的镜像。",
+      "next": "L48_S04_M2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L48_S04_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "死了的朱迪丝只是报纸上的传奇，可活在地下暗室里的朱迪丝，才是真正连名字都被剥光了的失败者。",
+      "next": "L48_S04_C2_C2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L48_S04_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "剥光名字……你究竟对她做了什么？你连全欧洲最冰冷的数学大脑都打算驯化吗？",
+      "next": "L48_S04_C2_C3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L48_S04_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "只要你想去看，随时都可以。不过条件只有一个——你和她一样，往后都得老老实实待在我的阴影里。",
+      "next": "L48_S04_C2_C4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L48_S04_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "……好一场病态的棋局。我输给了自己的冷，却又忍不住想看她输给你。",
+      "next": "L48_S04_M2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L48_S04_M2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我缓缓站起身，残废的左手裹在黑皮手套里垂在身侧不曾抬起，仅凭裸露的右手探进内袋，摸出一枚沉甸甸、冰凉刺骨的伦敦地下暗室铁钥。",
+      "next": "L48_S04_SFX02",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L48_S04_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "啪的一声轻响，那枚铸铁钥匙滑过沾满炭灰的炉石砖面，稳稳停在夏洛蒂微颤的膝前。",
+      "next": "L48_S04_M2_N02",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L48_S04_M2_N02",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "西岸旧酒厂地窖的第二道铁门。去还是不去，由死而复生的福尔摩斯小姐自己决定。",
+      "next": "L48_S04_M2_N03",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_M2_N03",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她低头凝视着那枚泛着铁青冷光的钥匙，良久，苍白而修长的右指终于颤抖着覆了上去，将它紧紧攥进掌心。",
+      "next": "L48_S04_M2_N04",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L48_S04_M2_N04",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "明天夜里……带上足够温热的烟膏，克劳。我要亲眼去看看，没有了礼帽与王冠的朱迪丝，还能不能对着我算出那道死局方程。",
+      "next": "L48_S04_M2_N05",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L48_S04_M2_N05",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "如你所愿。不过到那时候，可别怪我没有提前提醒你——那间暗室里，从来没有什么体面可言。",
+      "next": "L48_S04_E19",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L48_S04_E19",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "等等——再回答我最后一个问题，克劳。你今天在第欧根尼俱乐部，究竟拿什么筹码换回了这张白厅的红印？",
+      "next": "L48_S04_E20",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L48_S04_E20",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "琼·华生医生亲笔润色的瑞士验尸摘要，加上你亲自用煤油燎焦的那半枚猎鹿帽残片——再配上莫兰今晚必现身贝克街的毒饵。",
+      "next": "L48_S04_E21",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_E21",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "迈克罗夫特居然肯吞下那份伪造的验尸报告？他向来连标点符号都会拿去核对三遍。",
+      "next": "L48_S04_E22",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L48_S04_E22",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "他不是信了报告，他是怕丑闻闹进议会。一个死了的妹妹比一个天天揭帝国短处的妹妹体面得多，他巴不得顺水推舟盖上印章。",
+      "next": "L48_S04_E23",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L48_S04_E23",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "……可怜的哥哥。算计了一辈子大英帝国的得失，到头来却被你用一只烂手套和几页假纸彻底剪断了线。",
+      "next": "L48_S04_E24",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L48_S04_E24",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "现在线已经握在我右手里了，福尔摩斯小姐。你觉得——明天推开西岸地窖那扇铁门之后，朱迪丝会不会和你想的一模一样？",
+      "next": "L48_S04_E25",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_E25",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "我不知道。但我知道，等她看见连我这个死人都能站在暗室门外俯视她的时候，她那颗自负的数学脑袋一定会碎得非常彻底。",
+      "next": "L48_S04_E26",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L48_S04_E26",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "很好。我就喜欢听你用这种声音说话——既像在解一道残酷的方程式，又像在期待一场盛大的堕落。",
+      "next": "L48_S04_E27",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L48_S04_E27",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "少废话了。收好壁炉边的火钳，别让炭灰灭了。明晚出门之前，记得替我重新温好半勺烟膏。",
+      "next": "L48_S04_E28",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L48_S04_E28",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "遵命，我死而复生的共犯小姐。今夜你且安睡——明天黄昏之后，我们一同去会会那位失去礼帽与王冠的旧女王。",
+      "next": "L48_S04_M2_N06",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S04_M2_N06",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一八八一年十二月二十八日，二十三点四十五分。莫兰进了苏格兰场的地牢，迈克罗夫特亲手剪断了自己的狗链，夏洛蒂攥紧了我递出的地窖铁钥。而在这座雾都最深处的无光暗室里，失去礼帽与王冠的朱迪丝，正等着她的宿敌和我一同推开那扇门。",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B熄灯密室（室内摘帽：我hatless_dark；夏洛蒂indoor_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    }
+  ]
+}

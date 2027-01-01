@@ -1,0 +1,1765 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT03_L27_S01",
+  "volume_id": "ACT03_LOOP27",
+  "title": "梅里皮特屋外浓雾围墙：白雾封路与引开神探",
+  "source_file": "loop_27_v2_fixed.json",
+  "source_drive_id": "1PF8llT5Tg5J_hoSV_p58igMlW9pkZAt0",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L27_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+  "prev_scene": "ACT03_L26_S04",
+  "next_scene": "ACT03_L27_S02",
+  "historical_date": "1881年12月7日 20:30–21:15",
+  "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+  "bgm_id": "bgm_dartmoor_white_fog_isolation",
+  "tooltips": [
+    {
+      "term": "东侧花岗岩坡分兵",
+      "category": "双层博弈",
+      "protagonist_note": "我借左手残废无法攀爬湿苔岩坡、西岔口需防斯台普顿侧翼包抄为由，精准把夏洛蒂单独支往东侧高地，在白雾封路的掩护下制造出与华生独处的完美时间差。"
+    },
+    {
+      "term": "藏蓝圆帽下的道德裂隙",
+      "category": "心理操控",
+      "protagonist_note": "华生明明察觉我拨偏了岔口防风油灯，却因伦敦诊所伪造尸检报告的旧账与对夏洛蒂的愧疚而未当场揭穿。她的沉默让我确认，她的良心防线已经千疮百孔。"
+    },
+    {
+      "term": "西岔口缺口站位",
+      "category": "局中设局",
+      "protagonist_note": "通过佯称西侧荆棘丛有异响与反复提醒昨晚塞尔登惨死，我将华生引至距离黑漆钢丝绊索不足三步的墙根缺口，为下一刻诱发她的医者本能铺平最后一步。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L27_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "晚八点三十分，格林盆大泥潭涌出的白雾已漫过梅里皮特屋外的低矮石墙。湿冷雾气裹着腐草与泥炭的腥味，把餐厅窗格里那片橘黄灯光吞得只剩一团模糊光晕。",
+      "next": "L27_S01_N002",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L27_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手按住黑色丝绸高礼帽的帽檐，将毫无知觉的左手深插进呢子大衣口袋，贴着潮湿的花岗岩石墙半蹲下来。",
+      "next": "L27_S01_N003",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S01_N003",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "十分钟前被我拨偏十几度的防风引路油灯，此刻正隔着浓雾透出一束斜斜的微光。灯光偏西，刚好把西岔口泥洼照出斜斜浅影，却把东侧石柱背面的路基沉进了暗处。",
+      "next": "L27_S01_N004",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S01_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂摘下贴在眼前的袖珍望远镜，深灰猎鹿帽的帽檐垂落一串细密水珠。她眯起眼，盯着前方三丈外几乎看不清轮廓的木栅栏。",
+      "next": "L27_S01_N005",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L27_S01_N005",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "雾墙压得比预想还快。十分钟前还能看清亨利爵士手里的高脚杯，现在连餐厅的窗棂都化进白水里了。这道矮墙的视野已经废了。",
+      "next": "L27_S01_N006",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L27_S01_N006",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "连门廊的灯笼都快看不见了。夏洛蒂，要是亨利爵士九点十五分出门，我们缩在这道矮墙后面，只怕连他往哪条岔路走都辨不清。",
+      "next": "L27_S01_N006A",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L27_S01_N006A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "格林盆的夜雾一向贴着地皮走，越是低洼石墙，雾气越像棉花一样堵死眼睛。刚才斯台普顿把酒杯放下时，楼上窗格连半点影子都没动，贝丽尔夫人多半被锁在北侧阁楼里。",
+      "next": "L27_S01_N007",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S01_N007",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "低洼处的雾最重，往上爬三十步就是东侧花岗岩坡。那里风口硬，雾层薄一截，能俯瞰梅里皮特屋正门到古堡主路的整段碎石坡。",
+      "next": "L27_S01_N008",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L27_S01_N008",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "那我们现在就挪去东侧高地吧？趁着距离九点十五分还有大半个钟头，先抢占好射击位，免得雾彻底封死连山坡都摸不上去。",
+      "next": "L27_S01_N009",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L27_S01_N009",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "正中下怀。只要夏洛蒂动了抢占东侧花岗岩坡的念头，我就不必费劲找借口拆散她们。东坡湿滑陡峭，恰好是我把这位大侦探独自支开的天赐良机。",
+      "next": "L27_S01_N010",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L27_S01_N010",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐，东侧花岗岩坡长满湿苔藓，昨晚又下了冷雨，上去时必须手脚并用攀着石棱才站得稳。",
+      "next": "L27_S01_N011",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S01_N011",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "怎么，克劳先生的绅士皮靴舍不得沾达特穆尔的泥巴了？还是说，你临到放犬前又想找借口溜回古堡烤壁炉？",
+      "next": "L27_S01_N012",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L27_S01_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您明知我这只左手使不上半点力气。真要硬跟着您爬那片光溜溜的湿岩坡，半路滑一跤滚下来，惊动了屋里的斯台普顿，今晚这盘棋就全砸在我手里了。",
+      "next": "L27_S01_N013",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L27_S01_N013",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "夏洛蒂，克劳先生说得也有道理。他的左手旧伤碰了冷雨会僵，而且我怀里还抱着装满玻璃安瓿的急救皮包，攀岩时要是磕碎了止血剂和镇静药，待会儿救人就麻烦了。",
+      "next": "L27_S01_N014",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L27_S01_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂转过半个身子，深灰猎鹿帽下的灰眸冷冷扫过我插在口袋里的左手，又落在华生紧抱的黑色皮包上，沉默了两秒。",
+      "next": "L27_S01_N015",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L27_S01_N015",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "全员挤在低墙后面，主路会失控；全员爬上东坡，西侧通往格林盆边缘的岔口又会彻底放空。克劳先生，你刚才特地提西岔口，心里打的究竟是什么算盘？",
+      "next": "L27_S01_N015A",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L27_S01_N015A",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "夏洛蒂，斯台普顿把贝丽尔夫人反锁在楼上，屋里只剩他和亨利爵士。九点半一到，他肯定会亲自绕去屋后放犬，咱们绝不能把两条路同时盯丢。",
+      "next": "L27_S01_N015B",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L27_S01_N015B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "东侧主路是亨利爵士回巴斯克维尔古堡的唯一干道，西侧岔口却直通格林盆边缘的暗道。克劳先生，别绕弯子，把你的分兵理由说透。",
+      "next": "L27_S01_C1",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L27_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂的目光像手术刀一样剐在我脸上，华生也屏住呼吸等我开口。我必须用最滴水不漏的理由，把这位神探独自送去东侧花岗岩坡：",
+      "next": "",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "以左手不便与华生药箱太重为由，提议由夏洛蒂独自占领东坡制高点，我留在西岔口石墙照应华生。",
+          "next": "L27_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "指出斯台普顿熟悉格林盆每条暗径，放犬时极可能借浓雾从西侧翼包抄，西岔口绝不能唱空城计。",
+          "next": "L27_S01_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "故意关切华生冻僵的双手与握枪准头，劝夏洛蒂把最危险的主路正面交给自己，让华生留在平缓处待命。",
+          "next": "L27_S01_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L27_S01_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我哪敢有什么私心。东侧岩坡窄得只容得下一个人架枪，您身手轻快、枪法最准，独自占住高地正好盯死主路。我残着一只手，留在西岔口替华生医生提提灯、望望风，总强过拖您的后腿。",
+      "next": "L27_S01_C1_A2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S01_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "把最省力、最远离恶犬血口的差事说得如此大义凛然，克劳先生，你的口才倒真该去议会谋个差事。",
+      "next": "L27_S01_N016",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L27_S01_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "斯台普顿在达特穆尔住了这么多年，哪条泥埂能落脚他比谁都熟。他若在东缘放出那畜生，自己却摸着西岔口石墙绕到咱们背后放冷枪，您一个人守在东坡，谁来替您看住后腰？",
+      "next": "L27_S01_C1_B2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S01_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "防侧翼包抄倒是句实在话。斯台普顿既能把妻子反锁在楼上，自然也会给自己留一条顺着西侧泥洼溜回格林盆深处的退路。",
+      "next": "L27_S01_N016",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L27_S01_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您瞧华生医生的手都冻成什么样了。真让她抱着药箱爬上东坡风口，等九点半那畜生扑出来，她连扳机都扣不稳。不如您去高地压阵，我和华生医生留在背风的西岔口矮墙，进能接应，退能救人。",
+      "next": "L27_S01_C1_C2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S01_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我的手还没僵到扣不动扳机的地步。不过，主路东坡的视野确实要紧，如果我背着药箱拖慢了攀岩的脚程，反倒会误了亨利爵士的性命。",
+      "next": "L27_S01_N016",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L27_S01_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂从怀里摸出怀表，借着雾气里微弱的屋灯光瞥了一眼表盘，随即利落地合上表盖，将左轮手枪的击锤轻轻扳回保险位。",
+      "next": "L27_S01_N017",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L27_S01_N017",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "八点四十四分，没有时间争执了。按分兵方案来：我立刻去东侧花岗岩坡盯住主路和正门，琼留在西岔口石墙，手里端稳左轮，听见我开第一枪再顺着碎石坡往东合围。",
+      "next": "L27_S01_N018",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L27_S01_N018",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "夏洛蒂，你一个人去东坡太孤单了，那畜生冲过来的时候谁掩护你？要不还是我把药箱留在这里，空手跟你上去吧。",
+      "next": "L27_S01_N019",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L27_S01_N019",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不必。花岗岩坡背靠巨石，畜生跳不上来，我一杆六发左轮足够压住主路。反倒是把克劳先生一个人留在西岔口，我信不过他。",
+      "next": "L27_S01_N020",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L27_S01_N020",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "好极了。她把华生留下来监视我，等于亲手把最致命的筹码塞进了我的掌心。聪明人往往就栽在过于笃定自己看透了棋盘。",
+      "next": "L27_S01_N021",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L27_S01_N021",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂迈出半步，忽然又停在我身侧。她压低深灰猎鹿帽，冷雨顺着帽尖滴落在我肩头的呢料上，声音低得只有我们两人能听清。",
+      "next": "L27_S01_N022",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L27_S01_N022",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "吉迪恩·克劳，我不管你袖子里还藏着多少没交出来的底牌，今夜西岔口交给你盯着。有一条铁律你给我记牢：绝不许让琼独自涉险。",
+      "next": "L27_S01_N023",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L27_S01_N023",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "今晚过后，斯台普顿的账我自然会算。可如果琼在西岔口少了哪怕一根汗毛，我连普林斯敦的警长都不会等，先拿这把左轮清算你。",
+      "next": "L27_S01_N024",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L27_S01_N024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐尽管放心。我比谁都珍惜自己的性命，怎么会拿华生医生的安危开玩笑？您只管盯死东边那条路。",
+      "next": "L27_S01_N025",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S01_N025",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "琼，枪保险别关，眼睛别离开西岔口，也别完全背对着克劳先生。听见东边动静再动作。",
+      "next": "L27_S01_N026",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L27_S01_N026",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我记住了，夏洛蒂。你爬岩坡千万当心脚下，东边泥石滑。",
+      "next": "L27_S01_N027",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L27_S01_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂略一点头，翻身越过半塌的矮墙豁口，靴底在碎石上踩出两声极轻的脆响。不到十步，深灰猎鹿帽与风衣下摆便彻底融进翻涌的白雾里，再无踪迹。",
+      "next": "L27_S01_N028",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L27_S01_N028",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "她临走前那句「少一根汗毛就先清算你」，暴露得太彻底了。平日里自诩纯粹理性的机器，偏偏把最致命的软肋挂在嘴边。今夜我就要亲眼看看，这台机器烧断发条时是什么模样。",
+      "next": "L27_S01_N029",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L27_S01_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "四周彻底安静下来，只剩冷雨敲打石楠草叶的沙沙声。华生缓缓吐出一口白气，藏蓝圆帽微偏，视线忽然定格在五步外的岔口石柱上。",
+      "next": "L27_S01_N030",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L27_S01_N030",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生，你看那盏防风引路油灯。",
+      "next": "L27_S01_N031",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L27_S01_N031",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "嗯？灯芯还亮着，灯油够烧到半夜。怎么了，华生医生？",
+      "next": "L27_S01_N032",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S01_N032",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "它的朝向变了。咱们八点刚摸到这道矮墙时，那盏灯的玻璃罩正对着东边通往古堡的碎石主路。可现在，光柱偏西了足有十几度，正照在西岔口那片黑泥洼边上。",
+      "next": "L27_S01_N033",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L27_S01_N033",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "眼力比我想的还尖。她在伦敦诊所熬了那么多年夜班，对灯光角度和阴影偏移的直觉果然敏锐。可惜，她发现了破绽，却没在夏洛蒂离开前喊出来。",
+      "next": "L27_S01_N034",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S01_N034",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "荒原风大，铁钩挂久了被风吹斜了些也未可知。倒是华生医生您，既然方才就觉得不对劲，怎么没在福尔摩斯小姐走之前提一句呢？",
+      "next": "L27_S01_N035",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L27_S01_N035",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生攥紧了皮包提手，手背在寒雾里绷得僵硬。她往后退了一小步，背脊抵住湿冷的石墙，压低嗓音直视着我。",
+      "next": "L27_S01_N036",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L27_S01_N036",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "那是卡在生铁支架槽里的防风灯，风再大也吹不转铁框。八点二十分夏洛蒂举着望远镜盯窗格的时候，你弯腰假装擦拭右靴帮泥块，右手顺着石柱摸过去过。",
+      "next": "L27_S01_N037",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L27_S01_N037",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我当时以为自己看花眼了，直到刚才白雾压下来，光束在雾里拉出斜线，我才敢确定。克劳先生，你把夏洛蒂支去东坡，又把灯拨向西岔口，你到底在打什么主意？",
+      "next": "L27_S01_N038",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L27_S01_N038",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "她声音发颤，握着左轮的右手却垂在衣摆边，连枪口都没敢朝我抬起来。她在怕我，更怕一旦撕破脸，自己守了这么久的秘密和良心会一起坍塌。",
+      "next": "L27_S01_C2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "浓雾将石墙死角隔绝成一座孤岛，华生顶着藏蓝圆帽红着眼眶质问我。距离放犬还有四十分钟，我决定这样接招：",
+      "next": "",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "坦承拨偏了油灯，但推说是为了搅乱荒原暗桩在西岔口留下的光影标记，替我们抢占先手。",
+          "next": "L27_S01_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "压低声音反将一军，点破她在伦敦诊所伪造报告的旧账，逼她直面自己早与我绑在同一条贼船上的现实。",
+          "next": "L27_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "放缓语调装作替她考量，谎称拨灯是为了照亮西岔口湿滑泥洼，免得她一会儿接应夏洛蒂时踩空跌伤。",
+          "next": "L27_S01_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L27_S01_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "好眼力，华生医生。灯确实是我拨的。斯台普顿在格林盆里埋了不少见不得光的暗桩，这盏灯原本正照着主路，摆明是给放出来的那畜生和藏在暗处的人做标尺。",
+      "next": "L27_S01_C2_A2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S01_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我把光柱拨偏十几度，暗处那些眼线就会误判我们的伏击位。我没告诉福尔摩斯小姐，是怕她嫌我多事，反倒打乱她自己的盘算。",
+      "next": "L27_S01_C2_A3",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S01_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你瞒着夏洛蒂擅自改动现场，嘴上还说是怕她嫌多事？克劳先生，你每次撒谎的时候，语气都平静得让人背脊发凉。",
+      "next": "L27_S01_N039",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L27_S01_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我在打什么主意？华生医生，您不妨先问问自己，刚才瞧见我拨灯时，为什么没有大喊一声叫住福尔摩斯小姐？",
+      "next": "L27_S01_C2_B2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L27_S01_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "因为您心里比谁都清楚，从您在伦敦诊所提笔改写那份尸检报告的夜晚起，您就已经没法站在阳光底下了。我今晚多留一手，保住的也不只是我一个人的脖子。",
+      "next": "L27_S01_C2_B3",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S01_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "别提诊所的事！我那是被你逼得没了退路！你现在站在这片随时会死人的荒原上，还要拿那份报告来堵我的嘴吗？",
+      "next": "L27_S01_N039",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L27_S01_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我承认灯是我顺手拨的。您看看西岔口那片黑泥洼，雾一沉下来连脚下哪块是实土、哪块是沼泽都分不清。待会儿枪一响，您要提着药箱往东边跑，我不把光引过去照亮脚路，您摔进泥潭怎么办？",
+      "next": "L27_S01_C2_C2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S01_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "照亮脚路？可灯光偏西之后，石墙拐角那片荆棘丛反而沉进黑影里了。克劳先生，你真的只是怕我摔倒，还是在等谁自己踩进去？",
+      "next": "L27_S01_N039",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L27_S01_N039",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我往前挪了半步，冷雨沿着黑色丝绸高礼帽的帽檐滑落，在两人之间的石面上溅起微小的水花。",
+      "next": "L27_S01_N040",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S01_N040",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "胸口那股熟悉的阴冷悸动又爬上来了。雾气里混着她急促呼吸带出的温热气息，焦虑、内疚与自我厌恶像裂开的冰面，正缓缓往她心底蔓延。",
+      "next": "L27_S01_N041",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L27_S01_N041",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，您其实一直都在害怕吧？您怕的根本不是斯台普顿藏在泥潭里的猎犬，您怕的是福尔摩斯小姐。",
+      "next": "L27_S01_N042",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S01_N042",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "胡说八道！夏洛蒂是我最信任的搭档，我怎么会怕她？",
+      "next": "L27_S01_N043",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L27_S01_N043",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您怕她回头看见真实的您。下午在古堡药房，您分明怀疑我靴底的格林盆泥炭，分明怀疑我瞒着她跟伦敦那头还有牵扯，可您最后还是替我咽了回去。",
+      "next": "L27_S01_N044",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L27_S01_N044",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您为什么不告诉她？因为一旦揭穿我，您在贝克街、在诊所、在昨晚荒原上替我遮掩过的每一笔糊涂账，都会一并摊在福尔摩斯小姐那双毫无温度的眼睛底下。",
+      "next": "L27_S01_N045",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S01_N045",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生脸色刷地褪去血色，嘴唇哆嗦了两下。她低下头，藏蓝圆帽的帽檐遮住半张脸，怀里的急救皮包被她抱得更紧。",
+      "next": "L27_S01_N046",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L27_S01_N046",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我沉默，是因为我不想看夏洛蒂在戒断发作时还要分心去提防身边人。我以为只要把这件案子结了，把亨利爵士平安送回古堡，一切就能回到正轨。",
+      "next": "L27_S01_N047",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L27_S01_N047",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "可你从来没打算让事情回到正轨，对不对？从离开伦敦的那列火车开始，你就一直在算计我们每一个人。",
+      "next": "L27_S01_N047A",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L27_S01_N047A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，您手里那本厚厚的随身笔记，写过多少次福尔摩斯小姐如何洞悉人心？可您有没有想过，为什么她至今都没拆穿您在伦敦诊所里替我抹掉的那几行字？",
+      "next": "L27_S01_N047B",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L27_S01_N047B",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你什么意思？夏洛蒂当时忙着追查达特穆尔的匿名信。",
+      "next": "L27_S01_N047C",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L27_S01_N047C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "因为她把您划进了自己绝对不会怀疑的领地。您越是替她守着那份体面，就越舍不得让她看清这泥潭底下有多脏。您跟我一样，都在替这出戏添柴加火。",
+      "next": "L27_S01_N048",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S01_N048",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "话再说回来，我也不过是个左手残废、连枪都端不稳的小人物。伦敦算主在背后盯着，斯台普顿在泥潭里藏着杀招，我如果不替自己多铺两块垫脚石，明早浮在格林盆水面上的就是我。",
+      "next": "L27_S01_N049",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S01_N049",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "伦敦算主？你果然知道167素数暗网背后的人是谁！下午在书房你只字不提，刚才在黑岩坡你也瞒着夏洛蒂！",
+      "next": "L27_S01_N050",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L27_S01_N050",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "嘘，小声点。雾天传声远，您这嗓门再大两分，屋里那位自然学家就要拎着猎枪出来请咱们喝白兰地了。",
+      "next": "L27_S01_N051",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S01_N051",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我连那位伦敦算主姓甚名谁都摸不清，只知道对方借斯台普顿的手，想把咱们三个一并埋进达特穆尔。我肯留下来陪您守这堵漏风的石墙，难道还不够表明诚意？",
+      "next": "L27_S01_N052",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S01_N052",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生咬住下唇，胸口剧烈起伏。她抬眼望向东侧白雾，那里早已被厚重雾幕吞没，连花岗岩坡的影子都看不见。",
+      "next": "L27_S01_N053",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L27_S01_N053",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我是一名医生，吉迪恩。我在阿富汗战场上见过太多惨死的人，我发过誓绝不眼睁睁看着无辜的人再倒在我面前。",
+      "next": "L27_S01_N054",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L27_S01_N054",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "昨晚塞尔登穿着亨利爵士的旧衣服摔死在格林盆东缘的枯石坡下，我连赶过去替他合眼都晚了一步。如果今晚亨利爵士或者夏洛蒂出了什么事，我这辈子都不会原谅自己，更不会原谅你。",
+      "next": "L27_S01_N055",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L27_S01_N055",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "真是感人肺腑的医者誓言。正是这种见不得人倒在眼前的软心肠，待会儿才会在千钧一发之际，让她毫不犹豫地冲向西岔口那根黑漆钢丝。",
+      "next": "L27_S01_N056",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L27_S01_N056",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "九点零五分。冷雨转密，细针般的雨丝斜打在梅里皮特屋的石板屋顶上。餐厅窗格里那团昏黄光晕忽然暗了半截，像是有人吹熄了餐桌旁的银烛台，转而提灯走向门厅。",
+      "next": "L27_S01_N057",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L27_S01_N057",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "灯移到门厅了。晚餐结束了，亨利爵士马上就要告辞出门。",
+      "next": "L27_S01_N058",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L27_S01_N058",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "九点零七分，比咱们预估的还早了几分钟。看来巴斯克维尔家的晚宴气氛并不怎么融洽，亨利爵士急着回古堡呢。",
+      "next": "L27_S01_N059",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S01_N059",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生单手扣紧急救皮包的黄铜搭扣，另一只手从风衣兜里拔出左轮，大拇指轻抵击锤，身体前倾半步，随时准备朝东侧主路方向策应。",
+      "next": "L27_S01_N060",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L27_S01_N060",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "不行，她站得离石墙东端太近了。如果待会儿亨利爵士一出门她就拔腿往东坡跑，我根本来不及把她引到西岔口泥洼边。必须在门开前把她的脚步钉在西边缺口附近。",
+      "next": "L27_S01_N061",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S01_N061",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，您别急着往东边靠。您刚才没听见吗？西岔口那片荆棘丛后面，好像有靴底踩进烂泥的水声。",
+      "next": "L27_S01_N062",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S01_N062",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "西边？我只听见雨声和风声，你确定不是泥潭里冒泡的声音？",
+      "next": "L27_S01_C3",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L27_S01_C3",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "屋内的门厅灯影正在晃动，距离九点十五分只剩最后几分钟。我需要最后推一把，将华生稳稳引向西岔口石墙缺口：",
+      "next": "",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "压低嗓音假称西侧荆棘丛有铁链轻响，请华生退守西岔口矮墙缺口，顺势把她带到距离绊索不足三步的位置。",
+          "next": "L27_S01_C3_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "放柔声音安抚她，许诺今晚结束后便把所有隐情和盘托出，借她渴望赎罪的心理放松她对我的戒备。",
+          "next": "L27_S01_C3_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "故意提醒她昨晚塞尔登的惨状，强调待会儿无论谁倒在泥洼边，都必须第一时间抢救，进一步绷紧她的医者神经。",
+          "next": "L27_S01_C3_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L27_S01_C3_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "泥潭冒泡不会带着铁环轻碰的脆响。福尔摩斯小姐临走前叮嘱咱们守死西岔口，您靠到西边缺口墙根来，我贴着石柱替您挡风，万一斯台普顿从西边摸出来，您抬手就能封住他。",
+      "next": "L27_S01_C3_A2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S01_C3_A2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生犹豫片刻，终究顾忌夏洛蒂的嘱托，猫着腰沿着湿滑墙根挪到西岔口缺口旁，距离泥洼边那片低矮荆棘丛只剩三步远。",
+      "next": "L27_S01_N063",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L27_S01_C3_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，您别绷得这么紧。只要今夜平安把亨利爵士护回古堡，等天亮了，我把我知道的荒原暗桩底细全盘交给福尔摩斯小姐，绝不连累您半句。先往西边墙根挪两步，那里背风。",
+      "next": "L27_S01_C3_B2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S01_C3_B2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你说话算话？只要今晚没人死，你真的肯把一切都告诉夏洛蒂？好，我挪过去，我信你这最后一次。",
+      "next": "L27_S01_N063",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L27_S01_C3_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "西岔口泥洼就在墙外三步，昨晚塞尔登就是摔在那种乱石湿泥里断的气。您守在西边缺口，把药箱扣子先松开半格，待会儿不管谁倒在咱们眼皮底下，您都能第一时间冲过去止血。",
+      "next": "L27_S01_C3_C2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S01_C3_C2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你说得对，今晚绝不能再像昨晚那样晚一步。我退到西边缺口，药箱里的绷带、止血钳和安瓿都在最上层，伸手就能拿。",
+      "next": "L27_S01_N063",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L27_S01_N063",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我跟着滑步靠向石墙西侧，单用右手扶住冰冷的墙砖，余光精准丈量着脚下泥径到那丛矮荆棘的距离。",
+      "next": "L27_S01_N064",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S01_N064",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "斯台普顿下午沿着西岔口泥洼走过两趟，黑漆钢丝绊索就绷在石坎外侧半尺高的草茎间，离地正好齐脚踝。那是荒原暗桩替我这只残手准备的灭口暗陷，今晚却要借来替我请华生医生入瓮。",
+      "next": "L27_S01_N065",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L27_S01_N065",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生，你的呼吸怎么这么稳？连我都在打哆嗦，你倒像是早就把今晚每一分钟都排演过了一样。",
+      "next": "L27_S01_N066",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L27_S01_N066",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "在白教堂巷子里混过命的人，临到关头如果手抖气喘，早就烂在泰晤士河底了。华生医生，您瞧正门。",
+      "next": "L27_S01_N067",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S01_N067",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "门栓拉开了！亨利爵士出来了！",
+      "next": "L27_S01_N068",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L27_S01_N068",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "晚九点十五分。梅里皮特屋厚重的橡木大门在雨雾中发出刺耳的吱呀声，一束昏黄的风灯光切开门口浓白雾墙，照出两道并肩而立的男子身影。",
+      "next": "L27_S01_N069",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L27_S01_N069",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "夏洛蒂已经被钉死在东侧花岗岩坡，华生就站在西岔口绊索三步之内，而亨利爵士正提着风灯踏进死路。这出戏最见血的幕布，总算拉开了。",
+      "next": "",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "梅里皮特屋外荒原石墙死角 → 西岔口矮墙掩体（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    }
+  ]
+}

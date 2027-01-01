@@ -1,0 +1,972 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L01_S04",
+  "volume_id": "ACT01_LOOP01",
+  "title": "红砖拱廊：残手之辱与死罪胁迫",
+  "source_file": "loop_01_v2_fixed.json",
+  "source_drive_id": "1acSF8_78lK2SgSFZmC9fkrMMXlUPF19f",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "ACT01_L01_S04_N001",
+  "default_background": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+  "prev_scene": "ACT01_L01_S03",
+  "next_scene": "ACT01_L01_S05",
+  "historical_date": "1881年11月14日・23:10",
+  "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+  "bgm_id": "BGM_rain_alley_dread",
+  "tooltips": [
+    {
+      "term": "左手旧伤与黑皮手套",
+      "category": "主角隐秘",
+      "protagonist_note": "三年前在码头黑市抢食留下的烂账，掌筋受损后抓握无力。戴这双破手套装体面，却先被夏洛蒂看穿，又被黑警往死里捏。"
+    },
+    {
+      "term": "码头失踪顶罪案",
+      "category": "雾都暗面",
+      "protagonist_note": "东区码头每月都有无名浮尸。苏格兰场抓不到真凶时，最省事的办法就是从白教堂抓个底层小贼塞伪证结案。"
+    },
+    {
+      "term": "纽盖特绞刑架",
+      "category": "维多利亚刑律",
+      "protagonist_note": "每个伦敦底层混混夜里做噩梦都会看见的麻绳。只要进了纽盖特死牢，八点钟声一响，活板门就在脚底打开。"
+    },
+    {
+      "term": "墙根半截硬砖",
+      "category": "关键凶器",
+      "protagonist_note": "红砖拱廊墙根年久松动脱落的半截硬砖，棱角粗粝沉实。我左手废了拎不动重物，但我的右手好得很，正好能单手攥紧。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ACT01_L01_S04_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "冷雾夹着细雨悄然打湿克勒肯维尔的鹅卵石路面，巷底是一座宽约两米半的半封闭红砖装卸拱廊，上方砖拱顶遮出大片干燥阴影。",
+      "next": "ACT01_L01_S04_N002",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我被推得脚下一滑，差点在拱廊滴水线外侧的软湿煤渣泥里跪倒。里侧是干燥的石灰砖墙与青石板，墙根散落着几块年久松动的半截硬砖。",
+      "next": "ACT01_L01_S04_N003",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "ACT01_L01_S04_N003",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“哈格里夫斯长官，前头是装卸死巷没路了。您看这冷雨越下越湿，再站滴水线外头您这身警服都得受潮。不如就在这儿把账清了，大家各自回家烤火？”",
+      "next": "ACT01_L01_S04_N004",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "ACT01_L01_S04_N004",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“回家烤火？克劳，到了死巷子里还跟我摆这副假绅士的臭架子呢？你那点在白教堂学来的装腔作势，骗骗刚出道的傻小子还行，在我面前可一文不值！”",
+      "next": "ACT01_L01_S04_N005",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“长官别把话说得太绝。我给东区老巴纳比的烟馆跑了两年腿，他跟分局几位警佐可都有交情。今晚我要是平白无故少了半根头发，明天一早老巴纳比就会去打听。”",
+      "next": "ACT01_L01_S04_N006",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "ACT01_L01_S04_N006",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“哈哈哈哈！老巴纳比？那个连这个月三镑保护费都拖着不交的老混蛋？你以为他会为了你这么一只瘸手老鼠，跑去苏格兰场替你出头？”",
+      "next": "ACT01_L01_S04_N007",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“老巴纳比不管我，那221B那位怪小姐呢？您刚也瞧见了，她只认我送去的七分溶液。我要是断了音讯，她顺着烟馆查过来，您猜她会不会先查今晚这片区的巡夜表？”",
+      "next": "ACT01_L01_S04_N008",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "ACT01_L01_S04_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“再说了，长官，杀鸡取卵哪有细水长流划算？白教堂哪家私酒窖新进了货、哪条码头走私船半夜卸箱，我这只灰雀最清楚。留着我当您的耳目，每月孝敬您十镑都轻轻松松！”",
+      "next": "ACT01_L01_S04_N009",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "ACT01_L01_S04_N009",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“妈的，还敢拿那疯女人压老子，又拿空头支票糊弄老子！你算个什么东西，也配跟我谈细水长流？给我闭嘴！”",
+      "next": "ACT01_L01_S04_N010",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "哈格里夫斯大步跨上来，揪住我湿透的斗篷领口把我狠狠贯在拱廊滴水线旁的砖柱上，伸手往我怀里粗暴搜摸。",
+      "next": "ACT01_L01_S04_N011",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“咳……咳咳！哈格里夫斯！你他妈疯了？钱就在我胸口内袋里，你拿去就是了，松手——”",
+      "next": "ACT01_L01_S04_N012",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "ACT01_L01_S04_N012",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“让我瞧瞧221B到底赏了你多少好东西……嘿，沉甸甸的油布包！整整两镑十先令，两枚金镑外加十枚先令！小子，刚才在街口你可真敢跟老子哭穷啊！”",
+      "next": "ACT01_L01_S04_N013",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N013",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“哟呵，你这只破黑皮手套掌根上还黏着新鲜发苦的松香黑封蜡和烟煤炱？刚替老巴纳比捧完封口锡盒吧，真是敬业的烟土跑腿啊！”",
+      "next": "ACT01_L01_S04_N014",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N014",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“那、那是老巴纳比烤封蜡封盒底时不小心蹭上的，值不了半个铜板！长官您把两镑十先令拿走就行了，连我这只破手套您也看不上眼吧？”",
+      "next": "ACT01_L01_S04_N015",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "ACT01_L01_S04_N015",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“哼，这种脏兮兮的破皮子当然脏了老子的手，不过留着当证物倒是不错——白教堂灰雀烟馆专用的松香黑封蜡，法官一眼就认得出来！”",
+      "next": "ACT01_L01_S04_N016",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N016",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“钱你已经拿走了！两镑十先令全归你，我一个字都不会往外说！老巴纳比那边我自己想办法垫上，现在你可以放我滚蛋了吧？”",
+      "next": "ACT01_L01_S04_N017",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "ACT01_L01_S04_N017",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“放你滚蛋？哼，克劳，你刚才在街口不是挺机灵的吗？连布里克斯顿和美国人暗资编号都敢往耳朵里记，你真当老子会放个活口回白教堂乱嚼舌根？”",
+      "next": "ACT01_L01_S04_N018",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“长官！我发誓我什么都没听见！什么布里克斯顿暗资我压根不知道在哪儿！您让我舔您的靴子都行，求您高抬贵手放我一条生路！”",
+      "next": "ACT01_L01_S04_N019",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "ACT01_L01_S04_N019",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“晚了，灰雀。何况你全身上下可不止这点金镑值钱。你这条烂命，今天正好能替我换一份苏格兰场的嘉奖令。”",
+      "next": "ACT01_L01_S04_N020",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N020",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "他狞笑着捉住我藏在身侧的左手手腕，粗鲁扯开磨损的黑皮手套腕口，五根粗指狠狠攥紧我残疾的左手掌骨。",
+      "next": "ACT01_L01_S04_N021",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“呃啊——！！松手……求你松手！断了……我的筋要断了！哈格里夫斯，你这畜生——”",
+      "next": "ACT01_L01_S04_N022",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "ACT01_L01_S04_N022",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“啧啧啧，瞧瞧这只又干瘪又僵硬的废爪子！怪不得大冷天大雨夜也死活不肯摘这双破黑皮手套呢。听说你是早年偷码头货箱时被人拿铁棍打断了筋？”",
+      "next": "ACT01_L01_S04_N023",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N023",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“放开我……疼死我了！我只是个送药的，我没惹过你……求你别再拧了！”",
+      "next": "ACT01_L01_S04_N024",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "ACT01_L01_S04_N024",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“骂啊！继续骂！长着副阴沉窝囊的矮子相，一只连警棍都握不住的残废老鼠，也敢在贝克街装模作样学绅士戴手套？我今天就让你记住，下等人就该乖乖烂在阴沟里！”",
+      "next": "ACT01_L01_S04_N025",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N025",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“别拧了……求你……三年前那顿铁棍差点要了我的命，我只是想攒点钱买件像样的衣服、换顶体面的黑丝绸高礼帽，我没想挡您的路……”",
+      "next": "ACT01_L01_S04_N026",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "ACT01_L01_S04_N026",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“哈哈哈哈！你听听自己说的蠢话！就凭你这副又矮又阴沉的寒酸样，还做梦戴丝绸高礼帽装伦敦绅士？你连个完整的巴掌都没有，生来就只配给体面人舔鞋底！”",
+      "next": "ACT01_L01_S04_N027",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N027",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "钻心蚀骨的剧痛顺着左手旧伤炸进天灵盖！总有一天，我要戴着最笔挺的黑丝绸高礼帽，把所有踩过我的人统统拖进暗无天日的泥潭！",
+      "next": "ACT01_L01_S04_N028",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "ACT01_L01_S04_N028",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“听好了，克劳。上个月泰晤士河东区旧码头那桩水手失踪碎尸案，上头催着雷斯垂德警长月底前必须交出凶手。我看你这副鬼鬼祟祟的残废模样，正好合适得很！”",
+      "next": "ACT01_L01_S04_N029",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N029",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“什么？！码头失踪案跟我屁关系都没有！上个月我每天晚上都在烟馆后院劈柴熬烟膏，整条街的人都能替我作证！”",
+      "next": "ACT01_L01_S04_N030",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "ACT01_L01_S04_N030",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“作证？谁替一个无证贩运鸦片的前科惯犯作证？我早就在分局抽屉里备好了一把沾血的码头铁钩，还找醉鬼酒馆老板签好了指认你的假口供！”",
+      "next": "ACT01_L01_S04_N031",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N031",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“你这是诬陷！是草菅人命！雷斯垂德警长难道连真假都不查吗？码头水手是被重器拖进河里的，我左手残废，怎么可能干得出那种事！”",
+      "next": "ACT01_L01_S04_N032",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "ACT01_L01_S04_N032",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“雷斯垂德那个死脑筋巴不得早点结案向上头交差，哪会管你左手残不残废？只要卷宗上写着你在码头销赃时伙同同伙杀人灭口，纽盖特的绞刑绳照样套得上你的脖子！”",
+      "next": "ACT01_L01_S04_N033",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N033",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“你疯了……为了一点破案奖金就要害死一条人命？两镑十先令不够的话，我明天还能去偷、去抢，全都孝敬给您！”",
+      "next": "ACT01_L01_S04_N034",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "ACT01_L01_S04_N034",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“既能把布里克斯顿黑账的漏风嘴彻底堵死，又能独吞两镑十先令，还能顺手领一笔破案嘉奖。克劳，你这只跛手灰雀活了二十多年，总算派上点大用场了。”",
+      "next": "ACT01_L01_S04_N035",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N035",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“等等！长官，您刚才提到布里克斯顿那位大主顾……他连地下汇兑黑账都用数学编号记着，说明那边迟早要出大事！您现在抓我顶码头案，万一惹来雷斯垂德盯紧您呢？”",
+      "next": "ACT01_L01_S04_N036",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "ACT01_L01_S04_N036",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“少他妈自作聪明替老子操心！把你送进纽盖特不仅不会惹麻烦，还能让雷斯垂德对我刮目相看，刚好把这几天巡夜的空档遮得严严实实！”",
+      "next": "ACT01_L01_S04_N037",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N037",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“……哈格里夫斯，你真是一点活路都不打算给我留了？”",
+      "next": "ACT01_L01_S04_N038",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "ACT01_L01_S04_N038",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“活路？阴沟里的老鼠哪配谈什么活路！乖乖伸出你那双废手，让老子给你戴上皇家铁手铐吧！”",
+      "next": "ACT01_L01_S04_N039",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N039",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "他真要把我送上纽盖特绞刑架！硬跑绝对会被警棍砸碎后脑，可我右手是完好的……拱廊墙根碎砖堆里一定有能砸倒他的东西！",
+      "next": "ACT01_L01_S04_C01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "ACT01_L01_S04_C01",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "哈格里夫斯死死捏着我剧痛难忍的左手，准备掏出手铐把我押去顶码头死罪。生死一线之间，我决定：",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "顺势双膝一软彻底瘫跪进泥水里嚎啕求饶，演足窝囊废麻痹他的戒心，右手悄悄往拱廊墙根碎砖堆摸索。",
+          "next": "ACT01_L01_S04_B1_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "咬牙恶毒地咒骂他布里克斯顿的黑账早晚曝光，故意激怒他松开手腕去拔警棍，借机滚向墙根。",
+          "next": "ACT01_L01_S04_B2_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "右手猛地从滴水线地面抓出一把混着煤灰的湿泥渣，狠狠甩向他的眼睛再顺势滚向墙根。",
+          "next": "ACT01_L01_S04_B3_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_B1_1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“长官饶命！别铐我！我怕死、我真的怕上绞刑架！我把老巴纳比藏私货的地窖全告诉您，我给您当一辈子暗桩行不行，求您别把我送进纽盖特！”",
+      "next": "ACT01_L01_S04_B1_2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "ACT01_L01_S04_B1_2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“哈哈！刚才不是还挺硬气吗？怎么这就跪下哭鼻子了？可惜太晚了，老子今晚就要拿你的人头交差，给我老老实实趴泥里别动，等老子腾出手来铐你！”",
+      "next": "ACT01_L01_S04_B1_3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_B1_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“别踢我……长官别踢……我趴着、我老老实实趴着……”",
+      "next": "ACT01_L01_S04_CONV",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "ACT01_L01_S04_B2_1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“你这头满脑肥肠的蠢猪！你真以为你替大主顾盯布里克斯顿黑账的事天衣无缝？等老子上了法庭，老子当着全伦敦报纸的面把你的脏账全抖出来！”",
+      "next": "ACT01_L01_S04_B2_2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "ACT01_L01_S04_B2_2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“找死的杂碎！你还敢提那笔黑账？！老子先用警棍敲烂你的满嘴牙，看你到了法官面前还能不能吐出一个字！”",
+      "next": "ACT01_L01_S04_B2_3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_B2_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“来啊！有种就在这儿打死我，省得你那位大主顾明天找你算账！”",
+      "next": "ACT01_L01_S04_CONV",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "ACT01_L01_S04_B3_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我强忍左手剧痛，右手从滴水线泥地里狠抓出一把混着煤灰的湿泥渣，猛地甩向哈格里夫斯睁大的双眼。",
+      "next": "ACT01_L01_S04_B3_2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "ACT01_L01_S04_B3_2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“操！什么鬼东西糊进老子眼睛里了！你这阴险的小畜生，老子今天非活活打死你不可！”",
+      "next": "ACT01_L01_S04_B3_3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_B3_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“咳……你逼我的！是你先要我命、先捏碎我左手的！”",
+      "next": "ACT01_L01_S04_CONV",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "ACT01_L01_S04_CONV",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我滚跌进拱廊墙根阴影里，左手软绵绵地发抖，右手撑地时指尖骤然触到一块冰冷粗糙、棱角坚硬的松动半截硬砖。",
+      "next": "ACT01_L01_S04_N040",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "ACT01_L01_S04_N040",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "是拱廊墙根脱落的半截红砖硬块！边缘粗粝沉实，足有两三磅重，单手正好能死死攥住。",
+      "next": "ACT01_L01_S04_N041",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "ACT01_L01_S04_N041",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“怎么，瘸爪子老鼠，摔进泥沟里爬不起来了？正好，省得老子费劲按着你。今晚先赏你两闷棍让你老实点，再拖去码头认尸！”",
+      "next": "ACT01_L01_S04_N042",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N042",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“别……别过来！哈格里夫斯，你听我说，钱我不要了，我今晚就坐船离开伦敦，再也不回白教堂，你放过我这一次……”",
+      "next": "ACT01_L01_S04_N043",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "ACT01_L01_S04_N043",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“离开伦敦？哈哈，你当然要离开——坐着纽盖特的囚车直接去地狱报到！少废话，乖乖把脖子伸出来挨棍子吧！”",
+      "next": "ACT01_L01_S04_N044",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N044",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“长官，您抬头看看这冷雨，眼看就要越下越密……咱们俩在这死巷里拖个活人回去多费劲啊。您先松松手，我把藏在鞋底的最后两枚半克朗也给您！”",
+      "next": "ACT01_L01_S04_N045",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "ACT01_L01_S04_N045",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈格里夫斯",
+      "text": "“少他妈拖延时间！鞋底那点钢镚等你咽了气老子自己会扒！给我把头伸出来！”",
+      "next": "ACT01_L01_S04_N046",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "ACT01_L01_S04_N046",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“……好。既然长官这么想送我上路，那我这只阴沟老鼠，也只好先送长官一份回礼了。”",
+      "next": "ACT01_L01_S04_N047",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "ACT01_L01_S04_N047",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "他捏碎了我的左手，抢光了我的钱，还要把我送去顶死罪上绞刑架。既然连活路都不给我留，那就别怪我咬断你的喉咙！",
+      "next": "ACT01_L01_S04_N048",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "ACT01_L01_S04_N048",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "在冷雾与拱廊阴影掩护下，我完好的右手五指缓缓收紧，死死攥住了墙根那块冰冷沉重的半截硬砖。",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・半封闭红砖装卸拱廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    }
+  ]
+}

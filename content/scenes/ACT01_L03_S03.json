@@ -1,0 +1,878 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L03_S03",
+  "volume_id": "ACT01_LOOP03",
+  "title": "钢铁理性之壁与底层毒饵",
+  "source_file": "loop_03_v2_fixed.json",
+  "source_drive_id": "1jCGq_S0oKq4MQsjYdBE0RV6MPX_YGN9r",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L03_S03_N001",
+  "default_background": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+  "prev_scene": "ACT01_L03_S02",
+  "next_scene": "ACT01_L03_S04",
+  "historical_date": "1881年11月15日 上午08:50",
+  "location": "伦敦西区・贝克街221B客厅",
+  "bgm_id": "bgm_221b_tense_deduction",
+  "tooltips": [
+    {
+      "term": "裂隙低语",
+      "category": "异能局限",
+      "protagonist_note": "我生来就有的阴暗嗅觉，专嗅女人心底藏着的委屈、愧疚或恐慌。可今天撞在夏洛蒂的钢铁理性上，竟连半点回音都没激出来——对这种疯子，得先靠现实里的脏局砸出裂缝。"
+    },
+    {
+      "term": "二项式复式暗账",
+      "category": "地下暗码",
+      "protagonist_note": "印在法国无酸棉纸上的鬼画符，绝非白教堂流氓写得出来。哈格里夫斯一条黑警竟揣着这种烫手山芋，难怪连夏洛蒂的眼珠子都发亮。"
+    },
+    {
+      "term": "RACHE",
+      "category": "案发现场",
+      "protagonist_note": "德文里的「复仇」。今早布里克斯顿劳里斯顿花园街空屋墙上的血字。谁复谁的仇都无所谓，只要它能帮我把脖子从绞刑架下挪开。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L03_S03_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "壁炉里的烟煤噼啪作响，火光斜切过客厅暗沉的橡木地板。那张边缘焦黑的纸片停在我手肘前两寸处，上面几行极细的钢笔数字和三角形记号，像一条盘踞在桌面上的冷蛇。",
+      "next": "L03_S03_N002",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L03_S03_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂摘下的深灰猎鹿帽搁在化学期刊上，长黑发垂落苍白颈侧，灰蓝色瞳孔冷得像两柄手术刀。",
+      "next": "L03_S03_N003",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L03_S03_N003",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我已经彻底认栽了，可她至今没拉响那根叫警铃。她盯着桌上这张焦黑纸片的眼神，比盯着我这只杀人犯还要炽热——这正是我反探她底线的唯一空隙。",
+      "next": "L03_S03_N004",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L03_S03_N004",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐，杀哈格里夫斯的事我都认了，可我发誓我昨晚只扯走他备忘录里两页收保护费的烂账，根本不知道他大衣夹层里还缝着这种鬼画符似的焦黑纸片！",
+      "next": "L03_S03_N012",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L03_S03_N012",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "你当然看不懂——如果你识得这种基于二项式变体的复式暗账，昨晚你就不会只扯走上面那半页收据，反而把真正值钱的残角漏在死人夹层里。",
+      "next": "L03_S03_N013",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L03_S03_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她修长苍白的食指轻点焦纸角落那个三角形编号，原本死寂如冰湖的瞳孔竟骤然亮起一丝近乎病态的狩猎光泽。",
+      "next": "L03_S03_N014",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L03_S03_N014",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "法国昂古莱姆产的无酸棉纸，掺了防伪铁盐的蓝黑墨水。一个连靴底都磨穿的白教堂黑警，揣着足以买下整条街的洗钱暗码，而就在同一场雾雨夜里、前后相差不到两小时，布里克斯顿劳里斯顿花园街三号刚好死了人。",
+      "next": "L03_S03_N015",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L03_S03_N015",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "所以……您把我的黑蜡油印、单手拖痕和怀表碎玻璃全截下来，没有交给雷斯垂德警长，并不是因为您怜悯我这个倒霉蛋？",
+      "next": "L03_S03_N016",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S03_N016",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "怜悯？那是牧师和报社专栏作家用来换取赞美的廉价装饰品。哈格里夫斯是个敲诈穷鬼、收受码头赃款的腐败蠢货，他活着污染伦敦空气，死了也不过是苏格兰场卷宗里一条乏味的脚注。",
+      "next": "L03_S03_N017",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L03_S03_N017",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "把你送进纽盖特能换来什么？雷斯垂德在《泰晤士报》上得意领功，我失去一个勉强准时送干净烟膏的跑腿，而这张焦纸背后的幽灵账彻底断线。这种平庸的正义蠢得让我反胃。",
+      "next": "L03_S03_N018",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L03_S03_N018",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我看穿了。她根本不在乎什么王法与公道，她只是个对无解智力谜题成瘾的冷血怪物！只要我还对谜题有用，我就能活。可若想反过来攥住一点主动权，我得试试我那套【裂隙低语】……",
+      "next": "L03_S03_N019",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L03_S03_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低呼吸，目光柔和地钉住她苍白颈侧的青色血管与微黄烟渍，悄然探出【裂隙低语】的触须，试图嗅探并撩拨她毒瘾与孤高背后的空虚。",
+      "next": "L03_S03_N020",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S03_N020",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐，壁炉烧得这样旺，可您端烟斗的指尖却一直在发冷。站得太高、周围全都是听不懂半句话的蠢货，是不是每到后半夜，您都觉得这整座伦敦城静得像口冰冷的棺材？",
+      "next": "L03_S03_N021",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S03_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "所以您才需要白教堂最烈、最干净的烟膏，对不对？其实您心里比谁都清楚，那种从骨头缝里往外冒的冷，单靠解开一两个案子根本暖不热……",
+      "next": "L03_S03_N022",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S03_N022",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……死寂一片！半点回音都没有！【裂隙低语】就像一头撞上了三尺厚的冷铸铁墙，没有羞恼、没有动摇、没有寂寞，反倒震得我太阳穴一阵发闷发冷！",
+      "next": "L03_S03_N023",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L03_S03_N023",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂微微偏头，像在显微镜下观察一只试图推开玻片的甲虫，发出一声干冷得没有半点人味的轻笑。",
+      "next": "L03_S03_N024",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L03_S03_N024",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "多么拙劣的心理试探。你压低了两个音阶，刻意放缓眨眼频率，视线在我锁骨和指尖停顿了一点四秒——克劳，收起你那套在白教堂酒馆里哄骗寡妇的廉价察言观色吧。",
+      "next": "L03_S03_N025",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L03_S03_N025",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "我手指发冷，是因为昨晚在验尸房冰水里测了二十分钟酸碱反应，今早又只喝了两杯冷黑咖啡。至于你臆想出来的「孤高与棺材」……那是三流哥特小说里的矫情垃圾。",
+      "next": "L03_S03_N026",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L03_S03_N026",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "你眼珠刚才往左上方偏转了三度，只说明你正企图寻找我的情绪缺口来讨价还价。可惜啊，克劳先生——你连解剖刀该往哪儿下都不知道，就敢在手术台上跟主刀医生谈共情？",
+      "next": "L03_S03_N027",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L03_S03_N027",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "彻底撞壁了。我的【裂隙低语】对她这种绝对清醒的钢铁理性完全无效！没有现实里的龌龊脏局先砸出裂缝，单凭嘴皮子根本啃不动她分毫。既然如此，只能抛出现实里的「毒饵」求活！",
+      "next": "L03_S03_N028",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L03_S03_N028",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "你那点可笑的把戏演完了？很好。给你最后三十秒，吉迪恩·克劳。说出一个能让我把装满黑蜡碎屑的证物袋锁进抽屉，而不是直接寄给苏格兰场的现实理由。",
+      "next": "L03_S03_N029",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L03_S03_N029",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "【裂隙低语】彻底撞上钢铁理性之壁，夏洛蒂只给了你三十秒。你必须用最现实的龌龊筹码抛出「毒饵」，换取她对杀警案保持沉默：",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "撕掉体面伪装，直言苏格兰场的白手套钻不进东区阴沟，主动自荐当她见不得光的探路恶犬。",
+          "next": "L03_S03_B1_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "紧扣焦纸上的暗码与红褐印泥，借白教堂销赃暗线的市井传闻作饵，证明只有你能替她摸清幽灵账源头。",
+          "next": "L03_S03_B2_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "把自己的命门连同东区烟膏暗渠一起奉上，挑明「死烟贩只能换一张通告，活恶犬能咬开劳里斯顿的锁」。",
+          "next": "L03_S03_B3_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "flag",
+              "flag_id": "FLAG_OPIUM_SUPPLY_HOOK",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L03_S03_B1_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我干脆撤回装腔作势的脊背，肩膀一松，脸上那点谦卑假笑彻底剥落，露出底层小人被逼到死角的赤裸与阴冷。",
+      "next": "L03_S03_B1_2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L03_S03_B1_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐，您穿着西区裁缝剪裁的大衣，走到白教堂哪条泥巷里，三百步外就有放风的野孩子把门板拍死。雷斯垂德那帮穿制服的笨伯更别提，他们连臭水沟里的老鼠洞朝哪边开都摸不清。",
+      "next": "L03_S03_B1_3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L03_S03_B1_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "可我不一样。我生在烂泥里，浑身都是煤灰和劣质烟油味，码头的私盐贩、酒馆的撬锁匠都不会防着一个瘸了左手的穷酸跑腿。您缺的不是聪明脑子，您缺一条不怕沾屎、且脖子被您攥着绞索的探路恶犬。",
+      "next": "L03_S03_B1_4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L03_S03_B1_4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "哦？倒比刚才那套酸溜溜的绅士腔顺耳多了。你很清楚自己的斤两，克劳——一条随时可能反咬主人的野狗，唯一的价值就是项圈够紧、鼻子够灵。",
+      "next": "L03_S03_B1_5",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L03_S03_B1_5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "链子就在您手里攥着呢，小姐。我连逃跑的胆子都没有，只求您先别急着把我吊死，放我去阴沟里替您把劳里斯顿花园的脏肉咬回来。",
+      "next": "L03_S03_CONV",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L03_S03_B2_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压下心口鼓点，右手食指隔着半寸虚指那张焦黑残纸，让眼神透出底层情报贩子的精明与畏惧。",
+      "next": "L03_S03_B2_2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S03_B2_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐，我确实看不懂什么二项式暗账，但我认得这纸角上沾的一点红褐色封口泥——那是瓦平码头旧货栈一带，专门给地下钱庄过手黑账的暗桩才会用的货色。",
+      "next": "L03_S03_B2_3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S03_B2_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "前两天灰雀烟馆里的老烟客就在嚼舌根，说哈格里夫斯攀上了不见面的大东家，连码头老杰克的私货账本都敢当街点着。放我回去，我能顺着东区销赃的暗道，替您把这条通往劳里斯顿花园的地下血管刨出来。",
+      "next": "L03_S03_B2_4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L03_S03_B2_4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "瓦平码头的暗桩与布里克斯顿的凶宅……一条横跨泰晤士河南北的隐形账路。你的眼睛虽总爱往不该看的地方瞟，但在辨认阴沟腐肉的气味上，确实比苏格兰场的警犬灵敏。",
+      "next": "L03_S03_B2_5",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L03_S03_B2_5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "只要您对昨晚暗巷里的事守口如瓶，我这双眼睛和这张烂嘴，就全听您的差遣。",
+      "next": "L03_S03_CONV",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S03_B3_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我低下头将苍白脖颈暴露在她视线之下，右手缓缓摊开在桌面，摆出任凭宰割却又暗藏交易的卑微姿态。",
+      "next": "L03_S03_B3_2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L03_S03_B3_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐，吊死我毫无用处。一个上绞刑架的小烟贩，除了让警长在报纸上多占两寸版面，还会立刻断了灰雀烟馆送来贝克街的干净货源——老巴纳比胆小如鼠，听见我出事，绝不敢再接您的单子。",
+      "next": "L03_S03_B3_3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S03_B3_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "可留我一条贱命，您不但有随叫随到的干净烟膏，还白捡一只把命根子交在您手里的东区地鼠。那些您和华生医生不方便沾手的撬锁摸底、黑市套话，全交给我去干。您只要沉默，我就替您咬开劳里斯顿花园的暗门。",
+      "next": "L03_S03_B3_4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L03_S03_B3_4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "拿我的药源当添头，再把自己的脏手当主菜？你倒真有几分白教堂二道贩子的算盘功夫。不过别高估了烟膏的分量，克劳——伦敦不缺卖鸦片的，缺的是刚好背着杀警死罪、绝不敢背叛我的活饵。",
+      "next": "L03_S03_B3_5",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L03_S03_B3_5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "活饵就活饵。只要能喘气，当饵也比当死尸强。",
+      "next": "L03_S03_CONV",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L03_S03_CONV",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂起身踱至窗前，指尖拨开厚重丝绒窗帘一角，俯瞰贝克街被浓雾吞没的煤气灯柱。",
+      "next": "L03_S03_N034",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L03_S03_N034",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "知道我为什么讨厌苏格兰场的官方程序吗，克劳？因为法律像一张网眼太粗的渔网，只能捞住你这种慌乱中用砖头砸怀表的笨贼，却永远漏掉在水底编织数学账本的真正捕食者。",
+      "next": "L03_S03_N035",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L03_S03_N035",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您是说……写这张暗码的人，已经把手伸进劳里斯顿花园街的命案里了？",
+      "next": "L03_S03_N036",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L03_S03_N036",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "未必是同一桩谋杀。雷斯垂德今早七点发来电报，劳里斯顿花园街三号的死者是个叫德雷伯的美国佬，毫无外伤，墙上用血写着德文「RACHE」——听起来更像陈年私怨。",
+      "next": "L03_S03_N037",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L03_S03_N037",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "但巧合从来是庸人的借口。德雷伯的流亡资金、哈格里夫斯兜里烧剩的暗账编号，偏偏在同一周交汇在泰晤士河南岸。如果有一张看不见的地下蜘蛛网正借机收缩、销毁痕迹，我绝不会放过这条线头。",
+      "next": "L03_S03_N038",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L03_S03_N038",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那您这是……答应收下我这条脏狗，放我去替您扯那根线头了？",
+      "next": "L03_S03_N039",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S03_N039",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "别急着松气。我对工具的要求很苛刻——尤其是你这种满嘴谎话、左手残废、又极度怕死的底层鼠辈。在我决定把你当棋子还是扔进河里之前，你得先过得了眼前这道关。",
+      "next": "L03_S03_N040",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L03_S03_N040",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "眼前这道关？您……您难道还叫了苏格兰场的人在楼下埋伏？",
+      "next": "L03_S03_N041",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L03_S03_N041",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂倏地转身，右手将摊开的《每日电讯报》利落滑过桌面，严丝合缝地盖住了那张焦黑暗码纸片。",
+      "next": "L03_S03_N042",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L03_S03_N042",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "比苏格兰场麻烦一点——是一双受过军医训练、且极度厌恶污垢的眼睛。擦干你额头的冷汗，克劳。如果你连我的合租室友都糊弄不过去，我就没必要留个蠢货在 221B 进进出出。",
+      "next": "L03_S03_N043",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L03_S03_N043",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "话音未落，木楼梯上传来稳重克制的脚步声，伴随骨瓷茶杯碰撞托盘的轻响。两声礼貌的敲门声紧接着在橡木门板上响起。",
+      "next": "L03_S03_N044",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L03_S03_N044",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "琼·H·华生。刚搬进贝克街的退伍女军医。夏洛蒂这块冷铸铁我啃不动，可门外那位端着热茶的体面人……她总不至于也是个没有体温的怪物吧？",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    }
+  ]
+}

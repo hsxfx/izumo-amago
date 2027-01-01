@@ -1,0 +1,1389 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT02_INT02_S04",
+  "volume_id": "ACT02_INTERLUDE02",
+  "title": "白教堂地下暗室与午夜雾街：肮脏战果与德文郡死局",
+  "source_file": "interlude_02_v2_fixed.json",
+  "source_drive_id": "13xEypB4qLcRj-ZXLJiTKVrB09wv2OX2x",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "INT02_S04_N001",
+  "default_background": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+  "prev_scene": "ACT02_INT02_S03",
+  "next_scene": "ACT03_L22_S01",
+  "historical_date": "1881年12月4日 23:10–23:55",
+  "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+  "bgm_id": "bgm_cellar_ledger_midnight_fog",
+  "tooltips": [
+    {
+      "term": "素数暗网误差账目",
+      "category": "暗线筹码",
+      "protagonist_note": "从 37、73、109 到 151、163，每一笔都是我蓄意掺进一六三素数暗网运算里的假流向。在铁盆里烧成灰后，连幕后那个数学家自己都未必查得出源头出在我身上。"
+    },
+    {
+      "term": "阿格拉黑货 IN-81-B04",
+      "category": "赃物凭证",
+      "protagonist_note": "三晚前阿格拉码头火拼与昨夜雾巷风波留下的残存批号票根。它既是嫁祸黑锚帮与清道夫的引线，也是把艾琳·艾德勒彻底拉进泥潭的铁证，锁进暗格才最安心。"
+    },
+    {
+      "term": "帕丁顿车站西行专列",
+      "category": "地理节点",
+      "protagonist_note": "伦敦通往英格兰西南部德文郡的铁路门户。明早登上这趟浓雾列车，就能把迈克罗夫特的帝国监控暂时甩在身后，驶入真正由我掌控节奏的荒原囚笼。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "INT02_S04_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十二月四日，晚十一点十分。白教堂旧货铺地下的潮湿暗室冷如冰窖，一盏残烛在铁桌中央摇曳出惨黄光晕。",
+      "next": "INT02_S04_SFX01",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "厚重的铁插销顺着门框滑入槽口，发出一声低沉冷硬的金属咬合声。",
+      "next": "INT02_S04_N002",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我反手用右手插上暗室沉重的铁门栓，先把黑胡桃木行军药箱安置在干燥木架上，随即单用右手摘下黑色丝绸高礼帽扣在桌角，残废的左手垂在身侧。",
+      "next": "INT02_S04_SFX02",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S04_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "头顶煤槽铁栅外传来三下极轻的指节暗号声，混在雾夜风声里几乎难以察觉。",
+      "next": "INT02_S04_N003",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "头顶通往煤槽的铁栅栏传来三轻两重的暗号叩击。我右手拔开小窗插销，一股混着煤烟与河泥的冷风灌了进来。",
+      "next": "INT02_S04_N004",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N004",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "克劳先生，是我，威金斯！您要的东区消息全打听妥了，外头雾大得连巡警都缩在酒馆檐下烤火，我绕了三条烂巷才摸过来。",
+      "next": "INT02_S04_N005",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "进来半个身子就行，别把泥水滴到我箱子上。说重点——码头和素数暗网那边，今夜有没有咬钩？",
+      "next": "INT02_S04_N006",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S04_N006",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "咬得死死的！您让我放出去的风声，说阿格拉黑货 IN-81-B04 的残货全转移去了兰贝斯旧船厂，傍晚就有三个戴圆顶帽的生面孔去那边扑了个空！",
+      "next": "INT02_S04_N007",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那三个生面孔，袖口是不是都别着素面银针，说话不带东区口音？",
+      "next": "INT02_S04_N008",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S04_N008",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "对！冷冰冰的，连给小费都像在算账。他们在‘生锈铁锚’后门拦住老彼得，硬逼着他背出 151 和 163 号货单的去向，老彼得照您教的把祸水全泼给了黑锚帮。",
+      "next": "INT02_S04_N009",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "老彼得倒是机灵，回头多赏他半瓶杜松子酒。除了那三个爱算账的幽灵，贝克街那边还有没有别的人影？",
+      "next": "INT02_S04_N010",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S04_N010",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "有，更渗人！下午有两个穿考究灰大衣的绅士在贝克街拐角问马车夫，不提福尔摩斯小姐，专打听一个左手戴磨损黑手套、爱戴新黑礼帽的矮个子。",
+      "next": "INT02_S04_N011",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N011",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "穿考究灰大衣、问话滴水不漏……那是帕尔默尔大街那位大人物的耳目。迈克罗夫特的影子已经摸到贝克街门外了，伦敦这盘棋，确实一刻也不能再留。",
+      "next": "INT02_S04_N012",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S04_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "好眼力，威金斯。你没凑上去搭话吧？那种大人物的手下，多看一眼就能把你祖宗三代翻出来。",
+      "next": "INT02_S04_N013",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S04_N013",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "我哪敢！我躲在报摊后头装作数铜板，等他们坐四轮马车走了才溜回东区。先生，您明早真要离开伦敦一阵子？我那帮兄弟往后听谁的信？",
+      "next": "INT02_S04_N013A",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N013A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先别急。西区雷斯垂德警长宅邸那条街，还有皇家歌剧院后巷，这两天有没有生面孔去东区打听什么风声？",
+      "next": "INT02_S04_N013B",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S04_N013B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "雷斯垂德宅邸那条街倒还清静，警长老爷忙着应付圣约翰伍德火拼案，连着两宿没早归；歌剧院后台昨夜散场后有人动过侧门暗锁，今晚傍晚前厅卖花女摊边还蹲过两个灰大衣生面孔，但没摸进后台偏门，演完戏就撤了。",
+      "next": "INT02_S04_N014",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N014",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我离开的这十来天，伦敦不能安静下来，得替我继续往浑水里搅沙子。威金斯，伸手接着这两枚先令，听仔细我最后一件差事。",
+      "next": "INT02_S04_C1",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S04_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "伦敦的帝国监控与一六三素数暗网正双向收紧。趁我明天一早抽身前往德文郡，我该让威金斯在东区埋下哪一层假风声？",
+      "next": "",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "加付两枚先令，让威金斯把伪造的 163-197 素数转运残单塞进码头酒馆暗格，继续污染幕后那个数学家的暗网模型。",
+          "next": "INT02_S04_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "让威金斯在泰晤士河渡口散播谣言，说戴黑手套的掮客已乘夜船逃往安特卫普，把白厅暗哨的视线引向港口。",
+          "next": "INT02_S04_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "交给威金斯一封三日后才丢进苏格兰场后巷的假密报，拖住雷斯垂德的警力，给克拉拉腾出暗中换档的空当。",
+          "next": "INT02_S04_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "把这张写着 163 与 197 编号的假转运残单，明晚塞进‘生锈铁锚’酒馆账房的煤桶缝里。那群爱算账的暗哨只要捡到它，就得把整条码头的账重算一遍。",
+      "next": "INT02_S04_C1_A2",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S04_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "哈哈，先生您可真损！我明晚亲自去塞，保管塞得像是走私头目慌乱间掉出来的，连边角我都替您蹭点机油。",
+      "next": "INT02_S04_C1_A3",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "机灵点，做完就收手，半个月内别再碰任何写着数字暗码的活儿。滚吧，别叫人看见。",
+      "next": "INT02_S04_C1_A4",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S04_C1_A4",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "越是迷信精密算式的人，越经不起底层老鼠往变量里掺沙子。等伦敦暗网背后那个算账人发现账目全歪了，我早已在荒原上办完了大事。",
+      "next": "INT02_S04_M01",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S04_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "明早天一亮，让你手下嘴最碎的两个报童去渡口喊一嗓子，说昨夜有个戴黑手套的矮个子花了五镑包了驳船去安特卫普。",
+      "next": "INT02_S04_C1_B2",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S04_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "明白！渡口那些脚夫最爱传这种偷渡闲话，不出晌午就能传到白厅老爷们的耳朵里，保准没人往西边火车站瞧。",
+      "next": "INT02_S04_C1_B3",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "记住，说完就散，谁问都说是在酒馆听醉鬼胡吹的。拿上钱，快走。",
+      "next": "INT02_S04_C1_B4",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S04_C1_B4",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "白厅的探子往东扑向泰晤士河口，而我往西坐上帕丁顿快车。这招声东击西虽然老套，却最对帝国官僚的胃口。",
+      "next": "INT02_S04_M01",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S04_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这封没落款的假密报，三天后再趁夜塞进苏格兰场后巷的邮筒里，里头写着黑锚帮残党在格林威治分赃——够雷斯垂德带着重案组折腾整整一周。",
+      "next": "INT02_S04_C1_C2",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S04_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "连苏格兰场的警长您都敢戏耍……好吧，先生给钱爽快，三天后的夜里我一定办妥，绝不留指印！",
+      "next": "INT02_S04_C1_C3",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "做得干净点。雷斯垂德越忙，他书房里的灯就越晚亮起。去吧。",
+      "next": "INT02_S04_C1_C4",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S04_C1_C4",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "把老警长调去格林威治吹冷风，克拉拉在宅邸里就能更从容地替我盯着机密柜。伦敦的棋子，哪怕我人在两百英里外也照样得替我转。",
+      "next": "INT02_S04_M01",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S04_M01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "煤槽铁栅的生锈暗扣轻轻合拢，巷口急促离去的脚步声很快融进浓雾。",
+      "next": "INT02_S04_N015",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N015",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "铁栅栏轻轻合上，暗室重归死寂。十一点二十五分，我转向烛火摇曳的铁桌，单用右手解开大衣内袋的扣子。",
+      "next": "INT02_S04_N016",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我将近一个月来在伦敦西区与东区攒下的全部肮脏战果，用右手一件件排在冰冷的铁桌面上，残废的左手只隔着磨损黑手套虚按在桌沿。",
+      "next": "INT02_S04_N017",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S04_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "第一件，雷斯垂德书房机密柜的钥匙蜡模。克拉拉拓得可真仔细，连齿槽里的微小毛刺都没糊掉——乖巧的笼中雀，已经学会自己递刀子了。",
+      "next": "INT02_S04_N018",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S04_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "等我从德文郡回来，找东区最老道的聋哑锁匠照模配一把铜钥匙，苏格兰场重案组的档案柜就成了我自家后院的储藏室。",
+      "next": "INT02_S04_N019",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S04_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手拈起涂了防粘油的亚麻布，将那枚温润发黄的钥匙蜡模小心裹严，放进钢制暗格最上层的绒布凹槽里，避免受热变形。",
+      "next": "INT02_S04_N020",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S04_N020",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "第二件，皇家歌剧院七号包厢的黄铜暗码牌。艾琳·艾德勒把自己的干净退路烧成了灰，却还留着另一半筹码在中立律师手里防我——真是个迷人又危险的同类。",
+      "next": "INT02_S04_N021",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S04_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不过没关系，她给我的这份帕丁顿—德文郡专列暗记时刻表倒是货真价实。只要她还在伦敦替我盯着歌剧院与欧陆暗线，这枚铜牌就值千金。",
+      "next": "INT02_S04_N022",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S04_N022",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "冰凉的黄铜暗码牌落进暗格中层，发出清脆的金属磕碰声。紧接着，我用右手抽出第三件东西——那张边缘焦黄、沾着码头盐霜的阿格拉黑货 IN-81-B04 残存票根。",
+      "next": "INT02_S04_N023",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S04_N023",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "第三件，阿格拉黑货 IN-81-B04 的残存票根。靠着这半寸废纸，我既撬动了华生的底线，又让莫兰那伙恶徒和波西米亚清道夫在浓雾里咬掉了半口牙。",
+      "next": "INT02_S04_N023A",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "INT02_S04_N023A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一块蜡模、一枚铜牌、半寸票根——三根钉子，一根钉在苏格兰场的档案柜里，一根钉在歌剧院的暗门后，一根钉在泰晤士河的腥水下。",
+      "next": "INT02_S04_N023B",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S04_N023B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "它们安安静静躺在这只铁盒里，就算我人远在德文郡的泥潭边，只要哪天回到伦敦，随时能把这三根钉子连肉带骨地撬起来。",
+      "next": "INT02_S04_SFX03",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S04_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "钢制暗格的黄铜暗锁转动到位，发出两声清脆沉实的咔哒锁合声。",
+      "next": "INT02_S04_N024",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N024",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手合上钢制暗格的活板，转动黄铜暗锁听见两声沉闷的咔哒脆响，随后将艾琳给的帕丁顿—德文郡专列暗记时刻表折成方寸，妥帖塞回贴身内袋。",
+      "next": "INT02_S04_N025",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT02_S04_N025",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "剩下的，就是这叠写满素数编号的草稿纸屑——37、73、109、151、163，每一笔都是我故意喂进一六三素数暗网里的假货流与错误坐标。这些纸片绝不能留到天亮。",
+      "next": "INT02_S04_N026",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S04_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用残废左手隔着黑手套的死沉重量压住旧铁盆边缘，单用右手捏起一根硫磺火柴在潮湿砖墙上猛地一擦，幽蓝火苗瞬间窜起，点燃了盆里的假模型污染账目纸屑。",
+      "next": "INT02_S04_SFX04",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S04_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "铁盆里的纸页在火舌中卷曲噼啪作响，腾起细碎的灰烬与焦烟。",
+      "next": "INT02_S04_N027",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "橘红火舌舔舐着焦卷的纸边，素数暗码在热浪中扭曲成漆黑的灰蝶。火光映在我毫无温度的瞳孔里，暗室里弥漫着刺鼻的硫磺与纸灰气味。",
+      "next": "INT02_S04_N028",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N028",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "烧吧，烧得越干净越好。一六三素数暗网以为自己算尽了伦敦的每一笔黑账，却不知道从白教堂那张残页起，幕后那个数学家的算式就已经染了我的毒。",
+      "next": "INT02_S04_N029",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S04_N029",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "每一笔错账都像一粒看不见的铁砂，单看微不足道，可等齿轮高速转起来的那一天，整座精密的犯罪帝国都会从内部崩断齿牙。",
+      "next": "INT02_S04_C2",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S04_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "盆中的账目纸屑化作最后一缕黑烟，距离午夜只剩十五分钟。对着彻底锁死的钢制暗格与明早的德文郡行程，我心中最冷酷的盘算是：",
+      "next": "",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "盘算着一六三暗网模型已累计的误差，冷笑期待达特穆尔荒原——隔绝了白厅与幕后算账人的眼线，正适合彻底击碎夏洛蒂的理性神坛。",
+          "next": "INT02_S04_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "默念着仍悬在头顶的杀警旧案隐患：这趟德文郡之行，我不仅要脱身，还要设局逼夏洛蒂亲手把杀警铁证烧成灰。",
+          "next": "INT02_S04_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "用右手骨节轻叩锁死的暗格：克拉拉的钥匙、艾琳的筹码、华生的愧疚、夏洛蒂的药箱，伦敦的四根丝线全攥在了我这只手里。",
+          "next": "INT02_S04_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "伦敦太吵，眼睛太多，连夏洛蒂发一次寒颤都有人盯着。到了达特穆尔沼泽，雾锁荒原，四下无人，我倒要看看她那座理性神坛还能撑几夜。",
+      "next": "INT02_S04_C2_A2",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "INT02_S04_C2_A2",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "从白教堂那个怕死求活的阴沟老鼠，走到如今能把伦敦暗网算式搅浑、把名侦探的命脉锁进药箱的共犯……作恶的滋味，确实比体面的穷日子甜上一百倍。",
+      "next": "INT02_S04_C2_A3",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S04_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "躲在素数背后的大算账人，您在伦敦慢慢修补您的误差吧。等我从德文郡回来，再给您送一份更大的礼。",
+      "next": "INT02_S04_C2_A4",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S04_C2_A4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手拿起铁火钳，将盆底最后一点余烬捣得粉碎，不留半个可辨的墨迹。",
+      "next": "INT02_S04_M02",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S04_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "杀警案那笔旧账一日不彻底烧死，绞刑架的绳套就一日还挂在我脖子上。光靠雷斯垂德糊涂不够，得让夏洛蒂·福尔摩斯亲手替我点火。",
+      "next": "INT02_S04_C2_B2",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S04_C2_B2",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "只要在达特穆尔那座哥特囚笼里把她逼到绝境，逼她为了护住华生、为了留住我这个唯一的热源而亲手焚毁铁证，我就再也不必怕任何人翻旧账。",
+      "next": "INT02_S04_C2_B3",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "INT02_S04_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "到时候，名侦探沾上了我的血，医生沾上了我的墨，我们三个，谁也别想从泥潭里爬出去。",
+      "next": "INT02_S04_C2_B4",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S04_C2_B4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手将冷透的铁盆盖回暗格上方，遮住了最后一丝焦糊味。",
+      "next": "INT02_S04_M02",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT02_S04_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手骨节在冰凉的钢制暗格盖板上轻轻叩了三下，仿佛在点算一笔丰厚到令人战栗的私产。",
+      "next": "INT02_S04_C2_C2",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S04_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "克拉拉在苏格兰场替我守着锁孔，艾琳在歌剧院和我刀尖相抵，华生把愧疚锁进了日记，夏洛蒂把药箱交到了我手里。",
+      "next": "INT02_S04_C2_C3",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S04_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这左手虽然废了，可光靠这一只右手，我也照样把半座伦敦的体面人都拉进了我的阴沟。",
+      "next": "INT02_S04_C2_C4",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "INT02_S04_C2_C4",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "账目已清，火灰已冷。留在伦敦的每一颗钉子都已敲死，现在，该去赶明早西行的头班雾车了。",
+      "next": "INT02_S04_M02",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT02_S04_M02",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十一点四十五分。我吹熄铁桌上的残烛，暗室骤然沉入漆黑，只剩门缝外透进一缕湿冷的雾气。",
+      "next": "INT02_S04_N030",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N030",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "在推门步出暗室重返午夜雾街前，我特意停在门内，单用右手提起那顶笔挺的黑色丝绸高礼帽，稳稳戴正并微微压低帽檐，残废的左手插回厚大衣口袋，右臂挟紧行军药箱。",
+      "next": "INT02_S04_SFX05",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "INT02_S04_SFX05",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "厚重暗门沉沉拉开，白教堂午夜潮冷的雾风夹着远处的蒸汽低鸣灌入巷口。",
+      "next": "INT02_S04_N031",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "推开暗门，午夜浓雾扑面而来。煤气路灯在湿冷雾墙里晕开惨白的光圈，远处隐约传来帕丁顿车站方向低沉而绵长的蒸汽汽笛。",
+      "next": "INT02_S04_N032",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N032",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "巷口阴影里停着一辆我提前雇好的双轮夜行马车，老车夫裹着厚呢大衣搓着手，听见靴声连忙掀开油布帘探出头来。",
+      "next": "INT02_S04_N033",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N033",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "夜行马车夫",
+      "text": "是克劳先生吗？这鬼天气冷得能把马蹄铁冻裂！您吩咐的明早六点半去帕丁顿车站的活儿，真要这么早套车？",
+      "next": "INT02_S04_N034",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N034",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一分也不能晚。明早六点整把车停在贝克街二二一B斜对面的煤气灯柱下，走西边小道去帕丁顿，避开大马路的巡警卡子。",
+      "next": "INT02_S04_N035",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "INT02_S04_N035",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "夜行马车夫",
+      "text": "放心吧先生，您给的可是双倍车钱！听说西边德文郡这两天起大雾，火车跑得比老牛还慢，您去那穷乡僻壤的沼泽地做什么买卖？",
+      "next": "INT02_S04_N036",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N036",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不是去做买卖，是去送几份见不得光的旧账上路。你管好缰绳和嘴巴，到了帕丁顿月台，剩下的半枚金镑少不了你的。",
+      "next": "INT02_S04_N037",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "INT02_S04_N037",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "夜行马车夫",
+      "text": "得嘞，小的什么都没问，什么也没听见！不过先生，今夜西区路灯暗得很，您自己往回走可得当心脚下的滑霜。",
+      "next": "INT02_S04_N038",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N038",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "滑霜算什么，伦敦城里比冰面更滑的，是人心。明早六点整，贝克街灯柱下，别让我等。",
+      "next": "INT02_S04_SFX06",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "INT02_S04_SFX06",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "双轮马车的铁包木轮与马蹄声哒哒远去，很快被厚重的午夜浓雾彻底吞没。",
+      "next": "INT02_S04_N039",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N039",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "马蹄声很快被厚重的浓雾吞没。我独自立在午夜空荡的雾街中央，抬头望向西边帕丁顿车站的方向，远处蒸汽机车的闷响如同一头苏醒的铁兽。",
+      "next": "INT02_S04_N040",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT02_S04_N040",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "伦敦已经成了迈克罗夫特与一六三素数暗网合围的死局。帕尔默尔大街的视线在收紧，幕后那个数学家的冷算也在逼近，留在这里，我早晚会被两只巨兽碾成齑粉。",
+      "next": "INT02_S04_N041",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "INT02_S04_N041",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "可德文郡不同。达特穆尔那片隔绝了帝国耳目与都市暗网的浓雾沼泽，正是我梦寐以求的哥特囚笼——在那里，没有白厅的探子，没有苏格兰场的增援，只有失温的夏洛蒂、满怀愧疚的华生，以及我手里那只装着七分溶液的药箱。",
+      "next": "INT02_S04_N042",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "INT02_S04_N042",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "明早七点半，帕丁顿车站……伦敦，暂且别了。等我从达特穆尔沼泽把理性神坛彻底敲碎、把杀警铁证烧成灰，再来跟你们慢慢算总账。",
+      "next": "INT02_S04_N043",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "INT02_S04_N043",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "午夜十二点的钟声隔着雾墙沉沉敲响。我单用右手扶正黑色丝绸高礼帽的帽檐，挟着胡桃木药箱，转身步入浓雾深处，赶回歇脚处整理行装，静候明早六点贝克街的马车铃声。",
+      "next": "",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "白教堂地下暗室 → 午夜雾街（望向帕丁顿车站方向）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

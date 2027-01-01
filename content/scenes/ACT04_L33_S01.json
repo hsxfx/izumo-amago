@@ -1,0 +1,1711 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT04_L33_S01",
+  "volume_id": "ACT04_LOOP33",
+  "title": "静默之门：帕尔迈尔大街的暗哨与哑语",
+  "source_file": "loop_33_v2_fixed.json",
+  "source_drive_id": "1e1uEsGkpEHoKEQAtqlgiRoW86gWammmG",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L33_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+  "prev_scene": "ACT03_I03_S04",
+  "next_scene": "ACT04_L33_S02",
+  "historical_date": "1881年12月11日（周日）14:25–14:58",
+  "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+  "bgm_id": "bgm_diogenes_fog_silence",
+  "tooltips": [
+    {
+      "term": "第欧根尼俱乐部",
+      "category": "白厅据点",
+      "protagonist_note": "帕尔迈尔大街最森严的绅士俱乐部，大厅严禁交谈，唯独二楼宾客室可低声耳语。"
+    },
+    {
+      "term": "漆黑火漆传召函",
+      "category": "关键信物",
+      "protagonist_note": "昨夜十点送到贝克街的象牙白硬卡纸，无署名却盖提灯暗记，定于今午三时传召受审。"
+    },
+    {
+      "term": "白厅暗哨",
+      "category": "监控布局",
+      "protagonist_note": "烤栗子炉旁与报亭檐下的便衣探子，鞋底粘帕丁顿煤渣，提前锁死我的进退。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L33_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十二月十一日星期日下午两点二十五分，帕尔迈尔大街浸在灰黄色的冬雾里。礼拜日的伦敦本该安静，此刻连石板路都透着冷硬。",
+      "next": "L33_S01_SFX01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "双轮马车铁箍在湿石板上刹出短促摩擦声，马匹打了个响鼻。",
+      "next": "L33_S01_N002",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露右手掀开车帘，扶稳黑色丝绸高礼帽，扫向灰白石柱。",
+      "next": "L33_S01_N003",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L33_S01_N003",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老马车夫",
+      "text": "先生，帕尔迈尔大街一百零四号，第欧根尼俱乐部到了。礼拜天街上空得很，车钱算您两先令六便士。",
+      "next": "L33_S01_N004",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N004",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先别收鞭子。停在榆树底下，替我数一数，刚才拐角走过去几个穿黑呢大衣的汉子？",
+      "next": "L33_S01_N005",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L33_S01_N005",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老马车夫",
+      "text": "您这可问住我了。雾气厚得连煤气灯火苗都晕成一团，哪数得清是人影还是石墩子？不过刚才确有辆空马车在拐角停过一回。",
+      "next": "L33_S01_N006",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手拈出三先令放上木沿，戴磨损黑皮手套的左手仍缩在大衣左袋。",
+      "next": "L33_S01_N007",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L33_S01_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "多出的六便士买热麦酒。你只需顺着雾墙看一眼烤栗子炉子，旁边站着的那位先生，手里是不是拎着一只没点燃的提灯？",
+      "next": "L33_S01_N008",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L33_S01_N008",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老马车夫",
+      "text": "嘶……您眼真尖。那位爷站风口里半天没买栗子，也没走动，鞋尖倒是擦得锃亮，不像咱们拉车讨生活的苦力。",
+      "next": "L33_S01_N009",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "还有对面报亭檐下呢？是不是有个人拿张折起来的旧报纸挡住半张脸，脚尖却一直朝俱乐部石阶偏着？",
+      "next": "L33_S01_N010",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L33_S01_N010",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老马车夫",
+      "text": "对对对！方才马匹从那边擦过去，他连眼皮都没眨一下，手倒是按在大衣口袋里。先生，您这是要进去谈什么大事？",
+      "next": "L33_S01_N011",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "谈一笔没准连车夫听了都会做噩梦的账。收好钱往前赶十步再调头，别在这门口多停一息。",
+      "next": "L33_S01_N012",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L33_S01_N012",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老马车夫",
+      "text": "得令，先生。这地方连马匹都不爱多待，安静得叫人后脊梁发凉，您多保重。",
+      "next": "L33_S01_N012A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N012A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "等一下。我再多问你一句——从贝克街拐上摄政街那段，后面有没有辆没挂车灯的黑篷马车一直吊着咱们？",
+      "next": "L33_S01_N012B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L33_S01_N012B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老马车夫",
+      "text": "您这么一说，我倒想起来了！打过牛津街路口就有一辆灰黑篷车不紧不慢跟着，隔着二十来步，连马蹄声都像垫了绒布似的。",
+      "next": "L33_S01_N012C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N012C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "果然不止门口这两位。你拐进圣詹姆斯广场的时候留意一眼车门徽章，若是素面无纹的，你就当没见过。",
+      "next": "L33_S01_N012D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L33_S01_N012D",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老马车夫",
+      "text": "先生，我可不爱掺和白厅老爷们的事。我这把老骨头还得留着拉明年开春的活儿呢。",
+      "next": "L33_S01_N012E",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N012E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "放心，他们只盯我这种不该走进帕尔迈尔大街的人。赶紧赶车走吧，别回头。",
+      "next": "L33_S01_N013",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L33_S01_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手推门下车，皮靴踏上结霜的石板路。车轮很快消失在雾墙里。",
+      "next": "L33_S01_N014",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L33_S01_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "灰石门廊高耸在雾中，黄铜门环暗沉无光，连侍童的喧哗也听不见。",
+      "next": "L33_S01_N015",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N015",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "昨夜拆开漆黑火漆传召函时，我就料到门口不会只有一位门房。两双白厅便衣的眼睛一左一右锁死了石阶。",
+      "next": "L33_S01_N015A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L33_S01_N015A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（低声自语）十二月十一日，两点三十一分。比约定早到半个钟头，倒正好看看白厅替我铺了多厚的红毯。",
+      "next": "L33_S01_N015B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L33_S01_N015B",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "去年冬天我还得缩在白教堂烟馆角落里数几枚发霉的铜便士，今日居然轮到帕尔迈尔大街的便衣在冷风里站岗迎我。",
+      "next": "L33_S01_N015C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L33_S01_N015C",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "只是这体面外衣底下裹着的，依旧是一把随时可能割伤自己的脏刀。一旦露怯，门外这两位大概比谁都乐意送我上绞刑架。",
+      "next": "L33_S01_C1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L33_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "烤栗子炉旁与报亭檐下的两名白厅暗哨正锁住石阶。踏上门廊前，我该如何应付这无声盘查：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "装作被雾气冻僵的普通访客，单用右手递出半克朗买一纸袋热栗子，借寒暄试探小贩与暗哨的口风。",
+          "next": "L33_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "刻意停在煤气灯下，以毫无破绽的萨维尔街礼仪朝报亭檐下的暗哨绅士欠身致意，主动示弱麻痹对方。",
+          "next": "L33_S01_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "借着整理领口和查看怀表的动作短暂转身，暗记两名暗哨的靴底泥渍、怀表链暗记以及街口信使站位。",
+          "next": "L33_S01_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "劳驾，称两便士热栗子。礼拜日的帕尔迈尔大街比泰晤士河口还冷，手指都快冻硬了。",
+      "next": "L33_S01_C1_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L33_S01_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "卖栗子小贩",
+      "text": "先生您拿好，刚出铁锅的！今儿个雾大，往常这时候老爷们都躲在俱乐部壁炉前打盹呢，哪有人顶风出门？",
+      "next": "L33_S01_C1_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我哪有老爷们的福气，不过是替人送一封信。方才路边那位拎灯的先生也买过您的栗子吗？",
+      "next": "L33_S01_C1_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L33_S01_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "卖栗子小贩",
+      "text": "嘿，别提了，那位爷站了我半个钟头，一颗没买，光瞧着俱乐部石阶发呆。我还当他欠了谁的债，不敢敲门呢。",
+      "next": "L33_S01_C1_A5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_C1_A5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "大概是在等他家老爷出来吧。零钱留着买煤渣，替我捂热炉子，兴许一会儿我出来还要讨个暖和。",
+      "next": "L33_S01_C1_A6",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L33_S01_C1_A6",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "卖栗子小贩",
+      "text": "谢过先生！愿主保佑您里头谈得顺当。",
+      "next": "L33_S01_C1_A7",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_C1_A7",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "对了，刚才中午十二点前，有没有年轻体面的秘书模样的人从这儿出来过？",
+      "next": "L33_S01_C1_A8",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L33_S01_C1_A8",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "卖栗子小贩",
+      "text": "有哇！戴着灰手套，拎一只厚牛皮公文包，步子急得像赶去奔丧似的。",
+      "next": "L33_S01_M01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我走到煤气灯淡黄光圈里停下，单用右手轻扶帽檐，朝报亭阴影微微欠身。",
+      "next": "L33_S01_C1_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L33_S01_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "午安，先生。这雾色厚得连百步外的钟楼都看不清，您若也在等人，不妨往灯柱旁边靠半步，至少暖和些。",
+      "next": "L33_S01_C1_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L33_S01_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报亭暗哨",
+      "text": "先生认错人了。我不过是个看报的过客，倒是您，最好别耽误了三点整的约定。",
+      "next": "L33_S01_C1_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "原来如此，是我冒昧了。不过您报刊折痕压得这么齐整，想来也不是爱看社会花边新闻的人。",
+      "next": "L33_S01_C1_B5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L33_S01_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报亭暗哨",
+      "text": "少打听闲事，先生。石阶就在前头，请便吧。",
+      "next": "L33_S01_C1_B6",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_C1_B6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "多谢提醒。愿您这礼拜天下午站得舒坦。",
+      "next": "L33_S01_C1_B7",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L33_S01_C1_B7",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报亭暗哨",
+      "text": "少耍滑头，克劳先生。白厅的人最不喜欢迟到，也不喜欢太自作聪明的访客。",
+      "next": "L33_S01_C1_B8",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_C1_B8",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "铭记于心。那我便先失陪，上去听候差遣了。",
+      "next": "L33_S01_M01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L33_S01_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我借系风衣扣子的工夫，右手掀开下摆看银壳怀表，余光扫遍对街细枝末节。",
+      "next": "L33_S01_C1_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L33_S01_C1_C2",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "炉旁那位后跟粘着帕丁顿煤渣，报亭那位袖口沾着电报局紫蓝墨水。邮箱旁还有个鸭舌帽信使盯着我的背影。",
+      "next": "L33_S01_C1_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L33_S01_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "两点三十八分。雾里走慢些正好，既不显仓促，也不算怠慢。",
+      "next": "L33_S01_C1_C4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L33_S01_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "卖栗子小贩",
+      "text": "先生，要不要来一袋热的暖暖手？刚炸开壳的！风大得很呢。",
+      "next": "L33_S01_C1_C5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_C1_C5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不必了，谢过。进帕尔迈尔大街体面地方吃栗子，连门房都会皱眉头的。",
+      "next": "L33_S01_C1_C6",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L33_S01_C1_C6",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "卖栗子小贩",
+      "text": "也是，那帮老爷们连咳嗽都嫌吵哩。",
+      "next": "L33_S01_C1_C7",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_C1_C7",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "三名外围暗哨分别卡住马车、报亭与电报邮箱，说明连我的退路也被提前编进了值班表。",
+      "next": "L33_S01_C1_C8",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L33_S01_C1_C8",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这雾天连小贩的炉火都透着一股冷清劲儿，我去敲门了。",
+      "next": "L33_S01_M01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L33_S01_M01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我整好大衣翻领，左手安稳藏在左袋，单用右手握紧乌木手杖，踏上九级花岗岩台阶。",
+      "next": "L33_S01_SFX02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L33_S01_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "厚重橡木大门从内侧无声拉开，陈年胡桃木与雪茄烟叶气息扑面而来。",
+      "next": "L33_S01_N016",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N016",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "门房老执事",
+      "text": "先生，请出示传召函。此处不接待无约之客，也不容许随行仆从入内。",
+      "next": "L33_S01_N017",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手取出象牙白硬卡纸，将完整的漆黑火漆朝上，放上银盘。",
+      "next": "L33_S01_N018",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L33_S01_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "昨夜十点送到贝克街的。我独自一人，没有仆从，请您过目。",
+      "next": "L33_S01_N018A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L33_S01_N018A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "门房老执事",
+      "text": "先生昨晚是步行回的贝克街，还是乘车？按例须在访客副页上补记一句。",
+      "next": "L33_S01_N018B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N018B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "十点正我在二楼客厅拆的信，并未出门。若您要记，便记一句“雾夜独居，接函即寝”吧。",
+      "next": "L33_S01_N018C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L33_S01_N018C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "门房老执事",
+      "text": "您倒是个谨慎人，连随口一句话都怕落人把柄。",
+      "next": "L33_S01_N018D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N018D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "在伦敦讨生活，谁若不谨慎，恐怕连这九级花岗岩台阶都走不上来。",
+      "next": "L33_S01_N019",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L33_S01_N019",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "门房老执事",
+      "text": "火漆与提灯暗记无误。跨过内门之前，请容我重申本俱乐部第一条铁律：大厅内严禁一切交谈。",
+      "next": "L33_S01_N019A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N019A",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "跨过内门门槛前，我单用裸露右手摘下黑色丝绸高礼帽，连同乌木手杖一并交予门厅老侍者寄存，接过一枚冷冰冰的黄铜号牌。",
+      "next": "L33_S01_N020",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S01_N020",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我久闻大名，自然懂得规矩。哪怕鞋底踩到猫尾巴，我也不会哼出半个音节。",
+      "next": "L33_S01_N021",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S01_N021",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "门房老执事",
+      "text": "本俱乐部不养猫，先生。也没有哪位会员喜欢听多余的玩笑。请留步，待老侍者为您引路。",
+      "next": "L33_S01_N022",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "受教了。这地方确实比我想象中还要肃穆三分。",
+      "next": "L33_S01_N023",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S01_N023",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "门房老执事",
+      "text": "在二楼宾客室之外，您连呼吸最好都轻一些。祝您好运，克劳先生。",
+      "next": "L33_S01_N023A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N023A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "连我的姓氏都早已交代给门房了吗？福尔摩斯先生果然事事周全。",
+      "next": "L33_S01_N023B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S01_N023B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "门房老执事",
+      "text": "我只按值班簿上的墨迹行事，先生。今日下午两点半到五点整，宾客室只登记了您一位访客。",
+      "next": "L33_S01_N023C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N023C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "五点整？看来谈话的时间连上限都替我定好了。倒省得我操心晚饭该去哪家酒馆吃。",
+      "next": "L33_S01_N023D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S01_N023D",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "门房老执事",
+      "text": "先生若能准时从这扇门走出去，去哪家酒馆自然随您高兴。",
+      "next": "L33_S01_N023E",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N023E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "借您吉言。那便劳驾引路吧，我可不敢让二楼那位等久了。",
+      "next": "L33_S01_N024",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S01_N024",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "一记不软不硬的闷棍。门房都晓得我姓克劳，说明名单早在一刻钟前就放进门房抽屉了。",
+      "next": "L33_S01_N025",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L33_S01_N025",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈过门槛是铺满深红长绒地毯的肃静大厅。十余位老绅士陷在皮椅里，翻报纸的沙沙声是唯一动静。",
+      "next": "L33_S01_N026",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "无声老侍者朝我躬身一引，沿侧廊橡木楼梯走向二楼。我压低皮靴力道紧跟其后。",
+      "next": "L33_S01_SFX03",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S01_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "银质怀表链轻磕胡桃木扶手，发出嗒、嗒两记清脆细响，在静默大厅里格外刺耳。",
+      "next": "L33_S01_N027",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N027",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "靠窗戴金丝夹鼻眼镜的老官僚越过《泰晤士报》冷冷盯着我，膝头摊着货运版，红铅笔圈出折痕。",
+      "next": "L33_S01_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L33_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "大厅内那位白厅老官僚的怀表叩击声引来了数道冷漠视线。我该如何应对这无声的排斥与试探：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "垂眼敛息，严格遵从绝对静默规矩，连皮靴落在地毯上的动静都压到最轻，不予对方半分眼神。",
+          "next": "L33_S01_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "停步半拍，单用右手抚胸，朝老官僚极其克制地微颔首致意，以毫无破绽的绅士沉默接下这份下马威。",
+          "next": "L33_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "假装避让壁炉火星，借侧身一瞬扫过老官僚膝头《泰晤士报》货运版与红铅笔折痕，暗记白厅风向。",
+          "next": "L33_S01_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把视线锁在老侍者后领那颗磨损铜扣上，步幅均匀得像钟摆，目不斜视地走过椅旁。",
+      "next": "L33_S01_C2_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S01_C2_A2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老侍者微微侧目瞥了我的脚下，见地毯几乎没多余声响，便轻轻点了点头。",
+      "next": "L33_S01_C2_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_C2_A3",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "身后怀表叩击戛然而止，换成报纸翻页声。先沉住气的人不会在开局丢掉底牌。",
+      "next": "L33_S01_C2_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S01_C2_A4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我恢复沉闷无害的表情，随老侍者踏上转角阶梯。",
+      "next": "L33_S01_C2_A5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S01_C2_A5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "越是死寂的地方，越能听见别人的试探从耳边滑过去。不接招，反倒是最硬的铠甲。",
+      "next": "L33_S01_C2_A6",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S01_C2_A6",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老侍者侧身让开半步，示意我跟紧走廊灯影，速度放得极稳。",
+      "next": "L33_S01_M02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我停步半息，单用右手极其克制地抚胸微颔首致意，眉眼低垂，不发一语也不露怯色。",
+      "next": "L33_S01_C2_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S01_C2_B2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "金丝眼镜后的老官僚眼神微凝，捏报纸的手指收紧一分，僵硬地垂回视线。",
+      "next": "L33_S01_C2_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_C2_B3",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "这帮老爷惯于俯视东区老鼠，却不太习惯一只老鼠比他们更懂礼节分寸。",
+      "next": "L33_S01_C2_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S01_C2_B4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "礼毕，我跟上老侍者，将那道审视目光甩在身后。",
+      "next": "L33_S01_C2_B5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S01_C2_B5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "一次恰到好处的无声颔首与几分僵硬礼貌，足够让那群老派官僚在心里多嘀咕两分钟。",
+      "next": "L33_S01_C2_B6",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S01_C2_B6",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "前方的老侍者脊背挺得更直了些，似乎也留意到了大厅里那阵微妙的安静。",
+      "next": "L33_S01_M02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "壁炉煤渣轻爆，我顺势微偏肩头让开火光，余光掠过老官僚膝头《泰晤士报》版面。",
+      "next": "L33_S01_C2_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S01_C2_C2",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "货运版红铅笔圈出两行：朴茨茅斯至河口特许驳船延期、帕丁顿夜班支线加挂。",
+      "next": "L33_S01_C2_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L33_S01_C2_C3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我迅速收回视线，步伐不乱地穿过拱门，残废左手在大衣袋里轻轻蜷了蜷。",
+      "next": "L33_S01_C2_C4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S01_C2_C4",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "能把驳船延期送到扶手椅上，今天三点整要问我的，比传召函暗示的更凶险。",
+      "next": "L33_S01_C2_C5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L33_S01_C2_C5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "帕丁顿夜班支线加挂、朴茨茅斯驳船延期——这两条线若是同时收紧，伦敦的码头今夜恐怕不会太平。",
+      "next": "L33_S01_C2_C6",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L33_S01_C2_C6",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压下念头，稳稳踩上最后两级铺满绒毯的橡木台阶。",
+      "next": "L33_S01_M02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S01_M02",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "二楼走廊更幽暗，磨砂壁灯照着尽头那扇深色橡木门，上方铜牌刻着“宾客室”。",
+      "next": "L33_S01_N031",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S01_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老侍者停步看表——差两分三点。他抬手极其克制地轻叩两下门板。",
+      "next": "L33_S01_SFX04",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "叩、叩。闷沉木门敲击声在空荡走廊很快消散。",
+      "next": "L33_S01_N032",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N032",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "请进。时间刚刚好，克劳先生。这一段楼梯走得可还算安静？",
+      "next": "L33_S01_N033",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S01_N033",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "隔着橡木门板，那声音像裹着天鹅绒的冰尺，直直贴上后颈。",
+      "next": "L33_S01_N034",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L33_S01_N034",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老侍者无声拧开黄铜门把推开门，自己侧身退入阴影。",
+      "next": "L33_S01_N035",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S01_N035",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我整了整大衣前襟，跨进宾客室门槛，向室内那位微欠身落座。",
+      "next": "L33_S01_N036",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S01_N036",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "楼下门厅替我收好了帽子与手杖，那份安静确实叫人连鞋跟都学会了踮着走。",
+      "next": "L33_S01_N037",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S01_N037",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "厚重橡木门无声合拢。两点五十八分，伦敦的冬雾被彻底关在了门外。",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "帕尔迈尔大街雾色冬日下午外街与第欧根尼俱乐部石阶门廊（室外戴帽）→ 肃静大厅 → 二楼宾客室门外（14:58跨槛显式脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

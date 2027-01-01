@@ -1,0 +1,2781 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT05_L52_S03",
+  "volume_id": "ACT05_LOOP52",
+  "title": "终极分歧审判：长桌上的五枚信物与暗影闭环",
+  "source_file": "loop_52.json",
+  "source_drive_id": "15ifNlYQl9ieIfPglE_EcPo7GFeMc2k2O",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L52_S03_N001",
+  "default_background": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+  "prev_scene": "ACT05_L52_S02",
+  "next_scene": "ACT05_L52_S04",
+  "historical_date": "1882年1月1日（星期日）12:00–15:30",
+  "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+  "bgm_id": "bgm_newyear_shadow_trial",
+  "tooltips": [
+    {
+      "term": "纽盖特绞刑架险境",
+      "category": "命运分歧",
+      "protagonist_note": "一旦在五方僵局中流露软弱或企图向白厅吐露实情，克拉拉的火漆原档与迈克罗夫特的暗哨将瞬间倾覆整张长桌，证明回头即死。"
+    },
+    {
+      "term": "单线深渊与五方闭环",
+      "category": "暗影秩序",
+      "protagonist_note": "无论是与夏洛蒂独守221B七分溶液，还是与朱迪丝困于地下无光暗室，皆会被外界的舆论与警署碾碎；唯有同时扣死五枚信物，才能形成不可拆解的共犯闭环。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L52_S03_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年一月一日，星期日，正午十二点整。伦敦西郊私宅一楼密室会客厅。白昼雪光切开厚重窗帘缝隙，将橡木长桌劈成明暗两半，五枚信物并列在光带中央。",
+      "next": "L52_S03_SFX01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L52_S03_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "壁炉架上的黄铜座钟敲完第十二声，余音沉入厚绒地毯与门缝外的积雪。",
+      "next": "L52_S03_A001",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L52_S03_A001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手按住桌心那五枚信物，裹着磨损黑皮手套的左臂无力垂在身侧，指尖一动未动。",
+      "next": "L52_S03_T001",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L52_S03_T001",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "白厅那位大人物的元旦清账暂告退却，苏格兰场的结案火漆已经落印。可屋檐下的真正审判，此刻才刚刚开始。",
+      "next": "L52_S03_D001",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L52_S03_D001",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "正午已过，克劳。迈克罗夫特的马车刚驶出肯辛顿大道，他只给了我们不到四个钟头的喘息。",
+      "next": "L52_S03_D002",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L52_S03_D002",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "四个钟头足够伦敦下完一场新雪，也足够把这整整一年的暗账彻底算清。",
+      "next": "L52_S03_D003",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L52_S03_D003",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "我昨天夜里把草稿重读了两遍。每一处删改都像用钢笔刮开活人的皮肤，克劳，你真的认为这样就能收场？",
+      "next": "L52_S03_D004",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L52_S03_D004",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "医生小姐，你现在问这个未免太迟了。你的签名早就和火漆粘在一起，想撕下来只会连皮带肉。",
+      "next": "L52_S03_D005",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L52_S03_D005",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "苏格兰场地下库房的铁柜锁芯已经换过。除了我手里这把铜钥匙，连父亲都打不开那卷白教堂原档。",
+      "next": "L52_S03_A002",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L52_S03_A002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉双手交叠在光洁的膝头，无帽的长发垂落肩侧，望向我的目光发亮得近乎病态。",
+      "next": "L52_S03_D006",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L52_S03_D006",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "把你的眼神收一收，克拉拉。今天坐在这里的每个人，都没有替别人决定生死的资格。",
+      "next": "L52_S03_D007",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L52_S03_D007",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "除了你。别装得像个旁观的律师，吉迪恩。你右手按着五件东西，左袖空着半截，却想把我们全拴在一根绳子上。",
+      "next": "L52_S03_D008",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L52_S03_D008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那我就一件一件点清。银烟盒归你，夏洛蒂——它连着莱辛巴赫瀑布前被改写的那份证词，也连着大英帝国不能倒下的神像。",
+      "next": "L52_S03_D009",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L52_S03_D009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "钢笔尖和验尸副页归你，琼。白教堂那具尸体究竟怎么死的，只有你和我的良心清楚。",
+      "next": "L52_S03_D010",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L52_S03_D010",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "别提那具尸体……我发誓，每次闭上眼睛，我都能闻到福尔马林混着coal烟的味道。",
+      "next": "L52_S03_D011",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L52_S03_D011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别提那具尸体……我发誓，每次闭上眼睛，我都能闻到福尔马林混着煤烟的味道。",
+      "next": "L52_S03_D012",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L52_S03_D012",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "精准极了，克劳先生。不过你忘了补充一句：那些私信的抄本，昨天夜里刚被你调换了一半。",
+      "next": "L52_S03_D013",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L52_S03_D013",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "地下铁柜的铜钥匙归你，克拉拉。至于第五件——那张折成方块的巴塞尔票号暗码纸片，此刻正压在我的掌心正中。",
+      "next": "L52_S03_D014",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L52_S03_D014",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "刚才在门廊里，我听见楼下铜管里有极轻的呼吸声。你把莫里亚蒂教授关在地窖里，难道就不怕她随时反噬？",
+      "next": "L52_S03_SFX02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L52_S03_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "长桌侧角的黄铜传声筒传来两下清脆轻叩，节奏像钟摆般精准冰冷。",
+      "next": "L52_S03_D015",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L52_S03_D015",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "怕的从来不是地窖里的囚徒，华生医生。你们头顶的天花板只要还连着白厅，就没人真正安全。",
+      "next": "L52_S03_D016",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_cold"
+    },
+    {
+      "id": "L52_S03_D016",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "迈克罗夫特今天只是暂退。他喜欢等雪停以后，再把没算完的账本一页一页摊在太阳底下。",
+      "next": "L52_S03_D017",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L52_S03_D017",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "听见没有？连地底下的女皇都替我们算好了钟点。克劳先生，现在该你亮底牌了。",
+      "next": "L52_S03_T002",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L52_S03_T002",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "【裂隙低语】顺着壁炉热浪贴在耳畔。四双无帽的眼睛同时收紧——琼在等一个赎罪的借口，克拉拉在等一句独宠的诺言，夏洛蒂在测我究竟有多狠。",
+      "next": "L52_S03_D018",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L52_S03_D018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "在听你们表态之前，我先问一句。假如我此刻松开右手，把真相原封不动交给白厅，你们猜谁会先上纽盖特？",
+      "next": "L52_S03_D019",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L52_S03_D019",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "不……别说这种话！我已经把原卷偷出来了，你要是交出去，我就只能和父亲一起沉进泰晤士河！",
+      "next": "L52_S03_D020",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "L52_S03_D020",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "我不会害你们……可是我的手一直在抖，克劳。若迈克罗夫特先生真的追查尸检伪造，我宁愿自己去自首。",
+      "next": "L52_S03_D021",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L52_S03_D021",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "自首？琼，你太高估伦敦法官的慈悲了。他们只需要一个替罪羊，好让帝国体面地翻过这一页。",
+      "next": "L52_S03_D022",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L52_S03_D022",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "而我一旦被拉下水，皇家歌剧院的暗门、那些贵族的私信，一夜之间都会变成勒死我的绞索。",
+      "next": "L52_S03_D023",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_cornered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_cornered"
+    },
+    {
+      "id": "L52_S03_D023",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "最可笑的是，如果克劳真敢把我们交出去，白厅只会连他一块儿吊上绞刑架，连句谢辞都不会留。",
+      "next": "L52_S03_D024",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_cold"
+    },
+    {
+      "id": "L52_S03_D024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "既然都听明白了自己的价钱，那就把虚伪的退路全烧干净。桌上五枚信物，今天只剩一条路可走。",
+      "next": "L52_S03_C1",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L52_S03_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "长桌四侧的呼吸几乎同时凝住，壁炉余烬啪地爆开一点火星。面对琼的自首念头与全员紧绷的试探，该如何落下第一记重锤：",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "任由心底闪过一丝软弱，试探性地问众人：若向华生或白厅吐露半句实情，是否真能换来一条活路。",
+          "next": "L52_S03_C1_A01",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": 10
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 10
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": -5
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "以裸露右手重叩桌心五枚信物，冷声揭穿每人彼此攥着死穴的事实，断绝一切向白厅妥协的幻想。",
+          "next": "L52_S03_C1_B01",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "借【裂隙低语】直击琼的愧疚与克拉拉的独占欲，迫使全员连同传声筒那头一起闭嘴听令。",
+          "next": "L52_S03_C1_C01",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 5
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L52_S03_C1_A01",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "假如……我真愿意把当年的事写进供词，交给华生转呈白厅，是不是至少能保住你们当中几个人？",
+      "next": "L52_S03_C1_A02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L52_S03_C1_A02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "橡木餐椅在地板上骤然刮出刺耳锐响，像铁门落栓前的最后一声预警。",
+      "next": "L52_S03_C1_A03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L52_S03_C1_A03",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉脸色瞬间冷得像结霜的铁皮，右手猛地抽出袖中那叠盖着鲜红火漆的原件，直接拍在桌沿。",
+      "next": "L52_S03_C1_A04",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L52_S03_C1_A04",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "你想把我推回父亲身边？克劳先生，你敢松口半个字，我就在大门外替你点燃这份原档的抄本！",
+      "next": "L52_S03_C1_A05",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L52_S03_C1_A05",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "真愚蠢！白厅的暗哨此刻就藏在对街雪堆后面，你只要递出半页纸，撞开铁门的就不是邮差，是武装宪兵！",
+      "next": "L52_S03_C1_A06",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_cornered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_cornered"
+    },
+    {
+      "id": "L52_S03_C1_A06",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "迈克罗夫特从来不买半成品的忏悔。他会把你的供词拆成五份，刚好够给伦敦五个角落各挂上一副脚镣。",
+      "next": "L52_S03_C1_A07",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L52_S03_C1_A07",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "听见了么，吉迪恩？连你以为最柔软的绵羊，在闻到背叛的味道时，也会先一步亮出獠牙。",
+      "next": "L52_S03_C1_A08",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L52_S03_C1_A08",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "更何况，你真以为我父亲留下的那些旧人会让你活到开庭？从私宅到纽盖特的马车只要二十分钟。",
+      "next": "L52_S03_C1_A09",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L52_S03_C1_A09",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "我不要你去自首！那封伪造的验尸报告上有我的署名，你以为交出去是救我，其实是亲手把我送上绞架！",
+      "next": "L52_S03_C1_A10",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L52_S03_C1_A10",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "算错了，克劳。若你在最后一步露出仁慈，我的旧模型就会瞬间复位，而你连同整栋宅子都只配沦为注脚。",
+      "next": "L52_S03_C1_A11",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L52_S03_C1_A11",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "一八七九年冬天你逃过了白教堂的刀，却差点在一八八二年的元旦栽进自己编出来的善良里，何等可笑。",
+      "next": "L52_S03_C1_A12",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_cold"
+    },
+    {
+      "id": "L52_S03_C1_A12",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雪光猛地刺痛眼底。一瞬间，我仿佛看见泰晤士河畔纽盖特监狱阴湿的石墙，冰冷麻绳勒紧喉管，伦敦黎明没有一缕阳光。",
+      "next": "L52_S03_C1_A13",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L52_S03_C1_A13",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "冷汗浸透了领口。原来回头不是救赎，回头就是当场倾覆——克拉拉的火漆、迈克罗夫特的暗哨、莫里亚蒂的残算，哪一样都不会放过我。",
+      "next": "L52_S03_C1_A14",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L52_S03_C1_A14",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我缓缓吐出一口白雾，裸露的右手猛地覆在克拉拉拍出的火漆封袋上，把那股险些失控的寒意硬生生压回桌面。",
+      "next": "L52_S03_C1_A15",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L52_S03_C1_A15",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "刚才那句，只是替你们试试人心。看来没有人想回纽盖特吹河风——很好，我也不想。",
+      "next": "L52_S03_C1_A16",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L52_S03_C1_A16",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "……对不起，我刚才太激动了。只要你不赶我走，这份原件永远只听你一个人处置。",
+      "next": "L52_S03_C1_A17",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_shy"
+    },
+    {
+      "id": "L52_S03_C1_A17",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "记住这个教训，克劳。站在这个位置上，连假装软弱都是一种奢侈。",
+      "next": "L52_S03_M1",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L52_S03_C1_B01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我抬起裸露的右手，指节在五枚信物间逐一重叩，清脆声响盖过了窗外的风雪。",
+      "next": "L52_S03_C1_B02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L52_S03_C1_B02",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "白厅从来不做慈善。迈克罗夫特之所以在正午退却，是因为他找不到一条不会同时烧毁苏格兰场和王室体面的引线。",
+      "next": "L52_S03_C1_B03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L52_S03_C1_B03",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "换句话说，你们五个人各自握着彼此的脖子。谁先松手，死的一定是所有人。",
+      "next": "L52_S03_C1_B04",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L52_S03_C1_B04",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "精准得令人发指。把五个原本互相憎恨的女人绑成同一根船桨，这手腕可比莫里亚蒂体面多了。",
+      "next": "L52_S03_C1_B05",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L52_S03_C1_B05",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "体面？艾琳，你用错词了。他只是把勒死自己的绳索拆成五股，分别系在我们五个人的手腕上。",
+      "next": "L52_S03_C1_B06",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L52_S03_C1_B06",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这样绳子才不会断。夏洛蒂，你最懂力学，五根同时绷紧的细线，比一根麻绳更难被剪刀咬断。",
+      "next": "L52_S03_C1_B07",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L52_S03_C1_B07",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "……可我还是觉得冷。明明壁炉烧得这么旺，我却总觉得自己再也走不出这扇门了。",
+      "next": "L52_S03_C1_B08",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L52_S03_C1_B08",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "走不出去才好。医生小姐，外面全是想把我们拆吃入腹的豺狼，只有留在这张桌子边上才是安全的。",
+      "next": "L52_S03_C1_B09",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L52_S03_C1_B09",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "听起来像句牢房里的祷词，雷斯垂德小姐。不过这一次，你的算术倒是没有出错。",
+      "next": "L52_S03_C1_B10",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_cold"
+    },
+    {
+      "id": "L52_S03_C1_B10",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "只要迈克罗夫特还顾忌体面，这栋私宅就是全伦敦最坚固的堡垒。前提是，里面的人不许先内讧。",
+      "next": "L52_S03_C1_B11",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L52_S03_C1_B11",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "理性的铁箍已经套死。夏洛蒂明白，艾琳清楚，克拉拉甘之如饴，连琼的反抗也只剩下无力的颤音。",
+      "next": "L52_S03_M1",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L52_S03_C1_C01",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我放任【裂隙低语】顺着壁炉干燥的热浪漫开，像无形的针尖，轻轻挑动每一处尚未结痂的伤口。",
+      "next": "L52_S03_C1_C02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L52_S03_C1_C02",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "琼，你不是想赎罪，你只是害怕独自承担谎言。如果真让你去自首，你第一个舍不得连累的就是对面的夏洛蒂。",
+      "next": "L52_S03_C1_C03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L52_S03_C1_C03",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼·华生的肩头微微一震，下唇咬出浅白痕迹，那双原本试图强撑正直的眼眸瞬间失了焦距。",
+      "next": "L52_S03_C1_C04",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_blush"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_blush"
+    },
+    {
+      "id": "L52_S03_C1_C04",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "别……别再说了。我知道我早就不干净了，从我在验尸单上落笔的那一刻起就再也洗不白了。",
+      "next": "L52_S03_C1_C05",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L52_S03_C1_C05",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "而你，克拉拉。你怕的也不是父亲上绞架，你怕的是这张桌子上，我的目光停在别人身上太久。",
+      "next": "L52_S03_C1_C06",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L52_S03_C1_C06",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "您……怎么什么都看得穿？我只是想替您守住那把铁柜钥匙，只要您别扔下我，我什么都听您的。",
+      "next": "L52_S03_C1_C07",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "L52_S03_C1_C07",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "至于你，艾琳。你以为自己握着全伦敦贵族的把柄，其实你最怕的，是失去舞台后连一个肯为你掩门的人都没有。",
+      "next": "L52_S03_C1_C08",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L52_S03_C1_C08",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "……够了，克劳先生。今天你已经拆穿得够多了，再说下去，连我都要怀疑自己是不是被你提前买断了。",
+      "next": "L52_S03_C1_C09",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_cornered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_cornered"
+    },
+    {
+      "id": "L52_S03_C1_C09",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "有意思。连我自己都没能这么干净地剥开她们的防线。吉迪恩，你这双看不见的脏手，简直比手术刀还锋利。",
+      "next": "L52_S03_C1_C10",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L52_S03_C1_C10",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "够了……别再用那种语气说话了。连铜管里的风声，都像被你按在掌心里揉碎了一样。",
+      "next": "L52_S03_C1_C11",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L52_S03_C1_C11",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "楼上四双眼睛低垂下去，连地窖那头也传来了极轻微的喘息。恐惧一旦精准，就比任何锁链都牢固。",
+      "next": "L52_S03_M1",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L52_S03_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "午后两点整，窗外雪光渐渐转为青灰。壁炉里的煤块塌落一角，橘红火舌舔过壁炉架上的银质烛台。",
+      "next": "L52_S03_M1_D01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L52_S03_M1_D01",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "楼上的喧闹可以停一停了。克劳，你刚才把五个人的退路都堵死了，可你有没有算过另一道题？",
+      "next": "L52_S03_M1_D02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_cold"
+    },
+    {
+      "id": "L52_S03_M1_D02",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "说来听听，教授。你地窖里的炭笔大概又算出了新变数。",
+      "next": "L52_S03_M1_D03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L52_S03_M1_D03",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "一个男人同时攥住五把锋利的刀，只要有一把偏了半寸，就会割断他自己的咽喉。你为什么不挑最省力的那一把？",
+      "next": "L52_S03_M1_D04",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L52_S03_M1_D04",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "她是在替自己试探呢，吉迪恩。或者，是在替我试探。",
+      "next": "L52_S03_M1_D05",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L52_S03_M1_D05",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "喔，这话可太有意思了。克劳先生，如果今天这座私宅只能留下一个人陪你熬过余生，你会把谁的信物推回火炉？",
+      "next": "L52_S03_M1_D06",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L52_S03_M1_D06",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "不管留谁，只要我还在，苏格兰场的铁门就不会开。就算您只把我当作看门狗，我也认了。",
+      "next": "L52_S03_M1_D07",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L52_S03_M1_D07",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "别被她们挑拨了，克劳。我们之间明明还有更体面的解决法——哪怕只是选一个最不危险的平衡。",
+      "next": "L52_S03_M1_A01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L52_S03_M1_A01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂缓缓前倾身子，壁炉火光在她深灰色的瞳孔里跳动，室内无帽的轮廓冷冽得像一把出鞘的细剑。",
+      "next": "L52_S03_M1_D08",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L52_S03_M1_D08",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "别躲闪我的目光，吉迪恩。你我都很清楚，如果今晚只剩贝克街的炉火和七分溶液，我一样能陪你烂在雾里。",
+      "next": "L52_S03_M1_SFX01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L52_S03_M1_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "黄铜传声筒里发出一声极轻的吸气，像地底深处的冰面突然开裂。",
+      "next": "L52_S03_M1_D09",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L52_S03_M1_D09",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "夏洛蒂，你连这种话都说得出口……而克劳，你难道忘了昨晚在无光暗室里，是谁把最后的暗码放在你的右掌心？",
+      "next": "L52_S03_M1_D10",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L52_S03_M1_D10",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "听听，两位大天才为了争一只残了左手的乌鸦，连彼此的体面都顾不上了。克劳先生，你现在一定很得意吧？",
+      "next": "L52_S03_M1_D11",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_seductive"
+    },
+    {
+      "id": "L52_S03_M1_D11",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "得意是给蠢人留的。我现在算的，是究竟该舍弃哪一方，还是把五个人彻底锁死在同一个屋檐下。",
+      "next": "L52_S03_M1_D12",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L52_S03_M1_D12",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "在落子之前，你先回答我一个问题。莱辛巴赫瀑布那场戏，你把我和她送上悬崖边，自己却提前在瑞士银行换了钥匙——你真觉得那是唯一解法？",
+      "next": "L52_S03_M1_D13",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L52_S03_M1_D13",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "夏洛蒂，你到现在还不肯承认么？如果你和我真的照旧规则决斗，倒下去的只会是我，而迈克罗夫特随后就会把你关进白厅的玻璃柜。",
+      "next": "L52_S03_M1_D14",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_cold"
+    },
+    {
+      "id": "L52_S03_M1_D14",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "正是如此。瀑布上的巅峰对决只属于你们两位天才，我不过是在开场前，把悬崖底下的接应网提前扯断了一根。",
+      "next": "L52_S03_M1_D15",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L52_S03_M1_D15",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "所以……从贝克街那一包烟膏开始，到达特穆尔沼泽的火光，再到今天这五枚信物，全都是你一笔一笔凑出来的？",
+      "next": "L52_S03_M1_D16",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L52_S03_M1_D16",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "琼，别把自己说得像个无辜的过路人。你在伪造验尸报告时手没有抖，艾琳在歌剧院暗门后听墙角时耳朵没有红，克拉拉偷走首份原档时更没有回头。",
+      "next": "L52_S03_M1_D17",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L52_S03_M1_D17",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "说得好。我最讨厌把野心包装成受难的人。我留在这张桌子边上，是因为这里比任何伯爵的沙龙都刺激，也比任何舞台都安全。",
+      "next": "L52_S03_M1_D18",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L52_S03_M1_D18",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我也一样。从前我在父亲的影子底下连大声说话都不敢；可只要帮您锁住那扇铁门，整个伦敦的秘密都得绕着我们走。",
+      "next": "L52_S03_M1_D19",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L52_S03_M1_D19",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "……我只是不忍心看夏洛蒂掉进泥潭，也不忍心看这座城市真的失控。如果必须有人站在阴影里替光明擦拭血迹，那我就认命吧。",
+      "next": "L52_S03_M1_D20",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_blush"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_blush"
+    },
+    {
+      "id": "L52_S03_M1_D20",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "多么荒唐的平衡啊。五个原本站在完全不同象限的人，最后竟被一个残废了左手的男人用同一套误差公式锁死在了这里。",
+      "next": "L52_S03_M1_D21",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L52_S03_M1_D21",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "荒唐？不，朱迪丝，这才是伦敦唯一合理的解。只有足够脏的底盘，才能托住足够体面的传说。",
+      "next": "L52_S03_M1_D22",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L52_S03_M1_D22",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "既然每一个人都已经替自己找到了留下来的理由，那么接下来，就是替这场终极分歧画下句号的时候了。",
+      "next": "L52_S03_M1_T01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L52_S03_M1_T01",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "桌上的五枚信物忽然变得烫手。这是整盘棋最险的一道分水岭——退一步，是单线孤注一掷的深渊；进一步，才是把五位女主彻底焊死的暗影闭环。",
+      "next": "L52_S03_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L52_S03_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂的执拗与朱迪丝的低语隔着地板同时拉扯，艾琳、琼与克拉拉屏息等待落子。面对这道终极分岔，我决定：",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "假想推开其余四枚信物，只握紧夏洛蒂的银烟盒，凝视与她独守贝克街七分溶液与炉火共沉的孤局。",
+          "next": "L52_S03_C2_A01",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "flag",
+              "flag_id": "FLAG_DARTMOOR_EVIDENCE_BURNED",
+              "op": "set",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "假想封死一楼大厅所有门窗，独自踏下石阶，只守着地下无光暗室里破碎依附的朱迪丝渡过余生。",
+          "next": "L52_S03_C2_B01",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "flag",
+              "flag_id": "FLAG_JUDITH_CAPTIVE_CELLAR",
+              "op": "set",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "拒绝任何半途而废的舍弃，用裸露右手同时扣死五枚信物，将五人的理性、算力、史笔、情报与警权焊成死环。",
+          "next": "L52_S03_C2_C01",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "flag",
+              "flag_id": "FLAG_SWISS_KEY_SWAPPED",
+              "op": "set",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L52_S03_C2_A01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我的右手缓缓移开其余四枚信物，指尖停在夏洛蒂那只刻着暗纹的银烟盒上。",
+      "next": "L52_S03_C2_A02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L52_S03_C2_A02",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "如果真把其余四个人的筹码全撇清，只留你和我回到贝克街二百二十一号B室，会是什么光景？",
+      "next": "L52_S03_C2_A03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L52_S03_C2_A03",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "煤烟、小提琴、七分溶液，还有窗外永远散不开的黄雾。你替我挡掉脏活，我替你瞒住伦敦。",
+      "next": "L52_S03_C2_A04",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L52_S03_C2_A04",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "我们会在同一个壁炉边慢慢腐烂，直到你的左臂再也抬不起来，直到我的眼睛再也分辨不出善恶。",
+      "next": "L52_S03_C2_A05",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L52_S03_C2_A05",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "达特穆尔沼泽那晚烧掉的证据会一直冒烟。可只要你坐在我右手边，我就不会去数窗外又少了谁。",
+      "next": "L52_S03_C2_A06",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L52_S03_C2_A06",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "听起来真浪漫。可惜一旦少了我替你封住歌剧院的嘴，不出半个月，白厅的讣告就会贴满你们的门廊。",
+      "next": "L52_S03_C2_A07",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L52_S03_C2_A07",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "夏洛蒂……如果你真和她孤身守在一起，谁来替你们写下让大众相信的漂亮故事呢？",
+      "next": "L52_S03_C2_A08",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L52_S03_C2_A08",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "而且我不会答应被丢在门外的！就算您不要我了，我也会死死抱住苏格兰场的铁门不放。",
+      "next": "L52_S03_C2_A09",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "L52_S03_C2_A09",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "看见了么，夏洛蒂？单线共生不过是一座更小的棺材，连呼吸都嫌拥挤。",
+      "next": "L52_S03_C2_A10",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L52_S03_C2_A10",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我收回指尖。贝克街的孤火虽烈，却终究会被外界的雪风吹熄。只有把整座屋子的人全留下来，火才能一直烧下去。",
+      "next": "L52_S03_C2_A11",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L52_S03_C2_A11",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "放心，夏洛蒂。我从不做亏本买卖，也不会把你独自困在那种冷清的棺材里。",
+      "next": "L52_S03_C2_A12",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L52_S03_C2_A12",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "我就知道你会这么回答。你这个人，贪婪得从来不肯放过任何一枚好棋子。",
+      "next": "L52_S03_M2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L52_S03_C2_B01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把视线从四张脸庞上移开，低头望向桌角那截泛着幽光的黄铜传声筒。",
+      "next": "L52_S03_C2_B02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L52_S03_C2_B02",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "如果我干脆封死一楼所有窗户，把外面的一切噪音全关在雪地里，只守着地窖里那一盏暖灯呢？",
+      "next": "L52_S03_C2_B03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L52_S03_C2_B03",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "记忆一瞬沉入无光暗室：微弱煤油灯光圈里，永失礼帽的朱迪丝靠着石壁，指尖攥着折断的炭笔，破碎却安静地依附着我。",
+      "next": "L52_S03_C2_B04",
+      "background": "CG_05_02_cellar_shattered_queen",
+      "background_path": "res://assets/cgs/CG_05_02_cellar_shattered_queen.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L52_S03_C2_B04",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "……如果你真的下来了，就别再提莱辛巴赫，也别再提瑞士票号。我只想听你用右手翻开账本的声音。",
+      "next": "L52_S03_C2_B05",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L52_S03_C2_B05",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "我可以把余生所有的方程都写在一张纸上，只要那盏暖灯不灭，我就再也不逃了。",
+      "next": "L52_S03_C2_B06",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L52_S03_C2_B06",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "外面的伦敦太吵，也太脏。只有在这间没有日光的石室里，误差才会永远归零。",
+      "next": "L52_S03_C2_B07",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_cold"
+    },
+    {
+      "id": "L52_S03_C2_B07",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "荒谬！你敢把她独自藏进地底，不出三天，她那颗脑子就会把整栋私宅变成只属于你们两个人的坟墓！",
+      "next": "L52_S03_C2_B08",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L52_S03_C2_B08",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "而且克劳先生，一旦楼上的笔墨与警署失控，哪怕你把铁门焊死，掘墓人也会从头顶敲碎你的石板。",
+      "next": "L52_S03_C2_B09",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L52_S03_C2_B09",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我绝不允许您一直待在地下！地窖里没有阳光，只有那个女人——您要是只看她，我就把通风口全封上！",
+      "next": "L52_S03_C2_B10",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L52_S03_C2_B10",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "无光暗室的依附确实令人着迷，可没有楼上四道铁闸护持，那盏暖灯不过是风中的残烛。我不能只守住地窖，我要的是整座私宅。",
+      "next": "L52_S03_C2_B11",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L52_S03_C2_B11",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "暖灯会一直亮着，朱迪丝。但一楼的门也绝不会封死——因为外面那片雾都，还需要她们替我们守着。",
+      "next": "L52_S03_M2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L52_S03_C2_C01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我张开裸露的右手五指，将长桌中央并列的五枚信物一次性全部压在掌心之下，稳稳向内收拢半寸。",
+      "next": "L52_S03_C2_C02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L52_S03_C2_C02",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哪一把刀我都不会扔。你们以为五个人会割断我的咽喉，可我要的是你们五个互相卡住死角，连一根头发丝都漏不出去。",
+      "next": "L52_S03_C2_C03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L52_S03_C2_C03",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "夏洛蒂，你守住推理与破案的王座，只要大英帝国还需要福尔摩斯，白厅就不敢掀翻这张桌子。",
+      "next": "L52_S03_C2_C04",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L52_S03_C2_C04",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "条件是，你这双脏手以后只能递给我一个人看。至于地窖里那位，别让她的炭笔比我先算出下一步。",
+      "next": "L52_S03_C2_C05",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L52_S03_C2_C05",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "朱迪丝，你留在地窖里守住瑞士暗码与金融算力。你的模型曾经算错我一次，往后余生，它只许替我修正误差。",
+      "next": "L52_S03_C2_C06",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L52_S03_C2_C06",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "成交。前提是暖灯常明，以及每周三夜里，你要亲自把伦敦最新的报纸和账册带下石阶。",
+      "next": "L52_S03_C2_C07",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_cold"
+    },
+    {
+      "id": "L52_S03_C2_C07",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "琼，你握着那支决定后世记忆的史笔。所有见不得光的血迹与灰烬，都在你的稿纸上洗成光明正大的传奇。",
+      "next": "L52_S03_C2_C08",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L52_S03_C2_C08",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "我答应你……只要你别再让我看见第二具无名尸体，我可以替你写一辈子体面的谎话。",
+      "next": "L52_S03_C2_C09",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L52_S03_C2_C09",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "艾琳，歌剧院后台与社交界的耳朵全归你管。凡是白厅放出来的风声，必须在传到街角前先经过你的耳膜。",
+      "next": "L52_S03_C2_C10",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L52_S03_C2_C10",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "荣幸之至，我的共犯先生。不过既然共享情报网，你偶尔也得让我分走你一点独占的时间。",
+      "next": "L52_S03_C2_C11",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_seductive"
+    },
+    {
+      "id": "L52_S03_C2_C11",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "最后是你，克拉拉。苏格兰场的地下铁柜和结案火漆，永远只认你这一把铜钥匙。",
+      "next": "L52_S03_C2_C12",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L52_S03_C2_C12",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "是……我这条命和父亲的警徽，都已经焊死在您的手心里了。谁敢多看一眼档案，我就让她消失在档案里。",
+      "next": "L52_S03_C2_C13",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L52_S03_C2_C13",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "听上去真像一场精密的合谋。吉迪恩，连我都忍不住想看看，这套秩序究竟能撑到哪一年。",
+      "next": "L52_S03_C2_C14",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L52_S03_C2_C14",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "只要五个人的利益函数始终保持同向，这个闭环在理论上就没有自毁的奇点。",
+      "next": "L52_S03_C2_C15",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L52_S03_C2_C15",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "前提是中间那位执掌天平的人，别在某个无聊的冬夜里先厌倦了自己搭起来的舞台。",
+      "next": "L52_S03_C2_C16",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L52_S03_C2_C16",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "我们每个人手里都握着彼此的秘密，可只有他一个人同时握着我们五个人的软肋。",
+      "next": "L52_S03_C2_C17",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L52_S03_C2_C17",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "这样反而最安心。只要您还站在这张桌子前，外面就算天塌下来也砸不到我们。",
+      "next": "L52_S03_C2_C18",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_shy"
+    },
+    {
+      "id": "L52_S03_C2_C18",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我不会厌倦，也不会松手。撑到我们所有人都不必再戴着帽子躲雾的那一天。",
+      "next": "L52_S03_C2_C19",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L52_S03_C2_C19",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "五枚信物严丝合缝地扣成了一只闭环。理性、算力、史笔、情报、警权——从今天起，没有哪一方能独自拆毁这座暗影私宅。",
+      "next": "L52_S03_M2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L52_S03_M2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "午后三点十五分。壁炉火势稍弱，窗帘缝隙里的雪光斜斜拉长，落在五枚静静相贴的信物上。",
+      "next": "L52_S03_M2_D01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L52_S03_M2_D01",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "五方分工已经落定，吉迪恩。可你别忘了，平衡之所以叫平衡，是因为最轻的一阵风也足以打破它。",
+      "next": "L52_S03_M2_D02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L52_S03_M2_D02",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "迈克罗夫特的元旦晚报清样随时会送到门口。一旦大众版本定稿，我们就再也没有修改台词的机会了。",
+      "next": "L52_S03_M2_D03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L52_S03_M2_D03",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "在清样送到之前，我们总该有一个共同的誓约。不是发给上帝的，是发给我们自己的。",
+      "next": "L52_S03_M2_D04",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L52_S03_M2_D04",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "只要您先开口，我第一个按上手印。",
+      "next": "L52_S03_M2_D05",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L52_S03_M2_D05",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "我也听着呢，克劳。给这座屋子一个收尾的句子吧。",
+      "next": "L52_S03_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_cold"
+    },
+    {
+      "id": "L52_S03_C3",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "五双视线从长桌四侧与黄铜传声筒后静静聚集过来。落定这最后的暗影誓约，应当采取何种姿态：",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "以冷峻如法典的口吻宣告：各自守住自己的黑暗领地，互不越界，违者由其余四人共同清算。",
+          "next": "L52_S03_C3_A01",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 5
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "用低沉微哑的声音应允：此身此宅永不倾覆，只要她们留在檐下，所有骂名与旧疤都由我一人背负。",
+          "next": "L52_S03_C3_B01",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L52_S03_C3_A01",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "规矩只有一条：各守其位，互不越界。谁若先替白厅递刀，剩下的四个人便有权先一步割断她的喉咙。",
+      "next": "L52_S03_C3_A02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L52_S03_C3_A02",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "冷血得像份合同。我喜欢这种不掺废话的条款。",
+      "next": "L52_S03_C3_A03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L52_S03_C3_A03",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "条款清晰，违约金昂贵。成交。",
+      "next": "L52_S03_C3_A04",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L52_S03_C3_A04",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "契约成立。我的签名已经留在巴塞尔那串数字里了。",
+      "next": "L52_S03_END_01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_cold"
+    },
+    {
+      "id": "L52_S03_C3_B01",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你们只管留在屋檐下，守住各自的体面与安稳。至于见不得光的血垢与骂名，从一八七九年冬天起就一直归我一人背着。",
+      "next": "L52_S03_C3_B02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L52_S03_C3_B02",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "……明明你才是把大家拉进暗处的人，为什么每次说这种话，都让人没法恨你。",
+      "next": "L52_S03_C3_B03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_blush"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_blush"
+    },
+    {
+      "id": "L52_S03_C3_B03",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我会永远陪您背着。不管多久，不管有多脏。",
+      "next": "L52_S03_C3_B04",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L52_S03_C3_B04",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "少装得像个殉道者，吉迪恩。你背得起，是因为我们都替你把最重的那一头抬住了。",
+      "next": "L52_S03_END_01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L52_S03_END_01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我松开右手，五枚信物安静地躺在雪光与橘红火光的交界线上，再也没有一个人伸手去碰。",
+      "next": "L52_S03_END_02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L52_S03_END_02",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "三点半了。该准备迎接迈克罗夫特那份“体面”的元旦晚报了。",
+      "next": "L52_S03_END_03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L52_S03_END_03",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "记住，从报纸落地的那一秒起，我们五个人的故事就只能有一套说法。",
+      "next": "L52_S03_END_SFX",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L52_S03_END_SFX",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "窗外的风雪声骤然沉厚，天色正朝着一八八二年的第一个黄昏跌落。",
+      "next": "L52_S03_T004",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L52_S03_T004",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "审判落下，五方闭环。绞刑架的影子被关在了厚重窗帘之外——现在，只等白厅把我们彻底抹白的那张报纸送上门来。",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦西郊私宅一楼密室会客厅长桌（联动地下无光暗室铜管传声筒，全员室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    }
+  ]
+}

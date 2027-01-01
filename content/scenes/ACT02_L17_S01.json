@@ -1,0 +1,2047 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT02_L17_S01",
+  "volume_id": "ACT02_LOOP17",
+  "title": "221B客厅：烟雾与断弦的晨间冲突",
+  "source_file": "loop_17_v2_fixed.json",
+  "source_drive_id": "1u6GwNa6TjQTsxovtCIpTpz-YZZwZkLgo",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L17_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+  "prev_scene": "ACT02_L16_S05",
+  "next_scene": "ACT02_L17_S02",
+  "historical_date": "1881年11月28日 09:30–11:20",
+  "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+  "bgm_id": "bgm_221b_opium_haze_tension",
+  "tooltips": [
+    {
+      "term": "崩断马尾的小提琴弓",
+      "category": "关键道具",
+      "protagonist_note": "夏洛蒂往常越是焦躁，琴声越是冷冽精准；如今连琴弓都被她生生拉断在冷炉边，足见芬奇之死把她的神经绷到了什么地步。"
+    },
+    {
+      "term": "被锁进诊箱的七分溶液",
+      "category": "心理博弈",
+      "protagonist_note": "华生以为带走针筒就能救她，却不知强行夺走止痛阀只会让夏洛蒂把满腔怒火与失温的恐慌全数推向更暗的出口。"
+    },
+    {
+      "term": "石炭酸与甜腻烟土味",
+      "category": "环境细节",
+      "protagonist_note": "医生的消毒水盖不住烟土的焦甜，正如体面的道德劝慰盖不住理性失灵后的血腥寒意。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L17_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十一月二十八日，周一，上午九点三十分。贝克街的灰黄冬雾死死压在砖墙上，像一层洗不掉的煤灰。",
+      "next": "L17_S01_SFX01",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L17_S01_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "街角传来马车铁轮碾过湿砖的闷响，两百二十一号乙的黑色木门在寒风里透出阴沉气息。",
+      "next": "L17_S01_N002",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L17_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手压低黑色丝绸高礼帽檐，避开门口滴落的煤烟冰水；残废左手垂在磨损黑羊皮手套里纹丝不动，只抬右手叩响了冰凉的铜环。",
+      "next": "L17_S01_N003",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L17_S01_N003",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "凌晨三点四十离开时，她正仰头盯着书柜顶层那只胡桃木匣。才过了不到六个钟头，不知那把锁拧开了没有。",
+      "next": "L17_S01_N004",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L17_S01_N004",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "托马斯·芬奇死在新门监狱的消息今早刚登进《晨邮报》边栏，几行铅字就盖住了一条冤魂，可那道血口子却留在了二楼客厅。",
+      "next": "L17_S01_SFX02",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L17_S01_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门栓响动，二楼楼梯口飘下一股浓烈甜腻的焦苦烟味，夹杂着刺鼻的石炭酸气息。",
+      "next": "L17_S01_N005",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L17_S01_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我推门迈入玄关，立刻用右手摘下黑色高礼帽挂上铜钩，顺手理平大衣前襟，轻步踏上吱呀作响的木梯。",
+      "next": "L17_S01_N006",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "上午九点半的二楼客厅竟将厚重窗帘拉得严严实实。惨白烟雾在壁灯余晕里翻涌，浓烈焦甜味几乎令人窒息。",
+      "next": "L17_S01_N007",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L17_S01_N007",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "书柜顶层那只深胡桃木匣已敞开在边桌上，银质注射器闪着寒光；壁炉冰冷的石砖边，横着一把马尾崩断的小提琴弓。",
+      "next": "L17_S01_N008",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L17_S01_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生未戴圆帽，深褐发丝凌乱贴在额角，她紧握那支银质针筒与棕色小瓶，胸口剧烈起伏，眼眶泛红。",
+      "next": "L17_S01_N009",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L17_S01_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂未戴猎鹿帽，长黑发散落在皱巴巴的深灰睡袍领口，苍白手背青筋凸起，冷冷盯着华生手里的针筒。",
+      "next": "L17_S01_N010",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L17_S01_N010",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "把烟斗也放下，夏洛蒂！你从昨天傍晚到现在滴水未进，脉搏快得像随时会停跳，你还敢把烟土和七分溶液混着用？！",
+      "next": "L17_S01_N010A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L17_S01_N010A",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你看看自己左腕内侧！旧针孔还没消肿，天亮前你又扎了两针！刚才我冲进来的时候，屋里全是焦糊味，你连琴弓都拉断在壁炉边了！",
+      "next": "L17_S01_N011",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L17_S01_N011",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "还给我，琼。你的解剖学知识应该告诉你，人在极度厌恶自己大脑的时候，需要一点足够锋利的化学物来切断噪音。",
+      "next": "L17_S01_N011A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L17_S01_N011A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "至于那把琴弓，是凌晨五点弦轴自己滑脱的。帕格尼尼的随想曲都压不住我耳边那阵铁门合拢的回声，断了反倒清净。",
+      "next": "L17_S01_N012",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L17_S01_N012",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "那不是切断噪音，那是在谋杀你自己的心脏！昨晚从新门监狱回来你就把自己锁在烟雾里——你究竟要把自己折磨成什么样才肯罢休？",
+      "next": "L17_S01_N013",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L17_S01_N013",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "折磨？琼，你刚才出门买早报的时候，有没有看见第三版角落那四行铅字？“书记员托马斯·芬奇畏罪自尽于新门监狱”。",
+      "next": "L17_S01_N014",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L17_S01_N014",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "前天我还在推演他到底怎么绕过奇布保险柜的暗码，结果法警连尸检都没做完，就把他的名字划掉了。多干净，多省事！",
+      "next": "L17_S01_N015",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L17_S01_N015",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "那不是你的错！是有人蓄意在考德威尔书房的窗台暗缝里动了手脚，是新门监狱里藏着买通狱卒的杀手——你当时也是被那半枚袖扣蒙蔽了！",
+      "next": "L17_S01_N016",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L17_S01_N016",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "被蒙蔽？哈……多体面的开脱，华生医生。我站在波街治安法庭的证人席上，亲口向法官保证那三毫米的虎口压痕绝无误差！",
+      "next": "L17_S01_N016A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L17_S01_N016A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "我甚至当庭讥讽了你的仁慈！现在好了，伦巴第街的票据行照常开门放贷，你笔下这位无所不能的名侦探，亲手替真凶系紧了绞索。",
+      "next": "L17_S01_N017",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L17_S01_N017",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "听清楚了，琼——你的良心救不活芬奇，我的推理同样杀了人。我们俩坐在这间屋子里，谁也没比新门监狱的绞刑吏干净多少。",
+      "next": "L17_S01_N017A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L17_S01_N017A",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你怎么能把我们一起比作绞刑吏！从劳里斯顿花园那晚起，我陪你走过多少条暗巷，你明明比谁都在乎真相，现在却拿这种刀子一样的话往我心口捅！",
+      "next": "L17_S01_N017B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L17_S01_N017B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "因为我受够了你那双充满怜悯的眼睛！琼，你每一次用那种看病人的目光看着我，都在提醒我波街法庭上我有多愚蠢、多狂妄！",
+      "next": "L17_S01_N017C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L17_S01_N017C",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "那不是怜悯，是担心！如果你连我也推开，这栋房子里还有谁能拉住你？难道指望那些黑市来的药水吗？",
+      "next": "L17_S01_N018",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L17_S01_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生脸色骤然惨白，攥着针筒的指节发出轻微咯响，仿佛被那句冰冷刺语生生扎穿了胸口。",
+      "next": "L17_S01_N019",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L17_S01_N019",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "好一把见血封喉的刀。我什么都还没说，她自己就先拿最锋利的逻辑把唯一拉着她的医生往门外推了。",
+      "next": "L17_S01_N020",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L17_S01_N020",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……克劳先生？你什么时候站到门口的？客厅里全是烟，你进来也不先敲门吗？",
+      "next": "L17_S01_N021",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L17_S01_N021",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我垂下眼帘，单用右手将提着的牛皮纸袋轻轻搁在门边矮柜上，戴黑手套的左手稳稳贴在身侧。",
+      "next": "L17_S01_N022",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "冒昧打扰，华生医生，福尔摩斯小姐。楼下哈德森太太去菜市了，门没锁，我是按昨夜的约定来候着苏格兰场的票据副本。",
+      "next": "L17_S01_N023",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_N023",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "票据副本？雷斯垂德警长还没派人送来。倒是你，克劳先生——昨晚凌晨三点多才离开，今早又这么准时踩着烟雾上门，真是殷勤得过分。",
+      "next": "L17_S01_N023A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L17_S01_N023A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "吃人饭就得守人约，华生医生。我顺路还买了一份今早的《晨邮报》和两块热燕麦饼，怕二位忙得顾不上早饭。",
+      "next": "L17_S01_N024",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_N024",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "别冲他撒气，琼。是我让他十点前过来的。另外，把我的针筒放回胡桃木匣里，你无权没收我的私人物品。",
+      "next": "L17_S01_N025",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L17_S01_N025",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "绝不！只要我还是你的医生，今天这支针筒和这瓶七分溶液我就必须带走锁进诊所药柜！夏洛蒂，你看看你现在的脸色，连站都快站不稳了！",
+      "next": "L17_S01_N026",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L17_S01_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生手腕一转，强硬地将银针筒与棕色溶液瓶塞进敞开的黑色诊箱，啪地一声扣紧了黄铜搭扣。",
+      "next": "L17_S01_N027",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L17_S01_N027",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "锁进诊所？你以为锁走一只玻璃瓶，就能锁住我脑子里反复回放的法庭证词吗？还是说，你怕我毁了你笔下那个完美无瑕的名侦探形象？",
+      "next": "L17_S01_N028",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L17_S01_N028",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "夏洛蒂！你怎么能说出这种话……我写那些记录，从来不是为了把你供在神坛上，我只是不想眼睁睁看着你把自己烧成灰！",
+      "next": "L17_S01_N029",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L17_S01_N029",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "空气已经绷到极限。华生满腔道德焦虑，夏洛蒂浑身尖刺与失温颤抖——这时候我递出的每一句话，都会决定裂缝往哪边裂。",
+      "next": "L17_S01_C1",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生与夏洛蒂针锋相对，空气里弥漫着刺鼻烟土与石炭酸味，我该如何开口介入？",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "假意替华生说话，却顺手往夏洛蒂的自尊伤口里再拧半圈。",
+          "next": "L17_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷淡替夏洛蒂解围，暗指诊所里的温情药方压不住真正的血案反噬。",
+          "next": "L17_S01_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "低眉顺眼地提起伦巴第街清算行的脏账，把火气引向幕后黑手。",
+          "next": "L17_S01_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L17_S01_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我往前迈了半步，右手在身前轻轻摊开，摆出一副替医者着想的谦卑姿态。",
+      "next": "L17_S01_C1_A2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐，华生医生也是替您急坏了。您平日里从不失手，如今头一回栽在伪证手里，医生怕您受不住这份落差，才把药瓶收起来的。",
+      "next": "L17_S01_C1_A3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "“头一回栽在伪证手里”……说得好听，克劳。连你这种在东区泥沟里打滚的人，都知道这是我一辈子洗不掉的污点，可琼还指望我喝两杯热牛奶就睡着。",
+      "next": "L17_S01_C1_A3A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L17_S01_C1_A3A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我绝没有轻慢您的意思。只是医生看病讲究温和调养，哪明白侦探失手一次就像刀尖劈进骨头，没点烈药压着，怕是连眼皮都合不上。",
+      "next": "L17_S01_C1_A4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生，请你少在这里添油加醋！我从来没说过那是她洗不掉的污点，你这种貌似劝和的话，听着比烟雾还让人反胃。",
+      "next": "L17_S01_SFX03",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L17_S01_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我静静看了一眼壁炉边那把断了马尾的琴弓，再转向面色紧绷的华生，嗓音平直无波。",
+      "next": "L17_S01_C1_B2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S01_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，在战地医院里，您给疼得发疯的伤兵止痛时，会先劝他们讲道理吗？福尔摩斯小姐现在听见的，可比炮火更折磨人。",
+      "next": "L17_S01_C1_B3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S01_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你懂什么？！战地伤兵打的是医用吗啡，不是把高浓度溶液混着黑市烟土往血管里灌！克劳先生，你到底安的什么心，竟在这里纵容她自毁？",
+      "next": "L17_S01_C1_B3A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L17_S01_C1_B3A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我只是见过太多硬扛着不吃药、结果活活熬疯的人。您拿走针筒能保住她今早的心跳，却堵不住她今晚脑子里的审讯声。",
+      "next": "L17_S01_C1_B4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S01_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "够了，琼。他至少承认了我正疼得发疯，而你连承认我也会流血都不肯。",
+      "next": "L17_S01_SFX03",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L17_S01_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我微微欠身，右手摸了摸大衣内袋里的记事本，把视线落在茶几上散落的报童号外上。",
+      "next": "L17_S01_C1_C2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "两位息怒。托马斯·芬奇既然已经死了，伦巴第街清算行背后那伙人这会儿肯定在忙着擦屁股。屋里再吵下去，只会让暗处那些家伙多喘半天气。",
+      "next": "L17_S01_C1_C3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "听见了吗，琼？连一个跑腿的都知道清算行背后的人正在擦掉痕迹，可你却只盯着我手里那点用来提神的药水不放。",
+      "next": "L17_S01_C1_C3A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L17_S01_C1_C3A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生一片苦心，不过眼下最要紧的，确实是别让考德威尔案的线头全断在今天这场大雾里。",
+      "next": "L17_S01_C1_C4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我当然想抓住真凶！可如果你先把自己熬垮在这张扶手椅上，谁去拆穿那些躲在伦巴第街背后的毒蛇？",
+      "next": "L17_S01_SFX03",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L17_S01_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "壁炉架上的旧座钟沉闷敲响了十下，窗外雾气更浓，屋里却冷得像停尸间。",
+      "next": "L17_S01_M1",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L17_S01_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生深深吸了一口气，眼底闪过一丝彻底的无力，她弯腰拎起沉重的黑色诊箱。",
+      "next": "L17_S01_M2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L17_S01_M2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "圣巴塞洛缪医院的早班十点半开始，我有三个术后伤口必须亲自换药。夏洛蒂，针筒和溶液我带走了，烟斗你若非要抽，我也按不住你的手。",
+      "next": "L17_S01_M3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L17_S01_M3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "去吧，华生医生。医院里那些病人至少会乖乖听你的医嘱，不会像我一样满手血腥还不知悔改。",
+      "next": "L17_S01_M4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L17_S01_M4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……你明知道我不是那个意思。傍晚我下班前会去药房配一剂温和的溴化钾合剂，你今天至少喝半碗哈德森太太温在炉上的牛肉汤。",
+      "next": "L17_S01_M4A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L17_S01_M4A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "把门带上就行，琼。走廊里的冷风灌进来，比你的说教更让人头疼。",
+      "next": "L17_S01_M5",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L17_S01_M5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生走到门边，忽然停下脚步回头盯住我，目光锐利得带着一丝医者本能的警觉。",
+      "next": "L17_S01_M6",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L17_S01_M6",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生，我不管夏洛蒂托你去查什么账目。但她现在神智极度疲惫，如果你敢趁虚而入，从白教堂给她带半点见不得光的烟土进来——",
+      "next": "L17_S01_M7",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L17_S01_M7",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "哪怕雷斯垂德警长不管，我也会亲手把你轰出贝克街的大门。听明白了吗？",
+      "next": "L17_S01_M8",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L17_S01_M8",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生言重了。我只是个靠跑腿赚几先令的本分人，哪敢拿福尔摩斯小姐的身子开玩笑。您放心去医院值班吧，我绝不胡来。",
+      "next": "L17_S01_M9",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_M9",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生抿紧嘴唇，拉开客厅木门，在走廊衣架上取下深绿圆帽戴正系好带子，提着诊箱快步下了楼梯。",
+      "next": "L17_S01_SFX04",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L17_S01_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "楼下大门传来沉重的一声合拢，整栋二二一号乙瞬间堕入死寂。",
+      "next": "L17_S01_M10",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L17_S01_M10",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生一走，屋里最后一道挡风的道德篱笆也就撤干净了。瞧瞧这浓得化不开的烟雾，简直是为我量身定做的舞台。",
+      "next": "L17_S01_M11",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L17_S01_M11",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门关上后的十秒里，夏洛蒂始终没有抬头。她修长苍白的十指死死抠住旧皮扶手椅的边缘，指节发青，整个人微微打着寒颤。",
+      "next": "L17_S01_M12",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L17_S01_M12",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她忽然弯腰去捡壁炉边那半截断弓，指尖剧烈一抖，木柄啪嗒一声砸回灰冷的石砖上。",
+      "next": "L17_S01_M13",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L17_S01_M13",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "连一把琴弓都拿不稳了……克劳，你刚才站在门口，是不是觉得很可笑？",
+      "next": "L17_S01_M13A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L17_S01_M13A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "平日里我用三句话就能把苏格兰场的人训得抬不起头，如今却连把琼留在这间客厅里的本事都没有，反倒要靠你站在门边看笑话。",
+      "next": "L17_S01_M14",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L17_S01_M14",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我哪敢笑您，福尔摩斯小姐。人又不是生铁铸的机器，整整两天一夜没合眼，换作苏格兰场那帮大汉早就趴下了。",
+      "next": "L17_S01_M15",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_M15",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我缓步走近壁炉，单用右手拾起那截崩断马尾的琴弓，小心搁在茶几边沿，顺势扫过敞开的胡桃木匣。",
+      "next": "L17_S01_M15A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_M15A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生倒是心细，只收走了银针筒和七分溶液，却把匣子底层的烟土锡盒留在了桌上。不过那陈土受了潮，烧起来只剩苦呛味。",
+      "next": "L17_S01_M15B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_M15B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "她以为没收了针筒就能断了我的念头。可她不知道，真正压不住的不是烟瘾，是静下来之后脑子里那股发疯似的回响。",
+      "next": "L17_S01_M16",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L17_S01_M16",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不是没合眼。是只要我一闭眼，就能看见托马斯·芬奇在波街法庭上抓着被告席栏杆喊冤的样子——他指甲缝里全是廉价蓝黑墨水，根本没有半点黄铜镇纸的氧化绿锈。",
+      "next": "L17_S01_M17",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L17_S01_M17",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "我当时明明扫过他的手！可我脑子里全都是那半枚银袖扣的断口几何角度，我太迷信那枚物证了，迷信到直接忽略了他指尖的细节！",
+      "next": "L17_S01_M17A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L17_S01_M17A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您没忽略，只是对方算准了您只信硬物证的习惯。谁会想到，一只廉价的银袖扣能把全伦敦最锋利的眼睛引到死胡同里？",
+      "next": "L17_S01_M17B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S01_M17B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "……算准了我的习惯。克劳，如果连我引以为傲的演绎法都能被人当成提线木偶的丝线来扯，那我这十年到底在骄傲什么？",
+      "next": "L17_S01_M18",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L17_S01_M18",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "好敏锐的反扑。她哪怕在戒断与失眠的双重折磨里，脑子依然像濒死的野兽一样试图咬住真相的边角。",
+      "next": "L17_S01_M19",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S01_M19",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "可越是这样，她心口那道自我怀疑的裂缝就撕得越大。我能清晰闻到甜腻烟味底下那股失控的焦躁与寒意，正顺着她急促的呼吸往外涌。",
+      "next": "L17_S01_M20",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L17_S01_M20",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐，您现在翻来覆去复盘法庭上的三分钟，托马斯·芬奇也不会从停尸房里坐起来。真正该问的，是谁把那半枚袖扣塞进窗台暗缝的。",
+      "next": "L17_S01_M21",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S01_M21",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "当然是考德威尔的合伙人哈林顿背后那张网！那份失窃的素数编码欧陆债券清单，绝不是普通金融诈骗——它是暗网洗钱的总账索引。",
+      "next": "L17_S01_M22",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L17_S01_M22",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "雷斯垂德今早托人传话，说内政部压着伦巴第街清算行的底账不许翻查，只肯给我们一份删改过的公开副本。他们想把这案子连着芬奇的尸体一起埋进土里。",
+      "next": "L17_S01_M22A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L17_S01_M22A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "内政部的大老爷们要的是金融城明天照常敲钟，哪管一个死在牢里的书记员？所以那份删改过的公开副本，您看了也是白看。",
+      "next": "L17_S01_M22B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L17_S01_M22B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不，删改过的副本也有破绽。考德威尔遇害前七十二小时内，清算行有三笔不记名汇兑流向了泰晤士河下游的一家航运空壳行，数额全按素数拆零。",
+      "next": "L17_S01_M22C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L17_S01_M22C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "托马斯·芬奇一个连四十镑高利贷都还不起的小书记员，绝不可能调动下游码头的走私航线。我竟然直到昨晚才把这三条线拼在一起……",
+      "next": "L17_S01_M22D",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L17_S01_M22D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "伦巴第街的账面既被内政部钉死了，那家泰晤士河下游的航运空壳行，就是他们唯一露在水面上的换气口。",
+      "next": "L17_S01_M23",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S01_M23",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "明门封死就走暗沟，真金白银总得流进东区码头和黑市钱庄——您把空壳行的名头给我，我去替您撬线人的嘴。",
+      "next": "L17_S01_M24",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S01_M24",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂抬起布满血丝的浅灰眼睛，目光掠过我垂在身侧的黑羊皮手套，苍白唇瓣微微发颤。",
+      "next": "L17_S01_M25",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L17_S01_M25",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你想一个人去东区码头替我查清算行的暗桩？克劳，前年冬天你的左手就是在白教堂暗巷里废掉的，今天怎么突然不怕那群码头亡命徒了？",
+      "next": "L17_S01_M25A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L17_S01_M25A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "左手废了，正好逼着我用右手和脑子活下来。当年我兜里连六个便士都没有才挨的刀，如今兜里有金镑、手里有苏格兰场的风声，东区那帮人只会跟我讲价钱。",
+      "next": "L17_S01_M26",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S01_M26",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她警惕心还没死透，却已经没有力气自己披上大衣冲进东区寒雾了。只要理由够脏、够现实，她就会默许我代她伸手。",
+      "next": "L17_S01_C2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂眼底带着戒备与疲惫，我该用什么理由顺理成章地离开221B前往东区码头？",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "坦言为钱与自保：顺手去东区扫清芬奇案的残余线头，并替她寻几味气味极淡的安神药草。",
+          "next": "L17_S01_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "用冷酷的现实激她：苏格兰场的白手套摸不到泰晤士河底的脏钱，只能靠我这号人去撬线人的嘴。",
+          "next": "L17_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "低声安抚她的失温：让她留在屋里喘口气，东区黑市的脏活与安神草药都交给我去办。",
+          "next": "L17_S01_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L17_S01_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐，我从来不装圣人。芬奇案闹得这么大，东区那些跟我打过交道的杂碎怕被牵连，我得亲自去压住口风，免得引火烧身。",
+      "next": "L17_S01_C2_A2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "顺路嘛，我去老药贩那儿打听伦巴第街在码头的走水路子，再替您配一包不沾烟臭的安神药草——免得华生医生回来又发火。",
+      "next": "L17_S01_C2_A2A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L17_S01_C2_A2A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你不怕我在你背后算账，反倒先把自保和买卖摊在明面上说。克劳，你这张嘴倒比雷斯垂德那些假正经顺耳得多。",
+      "next": "L17_S01_C2_A2B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L17_S01_C2_A2B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "在您面前撒谎不是找死吗？我只赚该赚的利，顺手替您把东区那摊烂泥搅清楚。",
+      "next": "L17_S01_C2_A3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "……倒是坦白得令人讨厌。好吧，你这只唯利是图的老鼠，至少不会像琼那样拿道德来教训我。",
+      "next": "L17_S01_M30",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L17_S01_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "因为苏格兰场的警帽一进东区码头，所有水手都会闭嘴装哑巴。您现在这副模样也走不出贝克街，那些见不得光的账，只能靠金镑和恐吓去撬。",
+      "next": "L17_S01_C2_B2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S01_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "既然您想把伦巴第街背后那窝毒蛇连根拔起，就得容忍我用东区的规矩办事——顺便，我也替您带点能压住神经颤抖的烈性安神草。",
+      "next": "L17_S01_C2_B2A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L17_S01_C2_B2A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "东区的规矩……收买、恐吓、踩着暗沟里的泥浆往前爬。放在三天前，我绝不会允许我的案子里沾上半点这种手脚。",
+      "next": "L17_S01_C2_B2B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L17_S01_C2_B2B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "三天前托马斯·芬奇还活着，福尔摩斯小姐。规矩是赢家写的，对手先掀了桌子，您还端着茶杯讲礼节，只会再输一回。",
+      "next": "L17_S01_C2_B3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S01_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "用东区的规矩……好。去吧，克劳。只要能查出那份素数清单流向了哪条船，我不问你用了什么手段。",
+      "next": "L17_S01_M30",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L17_S01_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "外头冷雾湿得能拧出水，您连琴弓都握不住，这时候出门只会倒在半路。东区那些暗铺和码头酒馆我熟，我替您去跑这一趟。",
+      "next": "L17_S01_C2_C2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您在屋里烤烤火，别再碰那半凉的烟斗了。等黄昏前我带着码头上的实话和温和些的安神草回来，咱们再一笔一笔算清算行的账。",
+      "next": "L17_S01_C2_C2A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S01_C2_C2A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "连你也看出我连楼梯都走不稳了……哈，福尔摩斯竟然沦落到要一个东区线人叮嘱她留在屋里烤火。",
+      "next": "L17_S01_C2_C2B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L17_S01_C2_C2B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "猛兽舔伤口的时候，总得找个背风的洞躲半天。外头刮冷风的脏活交给我，您只管留着精神等天黑。",
+      "next": "L17_S01_C2_C3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "……我不需要你可怜，克劳。但你说得对，我此刻确实走不出这扇门。去吧，天黑之前回来见我。",
+      "next": "L17_S01_M30",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L17_S01_M30",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂缓缓靠回冰冷的皮椅背，闭上眼睛，长睫毛在惨白脸颊上投出颤抖的阴影。",
+      "next": "L17_S01_M31",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L17_S01_M31",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "记住，别让琼知道你替我去了东区黑市。还有……如果码头上有人提到伦巴第街的素数账本，别打草惊蛇，记下货船标记就行。",
+      "next": "L17_S01_M31A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L17_S01_M31A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您放心，我绝不会在华生医生面前露半个字口风。倒是要提醒您一句，炉子里的煤灰全凉透了，下午若觉得冷，好歹让哈德森太太添一铲新煤。",
+      "next": "L17_S01_M31B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_M31B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "连你也学起琼的口吻来叮嘱我添煤了吗？省省吧，克劳，办完正事早点回来比什么都强。",
+      "next": "L17_S01_M32",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L17_S01_M32",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "明白，福尔摩斯小姐。我右手记性一向很好，绝不会漏掉半个字。",
+      "next": "L17_S01_M33",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S01_M33",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我微微颔首，转身退出弥漫着甜腻烟雾的客厅，轻手轻脚带上木门。",
+      "next": "L17_S01_M34",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L17_S01_M34",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "走下玄关，我用右手取下挂钩上的黑色丝绸高礼帽扣在头顶，推开大门重新踏入贝克街冰冷的冬雾。",
+      "next": "L17_S01_M35",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L17_S01_M35",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生被她亲手气走，胡桃木匣已经打开，琴弓也断了。等下午我从东区带回那包烈性安神烟草和码头暗料，今夜这座理性神坛就该彻底塌进我手里了。",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦贝克街221B・门外雾巷至二楼紧闭窗帘的客厅",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    }
+  ]
+}

@@ -1,0 +1,1067 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L10_S03",
+  "volume_id": "ACT01_LOOP10",
+  "title": "221B客厅闪电锁铐",
+  "source_file": "loop_10_v2_fixed.json",
+  "source_drive_id": "1MQTsZH_mgr4Nnx5QFJw4KcjU3lZlJVKf",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L10_S03_N001",
+  "default_background": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+  "prev_scene": "ACT01_L10_S02",
+  "next_scene": "ACT01_L10_S04",
+  "historical_date": "1881年11月19日 23:10–23:55",
+  "location": "伦敦西区・贝克街221B门前至二楼客厅",
+  "bgm_id": "bgm_221b_lightning_arrest",
+  "tooltips": [
+    {
+      "term": "2704号四轮马车",
+      "category": "原著物证",
+      "protagonist_note": "杰斐逊·霍普在伦敦拉客谋生并追踪仇敌所驾马车的注册牌号。夏洛蒂靠贝克街小流浪汉的情报网锁定了这辆车，借“搬运重箱”将他请君入瓮。"
+    },
+    {
+      "term": "素数蜘蛛暗纹银袖扣",
+      "category": "暗网核心物证",
+      "protagonist_note": "我刚在哈利迪旅馆后巷拼着左臂撞裂从“清道夫”袖口硬拽下来的战利品。蛛网交点的微小素数刻痕，与莱姆豪斯码头的P-137筹码同源。"
+    },
+    {
+      "term": "室内摘帽的夏洛蒂",
+      "category": "人物细节",
+      "protagonist_note": "在221B客厅内，夏洛蒂绝不戴猎鹿帽，长发松散却眼神如冰。哪怕没了外出时的侦探盔甲，她扣下弹簧手铐的那一瞬间依旧快得像毒蛇出洞。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L10_S03_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十一月十九日，晚十一点十一分。贝克街221B昏暗的木楼梯间弥漫着潮湿煤烟与壁炉炭火的余温。",
+      "next": "L10_S03_N002",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S03_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我紧随杰斐逊·霍普沉重的靴声踏上第十七级橡木台阶，强忍左臂伤口渗血的抽痛，右手在兜里死死攥紧那枚素数蜘蛛暗纹银袖扣。",
+      "next": "L10_S03_SFX01",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L10_S03_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雾气里传来一声低沉的马匹响鼻，铁蹄在鹅卵石路面上焦躁地刨了两下。",
+      "next": "L10_S03_N003",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S03_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我在二楼门廊阴影里放轻脚步，借着虚掩门缝透出的暖黄煤气灯光，看见霍普魁梧的褐色背影正站在客厅地毯中央。",
+      "next": "L10_S03_N004",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S03_N004",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "他果然乖乖钻进了夏洛蒂的捕兽夹。左臂的血已经顺着粗呢袖管滑进黑皮手套腕口，绝不能在动手前滴在门廊地板上惊动这个亡命徒。",
+      "next": "L10_S03_N005",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S03_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我屏住呼吸贴紧门框阴影，虚掩的客厅橡木门内，立刻传来夏洛蒂平静得近乎慵懒的声音。",
+      "next": "L10_S03_SFX02",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L10_S03_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "陈旧的橡木台阶在靴底发出一声极轻的闷响，二楼客厅门缝里漏出淡黄的壁炉火光与低沉的交谈声。",
+      "next": "L10_S03_N006",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S03_N006",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "……辛苦你跑这一趟，车夫。那只棕色皮箱就在壁炉边，不知怎的，搭扣卡得太紧，我自己怎么也扣不牢。能麻烦你帮我把皮带拉紧搬下楼吗？",
+      "next": "L10_S03_N007",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L10_S03_N007",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "杰斐逊·霍普",
+      "text": "小事一桩，小姐。干我们这行的，搬箱子捆绳子最拿手。不过您这趟深更半夜赶去车站，按规矩可得多加两先令夜班急费。",
+      "next": "L10_S03_N008",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S03_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我屏住呼吸闪身踏入二楼客厅门廊，右手迅速摘下滴水的破软呢帽扣在门边帽架上。客厅里，夏洛蒂没戴猎鹿帽，长黑发垂在暗灰晨袍肩头，正侧身站在半敞的大皮箱旁。",
+      "next": "L10_S03_N009",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S03_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "穿褐色厚大衣、满脸风霜的杰斐逊·霍普正背对门口弯下腰，双手探向皮箱铜扣。壁炉阴影里，琼·华生没戴帽子，右手紧握左轮手枪隐在袖后，目光死死锁住霍普后背。",
+      "next": "L10_S03_N010",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S03_N010",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "两先令？不，霍普先生，今天这一趟的报酬，苏格兰场会替你连本带利地结清。",
+      "next": "L10_S03_SFX03",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L10_S03_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "咔嚓——一声清脆得令人牙酸的精钢弹簧锁舌咬合声炸响在客厅中央！",
+      "next": "L10_S03_N011",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S03_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "电光石火间，夏洛蒂不知从哪儿甩出一副寒光凛冽的弹簧手铐，借着霍普双手并拢拉皮带的刹那，闪电般扣死了他的双腕！",
+      "next": "L10_S03_N012",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L10_S03_N012",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "诸位，请允许我正式介绍——杰斐逊·霍普先生，劳里斯顿花园与哈利迪私人旅馆两起血字谋杀案的真凶！",
+      "next": "L10_S03_N013",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L10_S03_N013",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "杰斐逊·霍普",
+      "text": "什么鬼把戏？！滚开！你们这群伦敦的疯狗，放开我！",
+      "next": "L10_S03_SFX04",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S03_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "哗啦——红木茶几被一脚踹翻，瓷茶杯与烟灰缸砸在地毯上碎裂四溅！",
+      "next": "L10_S03_N014",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S03_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "霍普像一头骤然落网的荒原猛兽，哪怕双腕被精钢锁死，仍爆发出惊人的蛮力，猛地撞翻茶几，低头朝通往走廊的大门狂冲而来！",
+      "next": "L10_S03_N015",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S03_N015",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "别想跑！格雷格森，按住他的左肩！我来拧死他的胳膊！",
+      "next": "L10_S03_N016",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L10_S03_N016",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "格雷格森警长",
+      "text": "闭嘴雷斯垂德，老子比你先扑上来的！给我老实跪下，美国佬！",
+      "next": "L10_S03_N017",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S03_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一直埋伏在里屋门帘后的雷斯垂德与格雷格森同时暴起，两名身材结实的警长一左一右死死扑在霍普背上，三人在满地碎瓷片间扭作一团。",
+      "next": "L10_S03_N017A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L10_S03_N017A",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "按住了！格雷格森，看见没，手铐已经扣死，这可是我在你之前先锁住他脖颈的！",
+      "next": "L10_S03_N017B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L10_S03_N017B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "格雷格森警长",
+      "text": "放屁！要不是我先扫倒他的下盘，你这把老骨头早被他掀翻到壁炉里去了！",
+      "next": "L10_S03_N017C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S03_N017C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "两位警长，如果你们打算在我的地毯上继续争抢头功，我建议先把你们从尤斯顿车站抓错的那三个无辜车夫放出来。追踪2704号铜牌的是我手下的贝克街流浪儿，不是苏格兰场。",
+      "next": "L10_S03_N018",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L10_S03_N018",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "别动！再往前冲半步我就开枪打穿你的膝盖！——等等，克劳先生，你的左臂在滴血！",
+      "next": "L10_S03_N019",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L10_S03_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生举着韦伯利左轮稳稳对准霍普，余光却一眼扫见了我门廊边渗血的左袖，眉头瞬间拧紧。",
+      "next": "L10_S03_N020",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L10_S03_N020",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，先别管我这只废胳膊……嘘，都别出声，听门外！",
+      "next": "L10_S03_SFX05",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L10_S03_SFX05",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "咔……极轻、极克制的一声金属探针刮过铜锁芯的细响，贴着厚橡木门板外侧传来。",
+      "next": "L10_S03_N021",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S03_N021",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "该死！哈利迪旅馆后巷那个“清道夫”不止一个人！他同伙一路循着我的血迹摸上了十七级楼梯，正在门外试探锁舌！",
+      "next": "L10_S03_N022",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L10_S03_N022",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "左臂剧痛得像被人拿钝锯拉扯，根本使不上半分力气。我咬紧牙关侧过身，用右肩死死抵住门板，完好的右手猛地推死黄铜门闩！",
+      "next": "L10_S03_SFX06",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L10_S03_SFX06",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "哐当！黄铜门闩狠狠撞进锁槽，门外细微的撬锁声戛然而止。",
+      "next": "L10_S03_N023",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S03_N023",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "门外那位拿铁丝掏锁孔的朋友，我劝你把耳朵贴紧了听听——屋里除了福尔摩斯小姐，还站着苏格兰场的雷斯垂德警长、格雷格森警长，以及一把上了膛的军用左轮！",
+      "next": "L10_S03_N024",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L10_S03_N024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "顺便替我给哈利迪旅馆后巷那位缺了袖扣的同伙带句话：他那枚刻着素数蜘蛛的纯银袖扣，此刻就在我右手里。你们要是敢破门，明早全伦敦警局都会认得这只蜘蛛！",
+      "next": "L10_S03_N025",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L10_S03_N025",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门外死寂了两秒。紧接着，楼梯拐角处响起一阵刻意放轻却仓皇急促的靴声，迅速顺着木梯消失在浓雾弥漫的贝克街。",
+      "next": "L10_S03_N026",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S03_N026",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "什么人？！克劳，外面还有霍普的同伙？格雷格森，你按紧这小子，我这就开门去追！",
+      "next": "L10_S03_N027",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_fear"
+    },
+    {
+      "id": "L10_S03_N027",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "省省力气吧，雷斯垂德。等你拉开那道门闩、冲下十七级台阶，那只老鼠早就钻进马里波恩路的下水道了。而且——他可不是霍普的同伙。",
+      "next": "L10_S03_N028",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L10_S03_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我长长吐出一口带血腥味的浊气，撤开顶门的右肩，缓步走到尚且完好的壁炉小圆桌旁。右手松开，将那枚沾着泥浆与暗红血渍的银袖扣“啪”地拍在桌面。",
+      "next": "L10_S03_SFX07",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L10_S03_SFX07",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "叮当——冷硬的银器撞击木面，在烛火下折射出一道细密诡异的蛛网暗纹。",
+      "next": "L10_S03_N029",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S03_N029",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "格雷格森警长",
+      "text": "嚯，霍普总算老实了！他喘得跟拉风箱似的，我看也折腾不动了。雷斯垂德，把他架到那张直背木椅上绑牢。",
+      "next": "L10_S03_N030",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S03_N030",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "杰斐逊·霍普",
+      "text": "咳……咳咳！你们赢了，行了吧……别他妈再压我的胸口了！我的心口……快炸开了！",
+      "next": "L10_S03_N031",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S03_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂看都没看狼狈喘息的霍普，赤脚踩过地毯边缘，修长苍白的手指拈起桌上的银袖扣，凑到壁炉火光前微微眯起灰眸。",
+      "next": "L10_S03_N032",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L10_S03_N032",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "精工錾刻的八足蜘蛛，蛛网交点嵌着极微小的素数刻痕，边缘还沾着旅馆后墙的煤灰与你左袖蹭上去的新鲜血迹……克劳，你在后巷撞见的“清道夫”，倒是很舍得穿体面行头。",
+      "next": "L10_S03_N033",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L10_S03_N033",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "等等，夏洛蒂！克劳先生左臂的袖子全被血浸透了，看滴落速度，外臂软组织至少裂开两寸长！他刚刚在外面遭人袭击，又被一路尾随到221B门口——这绝不是普通的车夫谋杀案！",
+      "next": "L10_S03_N034",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L10_S03_N034",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "慢着，克劳！你一个白教堂的穷跑腿，深更半夜偷偷摸进我们苏格兰场封锁的哈利迪旅馆后巷干什么？怎么会跟什么“清道夫”交上手，还把人引到贝克街来？",
+      "next": "L10_S03_N035",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L10_S03_N035",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "老狐狸雷斯垂德开始盘道了。左臂火烧火燎地疼，屋里四双眼睛全钉在我身上——华生盯着我的伤，雷斯垂德盯着我的底细，夏洛蒂则盯着我手里的筹码。",
+      "next": "L10_S03_C1",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L10_S03_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门外黑影虽已退去，客厅里的审视却比刀子更锋利。面对雷斯垂德的盘问、华生的警惕与夏洛蒂意味深长的注视，你决定如何解释后巷遭遇与银袖扣：",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "把脏水稳稳扣回夏洛蒂的差事上：声称自己奉福尔摩斯小姐之命彻夜盯梢哈利迪旅馆，撞见抢先毁尸灭迹的神秘人，舍命扯下袖扣才保住线索。",
+          "next": "L10_S03_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "顺势抛出半真半假的烟雾弹：冷笑反讽雷斯垂德警长，若不是我用残臂挡了暗巷里那一撞，这帮戴银袖扣的神秘人早先苏格兰场一步把霍普灭口了。",
+          "next": "L10_S03_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "先拿伤势稳住华生的同情：苦笑着抬了抬渗血的左臂，坦言自己只是个怕死的小人物，撞破对方翻找旅馆垃圾桶才遭毒手，如今只求221B保命。",
+          "next": "L10_S03_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S03_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "雷斯垂德警长，您这顶帽子可扣偏了。我晚八点半就奉福尔摩斯小姐的指令盯死哈利迪旅馆后门，谁料真凶刚走，就钻出一伙穿黑风衣的人想擦干净现场。",
+      "next": "L10_S03_C1_A2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L10_S03_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我这只左手前年冬天就被挑断了手筋，被对方铁拐一撞就裂了口子。要不是我用右手拼死拽下这枚银袖扣，今晚苏格兰场连幕后还有第三只手都不知道。",
+      "next": "L10_S03_C1_A3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L10_S03_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "听见了吗，雷斯垂德？我的线人替你们苏格兰场挨了闷棍，还带回了最关键的证物。你若连这点体面都不给，下次就自己去白教堂蹲臭水沟吧。",
+      "next": "L10_S03_C1_A4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L10_S03_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "哼……既然是福尔摩斯小姐派去盯梢的，我姑且信你三分。不过这枚袖扣归苏格兰场封存，别想私吞！",
+      "next": "L10_S03_CONV1",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L10_S03_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长，您与其审我这只替您挡灾的老鼠，不如先想想——为什么您刚封锁哈利迪旅馆，就有一伙戴定制银袖扣的杀手摸进后巷扫尾？",
+      "next": "L10_S03_C1_B2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L10_S03_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "他们一路尾随我摸到221B门外撬锁，图的是我这条烂命，还是屋里这位随时会开口吐露真相的美国车夫？",
+      "next": "L10_S03_C1_B3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L10_S03_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "胡说八道！伦敦街头哪来什么定制袖扣的杀手集团？准是你在东区得罪的走私帮派寻仇！格雷格森，别听这小子耸人听闻！",
+      "next": "L10_S03_C1_B4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L10_S03_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "雷斯垂德，你的盲目自信总是能精准避开所有真相。克劳没说错——门外那根探针，冲的就是霍普这张嘴。",
+      "next": "L10_S03_CONV1",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L10_S03_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长，您高看我了。我连左手都抬不起来，哪敢跟持械的狠角色硬碰硬？我不过是按吩咐去后巷捡烟灰，撞见黑影翻垃圾桶，挨了一记重撞拼死才扯下这玩意儿逃命。",
+      "next": "L10_S03_C1_C2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L10_S03_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我要不是一路往贝克街跑，这会儿尸体早凉在泰晤士河支流里了。华生医生，您看我这袖子，血都快把地板滴湿了。",
+      "next": "L10_S03_C1_C3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L10_S03_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "雷斯垂德，他确实流了不少血，而且伤口边缘呈钝器挫裂，不是自残。先让我替他简单压迫止血，有什么话等审完犯人再问。",
+      "next": "L10_S03_C1_C4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L10_S03_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "装可怜的火候拿捏得不错，克劳。不过华生，你的手帕留着——比起他的皮肉伤，椅子上这位快断气的凶手更需要你听听心跳。",
+      "next": "L10_S03_CONV1",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L10_S03_CONV1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生收起左轮插回裙袋，先迅速递给我一条干净的亚麻止血巾，示意我用右手按紧左臂创口上方，随即快步走到椅子旁按住霍普剧烈起伏的胸口。",
+      "next": "L10_S03_N036",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L10_S03_N036",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "天哪……雷斯垂德，立刻松开他衣领！他的脉搏像脱缰的锤子一样乱撞，胸骨后方有明显的搏动性隆起——这是极其严重的主动脉瘤！",
+      "next": "L10_S03_N037",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L10_S03_N037",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "格雷格森警长",
+      "text": "主动脉……什么？华生医生，你是说这混蛋随时会当场咽气？可不能死在这儿，我们还得拿他去领功呢！",
+      "next": "L10_S03_N038",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S03_N038",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "杰斐逊·霍普",
+      "text": "呵……哈哈哈！军医小姐好眼力。三年前在克利夫兰的医院，大夫就宣判我活不过这几个冬天了……我早就把脖子套在死神的套索里，还在乎你们苏格兰场的绞刑架吗？",
+      "next": "L10_S03_N039",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S03_N039",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "既然死神已经站在你椅背后面了，霍普先生，不如趁你还有一口气，把你在伦敦这出戏从头到尾讲清楚。",
+      "next": "L10_S03_N040",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L10_S03_N040",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手死死将亚麻布勒在左臂裂口上，背靠冰凉的门框冷眼盯着椅子上喘息的复仇者。客厅里的煤气灯噼啪一跳，真正的审讯才刚刚开始。",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B门前至二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    }
+  ]
+}

@@ -1,0 +1,1741 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT04_L41_S02",
+  "volume_id": "ACT04_LOOP41",
+  "title": "圆规试探：半厘斜锋与孤皇裂痕",
+  "source_file": "loop_41_v2_fixed.json",
+  "source_drive_id": "1gQ4qEA9DHxvk-qSIdw9WHcTM55SwNgRZ",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L41_S02_N001",
+  "default_background": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+  "prev_scene": "ACT04_L41_S01",
+  "next_scene": "ACT04_L41_S03",
+  "historical_date": "1881年12月19日（星期一）11:45–13:30",
+  "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+  "bgm_id": "bgm_moriarty_queen_crack",
+  "tooltips": [
+    {
+      "term": "十四分钟误差残缺算式",
+      "category": "核心破绽",
+      "protagonist_note": "伊芙琳死前留在四号仓库的血染算纸，交接时刻被我暗中拖慢十四分钟，此刻反过来成了朱迪丝怀疑整个伦敦背叛她的毒刺。"
+    },
+    {
+      "term": "半厘斜锋笔迹",
+      "category": "逻辑暗桩",
+      "protagonist_note": "末行向右下方偏斜半厘的收笔习惯，我借墨水压在折痕上的先后次序将嫌疑彻底推给外围电报暗桩与苏格兰场老书记。"
+    },
+    {
+      "term": "欧陆银行金库暗门",
+      "category": "退路伏笔",
+      "protagonist_note": "朱迪丝在海峡彼岸预留的独立密账与暗门，连莫兰上校都不知情，是我接下来完成调包的关键目标。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L41_S02_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十二月十九日十一点四十五分，梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙。厚重的暗紫丝绒窗帘严密拉拢，将冬日午前的冷雾彻底隔绝在窗外。",
+      "next": "L41_S02_SFX01",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S02_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "座钟的黄铜摆锤在壁炉架上单调摇晃，每一次咔嗒声都像有人在冰面上缓慢敲击凿子。",
+      "next": "L41_S02_N002",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S02_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝反手转动黄铜门锁钥匙，咔嗒一声将钥匙拔下，慢条斯理地滑进深紫长裙的暗袋里。她没有摘下那顶黑纱礼帽，气场却比门外更沉重压抑。",
+      "next": "L41_S02_N003",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S02_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我依旧无帽立在煤气灯的昏黄光圈边缘，刻意微驼着背脊，让磨损黑皮手套遮住的废左手垂在衣摆阴影里，裸露的右手紧张地搓着指腹。",
+      "next": "L41_S02_N004",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_N004",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "刚才在门厅，我还只是骗过了一头暴躁的看门犬。此刻反锁在门里的，却是把整座伦敦暗网当作微积分来演算的女皇。错一个小数点，我今天就走不出这扇门。",
+      "next": "L41_S02_N005",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L41_S02_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她一步步向我走来，裙摆扫过波斯地毯没有发出丝毫声响。行至我身前不到一尺处，她突然从袖口抽出一柄泛着寒光的黄铜绘图圆规。",
+      "next": "L41_S02_SFX02",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S02_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "冰凉锐利的金属圆规尖轻轻擦过我的下颌骨，带来一阵针扎般的细微刺痛。",
+      "next": "L41_S02_N006",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S02_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝微微扬起手臂，用那枚冰冷的圆规尖挑起我的下巴，逼迫我抬起昏沉发怯的目光，直直撞进她黑纱后那双像深冬冰湖般的紫灰眸子里。",
+      "next": "L41_S02_N007",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S02_N007",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "别低头，克劳先生。我刚才在门外听你演完了一场颇为感人的苦肉戏。现在门锁上了，塞巴斯蒂安听不见了，我们可以跳过那些廉价的眼泪了。",
+      "next": "L41_S02_N008",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S02_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "教、教授……您这圆规尖太凉了，小的不敢动……您有什么吩咐，小的知无不言，绝不敢有一句虚言！",
+      "next": "L41_S02_N009",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_N009",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "知无不言？好极了。那你先抬头看清楚，我书桌上摊着的两样东西是什么。",
+      "next": "L41_S02_N010",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S02_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她骤然撤回圆规尖，转身抓起长桌上的两张纸片，几乎是贴着我的鼻梁猛地抖开——纸页在空气中发出干脆而令人窒息的抽响。",
+      "next": "L41_S02_N011",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L41_S02_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "左面那张泛黄算纸边缘沾着发黑的干涸血迹，赫然是伊芙琳死前留下的十四分钟误差残缺算式；右面那张则是从暗仓总账里撕下的半页便签，末行留着极细的半厘斜锋笔迹。",
+      "next": "L41_S02_N012",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S02_N012",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "十四分钟的误差，克劳先生。伊芙琳·哈蒙德跟着我整整六年，从未把交接时刻表算错过哪怕十秒钟。唯独四号仓库那一夜，她死了，而算式上多出了整整十四分钟。",
+      "next": "L41_S02_N013",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S02_N013",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "来了。她果然把那张残缺算式和半厘斜锋笔迹拼在了一起。我能听见自己后背渗出冷汗的声音，但【裂隙低语】也在这一刻骤然嗡鸣——她的声线绷得太紧，紧得像一根随时会崩断的琴弦。",
+      "next": "L41_S02_N014",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_N014",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "还有这个——你看得见那行字末尾向右下偏了半厘的斜锋吗？伦敦城里只有三个人习惯这么收笔：死去的伊芙琳，苏格兰场档案室里的老书记，还有……",
+      "next": "L41_S02_N015",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L41_S02_N015",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "你这只在白教堂学会用右手模仿他人笔迹的野狗！告诉我，吉迪恩·克劳，整个伦敦城里，到底还有没有一个人没背叛我？",
+      "next": "L41_S02_N016",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S02_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我瞳孔微缩，喉结剧烈地滚动了一瞬，却没有急着辩解，而是任由冷汗顺着鬓角滚落，双腿猛地一软，单膝重重跪在了她面前一尺之外的地毯上。",
+      "next": "L41_S02_N017",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "教授！您……您要杀我就直接动手吧！别再把伊芙琳小姐的死算在小的头上了，小的就算有一百个胆子，也绝不敢背叛您啊！",
+      "next": "L41_S02_N018",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_N018",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "跪着说话？收起你那副可怜相！伊芙琳死前那一晚，究竟是谁先去了泰晤士河四号仓库？又是谁在报社印出号外之前，就把我的票号名单漏了出去？",
+      "next": "L41_S02_N018B",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S02_N018B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "教授，伊芙琳小姐去四号仓库的事，我比您还晚半个钟头才知道啊！我连她随身那只铁皮匣子的钥匙长什么样都没见过，怎么敢先一步去抢她的差事？",
+      "next": "L41_S02_N018C",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_N018C",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "没见过钥匙？可四号仓库起火那晚，有人在巷口闻到了一股廉价白教堂烟丝的味道。全伦敦只有你和那几个早就被清理掉的码头苦力抽那种劣货。",
+      "next": "L41_S02_N018D",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S02_N018D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我承认那晚我确实在下游暗巷晃悠过，可我是奉命去盯苏格兰场水警巡逻船的呀！火光烧起来的时候，我吓得连烟斗都掉进泥沟里了，哪还顾得上凑上去看尸体？",
+      "next": "L41_S02_N018E",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_N018E",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "巧合太多，在数学上就叫做阴谋，克劳先生。今天你必须给我一个足以填平这十四分钟缺口的答案，否则你连走出这间沙龙的资格都没有！",
+      "next": "L41_S02_C1",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L41_S02_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝把染血的14分钟误差算式与半厘斜锋笔迹怼在我眼前，逼问全伦敦是否还有忠心之人。我该如何拆解死局：",
+      "next": "",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "顺着半厘斜锋笔迹反推：指出自己右手在暗渠受伤前均按伊芙琳原稿摹写，改笔的是外围电报暗桩。",
+          "next": "L41_S02_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "承认曾在黑市见过同样的收笔习惯，将怀疑精准引向伊芙琳生前私联的苏格兰场老书记与票号掮客。",
+          "next": "L41_S02_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "以近乎献祭的姿态剖白：宁可让她此刻用圆规扎穿喉咙，也求她别把最后信任浪费在疑心自己身上。",
+          "next": "L41_S02_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 8
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S02_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我跪在波斯地毯上微微仰起脸，裸露的右手颤抖着指向那张便签末行最微小的墨迹分叉，始终不敢碰触纸面。",
+      "next": "L41_S02_C1_A2",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "教授，您数学通天，怎么倒忘了看墨水渗纸的先后？那道半厘斜锋确实像伊芙琳小姐的习惯，可您仔细看收笔那一点——它压在干透了的折痕上头！",
+      "next": "L41_S02_C1_A3",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "……压在折痕上头？你在说什么胡话，克劳？",
+      "next": "L41_S02_C1_A4",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S02_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "是外围暗桩先折好纸袋，才在送去四号仓库的半路上偷添了那笔改动的时刻！我那天抄录的只是原件副本，您若真要查这十四分钟，该查查是谁在十一点半碰过电报房的折信匣！",
+      "next": "L41_S02_C1_A5",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_C1_A5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝握着纸页的指尖微微一僵，紫灰色的瞳孔里骤然掠过一丝难以言喻的空洞——她连日失眠的逻辑里，第一次被人硬生生嵌进了一个无解的死角。",
+      "next": "L41_S02_M1",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_hollow"
+    },
+    {
+      "id": "L41_S02_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我垂下眼睑，嗓音低得像从胸腔深处挤出来的叹息，裸露的右手轻轻叩了一下自己的膝盖。",
+      "next": "L41_S02_C1_B2",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "教授，小的不敢隐瞒。这种向右偏半厘的收笔，苏格兰场档案室里那位替咱们递消息的老书记确实常写。前阵子我还撞见他在茶馆外头跟法兰克福票号的中间人碰头！",
+      "next": "L41_S02_C1_B3",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "苏格兰场的老书记？我给了他整整十年的津贴，替他女儿治好了肺病，他怎么敢——",
+      "next": "L41_S02_C1_B4",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L41_S02_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "人穷志短，白厅一施压，谁不是先保自个儿的脑袋？伊芙琳小姐就是太念旧情，才没防住外围暗桩在交接时刻里动了十四分钟的手脚啊！",
+      "next": "L41_S02_C1_B5",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_C1_B5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她高傲挺直的背脊在刹那间极轻地晃动了一下，黑纱边缘垂落下来，遮住了她眼底那一闪即逝的疲惫与裂痕。",
+      "next": "L41_S02_M1",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_shattered"
+    },
+    {
+      "id": "L41_S02_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我没有往后躲，反而迎着她手里的绘图圆规往前跪挪了半寸，把毫无防备的咽喉与锁骨彻底暴露在冰冷的黄铜尖锋下。",
+      "next": "L41_S02_C1_C2",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "教授，小的这条命本来就是白教堂烂泥里捡回来的。您要真觉得连我也背叛了您，现在就拿那把圆规扎穿我的喉咙吧！",
+      "next": "L41_S02_C1_C3",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "闭嘴！你以为死在我手里，就能洗干净你身上那股贝克街的铜臭味吗？",
+      "next": "L41_S02_C1_C4",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L41_S02_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我不想洗清自己，我只是看不得您这么孤独地一个人怀疑全天下。如果杀了我能让您心里那笔账算平了，小的死前连一声疼都不会喊！",
+      "next": "L41_S02_C1_C5",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_C1_C5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "圆规在她纤白的手指间剧烈地颤了半秒。那双一向算无遗策的眼睛猛地闭上又睁开，高傲的心之壁在这一刻仿佛发出了清脆的崩裂声。",
+      "next": "L41_S02_M1",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_shattered"
+    },
+    {
+      "id": "L41_S02_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "沙龙里死一般寂静。煤气灯芯突然爆开一声细小的噼啪，昏黄火苗把黑板上无数条断裂的红线映得像干涸的血管。",
+      "next": "L41_S02_N019",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S02_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝缓缓放下了拿着纸页的右手，两张纸轻飘飘地落回红木书桌。她转身背对着我，肩膀在暗紫天鹅绒长裙下显得格外单薄、僵硬。",
+      "next": "L41_S02_N020",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_hollow"
+    },
+    {
+      "id": "L41_S02_N020",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "……十一点半。电报房的折信匣。苏格兰场的老书记……哈。可笑。我用微积分和博弈论织了整整十年的网，自以为算尽了伦敦每一条贪婪的灵魂。",
+      "next": "L41_S02_N021",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_hollow"
+    },
+    {
+      "id": "L41_S02_N021",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "到头来，夏洛蒂·福尔摩斯只用了一道白厅的查封令，就把我最引以为傲的帝国拆成了一堆各自逃命的烂木头。连莫兰都在门口开始怀疑我是不是疯了。",
+      "next": "L41_S02_N021B",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_shattered"
+    },
+    {
+      "id": "L41_S02_N021B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "教授，上校不是怀疑您疯了，他只是害怕这艘船真的要沉。军人最擅长在战场上开枪，却最受不了敌人藏在浓雾里一点点抽干他的弹药。",
+      "next": "L41_S02_N021C",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_N021C",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "连你也看出来他在害怕？哼，当年在印度山谷里伏击猛虎的猎手，如今被几张《泰晤士报》号外和两三个便衣逼得只会握着枪发抖。",
+      "next": "L41_S02_N021D",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S02_N021D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "枪能打穿一个人的胸膛，却打不穿满城人的贪念。报社董事们怕坐牢，议员们怕丑闻，票号老爷们怕挤兑——他们比谁都跑得快。",
+      "next": "L41_S02_N022",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_N022",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "裂开了。那道坚不可摧、连我都一度以为无从下手的理智高墙，终于从最深处的孤独里炸出了一道致命的缺口。现在只要再轻轻推一把——最温柔、也最卑微的一把。",
+      "next": "L41_S02_N023",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L41_S02_N023",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我依然跪在原地没有擅自起身，只将额头压低到几乎触及她拖地的黑裙边缘，声音放得极轻、极软，像是深夜里唯一还肯留在废墟边的旧仆。",
+      "next": "L41_S02_N024",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L41_S02_N024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "教授，那些体面的议员、报社董事和票号老爷们，晴天里讨您一口饭吃，下雨了当然跑得比谁都快。可他们忘了，真正能替您在阴沟里扛刀子的人，从来不是体面人。",
+      "next": "L41_S02_N025",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_N025",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "……你是在说你自己吗，吉迪恩·克劳？一只连左手都抬不起来的残废老鼠？",
+      "next": "L41_S02_N026",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_hollow"
+    },
+    {
+      "id": "L41_S02_N026",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "是啊，就是我这只残废老鼠。体面人背叛您，是因为他们还有退路、还有体面可保。可我呢？我除了您给的这点影子，全伦敦哪儿还有我的容身之处？",
+      "next": "L41_S02_N026B",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_N026B",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "……一八七九年冬天，白教堂那条巷子里，如果当时不是有人替你拦下了第二刀，你早就烂在泰晤士河底了。你还记得那晚的雪有多冷吗？",
+      "next": "L41_S02_N026C",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_hollow"
+    },
+    {
+      "id": "L41_S02_N026C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小的这辈子都不敢忘！左手废了，骨头缝里每逢阴雨天都在疼。可它每次疼起来，都在提醒小的——这条命是谁从泥浆里捞出来的。",
+      "next": "L41_S02_N026D",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_N026D",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "我以为这个世界上所有情感都是可以被折算成利害的砝码。可现在账簿全烧光了，留在屋里没跑的，居然只剩下一个我从没放进主方程式里的残废。",
+      "next": "L41_S02_N026E",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_shattered"
+    },
+    {
+      "id": "L41_S02_N026E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "主方程式算的是聪明人的贪心，算不进蠢人的死心眼。教授，小的不懂什么微积分，只知道谁给过我一口活命的饭，我就替谁咬死眼前的狼。",
+      "next": "L41_S02_N027",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L41_S02_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她极慢地转过身来。那顶象征着绝对威严的暗紫黑纱礼帽依旧戴在她头上，但帽檐略微低垂了半寸，露出她苍白得近乎透明的脸颊。",
+      "next": "L41_S02_N028",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_shattered"
+    },
+    {
+      "id": "L41_S02_N028",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "……起来吧。地毯上凉，跪着不像样子。你若是真想死，也不会冒着被莫兰打穿胸口的风险，拖着烂泥和伤口爬回查尔斯街来。",
+      "next": "L41_S02_N029",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_shattered"
+    },
+    {
+      "id": "L41_S02_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露的右手撑着膝盖慢慢站起身，身形依旧恭顺地微屈着，仿佛刚才差点丢掉性命的人根本不是我。",
+      "next": "L41_S02_N030",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_N030",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "谢教授。小的刚才递过来的那份贝克街离英密报，就放在门边榆木茶几上。只要您点个头，明后两天哪怕把查令十字车站掀翻，小的也替您盯死她们！",
+      "next": "L41_S02_N031",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝走回门边，纤细的手指轻轻拆开了那只受潮的油纸封袋。她只快速扫了三眼，那双惯于看穿人心的紫灰眸子却在车次与邮船时刻表上停住了。",
+      "next": "L41_S02_N032",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_calm"
+    },
+    {
+      "id": "L41_S02_N032",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "……福尔摩斯小姐果然打算明后天离英了。她以为只要把我逼离伦敦，或者在海峡彼岸完成最后一击，就能把这座雾都彻底洗干净。",
+      "next": "L41_S02_N032B",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_calm"
+    },
+    {
+      "id": "L41_S02_N032B",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "车次、船班、甚至华生小姐随身携带的行李箱数量都对上了。连维多利亚车站那个贪财的检票员传回来的暗信，也与你这份抄件丝毫不差。",
+      "next": "L41_S02_N032C",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S02_N032C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小的昨晚就是靠着查令十字外围那点混乱，才把她们真正要用的离英路线摸出来的。不过教授，贝克街那位向来多疑，动身前一定会故意放出假风声。",
+      "next": "L41_S02_N032D",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_N032D",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "我知道她的癖好。越是临近摊牌，她越喜欢把真正的底牌藏在最不起眼的中转站里。可惜这一次，伦敦的棋盘已经被她掀翻了，我也没打算再留在这座雾都陪她耗下去。",
+      "next": "L41_S02_N033",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S02_N033",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "咬钩了。七分真话裹着三分毒饵，她亲眼核实了邮船和班次，大脑已经顺着我铺好的轨道全速滑行下去。现在她最需要的，是一个绝对可信的贴身暗手。",
+      "next": "L41_S02_C2",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L41_S02_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝合上密报，神情里第一次流露出孤注一掷的疲惫与信赖。我该如何接住这最后一瞬的心防松动：",
+      "next": "",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "低声恳求她别再独自扛下转移资产的琐事，主动请缨替她走完伦敦最脏的最后一段暗路。",
+          "next": "L41_S02_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 7
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "刻意流露对莫兰粗鲁行事的担忧，暗示撤离与金库交接绝不能再交到那位火爆上校手里。",
+          "next": "L41_S02_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "沉默伫立片刻，只轻轻说一句无论您去海峡彼岸哪座雪山脚下，小的都在伦敦替您守着火种。",
+          "next": "L41_S02_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 8
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S02_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "教授，伦敦眼下到处都是白厅和贝克街的眼线，您身娇体贵，怎么能再去碰那些沾满铜锈和泥水的脏活？",
+      "next": "L41_S02_C2_A2",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那些转移凭证和暗网交接的琐事，您只管交给小的。我这种底层小人走在暗巷里，连狗都懒得多看一眼，最适合替您趟最后一段暗路。",
+      "next": "L41_S02_C2_A3",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "……把这些交给一个刚从暗渠爬出来的废手？我以前若是这么做，连自己都会嘲笑自己糊涂。",
+      "next": "L41_S02_C2_A4",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_shattered"
+    },
+    {
+      "id": "L41_S02_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "糊涂也好，孤注一掷也罢，眼下除了小的，您还能去信谁呢？让我替您扛下最后这一夜，成吗？",
+      "next": "L41_S02_C2_A5",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_C2_A5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她静静凝视了我许久，终于像卸下千斤重担似的，发出一声极轻、极沙哑的叹息。",
+      "next": "L41_S02_END",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_hollow"
+    },
+    {
+      "id": "L41_S02_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "教授，有句话小的不知当讲不当讲……莫兰上校对您虽忠心，可他性子太烈、手段太显眼。前天车站那一枪，已经把半个伦敦的视线都勾过去了。",
+      "next": "L41_S02_C2_B2",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您若真要趁着局势彻底封死前动身去海峡彼岸，那些最要紧的交接暗线，绝不能再经上校的手去办——他一旦动枪，白厅就有了封锁全港口的借口。",
+      "next": "L41_S02_C2_B3",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "塞巴斯蒂安是一柄好猎枪，可惜只懂正面撕咬，不懂得在浓雾里隐身。这一点，你比他看得透彻得多。",
+      "next": "L41_S02_C2_B4",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S02_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小的哪敢跟上校比？小的不过是个缩在墙角里的影子，但恰恰是影子，才最容易穿过苏格兰场的封锁线啊。",
+      "next": "L41_S02_C2_B5",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_C2_B5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她微微颔首，眼神里最后那一丝锐利的戒备终于化作了一声沉默而无力的默认。",
+      "next": "L41_S02_END",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_shattered"
+    },
+    {
+      "id": "L41_S02_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我收起了所有刻意抖动的慌乱，安安静静地垂手立在灯影里，嗓音低沉而克制，透出一种令人心悸的温柔与顺从。",
+      "next": "L41_S02_C2_C2",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L41_S02_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "教授，我什么都不图。不管您这回是打算去海峡彼岸避锋，还是想在欧陆重新起盘，小的都会留在伦敦这座烂泥潭里替您守着火种。",
+      "next": "L41_S02_C2_C3",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L41_S02_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "守着火种……吉迪恩·克劳，你知不知道，伦敦城里已经快整整一年没有人对我说过这种话了？",
+      "next": "L41_S02_C2_C4",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_shattered"
+    },
+    {
+      "id": "L41_S02_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那些人嫌火烫手，怕烧着自己。可我不一样——我这双烂手早就冻僵了，除了您这儿，再没地方能烤火。",
+      "next": "L41_S02_C2_C5",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L41_S02_C2_C5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "黑纱礼帽下，她的眼尾似乎极轻微地湿润了一瞬，但眨眼间又被她强行压回冰冷的死灰里。",
+      "next": "L41_S02_END",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_hollow"
+    },
+    {
+      "id": "L41_S02_END",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "壁炉架上的座钟缓缓指向一点半。沙龙里最后一缕浮躁的尘埃也终于落定，昏暗的煤气灯静静照着这位濒临崩塌的犯罪女皇。",
+      "next": "L41_S02_N034",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S02_N034",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝缓步走回书桌旁，单手扶住沉重的黑板边缘，像是需要借着这面冰凉的木板才能勉强稳住自己耗空心神的身躯。",
+      "next": "L41_S02_N035",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_hollow"
+    },
+    {
+      "id": "L41_S02_N035",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "听好，克劳先生。这是我今天能给出的最后一次信任——也是整个莫里亚蒂帝国留在这座城市里的最后一张底牌。",
+      "next": "L41_S02_N036",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_shattered"
+    },
+    {
+      "id": "L41_S02_N036",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我屏住呼吸，双耳竖得极紧，心脏在肋骨后面狂跳，脸上却依旧维持着那副诚惶诚恐、仿佛受宠若惊的卑微模样。",
+      "next": "L41_S02_N037",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_N037",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "我早就料到会有彻底清盘的这一天。在海峡彼岸的欧陆银行金库里，我留了一道连莫兰都不知道的暗门和独立密账。",
+      "next": "L41_S02_N038",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S02_N038",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "明夜子时，伦敦暗网在旧码头的最后一次交接点会照常开启。我将把真正的核心凭证转移出去——而在此之前，我需要你替我办最后一件事。",
+      "next": "L41_S02_N039",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_hollow"
+    },
+    {
+      "id": "L41_S02_N039",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "教授尽管吩咐！小的哪怕豁出这半条残命，也一定把您交代的事办得滴水不漏！",
+      "next": "L41_S02_N039B",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_N039B",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "记住，这件事绝不能让塞巴斯蒂安插手，也不能在电报线上留半个字母。一旦白厅那位察觉了欧陆金库的真编号，我连最后一道退路都会被焊死。",
+      "next": "L41_S02_N039C",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S02_N039C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小的明白！烂在肚子里，带进棺材里，绝不让第三双耳朵听见！",
+      "next": "L41_S02_N039D",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_N039D",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "很好。既然你把自己的命都赌在了我这里，那么这最后一道门槛，我也只能亲自交到你这只残废却听话的手上了。",
+      "next": "L41_S02_N039E",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_shattered"
+    },
+    {
+      "id": "L41_S02_N039E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小的不敢担您这句信任。只是教授，明天夜里码头那边风急雾大，咱们接应的船夫可信吗？",
+      "next": "L41_S02_N039F",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S02_N039F",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "船夫是用欧陆金票买断的哑巴，只认印信不认人。你不需要操心他，只需要盯紧自己这只右手别发抖就够了。",
+      "next": "L41_S02_N039G",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S02_N039G",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "教授放心。我这只左手早废了，右手的骨头却硬得很——只要是为了替您守住退路，别说雾大，就是刀山我也稳稳替您趟过去。",
+      "next": "L41_S02_N039H",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L41_S02_N039H",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "……希望你今晚说的话，明天这时候还算作数。",
+      "next": "L41_S02_N040",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_hollow"
+    },
+    {
+      "id": "L41_S02_N040",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她缓缓转过身，右手伸向暗紫裙摆内侧的暗扣，指尖在金属暗匣的棱角上停顿了一瞬，眼底闪过一丝孤注一掷的托付。",
+      "next": "L41_S02_N041",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_calm"
+    },
+    {
+      "id": "L41_S02_N041",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "欧陆银行金库暗门……明夜的伦敦暗网交接点……她终于把最后一条命脉亲自递到了我的咽喉边。朱迪丝·莫里亚蒂，这场戏我演得够卑微了吗？接下来，轮到我伸手拿走你的退路了。",
+      "next": "",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆数学沙龙密室（全室内：我hatless_dark，朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    }
+  ]
+}

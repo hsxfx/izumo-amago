@@ -1,0 +1,1873 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT03_L31_S02",
+  "volume_id": "ACT03_LOOP31",
+  "title": "警长书房暗谋：单手授艺与毒酒定契",
+  "source_file": "loop_31_v2_fixed.json",
+  "source_drive_id": "1TUXm7lohCVqjOK_F8EDxhxvS5lDbz1B_",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L31_S02_N001",
+  "default_background": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+  "prev_scene": "ACT03_L31_S01",
+  "next_scene": "ACT03_L31_S03",
+  "historical_date": "1881年12月9日 19:15–20:20",
+  "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+  "bgm_id": "bgm_lestrade_study_dark_pact",
+  "tooltips": [
+    {
+      "term": "马丁·克劳福德贪墨暗账与伪造调令",
+      "category": "反杀筹码",
+      "protagonist_note": "从雷斯垂德书房底屉起出的三页东区烟土查抄移交副册，铁证如山记着克劳福德私吞封口费的经办号；配合克拉拉手写的伪造苏格兰场夜间调令，足以逼他独自赴约。"
+    },
+    {
+      "term": "掺入强效水合氯醛镇静剂的白兰地",
+      "category": "设伏利器",
+      "protagonist_note": "借用雷斯垂德珍藏的法国琥珀白兰地，由克拉拉亲手掺入水合氯醛镇静剂并复原软木塞蜡封，成为今晚在白厅暗巷放倒克劳福德的致命诱饵。"
+    },
+    {
+      "term": "室内脱帽与出门戴帽",
+      "category": "维多利亚礼仪",
+      "protagonist_note": "跨进雷斯垂德宅邸玄关便显式摘帽，直至八点二十分动身奔赴白厅暗巷前重新戴好高礼帽与蕾丝软帽。帽檐遮住的是体面，摘下帽檐的书房里藏着最赤裸的共谋。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L31_S02_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "七点十五分，雷斯垂德宅邸后院的铁艺侧门悄然推开一道窄缝。湿冷的夜雾顺着门缝钻进漆黑玄关，楼下地下厨房隐约传来熨斗压过湿亚麻布的滋滋轻响。",
+      "next": "L31_S02_SFX01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S02_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "铜门闩轻轻落回槽口，将伦敦街巷的雾气与马车声彻底隔绝在橡木门外。",
+      "next": "L31_S02_N002",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S02_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "跨过门槛，我单用右手摘下黑色丝绸高礼帽挂上铜钩，戴着破旧黑皮手套的残废左手垂在身侧。",
+      "next": "L31_S02_N003",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L31_S02_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉反手插紧侧门暗栓，抬手解开颈下的蕾丝束带，摘下闺秀软帽搁在胡桃木边柜上，一头深棕微卷的长发随之散落肩头。",
+      "next": "L31_S02_N004",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S02_N004",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "玛莎果然在楼下熨衣服，听这动静至少还要忙活半个钟头。前面带路，直接上二楼书房。",
+      "next": "L31_S02_N005",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L31_S02_N005",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "跟我来，克劳先生。楼梯第三级和第七级木板会响，踩着靠墙那侧的绒毯边上走，一点声音都不会漏出去。",
+      "next": "L31_S02_N006",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L31_S02_N006",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "她连哪块楼梯板会响都一清二楚。雷斯垂德大概想不到，森严家规反倒把女儿练成了最熟暗门的贼。",
+      "next": "L31_S02_N007",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L31_S02_N007",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "七点二十分，二楼书房厚重的胡桃木门在身后无声合拢。厚呢窗帘严丝合缝地遮住窗玻璃，空气里浮着陈年烟丝、公文墨水与皮革装订册的气味。",
+      "next": "L31_S02_SFX02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S02_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "火柴擦过磷纸发出细脆轻响，书桌上一盏绿色玻璃罩煤油台灯缓缓亮起，在暗红地毯上投出一圈幽冷光晕。",
+      "next": "L31_S02_N008",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S02_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉径直走到壁炉架前，踮起脚尖从黄铜座钟背面摸出一把细长的黄铜小钥匙，转身蹲到红木书桌底层的暗屉前。",
+      "next": "L31_S02_N009",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L31_S02_N009",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "父亲每次锁完公事抽屉，都要把钥匙藏回座钟后面，觉得高处我够不着。上个月我拿蜡模拓印大门钥匙的时候，顺手也记住了这把。",
+      "next": "L31_S02_N009B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L31_S02_N009B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "雷斯垂德警长在苏格兰场抓了一辈子小偷，倒把最厉害的窃贼养在了自家餐桌边上。",
+      "next": "L31_S02_N009C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L31_S02_N009C",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "若不是为了替你查案、为了护住这个家，我一辈子也不会碰父亲的锁。可既然已经开过一次门，再开第二次就一点也不怕了。",
+      "next": "L31_S02_SFX03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L31_S02_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "铜锁芯发出一声干脆的咔哒轻响，沉重的底层红木抽屉被平稳拉开。",
+      "next": "L31_S02_N010",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S02_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她从牛皮纸袋抽出泛黄移交副册、空白公文纸与红火漆条，一并摊在台灯光圈里。",
+      "next": "L31_S02_N011",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L31_S02_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我站在桌右，残废左手垂于桌沿，仅用裸露右手一页页翻检泛黄的东区烟土查抄副册。",
+      "next": "L31_S02_N012",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L31_S02_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "去年十一月十四日、十二月三日、今年一月九日……好家伙，马丁·克劳福德胆子比我想的还肥。",
+      "next": "L31_S02_N013",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L31_S02_N013",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "克劳先生，你找到他的破绽了吗？我记得父亲当时说东区码头那批查封的熟烟土账面缺了整整两箱。",
+      "next": "L31_S02_N014",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L31_S02_N014",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你看这三页的签收栏。查封入库写的是四箱，转交总库封存时改成了两箱，旁边经办书记官的缩写签字全是 M·C——马丁·克劳福德。",
+      "next": "L31_S02_N015",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L31_S02_N015",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "更妙的是这三笔罚没款移交单的页脚。他用极淡的铅笔标了三个东区烟土行的暗记编号，每笔抽走二十五镑封口费，连日期都和白教堂那家老烟馆的盘点账对得上。",
+      "next": "L31_S02_N016",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L31_S02_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉俯身凑近灯罩，目光紧钉在那三行墨迹上，呼吸骤然又轻又冷。",
+      "next": "L31_S02_N017",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L31_S02_N017",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "他自己背着贪墨东区烟土封口费的死罪，今天下午在牛津街却摆出一副大义凛然的嘴脸，骂父亲失职、骂我是私盗公档的贼！",
+      "next": "L31_S02_N017B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L31_S02_N017B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "越是浑身发臭的老鼠，咬人的时候越喜欢披上一张律法的皮。他下午敢把话说得那么绝，就是笃定你一个闺秀不敢去翻父亲的暗屉。",
+      "next": "L31_S02_N017C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L31_S02_N017C",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "他算错了！他以为我还是那个被雷斯垂德家规吓破胆的小姑娘，以为亮出一张蜡模抄件就能把我踩进泥里！",
+      "next": "L31_S02_N018",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L31_S02_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "在苏格兰场混饭吃的人，哪一个口袋里是干净的？他敢咬你父亲，不过是仗着 167 暗网在背后撑腰，以为这叠旧副册早被雷斯垂德警长忘在灰堆里了。",
+      "next": "L31_S02_N019",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L31_S02_N019",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "把这三页拆下来收好。单凭这三页暗账，就能把克劳福德的心肝吓得跳出嗓子眼。可要想让他在八点四十五分准时、独自一人钻进白厅暗巷，光靠吓唬还不够。",
+      "next": "L31_S02_N020",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L31_S02_N020",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "那我们还要伪造一份苏格兰场夜间调令，再加上我亲笔写的诱饵信函？",
+      "next": "L31_S02_N021",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L31_S02_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "没错。克劳福德七点半在苏格兰场值完晚班。我们趁现在拟一份总务科加急夜间调令，通知他因白教堂旧档失窃案牵连东区旧账，八点四十分须在白厅暗巷北口交接封存副册。",
+      "next": "L31_S02_N021B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L31_S02_N021B",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "白厅暗巷北口那只旧邮筒旁连煤气灯都是坏的，平常只有去泰晤士河码头的送货车偶尔拐过。克劳福德会不会嫌太偏僻？",
+      "next": "L31_S02_N021C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L31_S02_N021C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "越偏僻他越安心。他自己怀里揣着见不得光的 167 举报密函，又急着收回贪墨东区烟土封口费的原账，巴不得找个没有巡警灯光的死角私下交易。",
+      "next": "L31_S02_N022",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L31_S02_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "同时把你的亲笔诱饵信函夹在调令背面——告诉他你偷到了父亲书房里记着他东区烟土封口费的原账，你愿意在暗巷里把这三页原账连同一瓶好酒交给他，只求换回他手里那份雷斯垂德书房失窃蜡模抄件。",
+      "next": "L31_S02_N023",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L31_S02_N023",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "一明一暗两张网。他看见公文调令会先慌神，再看见我的亲笔信，就会觉得既能灭掉自己贪墨东区烟土封口费的死证、又能顺手把我和父亲的把柄攥得更死……他绝对会一个人赴约！",
+      "next": "L31_S02_N024",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L31_S02_N024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "坐到你父亲的椅子上去。挑那支笔尖偏硬的鹅毛笔，蘸黑墨水。今晚这两张纸，不能留我的字迹，必须由你来写。",
+      "next": "L31_S02_N025",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L31_S02_N025",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉坐进父亲的宽大皮椅，捏住鹅毛笔悬在公文纸上方，笔尖微微发颤。",
+      "next": "L31_S02_N026",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_shy"
+    },
+    {
+      "id": "L31_S02_N026",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "克劳先生……我平时只练过闺秀花体字，苏格兰场总务科的公文体横平竖直、笔锋极硬，我怕写得太柔弱，会被克劳福德一眼看出破绽……",
+      "next": "L31_S02_N027",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "L31_S02_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我俯身停在椅右，残废左手垂在西装侧缝，只伸出温热的右手轻轻覆在她握笔的手背上。",
+      "next": "L31_S02_N028",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L31_S02_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "掌心贴上手背时她轻颤了一下，没有躲开，反而彻底放松手腕任由我握住。",
+      "next": "L31_S02_N029",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_shy"
+    },
+    {
+      "id": "L31_S02_N029",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "手腕别绷得太死。公文体讲究利落干脆，落笔重一点，收尾别拖泥带水。跟着我的力道走——第一行，写「苏格兰场档案总务科紧急夜调令」。",
+      "next": "L31_S02_SFX04",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L31_S02_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "硬质鹅毛笔尖划过厚实的公文棉纸，发出沉稳而锋利的沙沙声，一行行冷硬规整的黑色字迹渐渐铺满纸面。",
+      "next": "L31_S02_N030",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S02_N030",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "掌下脉搏跳得飞快。起初她还带几分拘谨，随着笔锋渐硬，指间抖意全消，只剩隐秘危险的亢奋。",
+      "next": "L31_S02_N031",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L31_S02_N031",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "编号写「案字一八八一—东区烟土卷宗复核」……签发栏呢？父亲的副印就在笔筒后面的小铁盒里，需要盖上去吗？",
+      "next": "L31_S02_N032",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L31_S02_N032",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "绝不能用雷斯垂德的私印，盖上去反而会把火烧回你父亲身上。用总务科通用的火漆暗纹压角，再把日期写成今晚七点四十分——正好卡在克劳福德下班离厅后十分钟。",
+      "next": "L31_S02_N033",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L31_S02_N033",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她写完末笔，搁下鹅毛笔却没抽回手，侧过脸仰望我，台灯绿光在她眼底映出两点暗火。",
+      "next": "L31_S02_N034",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L31_S02_N034",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "克劳先生……以前只要我多看一眼父亲桌上的案卷，他就会严厉训斥我，说女孩子家只配待在客厅里学礼仪、等嫁人，连蘸水笔都不许碰一下。",
+      "next": "L31_S02_N035",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L31_S02_N035",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "可现在我就坐在他的椅子上，握着他的笔，伪造苏格兰场的夜间调令去收拾他的部下……你看这行字，写得像不像你的手笔？",
+      "next": "L31_S02_N035B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L31_S02_N035B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "笔锋够硬，收尾也够冷。明天就算白厅督察把这张纸举在灯下细看，也只会以为是档案科哪个老油条赶夜班签出来的真调令。",
+      "next": "L31_S02_N035C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L31_S02_N035C",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "那是不是说明，我终于不再是个只会给你添麻烦的累赘了？以后你手不方便写的东西，都可以由我替你落笔。",
+      "next": "L31_S02_N036",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L31_S02_N036",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "她已经不再害怕打破父亲的禁令，反而开始迷恋这种站在阴影里操控生死的滋味。她的崇拜正顺着这根鹅毛笔，一点点长进骨头里。",
+      "next": "L31_S02_C1",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L31_S02_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉坐在雷斯垂德的皮椅上仰头看我，手背仍贴在我的右手掌心里，眼中满是等待褒奖的狂热与依附。我该怎么回应她的试探：",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "低声夸她比苏格兰场那群庸才学得还快，顺手用右指替她拭去指侧沾上的一点黑墨。",
+          "next": "L31_S02_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷声提醒她别沉溺在痛快里，火漆和笔锋差一厘就会送命，逼她立刻写完第二封诱饵信。",
+          "next": "L31_S02_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "俯身凑近她耳侧低笑，问她亲手把父亲的体面和规矩踩在脚下，是不是比当乖女儿痛快多了。",
+          "next": "L31_S02_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S02_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我松开覆在她手背的掌心，单用右手大拇指轻轻拭去她食指边缘蹭到的一星湿墨，指腹故意在她微凉的皮肤上多停了一息。",
+      "next": "L31_S02_C1_A2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L31_S02_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "比我预想的还要像样。苏格兰场档案科养了一堆拿薪水的蠢货，加起来也没你这一笔沉稳。你天生就适合待在暗处办大事，不该被关在客厅里绣花。",
+      "next": "L31_S02_C1_A3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L31_S02_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "只要是你教我的，不管多难我都能学会。下一张诱饵信函，我这就用自己的花体字写，保证让克劳福德信以为真。",
+      "next": "L31_S02_M01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L31_S02_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别急着得意，克拉拉。伪造公文不是画水彩画，错一个笔画、漏一枚邮戳折痕，明天站在绞刑架底下的就是我们俩。",
+      "next": "L31_S02_C1_B2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L31_S02_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "收起多余的情绪，换一张带薰衣草香的淡粉信笺，写给克劳福德的诱饵信要透出走投无路的惊惶，字尾故意抖两下。",
+      "next": "L31_S02_C1_B3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L31_S02_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "是我松懈了，克劳先生。我立刻照你说的改回慌乱笔迹，绝不留半点破绽。",
+      "next": "L31_S02_M01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L31_S02_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我俯低肩头，温热的呼吸贴着她耳后的碎发掠过，右手微微收紧，把她握笔的手按在雷斯垂德的红木桌面上。",
+      "next": "L31_S02_C1_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L31_S02_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "说实话，克拉拉。坐在你父亲的椅子上拆他的台、亲手替他的下属掘坟，比起每天低眉顺眼听他训话，是不是痛快得让你浑身发麻？",
+      "next": "L31_S02_C1_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L31_S02_C1_C3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她轻轻闭了闭眼，随后重新睁开，深褐发丝下那双眼睛里再无半点愧疚，只剩赤裸而痴迷的暗光。",
+      "next": "L31_S02_C1_C4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L31_S02_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "痛快……连心脏都在发烫。父亲以为把我关起来就是保护我，其实只有跟着你，我才觉得自己真正活过一回。",
+      "next": "L31_S02_M01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L31_S02_M01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "趁她拟写诱饵信，我单用右手对齐三页东区烟土原账与伪造调令，压上吸墨纸吸干湿墨，又顺手用书房空白信纸替克劳福德拟好一份简短的《东区烟土畏罪潜逃假自白书》。",
+      "next": "L31_S02_M02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L31_S02_M02",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "写好了，克劳先生。你看——「克劳福德先生，我已从父亲书房底屉偷出您去年经手东区烟土封口费的三页原账。今晚八点四十五分，白厅暗巷北口旧邮筒旁，我愿用原账与一瓶陈年白兰地换回蜡模抄件，求您放过我父亲。」",
+      "next": "L31_S02_M03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L31_S02_M03",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "末尾那句「求您放过我父亲」写得够卑微，正好挠到那种小人最得意的痒处。吹干墨水，装进信封，用普通红蜡封口。",
+      "next": "L31_S02_M04",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L31_S02_M04",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她利落封好火漆，连同拟好的假自白书和三页原账另行收妥，将余纸旧册按原样锁回暗屉，把黄铜钥匙放回座钟后头。",
+      "next": "L31_S02_M05",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L31_S02_M05",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "书房里不能留半点药味，万一雷斯垂德警长半夜回来鼻子尖，闻出不对劲就麻烦了。去你隔壁房间配酒。",
+      "next": "L31_S02_N037",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L31_S02_N037",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "七点五十五分，二人穿过昏暗的二楼走廊，闪进一墙之隔的克拉拉闺房。房里陈设素净拘谨，雕花梳妆台旁却摆着一只不属于闺秀房间的墨绿玻璃酒瓶与一只细口小银壶。",
+      "next": "L31_S02_N038",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S02_N038",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "这就是父亲酒柜里珍藏的法国琥珀白兰地，我刚才趁玛莎去地下室添煤时先抱进房里来了。酒封我还没动。",
+      "next": "L31_S02_N038B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L31_S02_N038B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "雷斯垂德警长要是明天发现少了一瓶法国白兰地，你打算怎么替自己圆谎？",
+      "next": "L31_S02_N038C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L31_S02_N038C",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我就说玛莎擦酒柜时不慎碰碎了，我怕父亲生气，替她把碎玻璃扫干净了。父亲绝不会怀疑我这个向来胆小听话的女儿。",
+      "next": "L31_S02_N039",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L31_S02_N039",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露的右手探进黑呢大衣右侧内袋，摸出一只巴掌大的棕色磨砂玻璃小瓶，轻轻搁在梳妆台的蕾丝台布上。",
+      "next": "L31_S02_N040",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L31_S02_N040",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "这就是你从德文郡带回来的强效水合氯醛镇静剂？",
+      "next": "L31_S02_N041",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L31_S02_N041",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "没错。混在这瓶陈年白兰地里，克劳福德那个贪杯的蠢货绝不会起疑。只要他沾唇咽下，今晚白厅暗巷里就没有他开口求饶的份。",
+      "next": "L31_S02_N042",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L31_S02_N042",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我将棕色玻璃瓶夹在梳妆台银托盘的立边卡住，单用右手拇指与食指稳稳旋开磨砂瓶塞，随后退后半步，将一支细长的玻璃滴管推到她手边。",
+      "next": "L31_S02_N043",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L31_S02_N043",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "酒塞你来拔，药也由你亲手放进去。克拉拉，亲手封好这瓶酒，今晚白厅暗巷里那条咬人的恶犬就彻底归你处置了。",
+      "next": "L31_S02_N044",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L31_S02_N044",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "我退开半步看着她。从偷钥匙到亲手配药，只要这一步手不抖，她这辈子就彻底绑在我的船上了。",
+      "next": "L31_S02_N045",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L31_S02_N045",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉没有丝毫犹豫。她拿起开瓶器干脆地起出白兰地软木塞，浓郁醇厚的琥珀酒香瞬间在素净的闺房里散开。",
+      "next": "L31_S02_SFX05",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L31_S02_SFX05",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "软木塞发出清脆的啵声，紧接着，细长滴管里的无色药液一滴滴落入琥珀酒液之中，悄无声息地化开。",
+      "next": "L31_S02_N046",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S02_N046",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "这一杯……敬克劳福德下午在牛津街那副趾高气扬的嘴脸。也敬他手里那份想毁掉父亲的蜡模抄件。还有——",
+      "next": "L31_S02_N047",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L31_S02_N047",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她垂下眼帘，唇边浮起冷冽笑意，手腕稳如磐石地将药液倾入瓶口，摇匀后分装进贴身保温的银质扁酒壶，再把原瓶软木塞按原样压紧复原。",
+      "next": "L31_S02_N048",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L31_S02_N048",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "敬那群藏在 167 暗记后面、妄想拿父亲来要挟你的老鼠。克劳先生，酒分装进银质扁酒壶里了，原瓶连软木塞上的蜡封我都按原样压平了，绝看不出动过手脚。",
+      "next": "L31_S02_N048B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L31_S02_N048B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "手法干净利落。记清楚白厅暗巷里的分工：你先出面递上暗账和这瓶白兰地，绝不许先交出原账，必须亲眼见他把盖着 167 暗记的密函和蜡模抄件掏出来。",
+      "next": "L31_S02_N048C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L31_S02_N048C",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我记住了。等他为了炫耀胜利、当面咽下这杯陈年白兰地，我就站在巷口煤气灯影外头数着他倒下，然后把原账和他的公文包一并收回来。",
+      "next": "L31_S02_N049",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L31_S02_N049",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "连软木塞蜡封都记得复原。那个初次在雨夜见面时连手帕掉了都要脸红结巴的警长乖女儿，此刻已经彻底死在这间薰衣草味的闺房里了。",
+      "next": "L31_S02_N050",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L31_S02_N050",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她将酒瓶与诱饵信并排摆上银盘，上前一步，沾着酒香的指尖轻触我戴黑皮手套的左手背。",
+      "next": "L31_S02_N051",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L31_S02_N051",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "吉迪恩……以前我总觉得自己活在一座精致鸟笼里，父亲把门锁得严严实实，我连外面的雾是什么味道都不敢闻。",
+      "next": "L31_S02_N052",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L31_S02_N052",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "可今晚站在你身边，我才明白，只有手里握着毒药和刀子，才没人敢欺负父亲，也没人能把我从你身边赶走。从今往后，不管你要我替你偷什么、清掉谁，我都心甘情愿。",
+      "next": "L31_S02_N053",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L31_S02_N053",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "畸形崇拜、护父执念与共犯契约，三股绳索已经绞进她的骨髓。最后一把火，该由我来点旺。",
+      "next": "L31_S02_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L31_S02_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉轻触我戴着黑皮手套的左手背，眼中燃着毫无保留的病态崇拜与献祭冲动。在出发去白厅暗巷设伏前，我该怎么接住她的这份彻底黑化：",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "单用右手抬起她微凉的下巴，冷眼验收她的决心，叮嘱她到了白厅暗巷只管演好最后一场受惊闺秀。",
+          "next": "L31_S02_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "单用右手将暗账、伪造调令与诱饵信函叠进她的绒布手提袋，低声说这间屋子的秘密今后只归我们两人。",
+          "next": "L31_S02_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "平静抽回被她轻触的残废左手，只用裸露右手按住她肩头，冷酷提醒她踏出这道门就再无回头路。",
+          "next": "L31_S02_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S02_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露的右手轻托起她微凉的下巴，迫使她直视我眼底的幽暗，指腹擦过她发紧的下颌线条。",
+      "next": "L31_S02_C2_A2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L31_S02_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "很好，这副眼神才配做我的共犯。等会儿进了白厅暗巷，记得把这份狠劲藏回眼底——在克劳福德咽下那杯白兰地之前，你还是那个怕得发抖的警长千金。",
+      "next": "L31_S02_C2_A3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L31_S02_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我懂。等他喝下酒、跪倒在泥地里求饶的时候，我再让他看清楚，真正送他上路的人是谁。",
+      "next": "L31_S02_M2_01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L31_S02_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手收起桌上的暗账原件、伪造调令与诱饵信函，一并妥善滑进她深蓝色的绒布手提袋夹层，扣紧黄铜搭扣。",
+      "next": "L31_S02_C2_B2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L31_S02_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "从今晚起，雷斯垂德宅邸书房里的每一页旧档、你心里每一个不能见光的念头，都只属于我们两个人。连你父亲也不必知道。",
+      "next": "L31_S02_C2_B3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L31_S02_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "只属于我们两个人……我发誓，吉迪恩，哪怕死我也绝不会把你供出去半个字。",
+      "next": "L31_S02_M2_01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L31_S02_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我平静地将戴着黑皮手套的左手撤回大衣侧袋，只用裸露的右手稳稳按住她单薄却紧绷的右肩。",
+      "next": "L31_S02_C2_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L31_S02_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别把话说得太满，克拉拉。我的左手废在阴沟里，我走的这条路到处都是死人和血泥。今晚一旦踏出你家侧门，你就再也回不去那个干净听话的警长女儿了。",
+      "next": "L31_S02_C2_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L31_S02_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我从来没想过回头。那座干净的鸟笼早就快把我闷死了，我宁愿陪你站在血泥里。",
+      "next": "L31_S02_M2_01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_yandere"
+    },
+    {
+      "id": "L31_S02_M2_01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手从马甲袋里掏出怀表按开表盖：八点十五分。",
+      "next": "L31_S02_M2_02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L31_S02_M2_02",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "八点十五分了。先把那封夹着伪造调令的诱饵信函交给街口花两先令雇来的跑腿男孩，让他八点二十五分准时送到苏格兰场外围的红狮酒馆——顺路再让他把这枚刻了暗记的先令捎去泰晤士河岸老码头相熟的荷兰走私船老大处，约好十点前靠岸雾闸底接活货，并留两箱东区查封余货作赃物。",
+      "next": "L31_S02_M2_03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L31_S02_M2_03",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我把这只贴身保温的银质扁酒壶和一只小银杯裹进羊毛披肩里放进提篮，三页贪墨东区烟土封口费的暗账贴身收在绒布内袋。水合氯醛余瓶呢？",
+      "next": "L31_S02_M2_04",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L31_S02_M2_04",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手将棕色小瓶塞回大衣右侧内袋，顺手检查了一遍梳妆台桌面，确认没有残留半滴水痕或药渍。",
+      "next": "L31_S02_M2_05",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L31_S02_M2_05",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "余瓶我带走，房间里不能留任何药迹。走吧，我们得赶在八点四十前在白厅暗巷北口布好位。",
+      "next": "L31_S02_N054",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L31_S02_N054",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "八点十八分，二楼煤油台灯尽数熄灭。二人沿靠墙的楼梯绒毯无声下至一楼侧门玄关，地下厨房里仍旧静悄悄的，没有惊动老女仆半分。",
+      "next": "L31_S02_N055",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S02_N055",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "站在橡木侧门内侧，我单用裸露的右手从铜钩上取下黑色丝绸高礼帽，稳稳扣正帽檐，将残废左手重新插进黑呢大衣左袋。",
+      "next": "L31_S02_N056",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L31_S02_N056",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉从胡桃木边柜拿起蕾丝束带闺秀软帽戴回发顶，对着昏暗玄关的穿衣镜从容系紧颈下缎带，镜中那张苍白恬静的脸再无半点惊慌。",
+      "next": "L31_S02_N057",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_yandere"
+    },
+    {
+      "id": "L31_S02_N057",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "八点二十分了，吉迪恩。距离马丁·克劳福德约定的九点整，只剩四十分钟。",
+      "next": "L31_S02_N057B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S02_N057B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "到了街口别急着跟我并肩走，隔开十步距离。跑腿男孩八点二十五分就会把信塞进红狮酒馆，克劳福德最多八点四十五分露面。",
+      "next": "L31_S02_N057C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L31_S02_N057C",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "嗯，我绝不会出错。今晚过后，苏格兰场里再也没有人敢碰父亲一根指头，也没人能查到你头上。",
+      "next": "L31_S02_N058",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_devoted"
+    },
+    {
+      "id": "L31_S02_N058",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "四十分钟，足够送这位苏格兰场的聪明书记官喝完人生最后一杯法国白兰地。拉开门栓，去白厅暗巷。",
+      "next": "L31_S02_SFX06",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L31_S02_SFX06",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "侧门无声拉开，十二月湿冷的浓雾瞬间涌满门廊。两道戴着体面维多利亚帽檐的黑影一前一后滑入雾夜，径直奔向苏格兰场外围的白厅暗巷。",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸后门玄关 → 二楼书房与克拉拉闺房（19:15 跨槛显式脱帽→全程室内无帽→20:20 显式戴帽出门）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

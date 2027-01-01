@@ -1,0 +1,1627 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT04_L35_S02",
+  "volume_id": "ACT04_LOOP35",
+  "title": "侧廊暗涌：真火漆与白厅的渗水铁证",
+  "source_file": "loop_35_v2_fixed.json",
+  "source_drive_id": "1HD07bjphxZr4UGaXQ9izik2vxUe-VJ34",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L35_S02_N001",
+  "default_background": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+  "prev_scene": "ACT04_L35_S01",
+  "next_scene": "ACT04_L35_S03",
+  "historical_date": "1881年12月13日（星期二）13:30–15:18",
+  "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+  "bgm_id": "bgm_scotland_yard_corridor",
+  "tooltips": [
+    {
+      "term": "白厅编号W-409",
+      "category": "关键铁证",
+      "protagonist_note": "枢密院内部匿名联络官向梅菲尔区数学沙龙暗中渗漏苏格兰场布防的转递记号。"
+    },
+    {
+      "term": "苏格兰场真火漆印",
+      "category": "关键信物",
+      "protagonist_note": "借克拉拉之手以雷斯垂德警长办公桌黄铜原印垂直盖下，确保虚假布防原件无懈可击。"
+    },
+    {
+      "term": "错身交接",
+      "category": "行动准则",
+      "protagonist_note": "15:00于煤气灯死角以裸露右手完成信封转移，残废左手垂于外侧绝不露馅。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L35_S02_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十二月十三日星期二下午一点三十分，苏格兰场红砖墙外的暗巷被浓重的黄灰煤雾泡得发暗，马车夫的吆喝声在雾里显得遥远而含糊。",
+      "next": "L35_S02_N001A",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N001A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "记清楚了，两点整前不准见血，不准掏刀子。只管把那筐烂白菜踢翻，喊得越像真丢了怀表越好。",
+      "next": "L35_S02_N001B",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L35_S02_N001B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "港口扒手",
+      "text": "放心吧，先生，干这行我们比戏院跑龙套的还熟。只要您那两枚亮闪闪的半克朗别反悔，我连哭带嚎能演足一刻钟！",
+      "next": "L35_S02_N001C",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N001C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "巡警一吹哨，你就往泰晤士河台阶那边装瘸跑。别把警长往我站着的这根拱柱下面引。",
+      "next": "L35_S02_N001D",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L35_S02_N001D",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "醉酒车夫",
+      "text": "得嘞，先生！我这就把酒瓶往衣襟上洒两口，保证隔着十步远就能把警察老爷熏晕过去。",
+      "next": "L35_S02_SFX01",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "巷子拐角突然炸开木箱翻倒的巨响，紧接着是两个粗哑嗓音的激烈咒骂与扭打声。",
+      "next": "L35_S02_N002",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低黑色丝绸高礼帽，站在砖拱柱影子里，裸露的右手不动声色地摸过怀表表壳，戴手套的左手垂在大衣下摆旁。",
+      "next": "L35_S02_N003",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L35_S02_N003",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "港口扒手",
+      "text": "把我的黄铜怀表扣还给我，你这臭烘烘的马车夫！别以为塞进靴筒里我就没看见！",
+      "next": "L35_S02_N004",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N004",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "醉酒车夫",
+      "text": "放屁！老子这半箱白菜全给你撞翻了，今天不掏两先令赔我，谁也别想走出这条巷子！",
+      "next": "L35_S02_N005",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N005",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "五先令雇来的两出街头好戏，没动刀子，只掀翻一筐烂白菜，动静却足够把侧门那两个冻得打哆嗦的年轻巡警全扯过去了。",
+      "next": "L35_S02_N006",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L35_S02_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "两名值勤巡警吹起铜哨，匆匆离开侧廊拱门奔向拐角拉架，铁栅门旁瞬间空出一道狭长的雾隙。",
+      "next": "L35_S02_N007",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N007",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十步外，克拉拉戴着严实的蕾丝束带软帽，怀抱腾腾冒着热气的藤篮，像一阵贴墙而过的微风滑进了侧门门廊。",
+      "next": "L35_S02_N008",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L35_S02_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "汤气正好掩住她的下巴。现在轮到我把那条值班的看门老狗挡在拱门外头了。",
+      "next": "L35_S02_N008A",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L35_S02_N008A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童眼线",
+      "text": "先生，刚从北口拐过来的两辆黑篷马车停在白厅街角了，车里下来个穿灰大衣的瘦高男人，直奔苏格兰场正门去了。",
+      "next": "L35_S02_N008B",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N008B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "灰大衣，袖口是不是挺括得像刚熨过的硬纸板？",
+      "next": "L35_S02_N008C",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L35_S02_N008C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童眼线",
+      "text": "对，手里还拎着一只带铜锁的棕皮公文袋，门房连问都没问就鞠着躬放他进去了。",
+      "next": "L35_S02_N008D",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N008D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "拿着这枚便士，退回街口继续卖你的《泰晤士报》。今天这条巷子里要是有熟人问起我，就说只看见一顶黑丝绸高礼帽往南边去了。",
+      "next": "L35_S02_N008E",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L35_S02_N008E",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童眼线",
+      "text": "明白，先生！南边煤码头，连风都吹不着影儿！",
+      "next": "L35_S02_N009",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一名留着花白络腮胡的值班警长提着警棍踱出侧廊，皱眉扫过扭打的人群，目光忽然死死停在我崭新的皮靴与黑手套上。",
+      "next": "L35_S02_N010",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N010",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "值班警长",
+      "text": "站住，先生。这里是苏格兰场侧巷，闲人免进。您一直贴着墙根站在这儿，等什么人呢？",
+      "next": "L35_S02_C1",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "值班警长的视线在我的黑色高礼帽和戴黑皮手套的左手之间来回打转。要稳住外围缺口、绝不让他折回侧廊撞见克拉拉，该如何应付：",
+      "next": "",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "装出倒霉小绅士的恼怒，指着溅上泥水的裤脚抱怨闹事混混，顺手用右手滑出半枚克朗作「茶钱」。",
+          "next": "L35_S02_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "故作局促地将残废左手护在胸前，苦笑说寒雾激得旧伤发木，只能在屋檐下缓一口气再走。",
+          "next": "L35_S02_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "压低声音甩出一句假线报，说刚才有个脸带疤痕的码头汉子顺着白菜箱溜往白厅台阶方向去了。",
+          "next": "L35_S02_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长，我刚从律师事务所出来，被那两个醉鬼的白菜汤溅了一裤脚。您看这鞋帮子，总得找块干砖擦擦吧？",
+      "next": "L35_S02_C1_A2",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L35_S02_C1_A2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露右手捏出一枚擦得锃亮的半克朗硬币，趁他低头看泥点时稳稳按进他掌心。",
+      "next": "L35_S02_C1_A3",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L35_S02_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "值班警长",
+      "text": "咳，伦敦这帮无赖真是越来越没规矩了。您稍站一会儿，我去把那俩混账铐起来，免得脏了您的礼服。",
+      "next": "L35_S02_N030",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我略微躬身，顺着墙根往后让了半步，戴黑皮手套的左手无力地贴在肋侧，面上挤出一丝尴尬的歉意。",
+      "next": "L35_S02_C1_B2",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L35_S02_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "见谅，警长。这只左手几年前受过旧伤，一遇上这种阴冷黄雾就僵得发疼。我歇两分钟，等马车夫拐出巷口立刻就走。",
+      "next": "L35_S02_C1_B3",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L35_S02_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "值班警长",
+      "text": "行吧，别往门廊里靠。我去前面把人散了，省得一会儿把您撞着。",
+      "next": "L35_S02_N030",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我可不是来看热闹的。刚才木箱倒地那会儿，有个左颊带刀疤的矮壮汉子顺着人群贴墙溜往白厅台阶那边去了，袖子里鼓鼓囊囊。",
+      "next": "L35_S02_C1_C2",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L35_S02_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "值班警长",
+      "text": "什么？白厅台阶？该死的，别是盯着皇家邮车来的！谢谢您的提醒，先生，我马上带人过去截他！",
+      "next": "L35_S02_C1_C3",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "快去吧，趁雾还没把他吞掉。我在这儿替您盯着这筐白菜。",
+      "next": "L35_S02_N030",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L35_S02_N030",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "下午两点零五分，巷口的喧闹逐渐被巡警押往街角，侧廊外重新落回湿冷的死寂。",
+      "next": "L35_S02_N031",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我借着浓雾掩护闪进侧廊石柱的阴影里，紧贴着一扇半开的磨砂气窗——里面正是雷斯垂德警长的外间办公室。",
+      "next": "L35_S02_SFX02",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L35_S02_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "气窗缝隙里透出煤炉噼啪的微响，以及两个男人刻意压低的急促争执声。",
+      "next": "L35_S02_N032",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N032",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "我干了二十年重案组，从没听说过这种规矩！泰晤士河口冬季联防表连内政部都没正式签字，白厅凭什么三天两头派人催着要副稿？",
+      "next": "L35_S02_N033",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L35_S02_N033",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "白厅联络官",
+      "text": "注意你的音量，雷斯垂德。这不是白厅某个办事员的个人好奇，是上面的特别备忘录，用印编号W-409。",
+      "next": "L35_S02_N034",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N034",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "编号？我管它四百零九还是五百零九！上周你们拿走夜巡交接表，两天后就有走私驳船恰巧绕开了我们设好的水闸。",
+      "next": "L35_S02_N035",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L35_S02_N035",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "白厅联络官",
+      "text": "那是你们河警自己漏了风声，别把脏水泼到枢密院的外聘顾问头上。",
+      "next": "L35_S02_N036",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N036",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "枢密院的外聘顾问……我屏住呼吸把耳朵又贴近砖缝半寸，冷汗沿着领口悄悄滑下去。",
+      "next": "L35_S02_N037",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L35_S02_N037",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "顾问？住在梅菲尔区、连门牌都不挂的什么外部数学顾问吗？别以为我不知道你们的信差每周二下午都会往查尔斯街跑！",
+      "next": "L35_S02_N038",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L35_S02_N038",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "白厅联络官",
+      "text": "闭嘴！那位阁下在议会委员会开会之前就需要核对风险模型，这是为了整个帝国的治安。你要是再多嘴，明年开春就去码头数煤炭吧！",
+      "next": "L35_S02_N038A",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N038A",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "拿调职吓唬我？上个月河口那两艘运军火的蒸汽驳船差点被暗礁撞穿，调令就是从你们白厅那个神秘袋子里发出来的！",
+      "next": "L35_S02_N038B",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L35_S02_N038B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "白厅联络官",
+      "text": "那叫必要的情报损耗，雷斯垂德警长。大人物在白厅里下棋，不需要向一个天天在煤烟巷子里追扒手的警长交代走法。",
+      "next": "L35_S02_N038C",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N038C",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "好，那您把收条签了吧。写明今日一点半提走泰晤士河口冬季联防副稿，别到时候真出了纰漏，又把屎盆子扣在重案组头上！",
+      "next": "L35_S02_N038D",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L35_S02_N038D",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "白厅联络官",
+      "text": "这种事从不留签字收条。把W-409记在你的脑子里就够了——每周二下午四点前，必须有一份最新修订版送到查尔斯街那个信箱。",
+      "next": "L35_S02_N038E",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N038E",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "每周二下午四点前……你们这是把苏格兰场当成梅菲尔区的私家抄写房了！",
+      "next": "L35_S02_N038F",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_pain"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_pain"
+    },
+    {
+      "id": "L35_S02_N038F",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "白厅联络官",
+      "text": "你最好盼着那位顾问算出来的结果永远没错。否则明年三月审核养老金名单时，第一个被划掉的就是你。",
+      "next": "L35_S02_N039",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N039",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "原来如此！难怪朱迪丝能那么笃定地管我要苏格兰场原件做二次校核——白厅内部早就有一枚暗桩，把衙门里的情报源源不断往梅菲尔暗网里渗水！",
+      "next": "L35_S02_N040",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L35_S02_N040",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "白厅的官爷把我的毒饵当成真宝贝，一边递给朱迪丝，一边还得替我背黑锅。这出戏真是越演越有意思了。",
+      "next": "L35_S02_SFX03",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L35_S02_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "气窗里忽然响起三下极其轻柔的叩门声，紧接着是木门合页转动的吱呀声。",
+      "next": "L35_S02_N041",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N041",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "父亲，您中午又没顾上吃饭吧？我煮了您最爱喝的热牛肉汤，还把刚织好的羊毛围巾送过来了。",
+      "next": "L35_S02_N042",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_shy"
+    },
+    {
+      "id": "L35_S02_N042",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "哦……是克拉拉呀。算你懂事，天冷还跑一趟。先放我办公桌拐角那儿，我和这位先生看完墙上的水闸图就来喝。",
+      "next": "L35_S02_N043",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L35_S02_N043",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "白厅联络官",
+      "text": "你女儿？叫她放下东西快点出去，别碰桌子上的机密文件夹。",
+      "next": "L35_S02_N044",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N044",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "是，先生，我只替父亲把围巾折好垫在暖炉边，马上就走。",
+      "next": "L35_S02_N045",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L35_S02_N045",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "就是现在。雷斯垂德和联络官的靴子声正往墙面地图架挪过去——屏风后面最多只有九十秒。",
+      "next": "L35_S02_SFX04",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L35_S02_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "气窗内传来极轻的纸页翻动声、陶瓷汤碗搁在橡木桌上的闷响，紧接着是一记沉稳利落的黄铜印章落印声。",
+      "next": "L35_S02_N046",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N046",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "干得漂亮。没磕碰印章，也没弄响铜匣盖子。苏格兰场的真火漆，已经稳稳咬住了我的十四分钟假表。",
+      "next": "L35_S02_N047",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L35_S02_N047",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "好了好了，汤凉得快，你赶紧先回家吧，路上雾大别走河边。",
+      "next": "L35_S02_N048",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L35_S02_N048",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "嗯，父亲记得趁热喝。再见，先生。",
+      "next": "L35_S02_N048A",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_devoted"
+    },
+    {
+      "id": "L35_S02_N048A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "白厅联络官",
+      "text": "你这闺女倒还算安分。不过下礼拜二再送汤，叫她走正门登记，别乱往你放公文的那边凑。",
+      "next": "L35_S02_N048B",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N048B",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "管天管地还管到我女儿头上来了？那是雷斯垂德家的汤碗，不是你们白厅的机密袋子！",
+      "next": "L35_S02_N048C",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L35_S02_N048C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "白厅联络官",
+      "text": "我只是提醒你，枢密院那位顾问最近脾气不太好。昨晚他已经收到外围渠道交上去的M-167账册，今天只等你的布防原件做二次比对。",
+      "next": "L35_S02_N048D",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N048D",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "M-167……连我们海关外围那本暗账都落到梅菲尔区手里了？你们白厅到底还漏了多少东西出去？",
+      "next": "L35_S02_N048E",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_fear"
+    },
+    {
+      "id": "L35_S02_N048E",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "白厅联络官",
+      "text": "少打听，把抽屉锁好。四点前我会让信差直接去查尔斯街。你要是不想明年被调去苏格兰数羊，今天就把嘴缝严实点。",
+      "next": "L35_S02_N048F",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N048F",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "滚吧。趁我还没忍无可忍把你连同那只铜锁公文袋一起扔进门外雾里！",
+      "next": "L35_S02_N049",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L35_S02_N049",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "下午两点五十分，办公室大门再次拉开，穿着灰色大衣、领口雪白的白厅匿名联络官大步走向中庭出口。",
+      "next": "L35_S02_N050",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N050",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "他在廊柱转角急匆匆甩开雨伞水珠时，一张印着淡紫复写纸污痕的撕角转递单从大衣内袋滑落，飘进伞架旁的阴影里。",
+      "next": "L35_S02_N051",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N051",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "喂，小托马斯！立刻去档案室拿一份新的航道草图过来，墨水要干透的！",
+      "next": "L35_S02_N051A",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L35_S02_N051A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻文书托马斯",
+      "text": "来了来了，警长！我这就抱卷宗从侧廊过去——咦，刚才门口那位穿灰大衣的白厅大人怎么走得这么急？",
+      "next": "L35_S02_N051B",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N051B",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "少问不该问的人！把河口三号灯塔那份也一并抱来，别又拿成去年的旧表格！",
+      "next": "L35_S02_N051C",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L35_S02_N051C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻文书托马斯",
+      "text": "是，警长！您放心，我连您桌上那碗还冒热气的汤都没敢碰呢！",
+      "next": "L35_S02_N052",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N052",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "中庭的杂音马上要涌进这条侧廊。我只有五秒钟决定怎么处理地上那半张沾着白厅暗桩编号的铁证，同时让克拉拉全身而退。",
+      "next": "L35_S02_C2",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L35_S02_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "灰衣联络官滑落的转递单残片就在伞架旁的石砖上，而克拉拉正提着空藤篮从办公室门里迈步出来。此刻我该如何收场：",
+      "next": "",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "单用裸露右手迅捷捞起转递单残片收入马甲暗袋，同时轻咳一声示意克拉拉保持步速，在雾中直接错身交接。",
+          "next": "L35_S02_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "克制贪婪不碰地面残片，只在脑中死记下「W-409」与周二查尔斯街交接规律，优先确保白厅毫无察觉并掩护克拉拉脱身。",
+          "next": "L35_S02_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "捞起残片后撕下印着编号的边角，借错身瞬间连同谢意一起塞进克拉拉空篮子底部，把她也绑上白厅泄密这条大船。",
+          "next": "L35_S02_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我假装系鞋带单膝微弯，裸露的右手快如燕喙般扫起伞架旁的复写转递单，指尖顺势摸到上面凸起的钢印编号「W-409」。",
+      "next": "L35_S02_C2_A2",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L35_S02_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "有了这张纸，下次梅菲尔那边要是想反咬一口，我手里随时捏着白厅通贼的实据。",
+      "next": "L35_S02_C2_A3",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L35_S02_C2_A3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我起身轻咳一声，迎着黄雾迈开稳健的步伐，朝正从廊门走来的克拉拉走去。",
+      "next": "L35_S02_N065",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L35_S02_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我的靴尖距那张转递单只有两寸，却硬生生收住了俯身的冲动，任它沾着灰尘躺在伞架阴影里。",
+      "next": "L35_S02_C2_B2",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L35_S02_C2_B2",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "少一张纸片，敏锐的官僚马上会怀疑有人盯梢。把「W-409」和查尔斯街周二信差刻进脑子里，比把纸揣在口袋里安全得多。",
+      "next": "L35_S02_C2_B3",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L35_S02_C2_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我重新按稳帽檐，迎着灯影步履从容地走进弥漫着雾气的侧廊中段。",
+      "next": "L35_S02_N065",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L35_S02_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露右手拾起残片，利落地沿着折痕撕下印着白厅编号的小角，攥在掌心等她靠近。",
+      "next": "L35_S02_C2_C2",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L35_S02_C2_C2",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "把这块烫手的碎纸也塞进她篮底。只要她知道自己手里捏着连警长父亲都能拽下马的把柄，她就永远别想再从我指缝里逃出去。",
+      "next": "L35_S02_C2_C3",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L35_S02_C2_C3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我稳住呼吸，目光平静地迎上前方雾气中那顶微垂的蕾丝软帽。",
+      "next": "L35_S02_N065",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L35_S02_N065",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "下午三点整。侧廊的煤气灯被雾气晕成一团昏黄光斑，潮湿的穿堂风贴着石板脚面打旋。",
+      "next": "L35_S02_N066",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N066",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉挎着空藤篮迎面走来，帽檐压得很低，脚步节奏丝毫不乱，就像真的刚给父亲送完一碗热汤。",
+      "next": "L35_S02_SFX05",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L35_S02_SFX05",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "两件深色羊毛大衣在煤气灯的死角轻轻擦过，布料摩擦声被远处庭院的马车铃声完全吞没。",
+      "next": "L35_S02_N067",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N067",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我的左手死死垂在大衣外侧纹丝不动，裸露的右手悄然翻开掌心——一只尚带微温、火漆印纹锋利如新的公文信封稳稳滑入了我掌心。",
+      "next": "L35_S02_N068",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L35_S02_N068",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "真表已换成掺毒副本放进抽屉底层……这封盖上了我父亲的真黄铜印。先生，别回头，愿您凯旋。",
+      "next": "L35_S02_N069",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_devoted"
+    },
+    {
+      "id": "L35_S02_N069",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "做得极好。今晚别去书房找他，在家乖乖织你的羊毛围巾。",
+      "next": "L35_S02_N070",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L35_S02_N070",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "两人没有停下哪怕半步。我顺势把那份盖着苏格兰场真火漆的虚假布防原件滑进胸口内袋，指腹轻轻一弹蜡印边沿，坚硬、冰冷、完美无缺。",
+      "next": "L35_S02_N071",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L35_S02_N071",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "三点十五分，我推开苏格兰场后巷的湿木门，重新走进伦敦十二月厚重如铅的午后浓雾。",
+      "next": "L35_S02_N072",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N072",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "苏格兰场的真火漆、与昨夜暗账严丝合缝的十四分钟时间差，外加白厅暗桩向梅菲尔渗水的铁证。今天的棋子已经全部落进我的口袋里了。",
+      "next": "L35_S02_N073",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L35_S02_N073",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露右手掏出怀表扫了一眼表盘，指针正稳稳指向下午三点十八分。",
+      "next": "L35_S02_N074",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L35_S02_N074",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "还有一小时十二分钟。马车夫，去梅菲尔区外围街角——四点半，莫兰上校和那位高高在上的数学女王还在等着验收呢。",
+      "next": "L35_S02_N074A",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L35_S02_N074A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "午后马车夫",
+      "text": "得嘞，先生。这会儿雾大，皮卡迪利那边马车堵成一串，我给您绕海德公园边上走，四点一刻准能停到查尔斯街外头。",
+      "next": "L35_S02_N074B",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N074B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不必停得太近。隔两条街就放下我，多给你一先令，别在街口多停哪怕一分钟。",
+      "next": "L35_S02_N074C",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L35_S02_N074C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "午后马车夫",
+      "text": "明白，您这样的绅士从来不喜欢让别人看见从哪儿下的车。坐稳了，咱们走起！",
+      "next": "L35_S02_N074D",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L35_S02_N074D",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "车厢微微一震，我隔着马甲暗袋最后轻按了一记那枚坚硬冰冷的真火漆印，闭目倚回皮座，静候四点半梅菲尔区的寒风。",
+      "next": "",
+      "background": "BG_scotland_yard_office",
+      "background_path": "res://assets/backgrounds/BG_scotland_yard_office.jpg",
+      "location": "苏格兰场外围暗巷与侧廊（室外戴帽：我gentleman_tophat，克拉拉bonnet_hat，雷斯垂德警长inspector_hat）→ 15:18前往梅菲尔区外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    }
+  ]
+}

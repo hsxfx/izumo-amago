@@ -1,0 +1,1344 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L08_S01",
+  "volume_id": "ACT01_LOOP08",
+  "title": "雨前踩点与廉价体面",
+  "source_file": "loop_08_v2_fixed.json",
+  "source_drive_id": "176gqf-i-lcdU9HZ6pMTN_O1j2MrX-FZO",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L08_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+  "prev_scene": "ACT01_L07_S05",
+  "next_scene": "ACT01_L08_S02",
+  "historical_date": "1881年11月18日（周四） 下午15:00–16:45",
+  "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+  "bgm_id": "bgm_bloomsbury_rain_recon",
+  "tooltips": [
+    {
+      "term": "开裂皮鞋与歪骨破黑伞",
+      "category": "伪装道具",
+      "protagonist_note": "用鞋油硬擦出的廉价体面。鞋底早渗进了冷泥水，可只要表面黑亮、礼节生硬周到，就能扮成“穷困却守规矩的落魄文书”，连巡警都懒得把我当亡命徒。"
+    },
+    {
+      "term": "血字马车夫案与哈格里夫斯卷宗",
+      "category": "案件暗线",
+      "protagonist_note": "雷斯垂德与格雷格森正被劳里斯顿花园和哈利迪旅馆案牵着满城追马车夫；但哈格里夫斯黑警卷宗仍锁死在雷斯垂德威斯敏斯特宅邸书房里，一日不摸清底细，绞索就一日悬在头上。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L08_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十一月十八日，周四下午三点整。伦敦阴雨连绵，细密冷雨将布卢姆斯伯里的红砖街区泡得阴沉发亮。",
+      "next": "L08_S01_N002",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手撑起借来的歪骨破黑伞，踩着擦得乌亮的开裂廉价皮鞋，残废左手裹着黑皮手套死死缩在破斗篷左兜里，提前抵达二手书店街口。",
+      "next": "L08_S01_N003",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_N003",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（踩过积水低声咕哝）嘶……鞋底裂口还是渗进了冷泥水，冻得脚趾发麻。可至少表面刷得黑亮齐整，配着这顶刷净煤灰的破软呢帽，看着总算像个穷酸体面人。",
+      "next": "L08_S01_N004",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L08_S01_N004",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（右手整了整勒脖子的暗灰旧领结）离五点还有整整两个钟头。昨晚对着裂镜演练了十几遍，今天必须把二手书店到霍尔曼药房的地形再踩实一遍。",
+      "next": "L08_S01_N005",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "二手书店门面逼仄，头顶木檐不过两尺宽，斜风一吹便泼满冷雨。台阶下凹陷着一洼浑浊积水，正对着马车急转的街角。",
+      "next": "L08_S01_N005A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N005A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "书店学徒",
+      "text": "（正扛着一捆捆扎结实的旧书报准备锁侧门，见我盯着木檐瞧，随口搭话）喂，这位先生，要淘旧书赶紧进屋呀！再过个把钟头天黑了，老掌柜可要回里间烤炭火啦！",
+      "next": "L08_S01_N005B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N005B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（右手扶了扶软呢帽檐，装出拘谨的客气笑容）多谢小哥提醒。我只是替雇主等一份旧账目，顺路看看橱窗。贵店老掌柜五点钟就会打烊吗？",
+      "next": "L08_S01_N005C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_N005C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "书店学徒",
+      "text": "打烊倒不至于，六点才落门板呢。不过老掌柜年纪大了耳朵背，一到五点风湿犯了就躲进里间炉子边打盹，外头雨声一大，敲玻璃门他都听不见！我得回南岸送货了，您慢看！",
+      "next": "L08_S01_N005D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N005D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（目送学徒跑进雨幕，低声冷笑）五点以后掌柜耳背躲在里间，外头木檐下喊破喉咙也没人听见……连老天爷都在替我清场。",
+      "next": "L08_S01_N006",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L08_S01_N006",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（沿墙根慢步丈量，低声默数）九十八、一百一十五……正好一百二十码。中间隔着无灯窄雨巷，转角那根黑漆烟囱把霍尔曼药房的绿玻璃橱窗遮得严严实实。",
+      "next": "L08_S01_N007",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L08_S01_N007",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "待会儿五点整，玛莎太太急着替警长抓痛风煎剂，绝不会让克拉拉进书店翻闲书。只要老女仆拐过烟囱，我有整整半小时的干净空窗。",
+      "next": "L08_S01_N008",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L08_S01_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "正当我准备折返书店斜对面时，窄巷口骤然响起沉重皮靴声，一名高大刻板的巡警横步拦在身前。",
+      "next": "L08_S01_N009",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N009",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "布卢姆斯伯里巡警",
+      "text": "站住！戴破软呢帽的矮个儿！把你那把歪骨头黑伞抬高点，让我看清楚你的脸。你从书店走到药房又折回来，在这条街上转了快二十分钟了！",
+      "next": "L08_S01_N010",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N010",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "糟了！真撞上盘查东区生面孔的巡警了！手心瞬间冒出冷汗，残废左手必须死死藏在左兜里，绝不能露出黑皮手套！",
+      "next": "L08_S01_N011",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L08_S01_N011",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "布卢姆斯伯里巡警",
+      "text": "问你话呢！这身磨白了边的旧斗篷满是东区煤渣味，压根不像布卢姆斯伯里的体面住户！报上名号，来这儿鬼鬼祟祟打探什么？",
+      "next": "L08_S01_N012",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N012",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把残废左手在兜里攥得死紧，右手先将黑伞夹在臂弯，颤巍巍扶住破软呢帽檐，硬撑着行了一个极度生硬蹩脚的鞠躬礼。",
+      "next": "L08_S01_N013",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L08_S01_N013",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（竭力摆出拘谨的体面腔调）日安，尊敬的警官阁下！请万勿误会，在下绝非东区游手好闲的流民。在下是在林肯律师学院外围替人抄写契约的文书，今日特来核对旧账！",
+      "next": "L08_S01_N014",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L08_S01_N014",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "布卢姆斯伯里巡警",
+      "text": "律所抄写文书？哼，我叫柯林斯，在这一带巡了三年街。体面文书会穿开裂的廉价皮鞋、撑一把破伞在雨巷里转圈？",
+      "next": "L08_S01_N015",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N015",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "布卢姆斯伯里巡警",
+      "text": "还有，你那只左手一直死死插在斗篷兜里干什么？藏着铁棍还是撬锁铁丝？老实拿出来让我瞧瞧，别逼我把你当东区可疑分子带回警署！",
+      "next": "L08_S01_N016",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N016",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "克勒肯维尔杀警案的目击口供写着“个头偏矮、左手不灵便”！绝不能把手套抽出来，越慌越死，必须把穷酸文书的架子硬撑到底！",
+      "next": "L08_S01_C1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L08_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "柯林斯巡警的手按在警棍上，眼神紧盯我藏在兜里的残废左手。我必须稳住呼吸，用“律所抄写文书”的蹩脚体面蒙混过关：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "挺直矮小背脊，搬出枯燥的法律文书行话，称左腕旧伤怕冷风，硬撑着寒酸体面人的尊严回应。",
+          "next": "L08_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "顺着他的话贬低东区流民、奉承伦敦警察厅辛劳，再自嘲穷文书买不起好伞好鞋，博取轻视放行。",
+          "next": "L08_S01_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "用右手利落掏出昨晚备好的泛黄旧账单纸条，展示工整墨迹，顺势引开他对左兜的注意。",
+          "next": "L08_S01_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（右手轻拍扁平的左兜发出纸张沙沙声，硬撑架子）警官阁下，在下虽是按页计酬的临时誊写员，但也知律法讲求凭据。左兜里只有几张吸墨纸，绝无半寸铁器！",
+      "next": "L08_S01_C1_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（苦笑叹气）前年冬天在冰阶上摔伤了左腕筋骨，一逢阴雨便钻心抽痛，才不得不戴旧手套揣在兜里避风。若买得起厚呢大衣，谁愿在这鬼天气挨冻？",
+      "next": "L08_S01_C1_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L08_S01_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "布卢姆斯伯里巡警",
+      "text": "（紧盯扁平衣兜，眉头微松）摔伤手腕的穷誊写员？那你刚才在霍尔曼药房和二手书店之间来回晃悠什么？书店又不是律师事务所！",
+      "next": "L08_S01_C1_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（再次扶帽檐生硬鞠躬）雇主托我寻一套一八六〇年代的地产契约汇编，说那家旧书店里兴许压着箱底。可我只带了三个先令，正盘算等雨大些再去跟掌柜砍价。",
+      "next": "L08_S01_C1_A5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_C1_A5",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "布卢姆斯伯里巡警",
+      "text": "哼，难怪一副斤斤计较的穷酸相！听你这咬文嚼字的酸腐腔调，倒真像个被律所老爷克扣工钱的苦哈哈。行吧，算你解释得通。",
+      "next": "L08_S01_C1_A6",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_C1_A6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（微微欠身，语气依然拘谨刻板）承蒙警官阁下体恤，在下不过是糊口度日，绝不敢在体面街区惹是生非。",
+      "next": "L08_S01_N017",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（立刻堆起卑微苦笑，右手把破伞挪开半寸免得雨水滴到他袖口）柯林斯警官您真是明察秋毫！如今东区流民成天往西边窜，您大雨天盘查得严实，真是体面人的福气！",
+      "next": "L08_S01_C1_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L08_S01_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（满脸惭愧地指指开裂皮鞋）您瞧我这双破鞋，鞋油都是昨晚借房东擦的。我就是个帮律师楼跑腿抄账的小文书，左手早年干粗活落了风湿痛，见不得冷风，哪敢藏家伙！",
+      "next": "L08_S01_C1_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "布卢姆斯伯里巡警",
+      "text": "（冷哼一声，神色明显松懈）瞧你这副风一吹就倒的寒酸样，借你两把撬棍你也撬不开布卢姆斯伯里的橡木门。那你在书店门口转什么？",
+      "next": "L08_S01_C1_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（毕恭毕敬地弯腰答话）雇主让我来淘两本旧年鉴，可那掌柜见我穿得寒酸不肯让价。我只得在街上多转两圈，等雨下大了没人进店，再去磨磨嘴皮子省俩便士。",
+      "next": "L08_S01_C1_B5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "布卢姆斯伯里巡警",
+      "text": "行了行了，别在我面前哭穷了。这年头替老爷们卖命的穷文书满大街都是，我才懒得管你省那几个铜板。",
+      "next": "L08_S01_C1_B6",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_C1_B6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（连连点头哈腰）是是是，耽误警官阁下巡街了，您大人有大量，千万别跟小人一般见识！",
+      "next": "L08_S01_N017",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L08_S01_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（右手迅速从胸袋抽出一张折皱泛黄、沾满蓝黑墨迹的单纸递过去）警官阁下息怒，在下左腕受过寒症不敢吹风，但身上带着雇主交待的抄录清单，您过目便知！",
+      "next": "L08_S01_C1_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "布卢姆斯伯里巡警",
+      "text": "（眯眼扫过纸上工整刻板的蝇头小楷）字倒写得像模像样……“一八六七年米德尔塞克斯地产契约副本”？啧，净是些看得人头疼的官司废话。",
+      "next": "L08_S01_C1_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（顺势收回纸条，扶帽檐微鞠一躬）让您见笑了，警官阁下。雇主限我明早交差，听说街口二手书店常收破产律所流出的旧书册，我才冒雨在这儿守着碰运气。",
+      "next": "L08_S01_C1_C4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "布卢姆斯伯里巡警",
+      "text": "（松开按在警棍上的手，嗤笑一声）难怪一身穷酸墨水味。瞧你这副死板的文书做派，倒也不像干凶案的亡命徒。",
+      "next": "L08_S01_C1_C5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_C1_C5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（谦卑点头）多谢警官阁下明鉴，在下生来胆小如鼠，连杀鸡都不敢看，更绝不敢触犯大英律法。",
+      "next": "L08_S01_C1_C6",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_C1_C6",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "布卢姆斯伯里巡警",
+      "text": "把你那破单子收好吧，淋湿了明早雇主扣你工钱可别怨我。",
+      "next": "L08_S01_N017",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N017",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "布卢姆斯伯里巡警",
+      "text": "我可提醒你一句，这几天伦敦不太平。克勒肯维尔死了巡警，劳里斯顿花园又出了血字怪案，上面催得火烧眉毛。买完破书赶紧滚回住处，别在这儿瞎晃！",
+      "next": "L08_S01_N018",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（再次行了一个僵硬过分的鞠躬礼）谨遵警官阁下教诲！多谢您体谅小民谋生不易，在下办完差事立刻离开，绝不给您添半分麻烦。",
+      "next": "L08_S01_N019",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "柯林斯巡警狐疑地扫了我最后一眼，迈开大步朝北头巡去。直到深蓝背影消失在雨雾拐角，我才吐出一口浊气，后背衬衫已被冷汗贴透。",
+      "next": "L08_S01_N020",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L08_S01_N020",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（低头瞥了眼乌亮却开裂的廉价皮鞋，轻声冷笑）好险……真被警棍顶在眼前，我这双腿照样发软。可这身寒酸拘谨的“落魄体面人”壳子，还真他妈管用。",
+      "next": "L08_S01_N021",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L08_S01_N021",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "下午四点零五分，雨丝渐密。二手书店斜对面的破帆布棚下，冻得鼻尖通红的街角报童正和裹着厚围巾的老书贩挤在一起烤炭火。",
+      "next": "L08_S01_N022",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（收起歪骨黑伞钻进棚沿，右手递出两枚铜便士）午安，老先生，小兄弟。劳驾拿一份今日的《晚间标准报》，多出来的一便士请你买块热姜饼，顺便借棚檐躲会儿雨。",
+      "next": "L08_S01_N023",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_N023",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "街角报童",
+      "text": "（眼睛一亮攥紧铜板，学着报馆伙计压低嗓子吆喝）谢谢先生！《晚间标准报》墨迹还新鲜着呢！“劳里斯顿花园血字未消，哈利迪旅馆再现神秘命案！”苏格兰场闹大动静啦！",
+      "next": "L08_S01_N024",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N024",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老书贩",
+      "text": "（把烟斗磕在木箱沿上嗤笑）什么大动静？依我看，是雷斯垂德和格雷格森那两位大警长又在报馆面前互相拆台、丢尽了苏格兰场的体面！",
+      "next": "L08_S01_N025",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N025",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（右手抖开潮湿报纸，装出一副消息闭塞的文书模样）哦？我这几天埋头抄契约没顾上看报。怎么，闹得满城风雨的血字案，苏格兰场还没抓着真凶吗？",
+      "next": "L08_S01_N026",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_N026",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "街角报童",
+      "text": "哪儿抓得着呀！我刚从舰队街报馆跑回来，听排字工说昨天哈利迪旅馆又死了个美国秘书，墙上写着一样的血字，跟劳里斯顿花园那案子是一伙人干的！",
+      "next": "L08_S01_N027",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N027",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老书贩",
+      "text": "格雷格森前两天信誓旦旦抓了人家旅馆太太的儿子，结果人家有铁打的不在场证明，把格雷格森的脸都打肿了！现在雷斯垂德也跟着焦头烂额！",
+      "next": "L08_S01_N028",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N028",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "街角报童",
+      "text": "可不是嘛！我哥在查令十字火车站搬行李，他说今早苏格兰场把能调的便衣全撒出去了，满伦敦的马车行和车站都在疯找一个开四轮马车的车夫呢！",
+      "next": "L08_S01_N028A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N028A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（故作惊叹地合拢报纸）这么说来，全伦敦重案组的人手，此刻怕是全扑在那个神出鬼没的马车夫身上了？两位警长为了抢功，连气都喘不过来吧？",
+      "next": "L08_S01_N028B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_N028B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老书贩",
+      "text": "谁说不是呢！听说雷斯垂德警长昨天在警署里嗓子都喊哑了，生怕又让贝克街那位怪脾气的咨询侦探抢了风头，恨不得一天掰成四十八个钟头使！",
+      "next": "L08_S01_N029",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N029",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "格雷格森抓错人，哈利迪旅馆又出命案，两位警长全被《血字的研究》马车夫案牵着鼻子跑。趁这老书贩谈兴正浓，我得把哈格里夫斯卷宗的近况套出来。",
+      "next": "L08_S01_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L08_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "报童和老书贩对苏格兰场的内幕如数家珍。我该顺着话头打探哈格里夫斯黑警案卷宗以及雷斯垂德家的动向：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "再掏两便士买本旧法律小册子，用文书口吻好奇打听：两位警长都去追马车夫了，克勒肯维尔死巡警的案子难道撂下了？",
+          "next": "L08_S01_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "故意顺着老书贩的话嘲讽苏格兰场只会盘查穷人、连自己巡警被杀都查不明白，激他抖落私下听来的内幕。",
+          "next": "L08_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "装成担心街面治安的胆小书呆子，打听雷斯垂德警长平时是不是住得近、这片街区傍晚安不安全。",
+          "next": "L08_S01_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（右手抽出一本卷边旧册子递出两便士）这本旧册我也买了。说起来，刚才柯林斯巡警还提了一嘴克勒肯维尔遇害巡警的案子，两位警长都去追马车夫了，那案子怕是撂下了吧？",
+      "next": "L08_S01_C2_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老书贩",
+      "text": "（收好铜板压低嗓音）先生您就不懂苏格兰场的门道了！别的案子能先放放，克勒肯维尔死掉那个黑警哈格里夫斯，雷斯垂德警长可一天没敢松手！",
+      "next": "L08_S01_C2_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哦？人手全撒去查马车行了，他还能分身查一个普通巡警的命案？莫非卷宗里藏着什么棘手东西？",
+      "next": "L08_S01_C2_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老书贩",
+      "text": "我表侄在威斯敏斯特给警署送炭，他说哈格里夫斯那叠红封条卷宗根本没敢留在大屋，全让雷斯垂德锁死在自己威斯敏斯特宅邸书房里，生怕走漏风声！",
+      "next": "L08_S01_C2_A5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_C2_A5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（故作敬佩地点头）一边追血字马车夫，一边把黑警卷宗锁在自家书房亲查，雷斯垂德警长倒真是个滴水不漏的人物。",
+      "next": "L08_S01_N030",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（酸溜溜地轻叹一声）依我看，苏格兰场也就只敢在街口盘查咱们这些穷文书。真碰上硬茬子，连自己巡警死在克勒肯维尔雨巷里，不也查了这么多天毫无头绪？",
+      "next": "L08_S01_C2_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L08_S01_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老书贩",
+      "text": "（一拍大腿压低声音）您这话说到点子上了！哈格里夫斯那黑心巡警生前手脚脏得很，死了以后苏格兰场生怕丑闻捅出去，根本不敢大张旗鼓放风！",
+      "next": "L08_S01_C2_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "街角报童",
+      "text": "老爹，我怎么听说雷斯垂德警长为了那个死巡警在局里拍碎了茶杯？",
+      "next": "L08_S01_C2_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老书贩",
+      "text": "拍茶杯是真的，藏得严实也是真的！我在威斯敏斯特送煤的熟人讲，雷斯垂德把哈格里夫斯案卷宗全锁在自家宅邸书房柜子里，连署里文书都不让碰！",
+      "next": "L08_S01_C2_B5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_C2_B5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（若有所思地啧了一声）锁在威斯敏斯特私宅书房里……怪不得外面半点风声都没漏出来。",
+      "next": "L08_S01_N030",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（缩缩脖子装出胆小书呆子模样）听二位这么说我心里直发毛。血字马车夫没抓着，克勒肯维尔又死了巡警，布卢姆斯伯里傍晚走夜路安不安全啊？",
+      "next": "L08_S01_C2_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L08_S01_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "街角报童",
+      "text": "先生放心！这儿离大英博物馆近，巡警多着呢！而且雷斯垂德警长家的老佣人，每礼拜还常带他家小姐来对面二手书店换书呢，能不安全吗？",
+      "next": "L08_S01_C2_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（故作惊讶）竟有这事？雷斯垂德警长不是住在威斯敏斯特吗，怎么家里人倒常跑来这边？",
+      "next": "L08_S01_C2_C4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老书贩",
+      "text": "还不是街尾霍尔曼药房那副痛风煎剂灵验！雷斯垂德最近为血字马车夫案和哈格里夫斯黑警案愁得痛风犯了，把黑警卷宗锁在自家书房连夜翻，腿脚都肿啦！",
+      "next": "L08_S01_C2_C5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_C2_C5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（温和点头）原来如此，一边追马车夫一边守着威斯敏斯特书房里的黑警卷宗，警长老爷着实劳碌。",
+      "next": "L08_S01_N030",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_N030",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老书贩",
+      "text": "（抬头望天开始往书箱上盖油布）哎哟，瞧这铅灰云层，今儿怕要下大暴雨。正好是礼拜四，再过一刻钟就五点整，雷斯垂德家那个凶巴巴的玛莎太太八成又要来霍尔曼药房抓药啰。",
+      "next": "L08_S01_N031",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N031",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "街角报童",
+      "text": "您说的是那个总拎着小姐袖子、连笑都不让人笑的老女仆？上回我递晚报过去，差点被她拿伞尖戳着鼻子骂我手脏！",
+      "next": "L08_S01_N032",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N032",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老书贩",
+      "text": "可怜的还是人家那位克拉拉小姐。生在体面警长家里，穿得倒是齐整，可大冷天连进对面书店烤会儿火盆都要挨骂。唉，收摊收摊！",
+      "next": "L08_S01_N032A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N032A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（顺口叹息，语气温和得像个爱打听闲事的穷书生）听起来这位玛莎太太倒真是忠心耿耿。只是这大雨天里，她为何不让宅邸里的杂役丫头代跑一趟霍尔曼药房呢？",
+      "next": "L08_S01_N032B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_N032B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老书贩",
+      "text": "（嗤笑一声压低嗓门）抠门呗！霍尔曼药房那副痛风煎剂一次要三先令六便士，玛莎太太生怕厨房丫头克扣找零，每周二、周四傍晚五点雷打不动非得亲自来盯药炉！",
+      "next": "L08_S01_N032C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N032C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "街角报童",
+      "text": "可不是嘛！她去药房排队那半个钟头，从来不让小姐跟着进药房，也不许小姐进书店，净把人家姑娘一个人晾在木檐底下吹冷风！",
+      "next": "L08_S01_N032D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N032D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（垂眸轻轻点了点头）体面人家的规矩，果然比东区巷子里的铁链还沉重。",
+      "next": "L08_S01_N033",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L08_S01_N033",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（夹好报纸，右手扶帽檐客气欠身）多谢二位陪我闲话，雨势转急，二位也早些收摊烤火吧。我再去对面书店橱窗外瞧两眼旧书目，告辞了。",
+      "next": "L08_S01_N034",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S01_N034",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老书贩",
+      "text": "慢走啊先生！石板滑得很，留神别踩进对面书店台阶下那个大泥洼里！",
+      "next": "L08_S01_N035",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N035",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "下午四点四十五分。乌云彻底压低，布卢姆斯伯里街头的煤气路灯次第亮起，昏黄光晕在冷雨积水上拖出扭曲长影。",
+      "next": "L08_S01_N036",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S01_N036",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我穿过街面退进斜对面打烊修鞋铺的门廊阴影，右手探入内袋确认洗净叠平的廉价白棉手帕仍在，左手死死藏进斗篷暗处。",
+      "next": "L08_S01_N037",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L08_S01_N037",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（在急促雨声里极轻地自语）雷斯垂德被马车夫案死死拴在外头，哈格里夫斯卷宗依然锁在他书房里。四点四十五分……风起得正好，该请笼中雀出场了。",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "布卢姆斯伯里街区（二手书店外围 → 霍尔曼药房街角 → 露水旧书摊）",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    }
+  ]
+}

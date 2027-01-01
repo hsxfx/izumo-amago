@@ -1,0 +1,1368 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L01_S01",
+  "volume_id": "ACT01_LOOP01",
+  "title": "灰雀窝的湿冷烟雾：黑市差事与黑警残账",
+  "source_file": "loop_01_v2_fixed.json",
+  "source_drive_id": "1acSF8_78lK2SgSFZmC9fkrMMXlUPF19f",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L01_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+  "prev_scene": null,
+  "next_scene": "ACT01_L01_S02",
+  "historical_date": "1881年11月14日 晚21:15",
+  "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+  "bgm_id": "bgm_whitechapel_rain_opium",
+  "tooltips": [
+    {
+      "term": "七分溶液",
+      "category": "违禁品",
+      "protagonist_note": "浓度高达百分之七的可卡因水溶液，西区药房明面上只敢配百分之一。喝茶的贵族老爷们嘴上骂着东区堕落，私底下却靠这种冰冷毒汁吊着那点可怜的体面。"
+    },
+    {
+      "term": "白教堂煤灰",
+      "category": "环境细节",
+      "protagonist_note": "东区铸铁厂排出的劣质硫磺炭渣混着雨水，黏在鞋底三天都刷不干净。这是穷鬼洗不掉的烙印，走到西区地毯上，连守门狗都能一眼闻出你从哪条阴沟爬出来的。"
+    },
+    {
+      "term": "哈格里夫斯的「干洗费」",
+      "category": "黑市暗账",
+      "protagonist_note": "巡警队敲诈烟馆和暗娼的雅称。以前几枚先令就能买条活路，如今胃口翻了三倍，背后准是来了更狠的庄家——大鱼吃小鱼，最先被碾碎的永远是我们这种底层小虾米。"
+    },
+    {
+      "term": "左手黑皮手套",
+      "category": "个人隐秘",
+      "protagonist_note": "三年前那场旧事毁了左手筋脉，如今连片面包都捏不紧。皮手套磨破了边我也绝不摘下来——在白教堂，露出一只废手就等于在额头上写着「快来抢我」。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L01_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十一月中旬的冷雾夹着细雨，像沤烂的蛛网死死糊在白教堂地下室的砖缝里。门帘一掀，廉价生烟土、发霉稻草与潮湿煤灰的酸腐气便直往我鼻腔里钻。",
+      "next": "L01_S01_N002",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低破旧的灰色软呢帽檐，只用右手把磨损的灰斗篷往肩头拢紧。右肩习惯性地微微低斜，替垂在身侧的左手分担湿衣的重量。",
+      "next": "L01_S01_N003",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L01_S01_N003",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "雨夜最折磨人。黑皮手套里那只废手又在沿着旧伤筋脉一抽一抽地发冷，连虚握成拳都办不到。好在昏暗的煤油灯下，没人看得出手套里究竟是骨头还是棉花。",
+      "next": "L01_S01_N004",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L01_S01_N004",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "烟馆伙计",
+      "text": "哟，瞧瞧这是谁大驾光临了？咱白教堂最讲究礼数的「克劳先生」！怎么，今晚又在泰晤士河边捡着半根贵族抽剩的雪茄了？",
+      "next": "L01_S01_N005",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "柜台后的伙计斜靠在油腻木柱上，手里晃着半瓶浑浊杜松子酒，上下打量我偏矮的个头与洗得发白的领口，嘴角撇出一抹毫不遮掩的嗤笑。",
+      "next": "L01_S01_N006",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N006",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "晚上好，托比。把你那瓶兑了马尿的劣质烈酒离我斗篷远些——我可不想让巴纳比先生误以为我刚从码头水沟里爬出来。",
+      "next": "L01_S01_N007",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L01_S01_N007",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "烟馆伙计",
+      "text": "装什么西区大老爷呢，吉迪恩！全街区谁不知道你上个月连两先令的煤钱都赊着？戴只破黑手套遮着废手，还真把自己当成失势男爵了？",
+      "next": "L01_S01_N007B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N007B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "至少我赊账时还懂得用全名落款，不像某些替人擦烟枪的蠢货，连自己姓什么都得靠酒保提醒。",
+      "next": "L01_S01_N007C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L01_S01_N007C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "烟馆伙计",
+      "text": "你小子嘴皮子再贱，信不信我把你扔出去喂哈格里夫斯的警棍？昨晚那条黑警刚在瓦平码头砸断了两个搬运工的肋骨，正缺个替罪羊交差呢！",
+      "next": "L01_S01_N007C2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N007C2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "墙角老烟客",
+      "text": "嘘……小声点吧托比！我昨晚亲眼瞧见哈格里夫斯在码头把老杰克的私货账本点着了，还笑着嚷嚷说东区很快就要换新东家了，连苏格兰场都管不着！",
+      "next": "L01_S01_N007C3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N007C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "连老杰克的货栈都敢当街烧账本？哈格里夫斯那点鼠胆，什么时候大到敢动瓦平码头的地盘了？",
+      "next": "L01_S01_N007D",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L01_S01_N007D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "行了，托比，别挡道。巴纳比先生叫我九点一刻到，耽误了西区的生意，你赔得起吗？",
+      "next": "L01_S01_N007E",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L01_S01_N007E",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "烟馆伙计",
+      "text": "切，进去吧！老头子在里间等你半个钟头了，脾气正臭着呢，你最好把你那套酸溜溜的腔调收起来。",
+      "next": "L01_S01_N008",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N008",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "总有一天，我会把这帮只会嚼烂舌头的泥腿子连同这间发臭的地窖一起埋进煤灰里。不过不是今晚——今晚我兜里只剩四便士，还得靠老巴纳比赏口饭吃。",
+      "next": "L01_S01_N009",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L01_S01_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我没再搭理他，只用右手掀开厚重油腻的绒布帘，侧身避开地上蜷缩的烟鬼，步履刻意放稳地跨进里间。",
+      "next": "L01_S01_N010",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L01_S01_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "里间比外堂更闷热，一盏吊在横梁上的绿罩煤油灯摇摇晃晃。胡桃木账台后面，老巴纳比正用黄铜小秤小心翼翼地拨弄着几块黑褐色的熟烟膏。",
+      "next": "L01_S01_N011",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N011",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "把门帘拉严实，小子。外头那些吸傻了的废物听不见人话，可挡不住风把烟膏的份量吹轻。",
+      "next": "L01_S01_N012",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "如您所愿，巴纳比先生。今晚冷雾夹着细雨，街角的煤气灯暗了一半，我一路绕开主街赶来，没有带回任何不必要的尾巴。",
+      "next": "L01_S01_N013",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L01_S01_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老巴纳比剧烈地咳了两声，把一口浓痰吐进脚边的铁皮桶，浑浊发黄的眼珠隔着老花镜片在我脸上刮了一圈。",
+      "next": "L01_S01_N014",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N014",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "少跟我扯西区律所那套文绉绉的废话，吉迪恩。你把「尾巴」说得再体面，也不耽误巡警队的哈格里夫斯昨天在街口揪着你的衣领子收过路费。",
+      "next": "L01_S01_N015",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N015",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我喉结微微一滚，下意识缩了下脖子，藏在斗篷底下的左手猛地抽紧了一瞬，却连布料都捏不皱。",
+      "next": "L01_S01_N016",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L01_S01_N016",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您消息真是灵通……那不过是一场小小的误会。哈格里夫斯警官喝高了，非说我斗篷里藏着私酒，我塞给他六便士便打发走了。",
+      "next": "L01_S01_N017",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L01_S01_N017",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "六便士？哼，你倒还真是个舍财免灾的孬种！那条疯狗现在连我的账都不认了，昨天傍晚带着警棍踹开后门，硬生生扣了我半箱孟加拉生货！",
+      "next": "L01_S01_N018",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "半箱？我记得您每月给白教堂警区的「干洗费」从未短过一便士，哈格里夫斯以前进这扇门，连警帽都不敢戴正。",
+      "next": "L01_S01_N019",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L01_S01_N019",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "那是以前！以前每周五先令就能堵住他的臭嘴，上个月他张口就要十五先令，这个月直接翻成三镑！他说不交钱，明天就带苏格兰场的人来把灰雀窝夷平！",
+      "next": "L01_S01_N020",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N020",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "三镑？一个靠吃泥沟回扣过活的小巡警，哪来的胆子一口气把规矩掀翻？除非他背后突然有了不怕苏格兰场查账的靠山。",
+      "next": "L01_S01_N021",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L01_S01_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "巴纳比先生，哈格里夫斯是个只认铜板的蠢猪，他自己算不出三镑的账。他扣货的时候，有没有漏过什么风声？",
+      "next": "L01_S01_N022",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L01_S01_N022",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老巴纳比捻着烟膏的手顿了一下，眼神往暗处飘去，声音不自觉地压低了半截，连喘息都显得有些发紧。",
+      "next": "L01_S01_N023",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N023",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "那杂碎喝醉了满嘴喷粪，说东区这些零散烟馆和码头私货，早晚要归到同一本大账下面。还说什么……上面有位算盘打得比英格兰银行还精的大人物，正在清理不听话的旧渠。",
+      "next": "L01_S01_N023B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N023B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "更邪门的是，他临走前往我门缝里塞了张没有署名的纸条——上面连我灰雀窝上个月净赚几镑几先令几便士，都算得一分不差！",
+      "next": "L01_S01_N023C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N023C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "连您的暗账都能算到便士？哈格里夫斯连两位数的乘法都掰不清手指，那张纸条绝不是他写的。",
+      "next": "L01_S01_N023D",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L01_S01_N023D",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "那张纸条的边角上还用极细的钢笔划了几道交叉的斜线，像蜘蛛网一样，旁边只写着两个字——「归拢」。我干了二十年黑市，头一回后脊梁发冷。",
+      "next": "L01_S01_N023E",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N023E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "用钢笔算暗账的东区新东家……看来白教堂以后的规矩，不再是谁拳头硬谁说了算，而是谁的算盘能把人算进棺材里。",
+      "next": "L01_S01_N023F",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L01_S01_N023F",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "少在这儿装先知吓唬我！那纸条我当场就扔煤炉里烧成灰了。你只管把今晚西区的货送稳当，别去管什么蛛网不蛛网的！",
+      "next": "L01_S01_N024",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "「清理旧渠」……听起来，哈格里夫斯甚至不是来收保护费的，他是替背后那位大人物来逼您关门、或者逼您交出老主顾名单的。",
+      "next": "L01_S01_N025",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L01_S01_N025",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "闭嘴！轮不到你这半残废来教我怎么做买卖！我还没老糊涂，只要西区那几位大主顾的线不断，谁也别想把我从白教堂踢出去！",
+      "next": "L01_S01_N025B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N025B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "东区穷鬼掏的都是沾满煤泥的铜板，唯独西区这位熟客次次付的是干干净净的金镑。只要这笔活钱不断，我就有本钱另开暗仓，跟那群不知天高地厚的新庄家耗到底！",
+      "next": "L01_S01_N026",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "他重重拍了下账台，从抽屉最深处摸出一只巴掌大小、盒底刚用白教堂独有的掺煤烟松香黑封蜡封严实的旧锡盒，连同两支封口细玻璃瓶推到我面前。",
+      "next": "L01_S01_N027",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "锡盒表面没有商号，只在盖沿刻着一道极浅的十字划痕。玻璃瓶里晃动着清澈微凉的液体，借着煤油灯光，能看清瓶身贴着极小的手写标签：7%。",
+      "next": "L01_S01_N028",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N028",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "这就是今晚的活儿。特调孟加拉熟烟土，外加两支七分浓度的可卡因溶液。全伦敦只有我手里还能配出不掺骨粉的纯货，今晚十点半前必须送到西区。",
+      "next": "L01_S01_N028B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N028B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "溶液是用双蒸冷雨水配的，烟膏也是用老铜锅慢火收了三遍。那位主顾舌头和鼻子比猎犬还毒，只要沾上一丁点潮气或杂味，她当场就能把盒子砸回你脸上。",
+      "next": "L01_S01_N029",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N029",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "七分溶液配特调熟烟土……这么猛的剂量，寻常瘾君子三天就能烧穿脑子。您手底下那么多四肢健全的打手，偏偏叫我跑这一趟？",
+      "next": "L01_S01_N030",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L01_S01_N030",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "托比那帮糙汉一走近西区街灯，巡警隔着两条街就能闻出他们身上的腌鲱鱼味。而且哈格里夫斯这几天正盯着我店里的熟面孔。",
+      "next": "L01_S01_N031",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N031",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "你不一样，吉迪恩。你个子矮、脸皮阴沉得像个穷酸抄写员，走路贴着墙根，嘴里还会背几句酸溜溜的绅士腔。就算撞上巡警，人家也只当你是给律所跑腿的倒霉蛋。",
+      "next": "L01_S01_N031B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N031B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "上回我派了个嘴碎的码头汉子去送货，那蠢货多瞄了一眼雇主书桌上的信封，结果被人家三句话把祖宗三代偷鸡摸狗的底细全念了出来，吓得差点尿在西区地毯上！",
+      "next": "L01_S01_N031C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N031C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "听上去这位主顾不仅脾气古怪，还喜欢拿送货的穷人练嘴皮子。巴纳比先生，您这可不是普通跑腿，这是让我去给狮笼递生肉。",
+      "next": "L01_S01_N032",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L01_S01_N032",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "说得真好听。翻译成人话就是：我廉价、不起眼，万一在路上被哈格里夫斯人赃并获，老巴纳比推得一干二净，我这只灰雀就替他去纽盖特监狱啃发霉面包。",
+      "next": "L01_S01_N033",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L01_S01_N033",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "承蒙您如此看重我的「仪表」。不过冒着被黑警盯上的风险横穿半个伦敦，巴纳比先生打算开多少酬劳？",
+      "next": "L01_S01_N034",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L01_S01_N034",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "三先令。外加把你上个月赊的半瓶止痛鸦片酊的账，往后宽限十天。别嫌少，你那只废手天一冷就疼得直打哆嗦，除了我这儿，哪家药房肯赊账给你？",
+      "next": "L01_S01_N034B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N034B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "三先令……连换一副不漏风的新黑皮手套都不够。巴纳比先生，您这笔账算得可比门缝里那张神秘纸条还狠。",
+      "next": "L01_S01_N034C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L01_S01_N034C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "嫌狠你可以不接！出门右转就是泰晤士河，河水不要钱，喝饱了就不冷了。要干就痛快点，十点半前送不到，你一便士都别想拿！",
+      "next": "L01_S01_N035",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N035",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我盯着账台上那只冰冷的旧锡盒。三先令连一双不漏雨的旧皮靴都买不起，可口袋里那四便士确实撑不到明天中午。",
+      "next": "L01_S01_N036",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L01_S01_N036",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老巴纳比用欠条和三先令把你往火坑里推，你打算怎么接下这桩差事？",
+      "next": "",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "端起假绅士腔调，借「西区贵客最忌讳雨夜潮气坏了药性」为由，硬敲两先令马车费。",
+          "next": "L01_S01_N037A",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "低眉顺眼一口应下，趁他低头封蜡的空当，用右手顺走账台边一小包未称重的烟末留作保命筹码。",
+          "next": "L01_S01_N037B",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "装出胆小怕死的模样，先套问哈格里夫斯今晚的巡逻路线与西区雇主的脾气禁忌。",
+          "next": "L01_S01_N037C",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N037A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "三先令我认了，巴纳比先生。只是您瞧这雨——若我步行穿过舰队街，湿冷寒气渗进锡盒，坏了您西区大主顾的兴致，损失的可不止两先令马车费。",
+      "next": "L01_S01_N038A",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L01_S01_N038A",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老巴纳比眯起眼盯着我看了足足三秒，喉咙里挤出一声冷哼，终究还是从钱匣里抠出两枚磨薄了的先令拍在桌上。",
+      "next": "L01_S01_N039A",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N039A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "行，你这张讨债鬼的嘴倒真会找由头。两先令车钱拿去——不过我赌你小子准会把钱揣进自己腰包，宁可淋成落汤鸡走去西区！",
+      "next": "L01_S01_N040A",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N040A",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "答对了，老东西。走上半程省下一先令半，剩下的够我明早买块带肉汁的咸派。体面是演给外人看的，银币才暖得透胃。",
+      "next": "L01_S01_N041",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L01_S01_N037B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您说得在理，巴纳比先生。我这号小人物能替您分忧已是体面，三先令加上宽限十天，我接下了。麻烦您把瓶口再加一层火漆，免得路上颠漏。",
+      "next": "L01_S01_N038B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L01_S01_N038B",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老巴纳比满意地转身烤起掺煤烟的松香黑封蜡棒。我右肩微沉遮住视线，灵活的右手食指与中指一夹，账台边那包油纸烟末便无声滑进了我袖口暗袋。",
+      "next": "L01_S01_N039B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L01_S01_N039B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "算你识相。松香黑封蜡滴严实了，路上把盒子贴着胸口揣好，别摔碎了玻璃瓶。",
+      "next": "L01_S01_N040B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N040B",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "左手废了，右手反倒练得比扒手还稳。这小包边角料在黑市能换两先令，真撞上哈格里夫斯，也能往他脚边一扔替自己买三秒逃命空当。",
+      "next": "L01_S01_N041",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L01_S01_N037C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我接，我当然接……可巴纳比先生，我这副身板挨不住哈格里夫斯一警棍。您总得透个底，他今晚盯哪条巷子，西区那位主顾又有哪些忌讳？",
+      "next": "L01_S01_N038C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L01_S01_N038C",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老巴纳比嗤笑一声，似乎对我这副怕死模样很是受用，顺手把锡盒盖子扣紧，压低了沙哑的嗓音。",
+      "next": "L01_S01_N039C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N039C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "算你长了点脑子。哈格里夫斯十点半前都在商业街酒馆灌酒，之后常溜去克勒肯维尔暗巷私会暗桩，你去程走牛津街能完美避开他。",
+      "next": "L01_S01_N040C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N040C",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "十点半前在商业街灌酒，之后去克勒肯维尔暗巷……也就是说，等我从西区送完货搭末班车往回赶时，那条醉醺醺的疯狗正好在霍尔本东侧晃荡。",
+      "next": "L01_S01_N041",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L01_S01_N041",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那么，收货的地址与名讳呢？既然是您最看重的西区大主顾，我总不能连门牌号都敲错。",
+      "next": "L01_S01_N042",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L01_S01_N042",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "竖起你的耳朵听清了，别写在纸上——贝克街，221B。二楼客厅。收货的是一位姓福尔摩斯的小姐。",
+      "next": "L01_S01_N043",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N043",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手正要去拿锡盒，指尖在半空微微一顿。贝克街？那可是离摄政公园不远的体面地段。",
+      "next": "L01_S01_N044",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L01_S01_N044",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一位住在贝克街的小姐，深夜向白教堂地下烟馆订购七分浓度溶液与熟烟土？看来西区贵族闺房里的秘密，比泰晤士河底还脏。",
+      "next": "L01_S01_N045",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L01_S01_N045",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "别把她当成寻常娇滴滴的贵小姐！我警告你，吉迪恩——那女人不是人，是个披着人皮的冰窟窿！苏格兰场那帮蠢货破不了的案子，都得低三下四去求她。",
+      "next": "L01_S01_N046",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N046",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "苏格兰场的顾问？您让我一个黑市跑腿的，把违禁烟土送进帮警察破案的侦探窝里？巴纳比先生，您这是嫌我脖子离绞刑架太远了吧？",
+      "next": "L01_S01_N047",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L01_S01_N047",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "怕什么！她只在乎案子，不在乎法律！而且最近半个月伦敦没出什么像样的谋杀案，她那颗疯脑子闲得发痒，全靠我这批货压住神经呢。",
+      "next": "L01_S01_N047B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N047B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "靠七分溶液压住神经……这么说，她对您这批纯货已经断不开了？要是灰雀窝明天真被哈格里夫斯封了，她找谁去买？",
+      "next": "L01_S01_N047C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L01_S01_N047C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "少打鬼主意！你以为她会替一个东区烟馆老板出头？醒醒吧小子，在那种大人物眼里，咱俩跟阴沟里的死耗子没两样，货断了她自然会换一家！",
+      "next": "L01_S01_N048",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N048",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "记住三条规矩，能保你少掉半层皮：第一，到了门廊轻敲三下，房东赫德森老太太耳朵尖，别惊动整条街。",
+      "next": "L01_S01_N049",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N049",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "第二，进屋别盯着福尔摩斯小姐的眼睛看，更别乱碰她桌上的玻璃烧瓶和旧信纸。她那双灰蓝眼珠子邪门得很，扫一眼就能把你底裤颜色猜出来。",
+      "next": "L01_S01_N050",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N050",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "第三——也是最麻烦的一条。屋里住着她的合租搭档，一位从阿富汗前线退下来的女军医，姓华生。那医生最恨咱这种送烟土的，看见你准没好脸色。",
+      "next": "L01_S01_N051",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N051",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一位沉迷七分溶液的怪癖女侦探，配一位满身火药味的正义女军医？听起来221B的客厅比皇家歌剧院还热闹。",
+      "next": "L01_S01_N052",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L01_S01_N052",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "少贫嘴。货价两镑十先令，现钱结清。要是华生医生拦着不让你进，你就报「灰雀送药」四个字，里屋那位听见了自然会放你进去。",
+      "next": "L01_S01_N053",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N053",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手抄起旧锡盒与玻璃瓶塞进油布，下意识用戴磨损黑皮手套的左手掌根托了一下盒底——刚烤过的松香黑封蜡仍带微温，黏腻黑蜡混着烟煤炱悄无声息沾进了皮纹边缘。",
+      "next": "L01_S01_N054",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L01_S01_N054",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "两镑十先令，分文不少。等我把钱带回来，还望巴纳比先生记得把我的名字从那本油腻的欠账本上划掉一半。",
+      "next": "L01_S01_N055",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L01_S01_N055",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巴纳比",
+      "text": "先活着把钱带回来再说吧，小子。对了——回程抄近道时千万留神克勒肯维尔一带的装卸暗巷，哈格里夫斯那疯狗今晚要是没讨到酒钱，见着喘气的都咬。",
+      "next": "L01_S01_N056",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N056",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "克勒肯维尔的装卸暗巷……偏偏是从霍尔本回白教堂最省脚力的近路。哈格里夫斯昨天才刚摸走我六便士，要是东区黑市真被洗牌，我连躲的地方都没有。",
+      "next": "L01_S01_N057",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L01_S01_N057",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手轻触软呢帽檐，朝老巴纳比行了个在西区橱窗外偷学来的半吊子礼节，随即转身掀开帘子，重新扎进白教堂湿冷刺骨的冷雾细雨之中。",
+      "next": "L01_S01_N058",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L01_S01_N058",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "铸铁厂下游的煤灰泥浆黏在我的靴跟上，沉得像拖着镣铐。我把灰斗篷领口竖到下巴，一瘸一拐地沿着泥泞石板路向西区走去——怀里那只锡盒，正隔着衬衣渗出奇异的冰凉。",
+      "next": "L01_S01_N059",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L01_S01_N059",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "贝克街221B，帮苏格兰场破案的怪小姐……我不过是只怕死的东区灰雀，只想赚够过冬的煤钱。拿了钱就走，绝不多看一眼，绝不多说半句。",
+      "next": "",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区・白教堂地下烟馆「灰雀窝」",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    }
+  ]
+}

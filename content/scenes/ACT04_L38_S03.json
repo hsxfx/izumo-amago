@@ -1,0 +1,2549 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT04_L38_S03",
+  "volume_id": "ACT04_LOOP38",
+  "title": "四号货仓寒雾杀局：灰鸢尾陨落与真账易手",
+  "source_file": "loop_38.json",
+  "source_drive_id": "1RbHU4RCjSz8KdML30nq20RDp4FGDDgF_",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L38_S03_N001",
+  "default_background": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+  "prev_scene": "ACT04_L38_S02",
+  "next_scene": "ACT04_L38_S04",
+  "historical_date": "1881年12月16日（星期五）22:45–23:40",
+  "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+  "bgm_id": "bgm_thames_warehouse_ambush",
+  "tooltips": [
+    {
+      "term": "双潮退七，灰灯落三",
+      "category": "验货暗码",
+      "protagonist_note": "我从此前地铁暗道混战私扣的密令残页上得知的四号货仓交接暗语，用来诱出伊芙琳·哈蒙德。"
+    },
+    {
+      "term": "灰鸢尾·伊芙琳·哈蒙德",
+      "category": "朱迪丝心腹",
+      "protagonist_note": "掌管泰晤士河仓库与外围账册六年，朱迪丝·莫里亚蒂唯一真正信任的女心腹，今夜死于莫兰上校枪下。"
+    },
+    {
+      "term": "14 分钟误差残缺算式",
+      "category": "离间血证",
+      "protagonist_note": "我刻意留在伊芙琳手边的带血纸条，直指昨夜地铁暗道的时间错位，将猜忌的毒刺永久钉入朱迪丝心口。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L38_S03_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十二月十六日星期五夜十点四十五分，泰晤士河四号货仓的寒雾像湿透的灰铅布，贴着烂木栈桥缓缓涌动。",
+      "next": "L38_S03_SFX01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "远处铁浮标在冷潮里发出低沉闷响，木桩被暗流撞得咯吱发颤。",
+      "next": "L38_S03_N002",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低黑色丝绸高礼帽帽檐，裸露右手扣紧大衣铜扣，戴黑皮手套的残废左手轻垂在身侧暗影里。",
+      "next": "L38_S03_N003",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L38_S03_N003",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一八七九年冬天白教堂那一刀挑断的左手筋脉，每逢河风刺骨就隐隐发酸。幸好今晚要动手的活儿，全靠我这只裸露右手。",
+      "next": "L38_S03_N004",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L38_S03_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰上校站在货仓铁门左侧暗桩旁，军大衣立领遮住下颌，肩上斜挂着一柄裹在油布里的改造气枪。",
+      "next": "L38_S03_N005",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L38_S03_N005",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "十点四十七分。克劳，你确定那个叫灰鸢尾的女人十一点整一定会从南侧水闸栈桥摸过来？",
+      "next": "L38_S03_N006",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L38_S03_N006",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上校，四号货仓是莫里亚蒂教授在伦敦东区最后一条干净水路。她若心里无鬼，今晚反而不会只带一只银匣来交差。",
+      "next": "L38_S03_N007",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L38_S03_N007",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "干净水路？昨夜地铁暗道差了整整十四分钟，白厅的人顺着河口把咱们三个据点掀了个底朝天。你管这叫干净？",
+      "next": "L38_S03_N008",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_mock"
+    },
+    {
+      "id": "L38_S03_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "所以我才说教授今晚让我随行验账，是给了我一条戴罪立功的绳子。若是伊芙琳·哈蒙德真是吃里扒外的叛徒，账目对不上，我第一个替教授指认她。",
+      "next": "L38_S03_N009",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L38_S03_N009",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我故意放低嗓音，让那点底层小人怕死讨好的寒酸气味飘进他耳朵里。像莫兰这种迷信枪口的老兵，最看不起软骨头，也最容易放松对软骨头的防备。",
+      "next": "L38_S03_N010",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L38_S03_N010",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "教授在查尔斯街沙龙看过你的验算纸了。十四分钟的时间偏移，只有掌握潮汐换班表和信号灯火的人才能悄无声息改出来。",
+      "next": "L38_S03_N011",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_calm"
+    },
+    {
+      "id": "L38_S03_N011",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "伦敦东区上下，能同时碰到这两本台账的，只有灰鸢尾伊芙琳·哈蒙德。教授从不轻易动自己信任的女人，可一旦她烂了心，就必须由我亲自拔掉。",
+      "next": "L38_S03_N012",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L38_S03_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "教授仁慈，还留着最后一道验货暗码。双潮退七，灰灯落三——若她今晚照规矩带回私人加密银匣，咱们或许还要听她怎么解释？",
+      "next": "L38_S03_N013",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L38_S03_N013",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "解释？死人才配解释。教授吩咐得很清楚：先验匣，再封口。至于你，克劳，只要待会儿看清她贴身暗袋里有没有白厅的密函就行。",
+      "next": "L38_S03_N013A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L38_S03_N013A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上校，您跟了教授这么多年，见过她这样亲口判一个女人死刑吗？灰鸢尾替她管了整整六年东区水路，从没出过一笔坏账。",
+      "next": "L38_S03_N013B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L38_S03_N013B",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "正因如此，教授才更厌恶她。一只养熟了的猎犬如果突然学会偷偷改主人的哨声，留着只会反咬主人的喉咙。",
+      "next": "L38_S03_N013C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L38_S03_N013C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "教授真是眼里容不下一点沙子……我刚才在沙龙里递那张验算纸的时候，手指头凉得几乎握不住铅笔。",
+      "next": "L38_S03_N013D",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L38_S03_N013D",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "握不住才对。只有你们这种在街沟里打滚的账房先生，才会一边发抖一边替人算别人的死期。你在白教堂丢掉左手筋脉那年，大概也是这么抖的？",
+      "next": "L38_S03_N013E",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_mock"
+    },
+    {
+      "id": "L38_S03_N013E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一八七九年冬天太冷，刀子又快，上校。我捡回一条命，学会的唯一道理就是——永远别站错队伍，也永远别替死人可惜。",
+      "next": "L38_S03_N013F",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L38_S03_N013F",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "哼，倒算一句明白话。我在印度打老虎的时候，也最恨那种明明中了枪还瞪着猎人的畜生。今晚这一枪，我不会打偏。",
+      "next": "L38_S03_N013G",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_calm"
+    },
+    {
+      "id": "L38_S03_N013G",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那我就替上校祷告，愿今晚泰晤士河的雾别挡了您的准星。",
+      "next": "L38_S03_SFX02",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L38_S03_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "货仓外侧石阶传来一阵极轻的巡夜铁靴声，很快又被潮水拍打声淹没。",
+      "next": "L38_S03_N014",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "半开放的四号内仓弥漫着桐油、湿麻袋与锈铁的气味，东侧两扇厚重铁门半掩，门缝外正对通往主街的石板岔道。",
+      "next": "L38_S03_N015",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N015",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "白厅那边已吃下我喂过去的十一点整坐标。雷斯垂德警长带着苏格兰场清剿队此刻多半已摸到东侧岔道一百步外，就等信号一响撞门收网。",
+      "next": "L38_S03_N016",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L38_S03_N016",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "怎么不说话？吓得腿软了？离十一点还有十分钟，你要是现在抖得连火柴都划不着，待会儿别挡着我的射界。",
+      "next": "L38_S03_N017",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L38_S03_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露右手从大衣内袋摸出黄铜怀表，借着货仓檐下昏黄煤气灯瞥了一眼表盘，又稳稳合上。",
+      "next": "L38_S03_N018",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L38_S03_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上校多虑了。我只是在听东侧铁门外的风向。今晚雾重，若是外头有人摸哨，铁门合页上的锈灰会提前告诉我们。",
+      "next": "L38_S03_N019",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L38_S03_N019",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "风向？你一个连左手都端不稳账本的残废，倒学起侦查斥候来了。说吧，待会儿伊芙琳进门之后，你想站在哪儿？",
+      "next": "L38_S03_C1",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_mock"
+    },
+    {
+      "id": "L38_S03_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "离 23:00 验货暗码只剩十分钟，莫兰上校眼神阴冷地试探我的站位。我该如何既避开他的射界，又稳稳卡住伊芙琳贴身总账的出手距离：",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "主动请缨站在栈桥与信号油灯旁的木箱死角，称自己要借灯光核对银匣封蜡与暗账编号。",
+          "next": "L38_S03_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "装作怕被流弹波及，退到东侧铁门旁的汽笛铜拉杆附近，口头上却承诺帮上校盯紧后方。",
+          "next": "L38_S03_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷声提醒上校伊芙琳极可能带了替身或假匣，建议他守住高处射界，由我独自贴近栈桥试探。",
+          "next": "L38_S03_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露右手指向栈桥内侧那盏挂在铁钩上的煤油信号灯，以及灯下堆成矮墙的橡木货箱。",
+      "next": "L38_S03_C1_A2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L38_S03_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我站在信号灯底下的木箱旁，既不挡上校的枪口，也能借着黄光一眼看清她手里那只银匣的火漆印。",
+      "next": "L38_S03_C1_A3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L38_S03_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "算你识相。记住，别离她太近——那女人的袖口里常年藏着一把窄刃短刀，挑断你另一只手用不了半秒。",
+      "next": "L38_S03_C1_MERGE",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L38_S03_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我缩了缩脖子，脚尖悄然挪向东侧铁门内墙，那里正好垂着一根通往仓外防雾汽笛的油渍铜拉杆。",
+      "next": "L38_S03_C1_B2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L38_S03_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上校，我身板矮又是个残废，就贴着东墙汽笛杆站着吧。真要有个万一，我还能替您听着东门外的动静。",
+      "next": "L38_S03_C1_B3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L38_S03_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "随你。别乱碰那根破拉杆就行——你要是敢把河面上的巡警引过来，我保证先打碎你的膝盖。",
+      "next": "L38_S03_C1_MERGE",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_mock"
+    },
+    {
+      "id": "L38_S03_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我稳住帽檐，迎上莫兰那双像猎鹰似的冷眼，故意把声音压得像在谈论一笔再寻常不过的买卖。",
+      "next": "L38_S03_C1_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L38_S03_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上校别忘了，伊芙琳·哈蒙德替教授守了六年河仓，最擅长金蝉脱壳。万一她手里捧的是空壳假匣，您一枪下去反倒打草惊蛇。",
+      "next": "L38_S03_C1_C3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L38_S03_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "……有点道理。那你就替我把她引到信号灯底下站定。只要她双脚进圈，剩下的交给我这支枪。",
+      "next": "L38_S03_C1_MERGE",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_calm"
+    },
+    {
+      "id": "L38_S03_C1_MERGE",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十点五十八分，泰晤士河面的浓雾骤然变冷，三记闷哑的水声自栈桥底下的木桩间依次荡开。",
+      "next": "L38_S03_SFX03",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "铁钩上的煤油信号灯在河风里发出细微吱呀声，灯芯晃出两道惨黄光带。",
+      "next": "L38_S03_N020",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N020",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "来了。水闸那边划来一条吃水很浅的平底小艇，船头没挂灯。",
+      "next": "L38_S03_N021",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L38_S03_N021",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰上校一声不吭，退入两排木箱之间的窄影，裸露右手将油布轻轻掀开半截，黑黝黝的枪管稳稳架上箱沿。",
+      "next": "L38_S03_N022",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L38_S03_N022",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "伊芙琳·哈蒙德，朱迪丝·莫里亚蒂唯一真正托付后背的心腹。今晚过后，那位高高在上的数学女皇，身边就只剩莫兰这条听命令不长脑子的疯狗了。",
+      "next": "L38_S03_N023",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L38_S03_N023",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一道裹着深灰斗篷的纤细身影踏上湿滑栈桥，帽檐压得很低，怀里紧抱一只包着暗银铁角的方匣。",
+      "next": "L38_S03_N024",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N024",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "伊芙琳·哈蒙德",
+      "text": "双潮退七。",
+      "next": "L38_S03_N025",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N025",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露右手掀起大衣前襟，亮出怀表铜链，故意在寒雾里站直半寸，放沉嗓音接住暗码。",
+      "next": "L38_S03_N026",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L38_S03_N026",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "灰灯落三。进来吧，哈蒙德总管，里面风小些。",
+      "next": "L38_S03_N027",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L38_S03_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她脚步微不可察地顿了一拍，隔着三丈灰雾盯住我这顶黑色丝绸高礼帽，又扫了一眼我垂在身侧的黑皮手套左手。",
+      "next": "L38_S03_N028",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N028",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "伊芙琳·哈蒙德",
+      "text": "教授只让我见莫兰上校。你算什么东西，吉迪恩·克劳？",
+      "next": "L38_S03_N028A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N028A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我只是个替教授核对小数点的小人物，哈蒙德总管。您替她守了六年四号仓，想必也不怕多一双眼睛替您作证清白吧？",
+      "next": "L38_S03_N028B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L38_S03_N028B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "伊芙琳·哈蒙德",
+      "text": "清白？一个戴着破黑手套从白教堂爬出来的阴沟老鼠，也配在我面前提清白两个字？莫兰上校呢，让他自己出来见我！",
+      "next": "L38_S03_N029",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N029",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "教授今夜临时添了道验账的规矩。昨夜地铁暗道折了三个据点，教授心里不痛快，让我带笔杆子来核对您的私人加密银匣。",
+      "next": "L38_S03_N029A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L38_S03_N029A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "伊芙琳·哈蒙德",
+      "text": "地铁暗道的事跟我毫无关系。潮汐换班表昨天下午就封进保险柜了，谁改了十四分钟，你们该去查查尔斯街沙龙里的新面孔！",
+      "next": "L38_S03_N029B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N029B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哈蒙德总管，这话可不能乱讲。沙龙里的每张草稿纸都有教授亲笔批注，若不是仓库这头压慢了信号灯，怎么可能偏偏晚了十四分钟？",
+      "next": "L38_S03_N030",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L38_S03_N030",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "伊芙琳·哈蒙德",
+      "text": "放屁。四号仓的潮汐单子从来不经过外人之手，你连进栈桥的资格都没有！",
+      "next": "L38_S03_N030A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N030A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "伊芙琳·哈蒙德",
+      "text": "我最后问一句——莫兰上校到底在不在里面？如果他躲在暗处架着枪，就别怪我今晚把这只银匣直接沉进泰晤士河！",
+      "next": "L38_S03_N030B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N030B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您要是真舍得把教授的私人银匣沉进河里，那可就彻底坐实了心虚两个字。往前再走三步，灯底下看得更清楚些。",
+      "next": "L38_S03_N030C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L38_S03_N030C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "伊芙琳·哈蒙德",
+      "text": "吉迪恩·克劳，我记住你今晚站的位置了。等天亮我见了教授，第一件事就是——",
+      "next": "L38_S03_SFX04",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "暗影里骤然响起一声压抑却锐利的空气枪闷爆，弹丸撕裂雾气直钻栈桥木板。",
+      "next": "L38_S03_N031",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "伊芙琳小腿一沉，闷哼着扑倒在橡木箱前，怀里那只暗银铁匣脱手滑出半尺，撞在铁环上发出空洞的脆响。",
+      "next": "L38_S03_N032",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N032",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "空洞的脆响！这女人比我想得还要警觉——她怀里抱的根本是只空壳假匣，真正要紧的东西一定缝在她贴身暗袋里！",
+      "next": "L38_S03_N033",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L38_S03_N033",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰上校大步走出阴影，军靴重重踏碎地上的碎冰，反手从大衣内袋抽出一叠折得方正的查尔斯街验算纸，甩在她面前。",
+      "next": "L38_S03_N034",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L38_S03_N034",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "别演了，灰鸢尾。教授已经亲眼验过十四分钟误差的底账，今晚让我亲手替你结清这六年来的总账。",
+      "next": "L38_S03_N035",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L38_S03_N035",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她咬紧牙关撑起半边身子，血从灰裙下摆迅速洇进湿木板，视线却像淬了冰的针一样钉在地上那几页验算纸上。",
+      "next": "L38_S03_N036",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N036",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "伊芙琳·哈蒙德",
+      "text": "……这不可能。这不是我写的算式。十四分钟……昨夜暗道的潮汐表我压根没动过！",
+      "next": "L38_S03_N036A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N036A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哈蒙德总管，昨夜三个据点几乎在同一刻被掀翻，总不能说是泰晤士河的潮水自己提前涨了十四分钟吧？",
+      "next": "L38_S03_N036B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L38_S03_N036B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "伊芙琳·哈蒙德",
+      "text": "闭嘴！我替教授守着四号货仓六年，连她书房里的蓝墨水怎么兑比例都记得一清二楚！这几页纸根本是外人仿出来的！",
+      "next": "L38_S03_N037",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N037",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "人人临死前都这么说。把真账交出来，我还能让你少受点皮肉苦。",
+      "next": "L38_S03_N037A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_mock"
+    },
+    {
+      "id": "L38_S03_N037A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "伊芙琳·哈蒙德",
+      "text": "你们以为我怀里这只银匣真是母本？我今天傍晚听见码头风声不对，早就把假匣抱出来试探了！莫兰，教授真让你来杀我？",
+      "next": "L38_S03_N037B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N037B",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "教授连你的名字都不想再提第二次。交出贴身暗袋里的东西，你可以闭眼痛快点。",
+      "next": "L38_S03_N038",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L38_S03_N038",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "伊芙琳死死盯着纸角那道极细的墨水拖尾，又猛地抬头看向我始终裸露的右手，瞳孔骤然缩成两点针尖。",
+      "next": "L38_S03_N039",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N039",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "伊芙琳·哈蒙德",
+      "text": "墨水兑了三分河水……收笔往右下偏了半厘！莫兰，你瞎了吗？这跟查尔斯街沙龙上上周送来的暗账抄件，分明是同一双冷血推手！",
+      "next": "L38_S03_N039A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N039A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "伊芙琳·哈蒙德",
+      "text": "只有左手使不上劲、全靠右腕压笔的人，才会在急写收尾时抖出那半厘斜锋！吉迪恩·克劳，你从一开始就在给白厅递刀！",
+      "next": "L38_S03_N040",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N040",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰眉头狠狠一皱，枪口下意识偏了半寸，冰冷狐疑的目光瞬间从地上扫向我的袖口。",
+      "next": "L38_S03_N041",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L38_S03_N041",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "……克劳，她说什么？",
+      "next": "L38_S03_N041A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L38_S03_N041A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上校，您别听她垂死乱咬！伦敦城里写字往右偏半厘的账房没有一百也有八十——",
+      "next": "L38_S03_N042",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L38_S03_N042",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "伊芙琳·哈蒙德",
+      "text": "他就是那个两面内鬼！白厅和贝克街早就顺着他——",
+      "next": "L38_S03_N043",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N043",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "时间到了。多说半个字，我的脑袋今晚就得留在泰晤士河泥底。",
+      "next": "L38_S03_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L38_S03_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "伊芙琳在临死前识破了伪造验算纸的墨迹，企图当着莫兰的面揭穿我是两面内鬼。东门外苏格兰场的合围时间已到，我该如何瞬间引爆混乱：",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "假装俯身去捡验算纸，突然用裸露右手抄起木楔猛击信号油灯铁钩，再顺势一脚踢翻灯座，扯响汽笛。",
+          "next": "L38_S03_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "抢先大喝一声有埋伏，直接一脚踢落信号油灯滚进桐油麻袋，单用裸露右手狠拽仓库外围汽笛铜杆。",
+          "next": "L38_S03_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷笑着替她把话截断，故意说白厅的人已经到了门外，趁莫兰回头一瞬踹翻油灯并拉响防雾汽笛。",
+          "next": "L38_S03_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 7
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 5
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我假装惶恐地俯下身去抢地上验算纸，眼角锁定灯座，裸露右手顺势摸起脚边半截硬木楔狠狠砸断铁钩。",
+      "next": "L38_S03_C2_A2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L38_S03_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小心！她不是想喊冤，她是在拖住上校等东门外的伏兵——",
+      "next": "L38_S03_C2_A3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L38_S03_C2_A3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "燃烧的油灯砸落木板，我右靴精准踢飞灯罩，热煤油泼成一片火幕，裸露右手同步猛扯墙边防雾汽笛拉杆。",
+      "next": "L38_S03_C2_MERGE",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L38_S03_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压根不跟死人辩解半句，右脚闪电般横扫，直接把身旁那盏熊熊燃烧的信号油灯踢进干燥桐油麻袋堆。",
+      "next": "L38_S03_C2_B2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L38_S03_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上校退后！外头铁门已经在响了，这是白厅的陷阱——",
+      "next": "L38_S03_C2_B3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L38_S03_C2_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "火舌轰地舔上潮雾，我单用裸露右手一把扣住东墙黄铜拉杆死命往下一拉，残废左手始终紧护在胸前暗影里。",
+      "next": "L38_S03_C2_MERGE",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L38_S03_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我反而往前踏了半步，帽檐阴影压住眉眼，嘴角扯起一丝连伊芙琳都骤然打了个寒战的冷笑。",
+      "next": "L38_S03_C2_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L38_S03_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "可惜了，哈蒙德总管。您猜对了推手，却算漏了今晚这声汽笛到底替谁催命。",
+      "next": "L38_S03_C2_C3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L38_S03_C2_C3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰惊怒回头的刹那，我右脚猛踹翻信号油灯砸碎在地，裸露右手顺势拉断外围汽笛的黄铜插销。",
+      "next": "L38_S03_C2_MERGE",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L38_S03_C2_MERGE",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "仓库外围的高压防雾汽笛骤然爆发出撕裂夜空的尖啸，整条泰晤士河栈桥的浓雾瞬间翻滚震荡。",
+      "next": "L38_S03_SFX05",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_SFX05",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "东侧铁门传来重锤破闩的巨响，数十道警哨声与杂乱铁靴声排山倒海般撞进内仓！",
+      "next": "L38_S03_N044",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N044",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "苏格兰场！放下武器！所有人都别动，包围四号货仓！",
+      "next": "L38_S03_N045",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L38_S03_N045",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "橘红火苗与黑黄煤油浓烟瞬间吞没半间货仓，火光在雾气里割出无数道晃动刺眼的鬼影。",
+      "next": "L38_S03_N046",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N046",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "该死！苏格兰场的狗怎么会偏偏十一点整摸到这里？！",
+      "next": "L38_S03_N046A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L38_S03_N046A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上校，东门外至少有两队警员！您刚才那枪太响，顺着雾全传出去了！",
+      "next": "L38_S03_N046B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L38_S03_N046B",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "闭嘴！把那只银匣看好，别让条子碰见里面的东西！",
+      "next": "L38_S03_N047",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L38_S03_N047",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "伊芙琳趁火光混乱狠狠抓向身旁那只暗银空壳假匣，喉咙里挤出嘶哑的最后半声呼喊。",
+      "next": "L38_S03_N048",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N048",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "伊芙琳·哈蒙德",
+      "text": "别信吉迪恩……他在给朱迪丝……",
+      "next": "L38_S03_SFX06",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_SFX06",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰上校脸色铁青，左手拨开硝烟，右手左轮连扣两响，子弹精准贯穿了伊芙琳胸口。",
+      "next": "L38_S03_N049",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N049",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她的话音戛然而止，整个人向后软软跌倒在湿冷橡木箱角下，瞳孔里最后一点神采瞬间被浓烟吞没。",
+      "next": "L38_S03_N050",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N050",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰根本没功夫多看尸体半眼，大步抢起地上那只暗银空壳假匣塞进大衣，恶狠狠瞪了我一眼。",
+      "next": "L38_S03_N051",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L38_S03_N051",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "克劳，别让苏格兰场抓住活口！从水闸自己滚出去，回沙龙等着教授问话！",
+      "next": "L38_S03_N051A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L38_S03_N051A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上校，这匣子刚才摔在地上声音不对，您要不要先打开验一眼——",
+      "next": "L38_S03_N051B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L38_S03_N051B",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "蠢货！苏格兰场的灯笼都照到门口了，我拿命留这儿陪你验匣子？！把灰鸢尾的口袋翻干净，漏了密函我回来要你的命！",
+      "next": "L38_S03_N052",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L38_S03_N052",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上校先走！我脚慢，往北侧木堆里躲一躲！",
+      "next": "L38_S03_N052A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L38_S03_N052A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "苏格兰场警员",
+      "text": "东侧铁门打开了！往火光那边包抄，别让拿枪的跑下栈桥！",
+      "next": "L38_S03_N052B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N052B",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "留两个人守住南侧水闸！其余人跟我冲进去，有人刚刚在里面开枪！",
+      "next": "L38_S03_N053",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L38_S03_N053",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "枪声与叫喊声在东门方向猛烈交织，苏格兰场警员的探照灯束切破黑烟，逼得莫兰转身跃入栈桥外侧的河雾里。",
+      "next": "L38_S03_N054",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N054",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "莫兰抢走了一只空壳假匣，还亲手处决了朱迪丝唯一信任的女心腹。这场戏的每一滴血，都流得严丝合缝。",
+      "next": "L38_S03_N055",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L38_S03_N055",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "趁着浓烟最厚、雷斯垂德还没冲过火幕的十秒空隙，我悄无声息滑跪到伊芙琳·哈蒙德身旁。",
+      "next": "L38_S03_N056",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L38_S03_N056",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我戴着磨损黑皮手套的残废左手只轻轻抵住橡木箱棱角借力支撑，半点力气也没敢使，单用裸露右手利落地探进她沾血的贴身暗袋。",
+      "next": "L38_S03_N057",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L38_S03_N057",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "摸到了！一层防潮油布包裹的厚硬皮册子——上面还留着她最后一点体温，真比金子还要沉手。",
+      "next": "L38_S03_N058",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L38_S03_N058",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "伊芙琳的手指在湿木板上微弱抽搐了一下，浑浊的目光隔着厚雾最后一次映出我帽檐下的阴影。",
+      "next": "L38_S03_N059",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N059",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "伊芙琳·哈蒙德",
+      "text": "……女皇……不会……放过你……",
+      "next": "L38_S03_N060",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N060",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我面无表情地用裸露右手抽走那本真正的莫里亚蒂伦敦外围资金链与法兰克福票号加密总账，顺势塞进自己贴身内袋。",
+      "next": "L38_S03_N061",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L38_S03_N061",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "还有最后一件小礼物。这枚纸条一旦摆到朱迪丝·莫里亚蒂的书桌上，足以让那位算无遗策的女皇彻夜失眠。",
+      "next": "L38_S03_C3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L38_S03_C3",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "苏格兰场的靴声距木箱只剩二十步。我单用裸露右手将那枚「14 分钟误差残缺算式」血纸条留在伊芙琳手边，临退前该如何冷酷收尾：",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "将血纸条压进伊芙琳摊开的右掌缝隙里，确保朱迪丝事后从警方抄件上看见时，必疑心内部有人借刀灭口。",
+          "next": "L38_S03_C3_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 10
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 8
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 5
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "把血纸条故意沾上煤油灰半压在木箱边缘，再用裸露右手蘸血抹掉自己刚才留下的半枚袖口指纹。",
+          "next": "L38_S03_C3_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 8
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 9
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 7
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "俯身在她耳畔冷声留下一句朱迪丝的数学模型已经烂了，然后把血纸条塞进她破开的斗篷领口。",
+          "next": "L38_S03_C3_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 12
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 10
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_C3_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露右手捏住那枚染血纸条，轻巧地压进伊芙琳逐渐僵硬的右掌指缝间，让她看起来像临死前死死攥着真相。",
+      "next": "L38_S03_C3_A2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L38_S03_C3_A2",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "等雷斯垂德封存物证，消息不出天亮就会传进查尔斯街。朱迪丝会亲眼看到，她唯一信任的心腹到死都在控诉那十四分钟。",
+      "next": "L38_S03_C3_A3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L38_S03_C3_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "安息吧，哈蒙德总管。你的女皇从此再也睡不安稳了。",
+      "next": "L38_S03_C3_MERGE",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L38_S03_C3_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露右手将残缺算式血纸条压在箱角，顺手借湿煤油灰抹平自己刚才蹭过木箱边缘的一缕纤维痕迹。",
+      "next": "L38_S03_C3_B2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L38_S03_C3_B2",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "干净利落。现场留下的只有莫兰的气枪弹痕、灰鸢尾的尸身，以及那道刺穿朱迪丝骄傲的十四分钟幽灵。",
+      "next": "L38_S03_C3_B3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L38_S03_C3_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "账簿我收下了，清白还给死人，猜忌留给活着的教授。",
+      "next": "L38_S03_C3_MERGE",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L38_S03_C3_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低黑礼帽帽檐凑近她逐渐发冷的耳畔，声音低得只有将死之人和潮雾听得见，裸露右手将血纸条塞进她领口。",
+      "next": "L38_S03_C3_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L38_S03_C3_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "替我告诉地狱，朱迪丝·莫里亚蒂引以为傲的模型，已经被一只残废的底层老鼠咬穿了。",
+      "next": "L38_S03_C3_C3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L38_S03_C3_C3",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "她胸口彻底停止了起伏。这栋四号货仓里再没有第二个人知道真账去了哪儿。",
+      "next": "L38_S03_C3_MERGE",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L38_S03_C3_MERGE",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十一点十二分，东侧浓烟被提灯刺破，雷斯垂德警长率领六名苏格兰场警员踩着碎玻璃和煤油冲到木箱跟前。",
+      "next": "L38_S03_N062",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N062",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雷斯垂德压着警帽帽檐呛咳了两声，马灯照亮地上的伊芙琳时，脸色骤然一白，随即死死盯住站在火光阴影里的我。",
+      "next": "L38_S03_N063",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L38_S03_N063",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "克劳？见鬼，你怎么会在这个鬼地方？刚才那个开枪冲下栈桥的人是谁？",
+      "next": "L38_S03_N064",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L38_S03_N064",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露右手扶住额角，装作剧烈咳嗽后惊魂未定，残废左手老老实实垂在衣襟旁，声音微微发颤。",
+      "next": "L38_S03_N065",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L38_S03_N065",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长！幸亏您来得及时……我是听线人说今晚有人在这儿销赃，偷偷跟过来想挣点线索费，哪晓得撞见两个狠角色火拼！",
+      "next": "L38_S03_N066",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L38_S03_N066",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "苏格兰场警员",
+      "text": "警长！死者已经断气了，两枪都在要害，手里还攥着一张带血的算式纸条！外头水闸那边发现一条空船，枪手已经逃进雾里了！",
+      "next": "L38_S03_N067",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N067",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雷斯垂德蹲下身，盯着死者掌心那枚染血纸条看了足足五秒，眉心拧成死结，又猛地回头审视我沾满煤灰的大衣下摆。",
+      "next": "L38_S03_N068",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L38_S03_N068",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "白厅密函只说十一点整四号仓有重犯交易。克劳，你刚才踢翻油灯拉响汽笛，是凑巧，还是早知道外头有人？",
+      "next": "L38_S03_N069",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L38_S03_N069",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长您抬举我了。那拿长枪的男人刚才差点连我一起灭口，我一个废了左手的平头百姓，除了踹翻油灯拉汽笛保命，还能有什么别的法子？",
+      "next": "L38_S03_N069A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L38_S03_N069A",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "可你出现在泰晤士河四号货仓本身就不寻常！先是劳里斯顿花园，再是地铁暗道外围，现在连莫里亚蒂东区总管毙命你都在场——克劳，你身上到底背着多少双眼睛？",
+      "next": "L38_S03_N069B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L38_S03_N069B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长，您这可真冤枉我了。我若真替那帮人干活，干嘛要冒着挨枪子的险拉响汽笛把您引撞进来？我就是个靠卖零碎消息混饭吃的穷鬼。",
+      "next": "L38_S03_N069C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L38_S03_N069C",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "混饭吃的穷鬼？可你这顶丝绸高礼帽擦得比苏格兰场局长还亮。说说看，那个抢走银匣的男人往哪边跑了？",
+      "next": "L38_S03_N069D",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L38_S03_N069D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "往南侧水闸栈桥下去了，手里攥着一把油布裹着的短枪，口音带点印度驻军的硬茬儿味。至于他抢走的那只暗银匣子——我听见它摔在木板上的声音是空的。",
+      "next": "L38_S03_N069E",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L38_S03_N069E",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "空的？那死者身上怎么只有这张带血的十四分钟残缺算式？",
+      "next": "L38_S03_N069F",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L38_S03_N069F",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这就得问问白厅里那些聪明人了，警长。或许这女人到死都在替某位大人物记仇呢。",
+      "next": "L38_S03_N070",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L38_S03_N070",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "算你命大！死者的身份和那张血纸条我必须连夜封存送交白厅。你先别急着走，明天一早我去你住处补录口供。",
+      "next": "L38_S03_N070A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L38_S03_N070A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长，顺便提醒您一句——那张带血算式纸条上用的可不是普通账房墨水，您最好别让无关的人在抄件之前碰到它。",
+      "next": "L38_S03_N070B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L38_S03_N070B",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "用不着你教苏格兰场怎么封存证物，克劳。不过……你今夜倒比平时冷静得多。",
+      "next": "L38_S03_N070C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L38_S03_N070C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "在伦敦东区多活两年的人，吓过头了反而不爱喊叫。我先去外头透口气，省得再熏着煤油烟。",
+      "next": "L38_S03_N070D",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L38_S03_N070D",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "别跑出街口！警员马上清点人数，听到哨声立刻回来！",
+      "next": "L38_S03_N071",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L38_S03_N071",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "遵命，警长。我就在东区寓所候着，随时听凭苏格兰场传唤。",
+      "next": "L38_S03_SFX07",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L38_S03_SFX07",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "借着警员忙着扑灭麻袋余火与搬运尸体的混乱，我压低高礼帽，悄然退过西侧缺口没入浓雾。",
+      "next": "L38_S03_N072",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L38_S03_N072",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "贴身内袋里的加密总账硬邦邦地贴着肋骨。莫兰上校替我背了枪杀心腹的死罪，雷斯垂德替我封存了摧毁朱迪丝骄傲的血纸条，而我——正走向下游雾巷里等我的下一位棋手。",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河四号货仓寒雾栈桥与铁门内仓（半开放寒雾货仓，全程室外戴帽：我gentleman_tophat，莫兰colonel_coat，雷斯垂德inspector_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    }
+  ]
+}

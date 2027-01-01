@@ -1,0 +1,2264 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT03_L31_S03",
+  "volume_id": "ACT03_LOOP31",
+  "title": "雾闸诱捕：白兰地、烟土与安特卫普暗舱",
+  "source_file": "loop_31_v2_fixed.json",
+  "source_drive_id": "1TUXm7lohCVqjOK_F8EDxhxvS5lDbz1B_",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L31_S03_N001",
+  "default_background": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+  "prev_scene": "ACT03_L31_S02",
+  "next_scene": "ACT03_L31_S04",
+  "historical_date": "1881年12月9日（星期五）20:45–22:05",
+  "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+  "bgm_id": "bgm_whitehall_fog_ambush",
+  "tooltips": [
+    {
+      "term": "白厅雾闸与安特卫普走私船",
+      "category": "暗黑清场",
+      "protagonist_note": "白厅南侧靠近泰晤士河的旧雾闸常年被煤烟和潮雾笼罩，夜间十点退潮时常有开往安特卫普或鹿特丹的无牌驳船暗中停靠。不杀活口、只栽赃走私烟土并流放异国，比在白厅抛尸省去十倍麻烦。"
+    },
+    {
+      "term": "167 素数火漆暗网指令",
+      "category": "主线暗线",
+      "protagonist_note": "从马丁·克劳福德贴身马甲搜出的密令证实，伦敦算主在巴斯克维尔荒原失手后不到二十四小时就启动了伦敦反扑，企图借雷斯垂德书房旧档失窃案把警长与贝克街221B一并钉死。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L31_S03_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "晚上八点四十五分，白厅南侧的煤气灯在浓黄煤雾里晕成惨白光圈。再往南走三十步，便是苏格兰场外围通往泰晤士河岸雾闸的窄巷。",
+      "next": "L31_S03_SFX01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "泰晤士河面传来低沉潮湿的雾号，河水拍打黑木栈桥的闷响顺着砖巷钻了进来。",
+      "next": "L31_S03_N002",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露的右手压低黑色丝绸高礼帽，残废的左手裹着磨损黑皮手套插在大衣口袋里，退进砖柱后方的阴影。",
+      "next": "L31_S03_N003",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L31_S03_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉站在煤气灯柱下半步外，蕾丝束带闺秀软帽端正系在下颌下，披肩里藏着银质扁酒壶与从书房暗屉拆出的三页东区烟土封口费原账边角及调令留底回执。",
+      "next": "L31_S03_N004",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S03_N004",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "还有十五分钟就到九点。马丁·克劳福德向来守时，他绝不会为了白厅内务督察耽误领赏的钟点，也不会放过亲手踩死我父亲的机会。",
+      "next": "L31_S03_N005",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S03_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "贪财又记仇的小书记官最好对付。你把那三页东区烟土封口费原账的边角和调令留底回执夹在指间露出一角，他远远瞥见红印经办号就会停步。",
+      "next": "L31_S03_N005A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L31_S03_N005A",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我听说他在苏格兰场档案科熬了整整四年，一直怨恨父亲不肯提拔他进重案组。如今拿了暗网的黑钱，只怕恨不得今晚就把父亲的警徽踩进泥里。",
+      "next": "L31_S03_N005B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S03_N005B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "怨恨最容易让人盲目，贪婪最容易让人伸手。两样凑在一起，今晚这出戏就算演砸一半，他也会自己往坑里跳。",
+      "next": "L31_S03_N006",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L31_S03_N006",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我记着您的交代，吉迪恩先生。酒壶里温热的高酒精度陈年白兰地还带着辛辣劲儿，掺进去的水合氯醛早就化透了，半杯就够让一个壮汉腿软。",
+      "next": "L31_S03_N006A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_devoted"
+    },
+    {
+      "id": "L31_S03_N006A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "手稳不稳？要是待会儿他识破圈套抽警棍吓唬你，你可别像上个月在书房里那样尖叫出声。",
+      "next": "L31_S03_N006B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L31_S03_N006B",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "您摸摸我的脉搏就知道，我现在比在教堂做礼拜还平静。只要能把那个蠢货嘴里的举报信抢回来，他就是掏出左轮枪我也不会退半步。",
+      "next": "L31_S03_N007",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_yandere"
+    },
+    {
+      "id": "L31_S03_N007",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "上个月她偷父亲卷宗时还抖得像只受惊的麻雀，今晚提着迷药站在河岸暗巷里，连呼吸都没乱一点。",
+      "next": "L31_S03_N008",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L31_S03_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "听好，雾闸下面那条去安特卫普的走私驳船只肯等我们到十点。暗巷尽头堆着的东区烟土箱子已经码好，绝别让他退回白厅主街。",
+      "next": "L31_S03_N009",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L31_S03_N009",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "放心吧。只要他敢把书房旧档和蜡模的事捅给内务督察，我宁可亲手把他按进泰晤士河的淤泥里，也绝不让父亲背上渎职革职的污名。",
+      "next": "L31_S03_N009A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_yandere"
+    },
+    {
+      "id": "L31_S03_N009A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "记住别让他看见我的脸。你只要摆出平日里被雷斯垂德警长管教惯了的乖顺模样，他那点自负劲儿自然会替咱们卸下防备。",
+      "next": "L31_S03_N009B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L31_S03_N009B",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "演怯懦我比谁都在行，毕竟我在父亲眼皮底下演了整整十九年。这回换个戏台子，酬劳可丰厚多了。",
+      "next": "L31_S03_SFX02",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S03_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "巷口北侧响起急促的皮靴踏地声，夹杂着硬牛皮公文包拍打大衣下摆的闷响。",
+      "next": "L31_S03_N010",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我贴紧潮湿砖墙，右手拇指抵住乌木手杖的银柄，借着帽檐阴影遮住整张脸。",
+      "next": "L31_S03_N011",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L31_S03_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一个身材瘦削、戴着圆顶硬礼帽的年轻男人拐进侧巷。他左腋夹紧黑色公文包，正是苏格兰场档案科书记官马丁·克劳福德。",
+      "next": "L31_S03_N012",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N012",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "马丁·克劳福德",
+      "text": "雷斯垂德小姐？这么大的冷雾，你派跑腿小子递那张夜间调令把我叫到河岸巷口，到底想玩什么花样？",
+      "next": "L31_S03_N013",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克劳福德在六步外刹住脚，右手按住了大衣外侧那根露出半截的短木警棍。",
+      "next": "L31_S03_N014",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N014",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "克劳福德先生，请小声些……父亲今夜被白厅的卷宗缠住了脱不开身，他实在怕您九点钟走进督察办公室，才托我私下送来那三页东区烟土封口费原账与一点额外封口金镑添头求和。",
+      "next": "L31_S03_N015",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_fear"
+    },
+    {
+      "id": "L31_S03_N015",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "马丁·克劳福德",
+      "text": "求和？雷斯垂德警长在警局里训我的时候可威风得很！怎么，现在知道书房旧档失窃、女儿偷印蜡模的窟窿捂不住了？",
+      "next": "L31_S03_N015A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N015A",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "求您别在这里大声嚷嚷……父亲一辈子把苏格兰场的名誉看得比命还重。那份旧档失窃纯粹是我一时糊涂碰翻了锁盒，跟父亲毫无干系！",
+      "next": "L31_S03_N015B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_fear"
+    },
+    {
+      "id": "L31_S03_N015B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "马丁·克劳福德",
+      "text": "碰翻锁盒能碰出一块精准的钥匙蜡模？少拿糊弄外行人的词来糊弄档案科的人！内务督察今夜九点就在白厅三楼等我递材料，他许了我助理督察的缺！",
+      "next": "L31_S03_N016",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N016",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "您误会了，父亲说那笔账只要能私下平息，他愿意把那三页原账连同一笔额外封口金镑添头一并交出来，比白厅画的大饼实在得多。只是街口巡警多，咱们得往雾闸石拱下走两步才好交接。",
+      "next": "L31_S03_N017",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_shy"
+    },
+    {
+      "id": "L31_S03_N017",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "马丁·克劳福德",
+      "text": "少拿老套路哄我！那张调令的油墨还发潮，签字笔锋也怪得很。再往前就是死巷子和货运码头，你当我是刚入行的新丁吗？",
+      "next": "L31_S03_N017A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N017A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "马丁·克劳福德",
+      "text": "我只数三声。要么你现在就在路灯下把现钱拿出来让我验货，要么我转身就回白厅，明天一早让全伦敦看雷斯垂德家的笑话！",
+      "next": "L31_S03_N018",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N018",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "这小子死死踩在白厅巡警哨声能听见的边缘线上。若再拖五分钟，九点换岗的巡警就会经过巷口。",
+      "next": "L31_S03_C1",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L31_S03_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克劳福德死守在六步外拒绝踏入雾闸深处，眼神正往白厅主街方向瞟。我该怎么给克拉拉打暗号，或者亲自出手把这条贪鱼钓进死角：",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "用右手将手杖轻叩砖地两下，示意克拉拉亮出三页原账边角与额外封口金镑，并递上温热的陈年白兰地。",
+          "next": "L31_S03_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "按兵不动，放手让克拉拉反咬一口，用伪造调令里的东区烟土账目反过来威胁他。",
+          "next": "L31_S03_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "压低高礼帽踏出半步，自称雷斯垂德请来的私家账房，用右手甩出一只厚信封砸在他靴前。",
+          "next": "L31_S03_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手提起乌木手杖，在青砖上极轻地叩了两下。极细的笃笃声穿透煤雾，只有克拉拉听得懂。",
+      "next": "L31_S03_C1_A2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L31_S03_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "既然您不信调令，那您总认得自己经手的三页东区烟土原账吧？原账和作为添头的封口金镑就在我袖袋里，还有驱寒的陈年白兰地，您站着吹冷风不要，我可拿回去了。",
+      "next": "L31_S03_C1_A3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S03_C1_A3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她故意晃了晃裹在手帕里的金属重物，叮当脆响立刻把克劳福德的视线牢牢钉住。",
+      "next": "L31_S03_C1_A3B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_shy"
+    },
+    {
+      "id": "L31_S03_C1_A3B",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "白厅督察许给您的职位不知猴年马月才能批下来，可这三页能保您安稳过关的原账和封口金镑添头，今夜就能装进您自己的腰包。",
+      "next": "L31_S03_C1_A4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_shy"
+    },
+    {
+      "id": "L31_S03_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "马丁·克劳福德",
+      "text": "等等！原账和额外封口金镑？哼，算老雷斯垂德还有点眼色。行，我就跟你往石拱里走十步，一手交货，一手把白厅那份抄件压下来！",
+      "next": "L31_S03_N030",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_C1_B1",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "我缩在砖柱后一动不动。既然克拉拉今晚想亲手替父亲清道，就该让她自己把猎物逼进网口。",
+      "next": "L31_S03_C1_B2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L31_S03_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "克劳福德先生，您当然可以转身去找内务督察。不过您猜，督察看到您私吞东区烟土封口费的那本小暗账时，是先审我父亲，还是先扒您的书记官制服？",
+      "next": "L31_S03_C1_B3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S03_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "马丁·克劳福德",
+      "text": "你胡说什么！东区那几笔账我早就抹干净了，雷斯垂德怎么可能拿到底单？你少在这里虚张声势！",
+      "next": "L31_S03_C1_B3B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_C1_B3B",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "是不是虚张声势，您听听那两个船帮头子的名字就知道了。他们签了画押的收据，此刻正好好躺在我提包夹层里。",
+      "next": "L31_S03_C1_B4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S03_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "您进石拱底下看一眼原件不就清楚了？顺便喝口温热的陈年白兰地压压惊，免得待会儿见了督察腿发软。",
+      "next": "L31_S03_N030",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_yandere"
+    },
+    {
+      "id": "L31_S03_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我顶着高礼帽从阴影里踱出半步，裸露的右手抽出鼓胀的牛皮纸信封，顺手甩落在他皮靴前两尺。",
+      "next": "L31_S03_C1_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L31_S03_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "克劳福德先生，我是雷斯垂德警长请来处理私账的律所书记。这里面是原账抄页和一点定金添头，剩下那三页东区烟土封口费原账和其余封口金镑，都在雾闸石拱底下。",
+      "next": "L31_S03_C1_C2B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L31_S03_C1_C2B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "咱们都是替体面人办事的，犯不着在寒风里撕破脸。您收回这三页原账和封口金镑添头，回白厅只说档案科查无实据，大家都落个清净。",
+      "next": "L31_S03_C1_C3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L31_S03_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "马丁·克劳福德",
+      "text": "原来警长还请了外头的体面人做中间保人……怪不得小姐敢大晚上独自出门。定金添头我先收下，带路吧，我只给你们五分钟！",
+      "next": "L31_S03_C1_C4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_C1_C4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我侧身让出通往雾闸的石阶，右手稳稳拄着手杖，目光锁住他的后颈。",
+      "next": "L31_S03_N030",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L31_S03_N030",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克劳福德咽了口唾沫，终究抵不过现钱与把柄的双重牵引，夹紧公文包跟着克拉拉拐进了雾闸石拱下的死巷。",
+      "next": "L31_S03_SFX03",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "石拱顶部不断落下冰冷水珠，砸在积水洼里发出空洞回响，将白厅主街的马车声彻底隔绝在外。",
+      "next": "L31_S03_N031",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉停在砖墙拐角前，取出银质扁酒壶拧开盖子倒满银杯，双手捧着递向克劳福德。",
+      "next": "L31_S03_N032",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S03_N032",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "今晚河风太刺骨，先生一路赶来定然冻坏了。这壶法国白兰地是我出门前用铜壶温好的，贴身捂着还带着暖意，您先抿一口驱驱寒，我这就把原账与添头解下来。",
+      "next": "L31_S03_N033",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_shy"
+    },
+    {
+      "id": "L31_S03_N033",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "马丁·克劳福德",
+      "text": "哟，警长千金倒真懂规矩。看在你这么识趣的份上，我就赏个脸，反正天冷得连手指头都快冻僵了。",
+      "next": "L31_S03_N033A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N033A",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "您慢些喝，别呛着。钱袋系得紧，我这就解开让您当面点清数目，一点也不会少您的。",
+      "next": "L31_S03_N034",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_shy"
+    },
+    {
+      "id": "L31_S03_N034",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克劳福德接过银杯，嗅到浓烈的橡木酒香与暖意，仰起脖子便灌下大半杯辛辣的陈年白兰地。",
+      "next": "L31_S03_N035",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N035",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "大半杯下肚，水合氯醛只要两三分钟就会顺着热酒冲进他的血管。我单手握紧手杖，默数着他的脉搏。",
+      "next": "L31_S03_N036",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L31_S03_N036",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "马丁·克劳福德",
+      "text": "咳……等等！这酒后味怎么发苦发麻，舌根像吞了生杏仁？还有，你袖口掉出来那张纸根本是空信封！",
+      "next": "L31_S03_N036A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N036A",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "反应倒挺快，可惜你刚才咽得太急，半杯热酒早就下肚了。",
+      "next": "L31_S03_N037",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S03_N037",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克劳福德猛地把银杯砸在地上，左手死死扣住公文包，右手反抽腰间短警棍，同时把挂在胸前的黄铜警哨往嘴边举去。",
+      "next": "L31_S03_N038",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N038",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "马丁·克劳福德",
+      "text": "好啊！臭丫头敢给我下药！你们谁敢往前迈一步，老子这就吹哨叫白厅的巡警过来，把你和你爹一起送进老贝利法庭！",
+      "next": "L31_S03_N038A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N038A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "马丁·克劳福德",
+      "text": "别以为这破石拱挡得住哨声！外头大街上每隔五分钟就有巡警经过，老子只要吹响一声，你们俩明天就上绞刑架！",
+      "next": "L31_S03_N039",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N039",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "你吹啊，克劳福德先生。看看是你的哨声快，还是这壶辛辣的陈年白兰地快！",
+      "next": "L31_S03_N040",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_yandere"
+    },
+    {
+      "id": "L31_S03_N040",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉迎着警棍上前一步，手腕利落一抖，将扁酒壶里剩下的温热高酒精度白兰地全数泼向克劳福德双眼。",
+      "next": "L31_S03_SFX04",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_yandere"
+    },
+    {
+      "id": "L31_S03_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "辛辣刺眼的陈年烈酒浇了克劳福德满脸，他惨叫一声，短警棍胡乱横扫出一道空风。",
+      "next": "L31_S03_N041",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N041",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "马丁·克劳福德",
+      "text": "啊！我的眼睛！烧死我了！该死的毒妇，你别跑！巡警！救命，有疯女人袭警！",
+      "next": "L31_S03_N042",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N042",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉矮身躲过警棍，故意踩响积水往暗巷深处退了两步，将盲目乱扑的克劳福德引向堆满走私烟土木箱的死角。",
+      "next": "L31_S03_N042A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S03_N042A",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我就在你左边两步，克劳福德先生！你手里拿的可是苏格兰场配发的警棍，怎么连一个弱女子的衣角都打不着？",
+      "next": "L31_S03_N043",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_yandere"
+    },
+    {
+      "id": "L31_S03_N043",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "漂亮，克拉拉。别给他留回头的路，往左边的木箱堆引，药效已经爬上他的膝盖了。",
+      "next": "L31_S03_N044",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L31_S03_N044",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克劳福德的脚步开始发飘，短警棍擦着潮湿砖墙划出刺耳声响，整个人踉跄着撞进堆满东区走私烟土锡罐的暗巷死角。",
+      "next": "L31_S03_N045",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N045",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "马丁·克劳福德",
+      "text": "唔……头好晕……腿怎么不听使唤了？谁在那边说话？我胸口有哨子……只要吹响……",
+      "next": "L31_S03_N046",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N046",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "他已看不清人影，只凭本能把黄铜警哨往嘴唇边凑。我残废的左手派不上用场，但单靠裸露的右手收拾一个半昏迷的书记官绰绰有余。",
+      "next": "L31_S03_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L31_S03_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克劳福德背靠走私烟土箱剧烈喘息，黄铜警哨离他的嘴唇只剩两寸。我该用裸露的右手怎么干脆地截断他的呼救：",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "从他视觉盲侧抢步逼近，单用右手猛扯断警哨挂绳，顺势抵住他喉下锁骨将他按死在砖墙上。",
+          "next": "L31_S03_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "抬脚踹弯他的膝窝让他扑倒在烟土箱上，让克拉拉亲手用湿手帕捂住他的嘴听他咽下最后一口清醒气。",
+          "next": "L31_S03_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "用右手挥起乌木手杖精准敲飞黄铜警哨，退后半步冷冷替他倒数药效彻底发作的十秒钟。",
+          "next": "L31_S03_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我滑步切入他右侧盲区，裸露的右手一把攥住黄铜警哨用力一扯，麻绳应声崩断。",
+      "next": "L31_S03_C2_A2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L31_S03_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "省点力气吧，书记官。你今晚见不到白厅的内务督察，也吹不响这支破铜哨。",
+      "next": "L31_S03_C2_A2B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L31_S03_C2_A2B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "马丁·克劳福德",
+      "text": "你是谁……我的哨子……你们敢动苏格兰场的书记官，暗网的大人物绝不会放过你们……",
+      "next": "L31_S03_C2_A3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_C2_A3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把警哨塞进右侧裤袋，右手掌根顶住他的锁骨将人抵在冰冷砖墙上，直到他双腿彻底失去支撑。",
+      "next": "L31_S03_C2_A4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L31_S03_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "他眼皮翻上去了，吉迪恩先生。松手吧，省得脏了您的袖口。",
+      "next": "L31_S03_N060",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_devoted"
+    },
+    {
+      "id": "L31_S03_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我跨前一步，右脚踹在克劳福德发软的膝窝上，他扑倒在木箱堆上，警哨脱手滚进暗沟。",
+      "next": "L31_S03_C2_B2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L31_S03_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "克拉拉，过来按住他的嘴。这是你替雷斯垂德家除掉的第一个隐患，亲手感受一下他失去意识的分量。",
+      "next": "L31_S03_C2_B3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L31_S03_C2_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉蹲下身，抽出沾了残酒的蕾丝手帕死死捂住克劳福德的口鼻，帽檐下的双目亮得灼人。",
+      "next": "L31_S03_C2_B3B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_yandere"
+    },
+    {
+      "id": "L31_S03_C2_B3B",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "别挣扎了，克劳福德先生。你刚才还说要送我们上老贝利法庭，怎么现在连我一只手都推不开？",
+      "next": "L31_S03_C2_B4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_yandere"
+    },
+    {
+      "id": "L31_S03_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "原来拿捏别人的性命这么轻松……只要堵住他的嘴，苏格兰场就不会再有任何人敢对我父亲指手画脚。",
+      "next": "L31_S03_N060",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_yandere"
+    },
+    {
+      "id": "L31_S03_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手斜挥乌木手杖，银柄抽中克劳福德手腕，黄铜警哨打着旋跌进了雾闸水沟。",
+      "next": "L31_S03_C2_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L31_S03_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "十、九、八……别白费力气扶箱子了，克劳福德。这批镇静剂连码头醉汉都扛不过半分钟，何况你这副坐办公室的身板。",
+      "next": "L31_S03_C2_C3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L31_S03_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "马丁·克劳福德",
+      "text": "你……你是谁……雷斯垂德哪来的这种狠手……我的舌头硬了……唔……",
+      "next": "L31_S03_C2_C4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "数到三就倒了。吉迪恩先生，您的算计比怀表还准。",
+      "next": "L31_S03_N060",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S03_N060",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克劳福德眼皮沉沉合拢，身体顺着走私烟土箱滑落，瘫软在潮湿的青石板上，发出沉重均匀的鼾声。",
+      "next": "L31_S03_N061",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N061",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "浓雾吞没了整条死巷。白厅方向传来九点整的大本钟闷响，原本该去告密的档案科书记官正蜷在泥水里。",
+      "next": "L31_S03_N062",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N062",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手从大衣右侧暗袋摸出牛眼提灯，拨开一缝挡光片，将昏黄窄光打在克劳福德胸口。",
+      "next": "L31_S03_N063",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L31_S03_N063",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "搜他的内袋和公文包，动作快。重点找两样东西：你父亲书房的蜡模抄件，还有指使他今晚九点去告密的那张暗网指令。",
+      "next": "L31_S03_N064",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L31_S03_N064",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉撩起裙摆蹲进泥水，双手探入克劳福德大衣内衬，冷定地仔细摸过夹层与牛皮公文包。",
+      "next": "L31_S03_N065",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S03_N065",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "找到了！这只公文包最里层装着给白厅内务督察的举报信，下面压着我上次拓印失手留下的书房旧档蜡模抄件……全都在这儿！",
+      "next": "L31_S03_N065A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S03_N065A",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "您看他写得多仔细，连我那晚潜进书房穿的鞋子尺码、蹭掉的窗台灰尘都编进了附注里。真是个阴魂不散的耗子。",
+      "next": "L31_S03_N066",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_yandere"
+    },
+    {
+      "id": "L31_S03_N066",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "把举报信和蜡模贴身收好，回宅邸壁炉亲手烧成灰。再摸摸他左胸贴肉的马甲暗袋，收黑钱的人从不把真正的密令放进公文包。",
+      "next": "L31_S03_N067",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L31_S03_N067",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉解开克劳福德马甲内扣，抽出一只硬挺的深灰色信封，封口压着一枚暗红色「167」素数火漆印。",
+      "next": "L31_S03_N068",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_devoted"
+    },
+    {
+      "id": "L31_S03_N068",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "先生，您看这枚火漆印……上面刻着「167」三个数字。信纸已经被拆开过，字迹冷冰冰的，全是用钢笔斜体写的命令！",
+      "next": "L31_S03_N069",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_fear"
+    },
+    {
+      "id": "L31_S03_N069",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我将牛眼提灯卡在木箱缝隙里稳住光线，单用裸露的右手接过深灰密令，借着昏黄光柱逐行扫读。",
+      "next": "L31_S03_N070",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L31_S03_N070",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "密令正文极短：「达特穆尔变量失控，白教堂旧档已被触动。今夜九时正，引爆雷斯垂德书房失窃案，将苏格兰场视线钉死于贝克街二二一B与雷斯垂德之身。——伦敦算主 167」。",
+      "next": "L31_S03_N071",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N071",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "达特穆尔泥潭里的黑獒昨夜刚断气，伦敦算主今天便摸清了雷斯垂德书房的缺口，想一石二鸟把警长和221B一起拖下水。",
+      "next": "L31_S03_N072",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L31_S03_N072",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「伦敦算主」？他们连贝克街221B和父亲的名字都写在同一行里……吉迪恩先生，要是我们今晚晚来一刻钟，父亲和福尔摩斯小姐岂不是都要栽在白厅手里？",
+      "next": "L31_S03_N073",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_fear"
+    },
+    {
+      "id": "L31_S03_N073",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "所以今晚这步棋走得再及时不过。算主以为克劳福德是颗听话的定时引信，却没想到引信先被我们掐灭在泰晤士河边了。",
+      "next": "L31_S03_N073A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L31_S03_N073A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你看他选的切入点多刁钻：直接动夏洛蒂容易打草惊蛇，先拿你父亲的失窃案开刀，就能借苏格兰场的官方名义名正言顺搜查221B。",
+      "next": "L31_S03_N073B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L31_S03_N073B",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "可伦敦算主明天发现克劳福德没按时去白厅交差，肯定会立刻察觉计划出了岔子。我们怎么堵住他后续的追查？",
+      "next": "L31_S03_N073C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S03_N073C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "让他查。他越查，越会翻出克劳福德私吞东区烟土封口费的假账，连他自己都得怀疑是不是底下的小鬼见钱眼开卷款跑路了。",
+      "next": "L31_S03_N074",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L31_S03_N074",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "不仅要掐灭，还要让他们再也查不到任何活口。下面雾闸水门响了，您雇的走私船是不是已经靠岸了？",
+      "next": "L31_S03_SFX05",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_yandere"
+    },
+    {
+      "id": "L31_S03_SFX05",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雾闸下方的木桩传来船舷轻碰的闷响，两声低沉的口哨从河面浓雾里飘了上来。",
+      "next": "L31_S03_N075",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N075",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "荷兰走私船老大",
+      "text": "上面的绅士，潮水还有二十分钟就退！安特卫普的货舱留了底板暗格，活货带齐银子就赶紧往下送，巡河警艇十点半准时过桥洞！",
+      "next": "L31_S03_N075A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N075A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "船老大，货舱里有没有留干粮和水？我要他活着到安特卫普码头，别半路闷死在夹板里坏了咱们的规矩。",
+      "next": "L31_S03_N075B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L31_S03_N075B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "荷兰走私船老大",
+      "text": "哈哈，绅士心肠真慈悲！放心，底舱透风又备了淡水面包，保证把他活蹦乱跳、身败名裂地扔在比利时码头！",
+      "next": "L31_S03_N076",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N076",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那就稳住缆绳！克拉拉，把咱们从书房带出来的三页东区烟土原账和顺手拟好的假自白书拿出来。",
+      "next": "L31_S03_N077",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L31_S03_N077",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "都在我提包里。还有墙角这几罐涂了假关印的走私烟土，塞进他的公文包和衣袋，明天苏格兰场只会认定他贪墨畏罪、连夜偷渡潜逃去了欧洲大陆。",
+      "next": "L31_S03_N078",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S03_N078",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "不留尸体，不留血迹，只留一桩合情合理的书记官贪墨潜逃案。白厅内务督察明天连查雷斯垂德书房的借口都会彻底落空。",
+      "next": "L31_S03_C3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L31_S03_C3",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "安特卫普的偷渡驳船就在雾闸石阶下方候命，克劳福德的公文包与三页东区烟土原账、假自白书皆已备齐。该如何完成这最后一手清场：",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "用右手将三页东区烟土原账、假自白书与两罐走私烟土塞进他公文包，付清金镑让船老大直接把人锁进安特卫普货舱底层。",
+          "next": "L31_S03_C3_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -4
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "单用右手以随身炭笔在假自白书背面划出残缺的「167」炭痕再塞回他衣袋，往伦敦算主的眼线网里反向灌毒。",
+          "next": "L31_S03_C3_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 5
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "退后半步提灯照亮，让克拉拉亲手把伪造自白书塞进克劳福德怀里并向走私船老大交割赏钱。",
+          "next": "L31_S03_C3_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_C3_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手将两罐东区走私烟土连同伪造暗账塞进克劳福德的公文包，扣死铜扣，拍了拍石阶栏杆朝下面打了个手势，示意两名水手上岸扛人。",
+      "next": "L31_S03_C3_A2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L31_S03_C3_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "船老大，叫你两个水手上来扛人！这是十五镑现钱，到了安特卫普码头把他连包带人丢在货栈角落就行，别让他三天内摸回伦敦。",
+      "next": "L31_S03_C3_A3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L31_S03_C3_A3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "荷兰走私船老大",
+      "text": "十五镑爽快！两位只管放心，这小子睡到明晚都睁不开眼，醒了身无分文又背着违禁烟土，比利时水警都能把他关上半个月！",
+      "next": "L31_S03_C3_A4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_C3_A4",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "不流一滴血，却彻底断了他回到苏格兰场的后路……先生的手段真是干净得可怕。",
+      "next": "L31_S03_N090",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S03_C3_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手从马甲袋抽出随身炭笔，借着木箱硬面在假自白书背面故意划出半个残缺的「167」字痕，收好炭笔后拍进克劳福德的马甲内袋。",
+      "next": "L31_S03_C3_B2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L31_S03_C3_B2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "先生，您故意留下半个「167」炭痕，是打算让安特卫普那头的暗网眼线以为克劳福德黑吃黑卷款跑路了？",
+      "next": "L31_S03_C3_B3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S03_C3_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "聪明。伦敦算主喜欢拿人当精密算子，我就偏要往他的公式里塞一颗叛逃的坏子，让他自己去猜克劳福德到底吞了多少钱。",
+      "next": "L31_S03_C3_B4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L31_S03_C3_B4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "荷兰走私船老大",
+      "text": "货和人都塞进底舱夹板了，绅士！赏钱点清，我们这就解缆顺潮出海！",
+      "next": "L31_S03_N090",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_C3_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手举高牛眼提灯照亮暗巷死角，退后半步看着克拉拉。",
+      "next": "L31_S03_C3_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L31_S03_C3_C2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "克劳福德先生，这封贪墨自白书可是我今晚在书房照着您签收单上的字迹临出来的。去安特卫普好好享福吧，永远别再踏回白厅半步。",
+      "next": "L31_S03_C3_C3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_yandere"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_yandere"
+    },
+    {
+      "id": "L31_S03_C3_C3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉亲手把自白书与烟土罐塞进他怀里，又将十五镑钱袋抛给登岸的走私水手，动作利落无比。",
+      "next": "L31_S03_C3_C4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_devoted"
+    },
+    {
+      "id": "L31_S03_C3_C4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "荷兰走私船老大",
+      "text": "这姑娘比码头上的老手还利落！人已经扛进底舱反锁好了，两位贵客慢走！",
+      "next": "L31_S03_N090",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N090",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "黑木货舱盖闷声合拢，铁栓落锁。驳船借着退潮滑出雾闸，几息之间便融进了泰晤士河浓厚的黑雾。",
+      "next": "L31_S03_N091",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N091",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "晚上十点零五分，河岸死巷恢复死寂。除了地上几滴被雾气稀释的白兰地酒渍，再看不出曾有一名书记官在此消失。",
+      "next": "L31_S03_N092",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L31_S03_N092",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手合上牛眼提灯挡板，顺脚把银杯扫进泰晤士河水沟，再将「167」暗网密令贴身塞进大衣右侧内袋。",
+      "next": "L31_S03_N093",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L31_S03_N093",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "结束了……吉迪恩先生，我刚才盯着货舱门合上的时候，心里居然一点都不怕，反倒觉得胸口从来没这么痛快过。",
+      "next": "L31_S03_N093A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_devoted"
+    },
+    {
+      "id": "L31_S03_N093A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那是因为你头一回发现，把威胁扼杀在摇篮里，比整天提心吊胆祈祷上帝宽恕管用一万倍。",
+      "next": "L31_S03_N093B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L31_S03_N093B",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "先生，您说克劳福德明天在安特卫普货舱里醒过来，发现自己兜里塞满烟土和贪墨自白书时，会是什么表情？",
+      "next": "L31_S03_N093C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_devoted"
+    },
+    {
+      "id": "L31_S03_N093C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "大概会恨不得自己真的死在泰晤士河里。回了伦敦是苏格兰场通缉犯，留在比利时是走私犯，这辈子都别想再翻身。",
+      "next": "L31_S03_N094",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L31_S03_N094",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "现在还不到痛快的时候。你贴身藏着举报信和蜡模，手帕上还沾着白兰地味。雷斯垂德警长最迟十一点过十分就会下班回家。",
+      "next": "L31_S03_N095",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L31_S03_N095",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我明白。趁父亲还没推开家门，我们立刻回宅邸书房，把举报信和蜡模扔进壁炉烧干净，再把书桌抽屉还原成没人碰过的样子。",
+      "next": "L31_S03_N096",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S03_N096",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉系紧下颌处的蕾丝帽带，压正闺秀软帽，将沾酒的手帕揉成一团塞进袖袋准备带回去一并焚毁。",
+      "next": "L31_S03_N097",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L31_S03_N097",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手正了正黑色丝绸高礼帽，残废的左手插在大衣口袋里，与她一前一后拐出白厅侧巷，雇马车直奔雷斯垂德宅邸。",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "苏格兰场外围白厅侧巷 → 泰晤士河岸雾闸与黑市货运死角（全程室外，全员显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    }
+  ]
+}

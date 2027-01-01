@@ -1,0 +1,934 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L03_S04",
+  "volume_id": "ACT01_LOOP03",
+  "title": "热茶、纱布与战地医者的微弱裂隙",
+  "source_file": "loop_03_v2_fixed.json",
+  "source_drive_id": "1jCGq_S0oKq4MQsjYdBE0RV6MPX_YGN9r",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L03_S04_N001",
+  "default_background": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+  "prev_scene": "ACT01_L03_S03",
+  "next_scene": "ACT01_L03_S05",
+  "historical_date": "1881年11月15日 上午09:15",
+  "location": "伦敦西区・贝克街221B客厅",
+  "bgm_id": "bgm_221b_tea_unease",
+  "tooltips": [
+    {
+      "term": "迈旺德战役",
+      "category": "人物背景",
+      "protagonist_note": "去年英军在阿富汗吃的一场惨败。华生嘴上轻描淡写，按住左肩时那副克制发僵的神情却骗不了人——战场活下来的医生，心里都埋着一堆救不活的鬼魂。"
+    },
+    {
+      "term": "拯救者愧疚",
+      "category": "裂隙初探",
+      "protagonist_note": "【裂隙低语】在华生身上嗅到的第一丝微弱共鸣。眼下极浅极克制，根本撼动不了她的正直底线，但它就像砖缝里钻进的一滴雨水——等冬天结冰，迟早能把道德高墙撑裂。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L03_S04_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "橡木门推开。刚从圣巴塞洛缪医院取回试剂的琼·H·华生已在楼下摘掉圆帽，栗色短发利落别在耳后，手端银边木托盘，上面摆着热红茶、烤吐司，以及从医箱里取出的洁净纱布与褐色碘酊小瓶。",
+      "next": "L03_S04_N002",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L03_S04_N002",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "华生",
+      "text": "夏洛蒂，斯坦福的沉淀试剂和稀盐酸我已经放进楼下实验台了。哈德森太太说你清晨只灌冷黑咖啡，我顺手沏了壶锡兰红茶——楼下说克劳先生脸色发青，我便从药箱带了碘酊和纱布上来。",
+      "next": "L03_S04_N003",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L03_S04_N003",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "消化过程会分流大脑血液，琼。尤其在今早接到苏格兰场那封语无伦次的电报之后，我更不需要黄油和淀粉来拖慢推理速度。",
+      "next": "L03_S04_N004",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L03_S04_N004",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "华生",
+      "text": "作为医生，我必须提醒你，低血糖导致的晕厥同样会中断你的推理——哪怕把这半块吐司咽下去也好。",
+      "next": "L03_S04_N005",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L03_S04_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生放下托盘，目光转向我。扫过我磨损发亮的灰斗篷、领口洗不净的煤灰，以及缩在膝上的黑皮手套，她的眉心微微蹙紧。",
+      "next": "L03_S04_N006",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L03_S04_N006",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "华生",
+      "text": "克劳先生，刚才在克勒肯维尔拱廊外急着赶去医院，没来得及细问。我记得你昨晚十点多也来221B送过包裹。夏洛蒂，你刚才说打算长期雇他替你跑腿……这位究竟是什么来历？",
+      "next": "L03_S04_N007",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L03_S04_N007",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "吉迪恩·克劳，琼。在白教堂和克勒肯维尔混口饭吃的跑腿杂役。我正缺个熟悉东区街巷的人，替我去打听些苏格兰场警官们拉不下脸去问的市井闲话。",
+      "next": "L03_S04_N008",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L03_S04_N008",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "华生",
+      "text": "打听闲话？夏洛蒂，我一向尊重你的查案方式，可昨晚克勒肯维尔刚出了巡警遇害案，今早布里克斯顿又死了人。让一个来历不明、身上满是廉价烟土味的东区陌生人随意进出 221B，是不是太草率了？",
+      "next": "L03_S04_N009",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L03_S04_N009",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "华生",
+      "text": "况且，刚才我推门进来时，你手边那份报纸盖得太急，这位先生眼神又闪躲得厉害。克劳先生，你昨晚送来的到底是什么货，今天又为什么急着上门？",
+      "next": "L03_S04_N010",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L03_S04_N010",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "听见了吗，克劳？我的室友眼神比雷斯垂德清醒得多。你总得给华生医生一个不把你当成扒手或惯犯赶出门的理由吧？",
+      "next": "L03_S04_N011",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L03_S04_N011",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "夏洛蒂故意袖手旁观，看我怎么过这一关。对付华生这种连陌生烟贩都顺手带药的正派女军医，威胁没用，唯独卑微到尘埃里的凄惨最能撬开她的戒心。",
+      "next": "L03_S04_N012",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L03_S04_N012",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我立刻佝偻下脊背，右手费力撑住扶手起身，刻意让垂在身侧的残疾左手滑出袖口半寸，指节僵硬微颤。",
+      "next": "L03_S04_N013",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L03_S04_N013",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，您怀疑得一点儿没错。我昨晚送的是福尔摩斯小姐托人从东区药铺找的稀有烟草标本，今天只是来结那两先令的跑腿费。像我这样满身煤灰和烂泥味儿的下等人，本就不该踩脏贝克街的地毯。",
+      "next": "L03_S04_N014",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L03_S04_N014",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "要是您觉得我这副阴沉模样碍眼，我这就拿着帽子滚回白教堂的地下室去，绝不敢连累两位体面的女士。",
+      "next": "L03_S04_N015",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L03_S04_N015",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "华生",
+      "text": "等等，克劳先生，我并没有嫌弃你寒酸的意思。只是……你的左手是怎么回事？刚才你起身时，左腕完全无法借力，无名指和小指呈典型的尺神经受损蜷缩状。",
+      "next": "L03_S04_N016",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L03_S04_N016",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "医生好眼力……前年冬天在东区码头货栈扛麻袋，滑轮绳断了，半箱生铁砸下来压断了左腕筋脉。穷鬼付不起圣巴塞洛缪医院的诊金，随便找个江湖郎中绑了两天木板，结果就彻底废了，连半磅重的茶壶都提不起来。",
+      "next": "L03_S04_N017",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S04_N017",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "华生",
+      "text": "两天木板……连基本的清创和复位夹板都没做？神经和肌腱粘连之后，每逢伦敦阴雨降温，整条小臂都会像被冷针反复扎穿一样抽痛吧？",
+      "next": "L03_S04_N018",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L03_S04_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "痛习惯了，医生，穷人的骨头没那么金贵。没了左手，正经工厂和律所哪肯收我？我也知道在白教堂烟馆和酒馆之间替人跑腿不体面，可伦敦冬天冷得能冻死野狗，我总不能因为怕脏了手，就活活饿死在泰晤士河桥洞底下吧……",
+      "next": "L03_S04_N019",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L03_S04_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生眼底的锋利戒备瞬间软化。她下意识抬起右手，隔着毛呢开衫轻轻按了一下自己左侧肩窝——那里藏着阴雨天就会隐痛的战地旧创。",
+      "next": "L03_S04_N020",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L03_S04_N020",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "华生",
+      "text": "……抱歉，克劳先生。我刚才的措辞太生硬了，不该凭衣着和来处就对你妄加揣测。坐下吧，先喝口热茶暖暖身子。这种湿冷天气，陈年神经旧伤最容易折磨人。",
+      "next": "L03_S04_N020A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L03_S04_N020A",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "华生",
+      "text": "东区货栈和码头的雇主向来把工人的手脚当消耗品。我在圣巴塞洛缪医院实习时，每逢冬天总能见到从白教堂抬进来的断指工人，往往因为拖得太久，最后只能整条小臂截肢。",
+      "next": "L03_S04_N020B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L03_S04_N020B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "你的悲悯心总是溢得太快，琼。如果伦敦市政厅能把修建慈善堂的钱分出一半用来培训苏格兰场警探的大脑，这座城市的停尸房早就空了一半了。",
+      "next": "L03_S04_N020C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L03_S04_N020C",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "华生",
+      "text": "夏洛蒂，案件可以用逻辑归档，但活生生的人不是冷冰冰的证物编号。克劳先生就算只是个替人跑腿的底层人，也不该白白受着旧伤溃烂的罪。",
+      "next": "L03_S04_N020D",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L03_S04_N020D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，您和贝克街那些坐着四轮马车的贵族老爷们真不一样。在白教堂，大伙儿都说体面人只嫌我们身上的煤烟味脏了他们的街，哪有人肯把我们当「活生生的人」看？",
+      "next": "L03_S04_N020E",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S04_N020E",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "华生",
+      "text": "我算不上什么贵族，克劳先生。我不过是个靠每天十一先令半伤残津贴过活的退伍军医，前阵子连个像样的落脚处都找不到，才和夏洛蒂合租了这间屋子。走投无路的滋味，我比你想象的更明白。",
+      "next": "L03_S04_N020F",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L03_S04_N020F",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "原来如此。每天十一先令半的退役津贴、举目无亲的伦敦、加上满脑子救人救不完的战地梦魇。这女人的软肋简直像涂了白漆一样显眼，难怪我的【裂隙低语】开始蠢蠢欲动了。",
+      "next": "L03_S04_N020G",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L03_S04_N020G",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您这样体恤苦人，难怪福尔摩斯小姐脾气那么冷，却唯独肯听您的劝，连吐司都乖乖摆在手边。",
+      "next": "L03_S04_N020H",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S04_N020H",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "华生",
+      "text": "她哪有乖乖听劝，吐司都快凉透了。喝茶吧，克劳先生，别拘束。",
+      "next": "L03_S04_N021",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L03_S04_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您别这么说，华生医生，您也是为了福尔摩斯小姐的安全着想。我这就用右手端茶，绝不弄脏您的银托盘——只是看您刚才按着左肩，您自己是不是也带着阴雨天的旧伤？",
+      "next": "L03_S04_N022",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S04_N022",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "华生",
+      "text": "一颗阿富汗的杰扎尔步枪铅弹罢了，早就取出来了，算不上什么。倒是你——我看你黑皮手套边缘磨破了，昨晚又淋了雨，旧伤处若是磨破皮极易化脓感染。如果你不介意，摘下手套让我检查一下腕关节吧，这里有现成的碘酊和干净绷带。",
+      "next": "L03_S04_N023",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L03_S04_N023",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "绝不能脱手套！内衬还有昨晚拧打的新淤青和铁锈味！但就在她刚才按住左肩道歉的那一秒，【裂隙低语】竟捕捉到了一丝极细微的冷颤——她铠甲底下藏着阿富汗的暗伤。",
+      "next": "L03_S04_N024",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L03_S04_N024",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生戒心已松，主动提出脱手套替你检查左手旧伤。你必须保住手套里的秘密，同时小心试探她隐藏的心理裂隙：",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "顺势缩回左手，卑微推辞「战场上救过无数人的医者之手，不该脏在东区烂泥般的残废旧伤上」。",
+          "next": "L03_S04_B1_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "借旧伤低声自嘲「货栈塌方时同批伙计都没活下来，唯独我留着一只废手苟活」，观察她握壶的手腕。",
+          "next": "L03_S04_B2_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "仅用右手克制地接过药瓶，摆出落魄体面人的礼数婉拒当场脱手套，以「守规矩的可怜人」形象彻底卸她防心。",
+          "next": "L03_S04_B3_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L03_S04_B1_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我将左手藏回灰斗篷褶皱里，右手规矩欠身，嗓音放得极低，像生怕惊扰客厅里洁净的茶香。",
+      "next": "L03_S04_B1_2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S04_B1_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "万万使不得，华生医生。您这双手是在阿富汗战场上救过无数大英士兵的体面之手，我这只残手皮肉早已僵硬变形，丑陋不堪，怎么敢劳烦您在客厅里动手脏了您的眼？",
+      "next": "L03_S04_B1_3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S04_B1_3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "华生",
+      "text": "……医生的职责面前没有体面和下等之分，克劳先生。而且在迈旺德的战地帐篷里，我没能救下来的人，比救活的要多得多。既然你不愿当众拆开，那这瓶碘酊和纱布你一定带回去自己敷上。",
+      "next": "L03_S04_B1_4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L03_S04_B1_4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您心肠太仁慈了，华生医生……在东区，可从来没人肯替一个残废跑腿操心伤势发不发炎。",
+      "next": "L03_S04_CONV",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S04_B2_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我低头盯着垂落的左手，嘴角牵起一抹苦笑，视线却锁死了华生垂在茶壶柄上的手腕。",
+      "next": "L03_S04_B2_2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S04_B2_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "谢谢您的好意，医生，不过真不用费心了。当年货栈塌方，压在铁箱底下的三个伙计有两个当场断了气，唯独我留着一只废手苟活。每回阴雨天这手抽痛，倒像提醒我——活下来的人，本就该背着点疼过日子。",
+      "next": "L03_S04_B2_3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S04_B2_3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "华生",
+      "text": "……活下来不是罪过，克劳先生。我也曾无数次在阿富汗撤退后的噩梦里问过自己同样的问题。别拿折磨身体当赎罪——把这瓶药收下，至少别让旧伤继续恶化。",
+      "next": "L03_S04_B2_4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L03_S04_B2_4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……多谢您，医生。从没听过西区的体面人跟我说过这样的话，我这就用右手收好。",
+      "next": "L03_S04_CONV",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S04_B3_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我克制地退后半步，用右手礼貌托起褐色小药瓶与纱布卷，露出落魄体面人特有的拘谨与自尊。",
+      "next": "L03_S04_B3_2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S04_B3_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "实在不敢在女士们的起居室里宽衣脱套、暴露疤痕，那太失礼了。华生医生能赐下这瓶上好的碘酊和洁净纱布，对我来说已是莫大体恤。回去后我一定遵医嘱小心敷上。",
+      "next": "L03_S04_B3_3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S04_B3_3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "华生",
+      "text": "你比我想象中更懂分寸，克劳先生。是我刚才先入为主了。如果这只手日后出现红肿发热，随时可以去我兼诊的诊所找我，诊费……我可以替你免掉。",
+      "next": "L03_S04_B3_4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L03_S04_B3_4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您真是位难得的善心大夫。我绝不辜负您的好意，也绝不给 221B 添半点麻烦。",
+      "next": "L03_S04_CONV",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S04_CONV",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生将纱布卷推向我右手掌心的刹那，微凉指尖隔着玻璃瓶短暂停驻。一缕极轻、极细的震颤毫无征兆地撞进了我沉寂的意识深处。",
+      "next": "L03_S04_N025",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L03_S04_N025",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "【裂隙低语】共鸣了！极微弱，像隔着三层厚墙传来的游丝，根本撼动不了她的理智，可我清清楚楚嗅到了——那是埋在她阿富汗旧创底下的「拯救者愧疚」。今天绝不能越界，只把这颗种子悄悄记在账上。",
+      "next": "L03_S04_N026",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L03_S04_N026",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "华生",
+      "text": "每天早晚用温开水擦洗一次，再轻涂薄薄一层碘酊，千万别让劣质煤灰和污水渗进裂口。伦敦的冬天才刚开始，靠双手谋生的人经不起破伤风。",
+      "next": "L03_S04_N027",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L03_S04_N027",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "好了，琼。看来克劳先生的凄惨身世已经彻底通过了你的道德审查。茶很不错，不过我还有几桩琐碎的跑腿细则要交代，恐怕不太适合让你听见那些东区码头的粗俗黑话。",
+      "next": "L03_S04_N028",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L03_S04_N028",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "华生",
+      "text": "你呀，永远把案子摆在三餐前头。行，我回卧室整理昨天的出诊笔记。夏洛蒂，记得把黄油吐司吃掉——还有，别再趁我不在时把硝酸滴在餐桌布上。",
+      "next": "L03_S04_N029",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L03_S04_N029",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "那是稀释过的盐酸，琼，只用来检测土壤里的碳酸钙。放心，我会垫上旧报纸的。",
+      "next": "L03_S04_N030",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L03_S04_N030",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "华生",
+      "text": "外头雾气重，克劳先生，回去记得把湿透的手套烤干再戴。若是替夏洛蒂跑腿遇到什么危险，别逞强，保重身子要紧。",
+      "next": "L03_S04_N031",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L03_S04_N031",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "谢谢您的嘱咐，华生医生。我一定牢记在心。",
+      "next": "L03_S04_N032",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L03_S04_N032",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手将微温的碘酊与纱布稳稳塞进斗篷内袋。橡木门在华生身后轻轻合拢，客厅里那点短暂的暖意瞬间荡然无存。",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    }
+  ]
+}

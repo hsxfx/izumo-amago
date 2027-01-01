@@ -1,0 +1,931 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT02_L12_S04",
+  "volume_id": "ACT02_LOOP12",
+  "title": "惊险脱身与黑礼帽的冷酷定型",
+  "source_file": "loop_12_v2_fixed.json",
+  "source_drive_id": "1Fc_t215oPiIFibdBIc47YkfGinWnn07k",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L12_S04_N001",
+  "default_background": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+  "prev_scene": "ACT02_L12_S03",
+  "next_scene": "ACT02_L12_S05",
+  "historical_date": "1881年11月22日（周二） 晚22:10–22:45",
+  "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+  "bgm_id": "bgm_lestrade_return_escape",
+  "tooltips": [
+    {
+      "term": "后院墙根的防潮油布袋",
+      "category": "行动细节",
+      "protagonist_note": "硬挺的黑丝绸高礼帽与乌木手杖绝不可能带进漆黑书房翻窗逃命，提前藏在撤退路线的灌木根下，才配叫留好后手。"
+    },
+    {
+      "term": "左手旧伤与袖口渗血",
+      "category": "物理约束",
+      "protagonist_note": "筋脉受损的左手在危急关头照旧指望不上。这一磕撕破了黑皮手套一角，明日去贝克街前必须换一副新套并藏好绷带。"
+    },
+    {
+      "term": "黑丝绸礼帽的冷酷定型",
+      "category": "帽子语言",
+      "protagonist_note": "从这一夜起，这顶礼帽不再只是装腔作势的借壳，而是我亲手把警长之女拖下水后，彻底长在骨头上的体面面具。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L12_S04_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "晚十点十分。正当我将黄铜钥匙串递给克拉拉、准备趁夜色原路退回二楼走廊时，宅邸前院的鹅卵石车道上骤然炸开一阵急促刺耳的铁轮刹停声！",
+      "next": "L12_S04_N002",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L12_S04_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "两束马车侧灯的白光猛地扫过书房厚重的丝绒窗帘，紧接着楼下玄关传来重重的黄铜钥匙插锁与橡木大门推开的闷响。",
+      "next": "L12_S04_N003",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "L12_S04_N003",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "（楼下玄关穿透木板传来低沉疲惫、带着浓雾寒气的男声）格雷太太，把灯挑亮些！审讯室里那帮码头混混嘴硬得像石头，格雷格森又在厅长面前阴阳怪气，我头疼得厉害，提前回来了。",
+      "next": "L12_S04_N004",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L12_S04_N004",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（瞬间血色全无，攥着黄铜钥匙串的双手剧烈一抖，铜环险些撞出脆响，整个人几乎窒息）是爸爸！他怎么十点就回来了……他一回来肯定先上二楼书房锁公文包……我们完蛋了！",
+      "next": "L12_S04_N005",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "L12_S04_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我心口猛地一沉，却比在白教堂逃命时镇定十倍——右手一把按死她手中险些叮当作响的黄铜钥匙串，另一瞬目光已像鹰隼般扫遍整张红木书桌。",
+      "next": "L12_S04_N006",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L12_S04_N006",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（声音压得极低却稳如磐石，右手迅速将桌角两三粒方才烫蜡崩落的极细朱砂蜡屑拂进自己大衣右袋）闭嘴，别慌！吸气——现在慌神，明天我上绞刑架，你也会被你父亲锁进修道院一辈子。",
+      "next": "L12_S04_N007",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L12_S04_N007",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "该死，桌面擦干净了，但黑呢袖口内缘似乎沾了点没扫净的蜡粉，顾不上细拍了！前门走不通，走廊撞个正着就是死局，唯一的活路只有书房后窗外那根铸铁排水管！",
+      "next": "L12_S04_N008",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L12_S04_N008",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老管家格雷太太",
+      "text": "（楼下传来老管家太太接过警长湿大衣与礼帽的忙乱动静）老爷您身上寒气太重了，我这就去灶房热一壶姜茶端上书房去，小姐刚才好像还没睡……",
+      "next": "L12_S04_N009",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L12_S04_N009",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "（皮靴踩上一楼木梯的沉重吱呀声一步步逼近）不必麻烦，我先上楼把公文锁进抽屉。克拉拉！你屋里怎么黑着灯，还没歇下吗？",
+      "next": "L12_S04_N010",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L12_S04_N010",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（听见父亲踏上楼梯的脚步声，泪水夺眶而出，死死抓住我右臂衣袖）克劳先生，他上来了！最多半分钟他就到走廊拐角，您往哪儿躲？衣柜里藏不住的，他每次回来都要先看书房！",
+      "next": "L12_S04_N011",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "L12_S04_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（右手将黄铜钥匙串塞回她颤抖的掌心，指尖指向走廊老壁钟方向与书房后窗）听清楚：你现在开门出去，顺手把钥匙挂回老壁钟背面，然后立刻迎到楼梯口拦住他，说下楼替他倒热茶——给我拖足三十秒！若后窗传来声响，便推说是野猫挠窗！",
+      "next": "L12_S04_N012",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L12_S04_N012",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（猛地顺着我的目光望向二楼后窗外漆黑湿冷的泥院，倒抽一口凉气）三十秒……可这是二楼！外头下了半宿冷雾，排水管又滑又锈，您的左手还受着伤，滑下去会摔断骨头的！",
+      "next": "L12_S04_N013",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "L12_S04_N013",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（扯了扯嘴角，眼底闪过一丝底层恶棍豁出命去时的凶狠）摔断骨头总比被雷斯垂德当场一枪崩了强。我的黑礼帽和手杖早藏在后院墙根的油布袋里，只要落地我就能融进雾里——现在看你撑不撑得住这三十秒！",
+      "next": "L12_S04_N014",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L12_S04_N014",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（楼梯转角的脚步声已经清晰得仿佛踩在心脏上，她双手发抖、喉咙发紧得几乎吐不出字）我……我怕我一开口声音就在抖，爸爸眼睛毒得很，一眼就会看出我在撒谎……",
+      "next": "L12_S04_N015",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "L12_S04_N015",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "只剩最后十秒。她现在快被恐惧压垮了，我必须在推她出门前替她钉死一颗定心钉，否则只要她在楼梯口腿软一步，今晚咱俩全得陪葬。",
+      "next": "L12_S04_C1",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L12_S04_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雷斯垂德的皮靴声已逼近二楼楼梯口。我必须在最后十秒稳住濒临窒息的克拉拉，逼她替我撑出脱身的三十秒空档：",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "冷酷掐住她微颤的下颌逼她直视我：提醒她一旦露馅，父女俩都会被警局内鬼吞得骨头不剩，用极致恐惧锁死她的镇定。",
+          "next": "L12_S04_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "用右手掌心轻覆她冰凉的脸颊，借【裂隙低语】许诺脱身后必护她周全，把“听我的话”变成她此刻唯一的救命稻草。",
+          "next": "L12_S04_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷静塞给她一句滴水不漏的台词——称刚才听见后院野猫挠窗才起身查看，顺手替父亲倒茶驱寒，用具体动作覆盖她的恐慌。",
+          "next": "L12_S04_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L12_S04_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（右手食指与拇指毫不留情地扣住她冰凉下颌，迫使她迎上我漆黑冷峻的眼睛）看着我！你要是在外头哭出来，你父亲今晚就会发现案卷少了东西，明天警局内鬼就能把你家拆成废墟。",
+      "next": "L12_S04_C1_A2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L12_S04_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（下颌吃痛，反而让她混乱的思绪猛地一清，急促喘息着瞪大双眼）我……我不会哭！我绝不会让爸爸出事，也不会把您交出去！",
+      "next": "L12_S04_C1_A3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_fear"
+    },
+    {
+      "id": "L12_S04_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（松开手，迅速替她理平散落额前的碎发）记住，脚步放慢，声音放软，越像平时那个听话女儿就越安全。去！",
+      "next": "L12_S04_C1_A4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L12_S04_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（狠狠掐了一把自己掌心借痛意稳住抖势，用力点头，眼底涌起一股近乎孤注一掷的冷光）三十秒……我一定替您拦住他！",
+      "next": "L12_S04_C1_A5",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L12_S04_C1_A5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她深吸一口气，悄无声息地拧开门锁闪出走廊，反手将门虚掩留下一线暗缝。",
+      "next": "L12_S04_N035",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L12_S04_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（右手温热掌心贴上她冰冷打颤的脸颊，刻意压低带磁性的震颤低语，将低沉平稳的声线直接送进她心底）别怕，克拉拉。只要你替我撑过这三十秒，明晚之后我就绝不再让你困在这里受委屈。",
+      "next": "L12_S04_C1_B2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L12_S04_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（脸颊贪恋般贴紧我掌心蹭了半寸，原本窒息般的恐慌奇异地化作一股滚烫的顺从）您发誓……您滑下去以后一定要平平安安的，明晚之后还会来找我……",
+      "next": "L12_S04_C1_B3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L12_S04_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（轻声应下，拇指揩去她眼角残留的泪痕）我发誓。把钥匙挂好，去拦住你父亲，像个最乖巧的姑娘那样给他倒茶。",
+      "next": "L12_S04_C1_B4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L12_S04_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（眼泪止住了，唇角甚至扯出一抹颤抖却无比温顺的弧度）好……我听您的，全都听您的。您千万小心左手！",
+      "next": "L12_S04_C1_B5",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_devoted"
+    },
+    {
+      "id": "L12_S04_C1_B5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她攥紧黄铜钥匙串，轻手轻脚拉开门扇滑出走廊，顺手将门严丝合缝带拢。",
+      "next": "L12_S04_N035",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L12_S04_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（语速飞快却条理分明）别去想撒谎，只要照我的话做：挂好钥匙，迎上去就说刚才听见后院野猫挠窗惊醒了，顺便替他去楼下端格雷太太刚热的姜茶。",
+      "next": "L12_S04_C1_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L12_S04_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（一听见具体可执行的借口，她慌乱的眼神立刻抓住了锚点，飞快复述了一遍）野猫挠窗……下楼端姜茶……如果他问我为什么站在走廊，我就说正要敲门问格雷太太有没有锁好后院门！",
+      "next": "L12_S04_C1_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L12_S04_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（满意地点头，右手轻轻推了她后背一把）聪明。万一后窗这边待会儿有一丁点声响，你那句‘野猫’正好替我圆过去。现在走！",
+      "next": "L12_S04_C1_C4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L12_S04_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（紧紧握住钥匙串，眼里少了几分崩溃，多了几分连她自己都陌生的镇定）明白！您快走后窗，千万别回头！",
+      "next": "L12_S04_C1_C5",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L12_S04_C1_C5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她飞快抹干眼泪，无声拉开门扇退进昏暗走廊，随即将橡木门轻轻合死。",
+      "next": "L12_S04_N035",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L12_S04_N035",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门外老壁钟背面传来一声极轻的铜环挂钩声，紧接着，楼梯口响起了克拉拉强装乖顺却微微发紧的呼唤。",
+      "next": "L12_S04_N036",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L12_S04_N036",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（隔着厚木门传来刻意放大的清脆嗓音）爸爸？您今天怎么这么早就回来了？外头雾气这样湿冷，格雷太太正给您热姜茶呢，我帮您把湿披风拿去烤干吧——",
+      "next": "L12_S04_N037",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L12_S04_N037",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "（走廊外传来警长略显疲惫的叹气与脚步停顿声）嗯，审讯提前收场了。你怎么还没睡，脸怎么这么白？站在壁钟旁边干什么？",
+      "next": "L12_S04_N038",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L12_S04_N038",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（声音稳得令人心惊，甚至透出一丝女儿家的撒娇）刚才听见后院有野猫挠窗棂，吓得我没睡着，正巧听见马车声，便想下楼给您端杯热茶暖暖身子。爸爸，您先别忙着进书房了，鞋上全是泥水，先在楼梯口换了拖鞋吧！",
+      "next": "L12_S04_N039",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_shy"
+    },
+    {
+      "id": "L12_S04_N039",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "好丫头，居然真撑住了！二十五秒——够我活命了！",
+      "next": "L12_S04_N040",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L12_S04_N040",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我三步并作两步跨到后窗前，右手拧开生锈的黄铜插销，用肩头抵住窗框缓缓向上推开半扇推拉窗，刺骨的伦敦深夜寒雾扑面灌入。",
+      "next": "L12_S04_N041",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L12_S04_N041",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我先探出右脚踩上窗外窄得仅容半掌的湿滑石台，左手无力攀附，只能拼尽全力将整个身子的重量交由右手死死抠住窗侧那根冰冷湿滑的铸铁排水管。",
+      "next": "L12_S04_N042",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L12_S04_N042",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "黑呢大衣下摆在寒风里猎猎翻卷。我趁右脚还踩在石台时用肩肘顺势带落半扇窗框，随即单靠右手死死抱紧铸铁管、双脚蹬壁急速下滑——可手掌在青苔露水上猛地一滑，整个人骤然失速下坠半丈！",
+      "next": "L12_S04_N043",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L12_S04_N043",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "本能想抬左臂去撑墙缓冲，可残废的左手根本使不出半点力气——外凸的尖锐砖棱狠狠刮过左小臂与手腕旧伤，黑皮手套应声撕开一道裂口！",
+      "next": "L12_S04_N044",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L12_S04_N044",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "呃——！像有一把烧红的钝刀直捅进旧伤筋脉，温热的血瞬间顺着腕骨渗进衬衫袖口！咬死牙关，绝不能嚎出半个音节！",
+      "next": "L12_S04_N045",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L12_S04_N045",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我硬生生吞下喉间血腥气，右手死死抱紧铁管擦出大片火辣辣的皮肉痛，双靴沉闷地砸进后院松软潮湿的泥地里，顺势就地一滚卸去冲力。",
+      "next": "L12_S04_N046",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L12_S04_N046",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "（头顶二楼书房忽然亮起一盏暖黄煤气灯，警长警觉的低喝隔着未关严的窗缝飘落下来）外头什么动静？泥地里刚才像有重物砸下来！",
+      "next": "L12_S04_N047",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L12_S04_N047",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（楼上窗口紧跟着传来克拉拉急切却镇定的声音，灯光下隐约晃过她递茶杯的剪影）爸爸，您看我没骗您吧，就是那只偷吃厨房鱼干的野猫从排水管跳下去了！快喝口热姜茶，别吹冷风着了凉！",
+      "next": "L12_S04_N048",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_clara_dark_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_dark_hatless_calm"
+    },
+    {
+      "id": "L12_S04_N048",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "干得漂亮，我的小共犯。书房窗帘重新合上了——雷斯垂德这辈子恐怕都想不到，他最疼爱也最严管的乖女儿，刚亲手把一只钻进书房的恶狼放进了浓雾里。",
+      "next": "L12_S04_N049",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L12_S04_N049",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低身形穿过湿冷的冬青矮篱，摸黑从后院铁门旁灌木根部拖出预先藏好的防潮油布袋，翻身越过低矮的砖墙，一头扎进后巷翻涌的灰黄浓雾。",
+      "next": "L12_S04_N050",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L12_S04_N050",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十点二十八分，距离雷斯垂德宅邸三条街外的煤气灯暗角。雾气浓得像化不开的铅灰棉絮，远处隐约传来巡夜警员清脆而疏离的哨音。",
+      "next": "L12_S04_N051",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L12_S04_N051",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我背靠湿冷砖墙喘匀气息，右手从油布袋里取出乌木手杖与那顶纤尘不染的黑丝绸高礼帽，拂去帽檐寒露，稳稳端正地扣回自己头顶。",
+      "next": "L12_S04_N052",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L12_S04_N052",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "左臂袖管里还在隐隐渗血，火辣辣地抽痛着。我用右手扯出一块干净亚麻手帕，借着牙关配合胡乱在袖口内侧勒紧止血，再拉下大衣袖口严严实实盖住。",
+      "next": "L12_S04_N053",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L12_S04_N053",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我隔着厚重毛呢大衣按了按胸口内袋——那张偷来的皇家歌剧院七号包厢素数回执硬挺妥帖，正贴着我狂跳的心脏微微发烫。",
+      "next": "L12_S04_N054",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L12_S04_N054",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（独自站在昏暗煤气灯影下，对着空无一人的雾街低低笑出声，嗓音沙哑却透着前所未有的冷酷从容）哈格里夫斯、苏格兰场高层、波西米亚王室丑闻，还有明晚皇家歌剧院七号包厢……",
+      "next": "L12_S04_N055",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L12_S04_N055",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "从前在白教堂雨巷里杀完人，我吓得连腿都直不起来，恨不得钻进阴沟求条活路。可今晚从苏格兰场警长书房滑下来，我浑身都在发烫——作恶原来真会上瘾，尤其是把体面人的秘密踩在鞋底的时候。",
+      "next": "L12_S04_N056",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L12_S04_N056",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手稳稳柱起乌木手杖，挺直偏矮的脊背，借着高礼帽投下的冷峻阴影彻底隐去阴沉眉眼，不疾不徐地步入伦敦深夜浓雾之中。",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "雷斯垂德宅邸二楼书房与后院外墙 → 伦敦深夜浓雾街巷",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    }
+  ]
+}

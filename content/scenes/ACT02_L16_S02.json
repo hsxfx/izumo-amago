@@ -1,0 +1,1803 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT02_L16_S02",
+  "volume_id": "ACT02_LOOP16",
+  "title": "东区暗巷与药房账簿：迟到半步的无罪铁证",
+  "source_file": "loop_16_v2_fixed.json",
+  "source_drive_id": "1DrW6zFwsLdFjPsRx7RV_1EC2t1SOJlHV",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L16_S02_N001",
+  "default_background": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+  "prev_scene": "ACT02_L16_S01",
+  "next_scene": "ACT02_L16_S03",
+  "historical_date": "1881年11月27日 14:30–20:00",
+  "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+  "bgm_id": "bgm_east_end_rain_revelation",
+  "tooltips": [
+    {
+      "term": "白教堂老药房赊账簿（Whitechapel Apothecary Ledger）",
+      "category": "物证与诡计",
+      "protagonist_note": "东区穷人赊药时，老掌柜习惯在牛皮簿上记清时辰与劳力抵扣。这份流水账成了击穿夏洛蒂推理的致命一击。"
+    },
+    {
+      "term": "颠茄搽剂（Belladonna Liniment）",
+      "category": "医疗与时代",
+      "protagonist_note": "常用于缓解肌腱旧伤抽痛的外用药剂。华生的好心，正好成了我下午潜入白教堂清理尾患的完美幌子。"
+    },
+    {
+      "term": "监室意外身亡（Newgate Remand Death）",
+      "category": "暗网黑幕",
+      "protagonist_note": "名义上是畏罪自尽或心疾猝死，实则暗网清道夫顺手灭口。替死鬼闭了嘴，也把夏洛蒂彻底钉死在愧疚柱上。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L16_S02_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十一月二十七日，下午两点四十分。东区白教堂边缘的十字暗巷被冻雨泡得发黑，墙根霉斑间混着劣质杜松子酒与草药熬焦的苦味。",
+      "next": "L16_S02_SFX01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "皮鞋踩进泥泞水洼发出黏腻的咯吱声，阴暗巷口挂着一只漆皮剥落的铜臼招牌，在寒风里吱呀摇晃。",
+      "next": "L16_S02_N002",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低黑色丝绸高礼帽，单用右手拄着乌木手杖绕过积水，黑手套左手紧贴肋侧，先在巷尾旧典当铺的暗窗前停了半步。",
+      "next": "L16_S02_N003",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L16_S02_N003",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "刚才已经花五镑封口费把旧典当铺那老狐狸的嘴和销赃簿彻底抹平了——那半枚刻着‘F’字的银袖扣，从今往后在这世上绝无来处。现在只剩隔壁这家巴恩斯老药房。",
+      "next": "L16_S02_N004",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L16_S02_N004",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "明面上我替华生取一瓶颠茄搽剂和几味安神草药，暗地里只要借口翻看账台，花两镑把周五晚上托马斯·芬奇的赊账记录撕掉或改掉时辰，这桩冤案就彻底焊死了。",
+      "next": "L16_S02_SFX02",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L16_S02_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "生锈的黄铜门铃叮当一响，阴暗狭小的药房内飘出浓重的樟脑、奎宁与干草药气息。",
+      "next": "L16_S02_N005",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈进药房门槛的一瞬，我立刻单用右手摘下湿漉漉的黑色丝绸高礼帽夹在右肋，顺手将乌木手杖倚在柜台边。",
+      "next": "L16_S02_N006",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L16_S02_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "柜台后站着一位佝偻瘦削的老人，灰白胡须沾着药粉，正低头把一本边缘磨烂的厚重牛皮赊账簿往抽屉里塞。听见门铃响，他浑浊的眼睛警惕地抬了起来。",
+      "next": "L16_S02_N007",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_N007",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巴恩斯老掌柜",
+      "text": "先生，今儿是周日，铺子只开半扇门给老街坊抓急药。您这身丝绸礼帽穿得体面，不像白教堂的常客，要配什么方子？",
+      "next": "L16_S02_N008",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "老掌柜眼力不差。我替贝克街一位女医生跑腿，取二盎司温和颠茄搽剂和半盎司干洋甘菊——顺便打听个事，听说您这儿有本记着老街坊赊账时辰的账簿？",
+      "next": "L16_S02_N009",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L16_S02_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "巴恩斯老掌柜手腕猛地一抖，下意识用枯瘦的手掌按紧了那本牛皮赊账簿，声音骤然紧绷起来。",
+      "next": "L16_S02_N010",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_N010",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巴恩斯老掌柜",
+      "text": "贝克街的女医生？先生，您该不会和刚才冲进来的那位女医生是一伙的吧？我一个糟老头子只管抓药糊口，可不想卷进金融城的大命案里！",
+      "next": "L16_S02_N011",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_N011",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "什么？！刚才冲进来的女医生？！我的胃像被人狠狠捣了一拳，后背瞬间渗出一层冷汗——华生竟然已经来过了？！",
+      "next": "L16_S02_N012",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L16_S02_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "老掌柜慢着！您说的那位戴深绿圆帽、提着皮质医药箱的女医生，她什么时候来过？她跟您要了什么东西？",
+      "next": "L16_S02_N013",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L16_S02_N013",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巴恩斯老掌柜",
+      "text": "不到十分钟前！那位华生医生浑身淋得透湿，一进门就摘了帽子求我翻周五晚上的赊账簿。我哪敢瞒着？那页墨水字清清楚楚写着呢，不信您自己看！",
+      "next": "L16_S02_N014",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老人颤巍巍地把牛皮赊账簿摊在煤油灯下，枯瘦指尖点在十一月二十五日那一栏密密麻麻的蓝黑墨迹上。",
+      "next": "L16_S02_N015",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_N015",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巴恩斯老掌柜",
+      "text": "您瞧：‘十一月二十五日夜，九点三十分至十点十五分，托马斯·芬奇赊退烧奎宁合剂两剂，计一先令六便士。因无现钱，代老夫搬煤两筐抵二便士，十点十五分提药离店。’",
+      "next": "L16_S02_N016",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_N016",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巴恩斯老掌柜",
+      "text": "天可怜见，那孩子手都冻裂了，搬完煤还在火炉旁等我煎药，一直守到十点一刻才急匆匆往家跑！从我这儿走到伦巴第街少说四十分钟，他哪可能去杀人啊！",
+      "next": "L16_S02_N016A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_N016A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "老掌柜，你年纪大了，真能确定那天晚上钟表没走慢，或者不是周四晚上的旧账记串了行？",
+      "next": "L16_S02_N016B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L16_S02_N016B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巴恩斯老掌柜",
+      "text": "绝错不了！隔壁圣玛丽教堂的钟九点半敲过两声，托马斯才喘着粗气推门进来；等他提着热药罐走时，巡夜更夫正好敲过十点一刻的木梆子，一分一秒都对得上！",
+      "next": "L16_S02_N017",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_N017",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "九点三十分至十点十五分！铁打的不在场证明！华生昨天刚验过尸僵，断定考德威尔死于十点左右——托马斯·芬奇根本不可能分身去伦巴第街行凶！",
+      "next": "L16_S02_N018",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L16_S02_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那位华生医生抄走了这页记录？她人呢，现在往哪条街走了？",
+      "next": "L16_S02_N019",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L16_S02_N019",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巴恩斯老掌柜",
+      "text": "不止抄走了，她还让我按了手印、签了字，撕走了一张带店铺红印的存根副本！她说再去巷尾给芬奇夫人送两包退烧粉，这就回贝克街找什么侦探救人——",
+      "next": "L16_S02_SFX03",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "话音未落，药房门铃再度剧烈撞响，一阵挟着冷雨的寒风灌进门内。",
+      "next": "L16_S02_N020",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_N020",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生快步推门折返，进门顺手摘下滴水的深绿圆帽按在胸前，正要把忘在柜台上的听诊器塞回医药箱，目光骤然与我撞个正着！",
+      "next": "L16_S02_N021",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L16_S02_N021",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生？！你怎么会在这里——你手里正盯着巴恩斯老先生的赊账簿看什么？",
+      "next": "L16_S02_N022",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L16_S02_N022",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她下意识收紧左手，将一张折叠得方方正正、盖着药房紫红油墨印的赊账存根副本死死攥在掌心。",
+      "next": "L16_S02_N023",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L16_S02_N023",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "该死！偏偏撞个正着！她手里攥着的那张存根副本就是一颗随时炸毁夏洛蒂神坛、顺便把我炸上天的炸弹！稳住呼吸，脸上绝不能露出一丝慌乱！",
+      "next": "L16_S02_N024",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L16_S02_N024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，您别紧张。上午在波街台阶上见您难过得厉害，我心里也一直犯嘀咕，趁下午来东区取颠茄搽剂，就顺脚摸到巴恩斯老掌柜这儿想替您核实一眼。",
+      "next": "L16_S02_N025",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L16_S02_N025",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你也看见了……克劳先生，九点三十分到十点十五分！整整四十五分钟，托马斯·芬奇一直守在这个柜台前替病母配药搬煤！",
+      "next": "L16_S02_N026",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L16_S02_N026",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我们错怪他了！夏洛蒂错怪他了！那半枚刻着‘F’字的银袖扣根本不可能是芬奇的——伦巴第街书房里一定藏着另一个凶手，或者有人故意栽赃！",
+      "next": "L16_S02_N026A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L16_S02_N026A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，您先别慌。就算芬奇不在场，那半枚银袖扣可是福尔摩斯小姐亲眼从窗缝里夹出来的，又怎么会刚好卡在碎裂窗闩底下呢？",
+      "next": "L16_S02_N026B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L16_S02_N026B",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我也在想这件事！除非真正偷走素数债券清单的人早就算准了芬奇和考德威尔吵过架，提前在当铺收了旧袖扣塞进窗缝，故意引苏格兰场和夏洛蒂上钩！",
+      "next": "L16_S02_N027",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L16_S02_N027",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "“提前在当铺收了旧袖扣塞进窗缝”——她这句脱口而出的猜测像一根冰针扎进我耳膜。幸好她此刻满脑子都是替夏洛蒂补救错案，还没把怀疑转到我这个“老实跑腿人”头上。",
+      "next": "L16_S02_N028",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L16_S02_N028",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "老掌柜，您的听诊器我拿上了，谢谢您的账簿存根！克劳先生，事不宜迟，我们立刻赶回贝克街221B！必须让夏洛蒂马上看这份铁证，连夜去苏格兰场撤销收押令！",
+      "next": "L16_S02_N029",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L16_S02_N029",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，您慢一步！天色都快黑透了，这雨越下越急，东区这会儿根本叫不到双轮快车。况且……您就这么直接冲进221B，福尔摩斯小姐未必肯信一张东区药房的纸片啊。",
+      "next": "L16_S02_N030",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L16_S02_N030",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "她不信我就拉她亲自来白教堂见巴恩斯老掌柜！如果今天因为她的傲慢让一个无辜的年轻人蒙冤受死，我这辈子都没法再握笔写她的案卷！",
+      "next": "L16_S02_N031",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L16_S02_N031",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我拦不住她回221B，若在这里硬抢存根更是找死——我左手残废，真动起手连受过军医训练的她都未必制得住，还会彻底坐实我的嫌疑。只能先跟着她走，路上再盘算对策！",
+      "next": "L16_S02_C1",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L16_S02_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生死死攥着证明芬奇无罪的药房存根副本，执意要立刻赶回贝克街221B。我该如何在保住自己清白的前提下应对眼前变局？",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "装作同样震惊愧疚，主动替她拦车同行，借机一路旁敲侧击她是否还查过旧当铺",
+          "next": "L16_S02_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "故意提醒她“夏洛蒂最恨被人当面打脸”，暗中怂恿她先等明天再提，企图拖延时间",
+          "next": "L16_S02_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "顺手买下颠茄搽剂并记下存根细节，冷静把祸水引向“或许是金融城真凶栽赃”",
+          "next": "L16_S02_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生说得对，人命关天！我陪您一起回221B，路上也好替您挡挡东区的醉汉。对了，您来药房之前，可曾去隔壁旧典当行问过那半枚银袖扣的来路？",
+      "next": "L16_S02_C1_A2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L16_S02_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "还没来得及。我从波街出来直奔芬奇家给夫人退烧，又急着赶来药房拿存根，旧典当行打算明早和夏洛蒂一块来查。",
+      "next": "L16_S02_C1_A3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L16_S02_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那太好了——我是说，有福尔摩斯小姐亲自出面，那些当铺老鬼才不敢糊弄人。走吧，我带您去大路边拦车，省得淋坏了身子。",
+      "next": "L16_S02_C1_A4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L16_S02_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "嗯，谢谢你，克劳先生。今天若不是你也惦记着这桩案子，我真觉得整个伦敦都冷得让人窒息。",
+      "next": "L16_S02_C1_A5",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L16_S02_C1_A5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "谢天谢地，她没去过旧典当行。那头的销赃簿早被我用五镑买断了，就算夏洛蒂明早去掀翻整间当铺，也休想查到我头上。",
+      "next": "L16_S02_M1",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L16_S02_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，恕我多嘴一句。福尔摩斯小姐刚在波西米亚案里受了挫，这会儿正拿伦巴第街的胜局撑着心气。您今晚拿这张纸去当面拆她的台，她怕是要发大火啊。",
+      "next": "L16_S02_C1_B2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L16_S02_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "发火就发火吧！她的心气再贵重，还能比一个无辜年轻人的性命更贵重吗？克劳先生，我宁愿她今晚跟我翻脸，也不能眼睁睁看她铸成大错！",
+      "next": "L16_S02_C1_B3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L16_S02_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您别动气，我只是替您担心。既然您主意已定，我一个跑腿的哪敢拦着？我陪您一道回贝克街，好歹帮您递个伞。",
+      "next": "L16_S02_C1_B4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L16_S02_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……抱歉，我不该冲你发火。只是想到芬奇母亲在床前咳血的模样，我心里实在煎熬。快走吧，一刻也不能耽误。",
+      "next": "L16_S02_C1_B5",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L16_S02_C1_B5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "拖不住了。既然注定要在221B摊牌，我反而得亲眼在场看着——至少能随时替自己把话圆过去，顺便欣赏夏洛蒂那张冰山脸裂开的瞬间。",
+      "next": "L16_S02_M1",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L16_S02_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手把两先令放上柜台，接过老掌柜递来的小瓶颠茄搽剂塞进大衣袋，神色沉重地摇了摇头。",
+      "next": "L16_S02_C1_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L16_S02_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，您方才说得极有道理。既然芬奇九点半到十点一刻都在这儿，那书房窗缝里那半枚‘F’银袖扣，八成是偷走素数债券清单的真凶故意丢下栽赃的！",
+      "next": "L16_S02_C1_C3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L16_S02_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "真凶故意栽赃……天哪！如果连夏洛蒂的放大镜都被真凶算计进去了，那潜伏在金融城背后的对手该有多可怕！",
+      "next": "L16_S02_C1_C4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L16_S02_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "所以我更得护着您快些回221B。那帮盗走欧陆债券的人心狠手辣，您独自攥着这份存根走在东区暗巷里，实在太危险了。",
+      "next": "L16_S02_C1_C5",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L16_S02_C1_C5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "把栽赃的锅顺手扣给金融城背后的欧陆暗网，真凶原本就是他们的人，这盆脏水泼得严丝合缝，半点溅不到我身上。",
+      "next": "L16_S02_M1",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L16_S02_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "向巴恩斯老掌柜道别后，我们推开药房木门。天色已彻底沉入十一月阴冷的铅黑，冻雨倾盆而下，街面泥水漫过脚踝。",
+      "next": "L16_S02_M1_N01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_M1_N01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一踏出药房门檐，我立刻单用右手把黑色丝绸高礼帽扣严实，竖起领口迎进冰冷雨幕。",
+      "next": "L16_S02_M1_N02",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L16_S02_M1_N02",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生也匆忙戴稳深绿圆帽，把装着药房存根的油纸包死死按进大衣内袋，顾不得撑伞便快步朝大路奔去。",
+      "next": "L16_S02_SFX04",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L16_S02_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "暴雨噼啪砸在马车篷顶，车轮在积水浑浊的牛津街上颠簸疾驰，远处教堂钟楼隐约敲过七点三刻。",
+      "next": "L16_S02_M1_N03",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_M1_N03",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "转乘双轮马车一路颠簸到贝克街口，已是雨夜七点五十分。车夫嫌雨大路滑不肯再往里进，我们只得跳下车，冒雨沿湿滑石板路急奔向221B。",
+      "next": "L16_S02_M1_N04",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_M1_N04",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "呼……呼……快到了！221B二楼的煤气灯还亮着！夏洛蒂一定还在书房里，我们现在冲上去，今晚就能请雷斯垂德去新门监狱核实放人！",
+      "next": "L16_S02_M1_N04A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L16_S02_M1_N04A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生您脚下当心石阶打滑！今晚这雨大得蹊跷，就算雷斯垂德警长立刻签字，新门监狱夜里闭门后怕是也得明早才放人吧？",
+      "next": "L16_S02_M1_N04B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L16_S02_M1_N04B",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "至少要让狱方今晚就把他从重罪黑牢调去安全监室！新门监狱里关的都是亡命徒，我绝不能让一个无辜的书记员在那种地方再多熬一夜！",
+      "next": "L16_S02_M1_N05",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L16_S02_M1_N05",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "只要芬奇还活着，明天一翻案，夏洛蒂就会顺着那半枚银袖扣反咬伦巴第街书房的二十秒煤油灯死角！我的太阳穴突突直跳，右手暗暗攥紧了乌木手杖。",
+      "next": "L16_S02_SFX05",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L16_S02_SFX05",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "前方浓雾雨幕中忽然冲出一名浑身湿透的年轻警员，急促沉重的靴声溅起半尺高水花，迎面险些与我们撞个满怀！",
+      "next": "L16_S02_M1_N06",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_M1_N06",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "那名苏格兰场急差猛地刹住脚步，喘得上气不接下气，油布雨衣滴着黑水，帽檐下的脸在路灯下白得吓人。",
+      "next": "L16_S02_M1_N07",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_M1_N07",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "苏格兰场急差",
+      "text": "华、华生医生！克劳先生！总算碰着你们了！雷斯垂德警长刚让我十万火急往221B送死讯急件，我刚把信交给房东太太送上楼——",
+      "next": "L16_S02_M1_N08",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_M1_N08",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "等等！你刚才说什么……死讯急件？！谁死了？！",
+      "next": "L16_S02_M1_N09",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L16_S02_M1_N09",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "苏格兰场急差",
+      "text": "是、是今天上午刚收押进新门监狱的那个伦巴第街书记员——托马斯·芬奇！傍晚六点半狱卒送晚饭时，发现他已经死在单人候审监室里了！",
+      "next": "L16_S02_SFX06",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_SFX06",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "仿佛一道无声惊雷劈在贝克街湿冷的夜空，雨声在一瞬间被耳鸣彻底吞没。",
+      "next": "L16_S02_M1_N10",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_M1_N10",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生整个人如遭雷击，踉跄着倒退半步，雨伞啪地脱手摔进泥水洼，声音抖得几乎不成调。",
+      "next": "L16_S02_M1_N11",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L16_S02_M1_N11",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "死了？！怎么可能……上午在波街法庭他还活生生喊着冤枉！才短短七个小时，新门监狱守卫森严，他怎么会突然死了？！",
+      "next": "L16_S02_M1_N12",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L16_S02_M1_N12",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "苏格兰场急差",
+      "text": "狱医初步验看，说监室门锁完好，像是受不了重罪惊吓突发心疾猝死，脖颈旁又挂着扯断的床单布条，看着也像畏罪自尽……警长吓坏了，急着请福尔摩斯小姐拿主意！",
+      "next": "L16_S02_M1_N12A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_M1_N12A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "门锁完好、既像心疾猝死又像扯断床单自尽？警官，这消息金融城和报社那边知道了吗？",
+      "next": "L16_S02_M1_N12B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L16_S02_M1_N12B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "苏格兰场急差",
+      "text": "警长已经严令封锁消息，生怕明天开市前闹出大乱子！只是芬奇临死前连一句话都没留下来，新门狱长说按程序明早就得发尸检结案书了。",
+      "next": "L16_S02_M1_N13",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_M1_N13",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "苏格兰场急差",
+      "text": "急件已经送到福尔摩斯小姐手里了，我还得赶回苏格兰场复命，二位快上楼吧！",
+      "next": "L16_S02_M1_N14",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_M1_N14",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "急差敬了个慌乱的礼，转身扎进浓雾雨幕跑远了。贝克街221B门前石阶下，只剩下暴雨拍打地面的哗哗声，以及华生压抑到极致的颤抖喘息。",
+      "next": "L16_S02_M1_N15",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_M1_N15",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "畏罪自尽？心疾猝死？放屁！进狱不到七小时就断气，分明是欧陆暗网清道夫买通新门狱卒，顺手把替死鬼灭口封口了！",
+      "next": "L16_S02_M1_N16",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L16_S02_M1_N16",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一股冰冷战栗直冲天灵盖——芬奇死了，我的隐患彻底清零！而华生手里那张无罪存根，马上就会化作沾血匕首，直直捅穿夏洛蒂的理性神坛！",
+      "next": "L16_S02_M1_N17",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L16_S02_M1_N17",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "晚了……我们只晚了半步……我手里攥着能救他命的药房存根，他却已经死在新门监狱的冷地板上了……",
+      "next": "L16_S02_M1_N18",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L16_S02_M1_N18",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生死死把油纸包里的药房存根按在剧烈起伏的胸口，湿透的棕发贴在苍白脸颊上，猛地抬头望向221B二楼透出微光的窗口。",
+      "next": "L16_S02_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L16_S02_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "221B的漆黑木门近在咫尺。楼上是刚刚收到死讯的夏洛蒂，身旁是攥着无罪铁证、濒临崩溃的华生。推门前，我该摆出何种姿态入场？",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "装作痛心疾首地替华生捡起雨伞，低声催她立刻把无罪存根拿给夏洛蒂看",
+          "next": "L16_S02_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "假意劝华生先缓口气、别把死讯和存根一起砸向夏洛蒂，反激起她的执念",
+          "next": "L16_S02_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "压下眼底冷笑，一言不发替她推开大门，静候贝克街神坛崩塌的第一声脆响",
+          "next": "L16_S02_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我俯身单用右手从泥水里捞起华生掉落的黑伞，嗓音故意带上一丝沉重哑意，扶住她发抖的肘弯。",
+      "next": "L16_S02_C2_A2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L16_S02_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，人死不能复生，可真相绝不能就这么埋进新门监狱！您快拿上药房存根上楼，必须让福尔摩斯小姐亲眼看清，芬奇根本不是凶手！",
+      "next": "L16_S02_C2_A3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L16_S02_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你说得对……就算救不回他，我也必须让她亲眼看见自己亲手定罪的人有多无辜！",
+      "next": "L16_S02_C2_A4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L16_S02_C2_A4",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "去吧，华生医生。把这把沾血的刀亲手递到她眼皮底下——只有你递过去的刀，才能精准劈开她那层刀枪不入的傲慢硬壳。",
+      "next": "L16_S02_M2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L16_S02_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，您先喘口气！福尔摩斯小姐刚收到死讯，这会儿要是再把无罪存根摊在她面前，她性子那么烈，我怕她一时受不住打击……",
+      "next": "L16_S02_C2_B2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L16_S02_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "受不住打击？！那躺在冰冷监室里的托马斯·芬奇，还有雨里咳血的芬奇夫人，她们难道就受得住吗？！让我进去，我今晚必须跟她说清楚！",
+      "next": "L16_S02_C2_B3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L16_S02_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "好、好，您别摔着台阶，我替您开门就是了。",
+      "next": "L16_S02_C2_B4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L16_S02_C2_B4",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "越是假意替夏洛蒂求情，越能把华生胸口那股悲愤烧得通红。既显得我老实忠厚，又保证楼上那场风暴半点不打折扣。",
+      "next": "L16_S02_M2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L16_S02_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我收起所有多余的言语，只默默踏上221B湿滑的石阶，单用右手拧开未落锁的黄铜门把，侧身让出半步。",
+      "next": "L16_S02_C2_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L16_S02_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，请吧。这扇门后面，该有个交代了。",
+      "next": "L16_S02_C2_C3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L16_S02_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……嗯。无论今晚之后221B变成什么样，这份存根都必须摊在灯光下。",
+      "next": "L16_S02_C2_C4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L16_S02_C2_C4",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "八点整。雾都最冷的一场戏，现在开场。",
+      "next": "L16_S02_M2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L16_S02_M2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十一月二十七日，雨夜八点整。我们推开贝克街221B大门踏入玄关，顺着狭窄木梯疾步冲上二楼客厅门口。",
+      "next": "L16_S02_SFX07",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_SFX07",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "二楼客厅门虚掩着，壁炉炭火发出沉闷的噼啪声，室内的暖气混着浓烈未散的烟丝焦味扑面而来。",
+      "next": "L16_S02_M2_N01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_M2_N01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "跨进玄关门槛时我便单用右手摘下湿透的黑色丝绸高礼帽挂上帽架，此刻垂着戴黑手套的左手，静静立在客厅门框阴影处。",
+      "next": "L16_S02_M2_N02",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L16_S02_M2_N02",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "浑身湿透的华生同样在门边一把扯下滴水的深绿圆帽丢在边几上，右手死死攥着那张证明托马斯·芬奇无罪的药房存根，大步跨进客厅。",
+      "next": "L16_S02_M2_N03",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L16_S02_M2_N03",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "壁炉前的波斯地毯上，一张撕开火漆封口的苏格兰场蓝笺急件赫然摊开，墨迹刺眼——上面写着雷斯垂德亲笔急报：‘托马斯·芬奇傍晚死于新门监狱候审监室’。",
+      "next": "L16_S02_M2_N04",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L16_S02_M2_N04",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂未戴猎鹿帽，乌黑长发散在深灰室内长袍肩头，正孤身立在壁炉前，苍白瘦削的背影在跳动火光里僵直如石雕。",
+      "next": "L16_S02_M2_N05",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L16_S02_M2_N05",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "夏洛蒂！你看见地上的急件了是不是？！托马斯·芬奇死了——可你看看这个！你亲眼看看我手里这张白教堂巴恩斯药房的赊账存根！",
+      "next": "L16_S02_M2_N06",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L16_S02_M2_N06",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生冲到壁炉前，颤抖着将盖满药房紫红印章的存根副本猛地按在蓝笺死讯急件旁，雨水顺着她的袖口一滴滴砸在纸面上。",
+      "next": "L16_S02_M2_N07",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L16_S02_M2_N07",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "周五晚上九点三十分到十点十五分！他一直守在白教堂药房替病母抓退烧药、搬煤抵账，掌柜签字按了手印！他根本没去过伦巴第街——他是无辜的！",
+      "next": "L16_S02_M2_N07A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L16_S02_M2_N07A",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "可我们晚了半步！就在刚才，他已经死在新门监狱里了！夏洛蒂，那不是畏罪自尽，是我们亲手把一个无辜的人逼进了绝路！",
+      "next": "L16_S02_M2_N08",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L16_S02_M2_N08",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "……九点三十分，到十点十五分……白教堂十字街口……而我今早在波街法庭，亲口用那半枚‘F’银袖扣，把他送进了新门监狱……",
+      "next": "L16_S02_M2_N08A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L16_S02_M2_N08A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐……巴恩斯老掌柜的赊账簿我也亲眼核对过，日期、墨迹和教堂钟点，全都分毫不差。",
+      "next": "L16_S02_M2_N09",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L16_S02_M2_N09",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂缓缓低头，死死盯着地毯上并排摊开的死讯急件与无罪铁证。那双素来稳如磐石、握手术刀与放大镜从不偏毫厘的苍白指尖，生平第一次剧烈一颤！",
+      "next": "L16_S02_M2_N10",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L16_S02_M2_N10",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我站在客厅门口昏暗的阴影里，屏住呼吸，贪婪地注视着她骤然失血的侧脸与失控发抖的指尖。夏洛蒂·福尔摩斯，你永不犯错的神坛——终于裂开了第一道见血的口子。",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区白教堂边缘旧药房暗巷 → 雨夜归途 → 贝克街221B门外台阶至客厅门口",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    }
+  ]
+}

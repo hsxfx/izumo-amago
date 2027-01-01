@@ -1,0 +1,1585 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L10_S02",
+  "volume_id": "ACT01_LOOP10",
+  "title": "锁定2704号车夫与后巷清道夫截杀",
+  "source_file": "loop_10_v2_fixed.json",
+  "source_drive_id": "1MQTsZH_mgr4Nnx5QFJw4KcjU3lZlJVKf",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L10_S02_N001",
+  "default_background": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+  "prev_scene": "ACT01_L10_S01",
+  "next_scene": "ACT01_L10_S03",
+  "historical_date": "1881年11月19日 21:50–23:10",
+  "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+  "bgm_id": "bgm_alley_ambush_pulse",
+  "tooltips": [
+    {
+      "term": "2704号四轮马车与杰斐逊·霍普",
+      "category": "血字案真凶档案",
+      "protagonist_note": "挂2704号铜牌（夜雾煤灰下宛若铁牌）的老式四轮马车。车夫杰斐逊·霍普披磨损褐色厚大衣，患主动脉瘤面色潮红剧咳，是跨洋复仇的真凶。"
+    },
+    {
+      "term": "素数蜘蛛暗纹银袖扣",
+      "category": "核心物证（暗网反击）",
+      "protagonist_note": "在哈利迪旅馆后巷截杀中，我用右手短匕划破清道夫左袖抢下的纯银袖扣。银面阴刻蜘蛛与素数刻度，是暗网核心执行者的铁证。"
+    },
+    {
+      "term": "左手旧伤崩裂",
+      "category": "主角物理约束",
+      "protagonist_note": "左手筋脉残废无法格挡或握刀，后巷搏杀全靠右手短匕与街头阴招，左臂撞击砖墙裂口渗血，令接下来的221B收网局更添凶险。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L10_S02_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十一月十九日，晚九点五十分。斯特兰德大街西口的石喷泉凝着冷露，远处哈利迪私人旅馆门前晃动着苏格兰场提灯的惨白光晕。",
+      "next": "L10_S02_SFX01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "哒哒哒——！急促的胶底靴脚步声撞破浓雾，直奔石喷泉冲来。",
+      "next": "L10_S02_N002",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "威金斯扶着歪斜的鸭舌帽喘着粗气冲到我面前，身后紧跟着同样跑得上气不接下气的报童比利。",
+      "next": "L10_S02_N003",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N003",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "呼……呼……先生！抓着正主儿了！比利和皮普两个小子立了头功，那个穿磨损褐色厚大衣的高个子车夫，刚刚就在哈利迪私人旅馆外围慢悠悠地兜圈子！",
+      "next": "L10_S02_N004",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我从石喷泉阴影里一步踏出，右手扣住威金斯肩头。",
+      "next": "L10_S02_N005",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S02_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "车牌号看清没有？人现在拐去哪儿了？一字不漏说清楚！",
+      "next": "L10_S02_N006",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S02_N006",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "清清楚楚！皮普趴在旅馆对面运煤车轮子底下，趁那车拐弯借着路灯死盯了一眼——四轮马车侧面挂着「2704」号铁牌！虽然熏满了黑煤灰，可四个数字一点不差，二、七、零、四！",
+      "next": "L10_S02_N007",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N007",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童比利",
+      "text": "先生，我也在转角煤油灯下看真切了！车夫少说六英尺高，披着件袖口磨毛了边的褐色厚大衣，脸色红得发暗紫！他在街口勒马的时候突然捂着左胸闷咳，掏出块脏手帕擦嘴，好像还咳出了血丝！",
+      "next": "L10_S02_N008",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N008",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "2704号四轮马车，脸色紫红、捂胸咳血——这亡命徒怕是揣着要命的心口绝症，难怪敢不要命地连杀两个美国人！正是夏洛蒂锁定的血字复仇者杰斐逊·霍普！",
+      "next": "L10_S02_N009",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L10_S02_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "干得漂亮！他杀了斯坦格森竟然没连夜逃出伦敦，反倒在旅馆外围打转，最后往哪边去了？苏格兰场的人没发现他？",
+      "next": "L10_S02_N010",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S02_N010",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童比利",
+      "text": "苏格兰场那帮老爷忙着吵架呢！雷斯垂德警长和格雷格森警长复查旅馆现场时互相指着鼻子嚷嚷，一个说墙上血字是德语，一个说床头药盒里的药丸是关键，压根没人注意街角那辆慢悠悠晃过去的2704号四轮马车！",
+      "next": "L10_S02_N010A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N010A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "那车夫盯着二楼亮灯的窗口看了足足半分钟，大概确认里头彻底乱了套，这才狠抽了一鞭子，赶着马慢吞吞往西区马里波恩方向拐去了。小汤姆正隔着两条街远远吊着他的尾呢！",
+      "next": "L10_S02_N010B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N010B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "等等，比利，他勒马咳嗽的时候，马蹄声和车夫座上有没有别的不寻常之处？",
+      "next": "L10_S02_N010C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S02_N010C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童比利",
+      "text": "有！拉车那匹老棕马的右前蹄铁果然刚换过不久，踩在湿石板上「咔嗒、咔嗒」响得比另外三只蹄子脆生多了！车夫大衣领子竖得老高，左手攥缰绳攥得死紧，右手却一直按在左边胸口喘粗气，像是随时要背过气去！",
+      "next": "L10_S02_N010D",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N010D",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "先生，按比利这么说，那个叫霍普的车夫身子骨已经快撑到头了。一个快病死的高个子，大冷天冒着被绞死的风险连杀两个美国有钱佬，他图什么呀？",
+      "next": "L10_S02_N010E",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N010E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "图二十年前一笔非用血洗不可的旧账。死到临头的人最不怕拼命，所以你们远远吊着就行，千万别让他发现有人盯梢。",
+      "next": "L10_S02_N011",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S02_N011",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童比利",
+      "text": "对了先生，还有件吓死人的事儿！我正准备撤回来向威金斯哥报信，亲眼瞧见刚才贝克街那个穿黑呢大衣、提着硬壳黑皮箱的高瘦男人，趁着巡警全堵在旅馆正门，顺着煤槽旁那条没灯的后巷，悄悄摸进旅馆后院了！",
+      "next": "L10_S02_N012",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N012",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手猛地按紧肋下的P-137黄铜筹码，背脊窜起一股凉意。",
+      "next": "L10_S02_N013",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L10_S02_N013",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "提黑皮箱的男人摸进了哈利迪私人旅馆后巷？！就在刚才？",
+      "next": "L10_S02_N014",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S02_N014",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童比利",
+      "text": "顶多五分钟前！他走得贼轻，皮靴踩在湿石板上几乎没声响，手里那只黑皮箱沉甸甸的，看着绝不是什么正经行李！先生，那条后巷漆黑一片，您不会真打算一个人摸过去吧？",
+      "next": "L10_S02_N015",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N015",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "暗网清道夫抢在苏格兰场前钻进旅馆后巷，要么是企图潜入旅馆抹掉斯坦格森身上的暗网账目，要么是准备堵截折返的霍普灭口。无论哪一种，我都必须去摸清他的底细！",
+      "next": "L10_S02_N016",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S02_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手麻利地数出两枚先令和几枚便士，全塞进威金斯冻红的掌心。",
+      "next": "L10_S02_N017",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L10_S02_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这是尾款和热肉派钱，一分不少。比利你先去街口接应皮普和小汤姆，威金斯，你立刻去办最后一件顶要紧的差事——抄近路狂奔回贝克街221B！",
+      "next": "L10_S02_N018",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S02_N018",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "回二二一B给福尔摩斯小姐报信？可小姐不是和华生医生在哈利迪旅馆里查案吗？",
+      "next": "L10_S02_N019",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N019",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "以她的性子，看完尸体绝不会留下来听雷斯垂德和格雷格森吵架，这会儿八成已经在回贝克街的路上了！不管她在不在，把「2704号四轮马车、穿磨损褐色厚大衣的杰斐逊·霍普正往西区移动」原话留给221B，让哈德森太太立刻转告她！",
+      "next": "L10_S02_N020",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S02_N020",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "明白！2704号四轮马车，穿褐色厚大衣的杰斐逊·霍普！可先生，您左手废着，一个人进旅馆后巷万一撞上那个黑皮箱冷面阎王，您怎么脱身啊？",
+      "next": "L10_S02_N021",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我只去核实一下后巷的窄车辙，顺便瞧瞧那只黑皮箱的成色，绝不傻站着挨刀。少啰嗦，拿了钱快滚去贝克街报信，离这条街越远越好！",
+      "next": "L10_S02_N022",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S02_N022",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "威金斯把银币死死攥进拳头，重重一点头，拉着比利转身钻进浓雾，分头狂奔而去。",
+      "next": "L10_S02_N023",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N023",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "晚十点十分。我绕开哈利迪私人旅馆正门喧哗的警灯，贴着发霉的湿砖墙，独自摸进了旅馆背面漆黑狭窄的后巷。",
+      "next": "L10_S02_SFX02",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "滴答、滴答……屋檐积水砸在生锈的运煤铁槽上，回声空洞刺耳。",
+      "next": "L10_S02_N024",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N024",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我蹲下身，右手在湿滑鹅卵石上摸到两道比寻常马车窄两英寸的新鲜车辙，旁边散着几片深褐色特里奇诺波利雪茄碎灰。",
+      "next": "L10_S02_N025",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S02_N025",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "车辙新鲜得连泥边都没塌，杰斐逊·霍普刚才确实把2704号车短暂停进过这条背巷。",
+      "next": "L10_S02_SFX03",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S02_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "咔嚓——！右侧烂木箱阴影里，一只黑皮靴稳稳碾碎了地上的煤渣。",
+      "next": "L10_S02_N026",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "高瘦男人裹着笔挺黑呢大衣缓步走出，左手提着硬壳黑皮箱，宽檐黑礼帽压得极低，薄唇扯出一抹冷酷弧度。",
+      "next": "L10_S02_N027",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N027",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫",
+      "text": "真巧啊。我还在纳闷，莱姆豪斯三号码头那只断了爪子的下水道老鼠，怎么敢大摇大摆钻进贝克街221B的屋檐下——原来是替福尔摩斯小姐来后巷闻马粪味儿的。",
+      "next": "L10_S02_N028",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我瞬间后滑半步，右手悄然探进大衣内侧扣紧短匕木柄，残废的左手只能僵硬垂在身侧。",
+      "next": "L10_S02_N029",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L10_S02_N029",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "阁下倒是有雅兴，深更半夜提着只黑皮箱钻私人旅馆的臭水沟。怎么，二楼前天凌晨死了个美国秘书，今晚警局刚把人手抽空，你们暗网就急着摸进来替死人擦屁股？",
+      "next": "L10_S02_N030",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S02_N030",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫",
+      "text": "擦屁股？用词太粗鄙了，克劳先生。我只是来清除模型里不该存在的「杂音」——约瑟夫·斯坦格森前天凌晨本想通过莱姆豪斯暗桩买偷渡船票，偏偏被那个疯子马车夫抢先捅死在床上。我今晚趁警局人手被码头抽空，想摸进封锁松懈的二楼收回暗码字条……",
+      "next": "L10_S02_N031",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N031",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫",
+      "text": "苏格兰场那群蠢猪查不出暗桩，可贝克街那位小姐的眼睛太毒。我本想顺着煤槽潜进二楼，把斯坦格森贴身的汇票存根和暗码字条收回来，顺便把那个多事的马车夫霍普永远留在伦敦雾里。",
+      "next": "L10_S02_N031A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N031A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "听起来你扑了个空啊，体面人。霍普早把车赶走了，二楼现在挤满了雷斯垂德的巡警，你那只黑皮箱里的灭口家伙什今晚怕是要白拎一趟了。",
+      "next": "L10_S02_N031B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L10_S02_N031B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫",
+      "text": "白拎一趟？不，你主动送上门来，倒替我省了不少腿脚。你借苏格兰场的手掀了灰雀烟馆，把莫蒂默管事送进大牢，怀里还揣着编号「P-137」的黄铜筹码——上面很不高兴，命我把筹码和你的舌头一并带回去。",
+      "next": "L10_S02_N032",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N032",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "呵，「上面」？你们这群藏在素数账本后面装神弄鬼的清道夫，连名字都不敢报，倒挺会替主子咬人！莫蒂默那是自己贪财露了馅，跟我这只残手老鼠有什么相干？",
+      "next": "L10_S02_N033",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L10_S02_N033",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫",
+      "text": "别装糊涂了，克劳。莱姆豪斯三号码头的伪造存根、劳里斯顿花园的黑警残账，还有贝克街二楼亮到深夜的壁炉火光——你以为你和福尔摩斯小姐的小动作，能瞒过伦敦地下的眼睛？",
+      "next": "L10_S02_N033A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N033A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "既然你们什么都算得这么准，怎么不敢直接去敲贝克街221B的门，反倒躲在这条臭烘烘的后巷里截杀我一个穷鬼？莫非你们那套宝贝「模型」，也怕了福尔摩斯小姐那双眼睛？",
+      "next": "L10_S02_N033B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L10_S02_N033B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫",
+      "text": "狂妄的蠢货！像你这种前年冬天就被挑断左手手筋的底层残次品，根本不配提主人的名字。在精密的方程式里，你不过是一粒粘在齿轮缝里的烂泥，随手刮掉便是！",
+      "next": "L10_S02_N034",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N034",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "烂泥？那就试试看是你这双干净皮靴踩得死我，还是我把你们暗网的衣角扯进泥坑里！前面大街上站着二十多名带枪巡警，你真敢在这儿动家伙？",
+      "next": "L10_S02_N035",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L10_S02_N035",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫",
+      "text": "巡警？等雷斯垂德和格雷格森那两个蠢货听见动静跑过七十码泥巷，你的喉管早就凉透了。至于你那只连茶杯都端不稳的残废左手，你拿什么跟我讲条件？",
+      "next": "L10_S02_N036",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N036",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "清道夫将黑皮箱稳稳放在脚边煤槽上，右手抽出一根铅头铁芯手杖；抬手瞬间，他黑呢大衣左袖口在微弱雾光里闪过一抹诡异的银亮暗纹！",
+      "next": "L10_S02_N037",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N037",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "他左袖口上别着的东西在反光！那枚银袖扣上蚀刻着细密纹路，绝不是普通饰物！",
+      "next": "L10_S02_N038",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S02_N038",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫",
+      "text": "最后给你三秒钟。右手把P-137黄铜筹码老老实实掏出来扔在地上，我可以给你个痛快，省得你像条烂泥里的野狗一样抽搐半个钟头。",
+      "next": "L10_S02_N039",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N039",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "想要P-137？可以啊——有本事就自己弯下腰，来我怀里掏！",
+      "next": "L10_S02_SFX04",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L10_S02_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "呼——！铅头手杖撕裂湿冷空气，带着能砸碎颅骨的恶风朝我右肩狠狠劈落！",
+      "next": "L10_S02_N040",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N040",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "左手残废绝不能抬起来硬格！唯一活路就是靠右手短匕和不要命的脏招贴进他的死角！",
+      "next": "L10_S02_C1",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L10_S02_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "暗网清道夫的铅头手杖当头劈下，狭窄后巷退无可退。你左手残废无法格挡，唯有右手紧握短匕，刹那间你决定如何反击：",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "一脚踹翻脚边的生锈煤桶砸向他小腿，身体向右低伏躲过重击，右手抽出短匕斜撩他的左袖口，宁可左肩擦撞砖墙也要撕下那抹银光。",
+          "next": "L10_S02_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "故意卖个破绽向左侧佯装滑倒，诱使他收势不及重心前倾，借势贴身拧腰，右手短匕毒蛇般反手划向他探出的左腕袖口。",
+          "next": "L10_S02_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "右手抓起一把混着煤渣的臭泥糊向他面门，紧接着拔出短匕直削他抬起遮眼的左袖，同时扯开嗓子朝旅馆前街大吼引来巡警哨声。",
+          "next": "L10_S02_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右脚猛踹墙根生锈的铁皮煤桶，沉重铁桶哐啷砸向清道夫小腿！",
+      "next": "L10_S02_SFX05",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L10_S02_SFX05",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "哐啷——！煤渣混着污水四溅飞扬。",
+      "next": "L10_S02_C1_A2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫",
+      "text": "卑鄙的下水道老鼠！竟然玩这种下作花招！",
+      "next": "L10_S02_C1_A3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "在白教堂讨生活，活下来就是唯一的体面——你的袖口我收下了！",
+      "next": "L10_S02_C1_A4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L10_S02_C1_A4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我趁他收腿避让的半拍空隙向右矮身滑步，右手短匕寒光暴起，由下而上狠狠撩向他左袖口！",
+      "next": "L10_S02_CONV",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L10_S02_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我脚底故意在青苔上一滑，身子歪斜朝左侧栽去，装出一副吓破胆的狼狈相。",
+      "next": "L10_S02_C1_B2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L10_S02_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫",
+      "text": "哼，果然是个中看不中用的残废！连站都站不稳，还敢觊觎暗网的东西！",
+      "next": "L10_S02_C1_B3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你上当了，体面人——尝尝东区断手老鼠的匕首吧！",
+      "next": "L10_S02_C1_B4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L10_S02_C1_B4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "就在他冷笑前踏、左手探出想揪我衣领的刹那，我右脚蹬砖拧腰，右手短匕无声出鞘，刀锋贴着他左腕袖口逆向疾划！",
+      "next": "L10_S02_CONV",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L10_S02_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我顺势低头，右手抄起一把混着煤渣的臭黑泥劈头盖脸朝他眼窝甩去！",
+      "next": "L10_S02_C1_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L10_S02_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "抓杀人犯啊——！！哈利迪旅馆后巷有拿凶器的刺客！！雷斯垂德警长快带人过来！！",
+      "next": "L10_S02_C1_C3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L10_S02_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫",
+      "text": "该死的泥浆——！闭上你的臭嘴！",
+      "next": "L10_S02_C1_C4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_C1_C4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "清道夫本能抬起左臂挡眼，我右手顺势拔出短匕，狠狠一刀切进他抬起的左袖口！",
+      "next": "L10_S02_CONV",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L10_S02_CONV",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "嘶啦——！黑呢袖口被右手短匕硬生生划破，一枚冰冷坚硬的银质物件随着碎布崩飞出来！",
+      "next": "L10_S02_N041",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N041",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我咬牙顺势扑倒在湿滑泥地上，右手顾不得匕首刮泥，一把死死按住滚落在煤渣里的银质袖扣！",
+      "next": "L10_S02_N042",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L10_S02_N042",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫",
+      "text": "把袖扣还回来——！！你根本不知道你手里攥着什么东西！",
+      "next": "L10_S02_N043",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N043",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "既然你急成这样，那它肯定比P-137黄铜筹码值钱得多！",
+      "next": "L10_S02_N044",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L10_S02_N044",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "清道夫惊怒交加，沉肩如铁锤般朝我胸侧狠狠撞来！",
+      "next": "L10_S02_N045",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N045",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手死攥袖扣与短匕无处借力，整个人被狠狠掼向粗糙红砖墙——垂在身侧的残废左臂重重磕在凸起砖棱上！",
+      "next": "L10_S02_SFX06",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L10_S02_SFX06",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "咚——！骨肉撞击硬砖的闷响在暗巷炸开。",
+      "next": "L10_S02_N046",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N046",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "呃啊——！！",
+      "next": "L10_S02_N047",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L10_S02_N047",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "剧痛从左臂旧伤直冲天灵盖！脆弱皮肉被砖棱生生撞裂，温热鲜血立刻涌出，顺着袖管灌进黑皮手套！",
+      "next": "L10_S02_SFX07",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L10_S02_SFX07",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "哔————！！哔————！！尖锐凄厉的苏格兰场警哨骤然从斯特兰德大街前口炸响，杂乱皮靴声与提灯光柱疾速逼近！",
+      "next": "L10_S02_N048",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N048",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "苏格兰场巡警",
+      "text": "后巷有打斗声！雷斯垂德警长和格雷格森警长吩咐过，一个可疑分子也别放跑！快包抄进去！",
+      "next": "L10_S02_N049",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N049",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "暗网清道夫",
+      "text": "……算你命大，残手老鼠。替我保管好那枚袖扣和P-137。暗网算盘里多出来的误差，迟早要用你和贝克街那位小姐的命来填平！",
+      "next": "L10_S02_N050",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N050",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "清道夫俯身拎起脚边黑皮箱，借煤槽顶盖纵身跃起，利落地翻过七英尺砖墙，眨眼遁入浓雾深处。",
+      "next": "L10_S02_N051",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N051",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "提灯光柱已扫至巷口。我强忍左臂撕裂剧痛，右手插回短匕，趁巡警未至，猫腰从另一侧排水道缺口滑入雾街。",
+      "next": "L10_S02_N052",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N052",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "甩开警哨声后，我在昏暗煤气灯下摊开沾血的右手掌心，左臂鲜血顺着黑皮手套指尖一滴滴砸在石板上。",
+      "next": "L10_S02_N053",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L10_S02_N053",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "纯银袖扣上阴刻着一只八足舒展的蜘蛛，蜘蛛腹背嵌着细密清晰的素数刻度——印着素数蜘蛛暗纹的银质袖扣！这是暗网核心执行者的铁证！",
+      "next": "L10_S02_N054",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S02_N054",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "咳……快十一点了……威金斯早该把2704号车牌送回贝克街了。夏洛蒂那个疯女人绝不会傻等苏格兰场，我得赶在她收网前跑回221B！",
+      "next": "L10_S02_SFX08",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L10_S02_SFX08",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "呼哧……呼哧……我捂着渗血的左臂，在刺骨寒雾中发足狂奔。",
+      "next": "L10_S02_N055",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N055",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十一月十九日，晚十一点十分。浓雾沉沉压在贝克街屋檐上，我捂着不断渗血的左臂、右手死死攥着那枚素数蜘蛛银袖扣，狂奔冲回221B门前。",
+      "next": "L10_S02_N056",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N056",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "刚奔至路沿，我猛地刹住脚步——221B门前路灯下，正静静停着一辆老式四轮马车！",
+      "next": "L10_S02_N057",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L10_S02_N057",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "车厢侧面被煤灰熏暗的金属牌在路灯下泛出暗黄铜光，清清楚楚烙着「2704」号铜牌！威金斯小弟在黑夜里看成铁牌的，正是这辆2704号马车！",
+      "next": "L10_S02_N057A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S02_N057A",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "路旁暗门洞里忽然探出小汤姆沾满雾水的小脑袋，他压低嗓音朝我飞快招手。",
+      "next": "L10_S02_N057B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N057B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童小汤姆",
+      "text": "先生！您可算回来了——天哪，您左胳膊怎么流这么多血？！威金斯哥一刻钟前冲回二二一B报信，福尔摩斯小姐听完「2704号」三个字，当场就让威金斯跑去街口拦下了那辆车！",
+      "next": "L10_S02_N057C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N057C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "她让威金斯直接去雇了2704号马车？用什么由头把一个连杀两人的通缉犯骗进贝克街221B？",
+      "next": "L10_S02_N057D",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S02_N057D",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童小汤姆",
+      "text": "小姐说要连夜赶赴车站出远门，有两只装满书和标本的沉重行李箱急着搬运，开出双倍夜班车资加急小费！那穿褐色大衣的杰斐逊·霍普没起半点疑心，刚停稳车就跟着哈德森太太进门了！",
+      "next": "L10_S02_N057E",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N057E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "干得好，小汤姆。你和威金斯立刻撤去巷口外围放风，别凑近大门，待会儿屋里要是响起打斗声，离得越远越好。",
+      "next": "L10_S02_N057F",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S02_N057F",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童小汤姆",
+      "text": "明白！先生您左臂的血止不住的话，待会儿快让华生医生给您包扎一下！我先撤了！",
+      "next": "L10_S02_SFX09",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_SFX09",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "吱呀、咚、咚……虚掩的221B大门内，沉重缓慢的皮靴声正踏在木楼梯上。",
+      "next": "L10_S02_N058",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N058",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈德森太太",
+      "text": "就在二楼客厅，车夫先生！福尔摩斯小姐说那只寄放的重行李箱实在太沉，她和华生小姐搬不动，特地加了双倍急单小费，劳烦您亲自上楼扛下来！",
+      "next": "L10_S02_N059",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N059",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "杰斐逊·霍普",
+      "text": "咳……咳咳……行吧，太太。深更半夜的急单，给足车钱我就替她扛。只是我这胸口不大痛快，箱子可别重得要了老命……",
+      "next": "L10_S02_N060",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N060",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "哈德森太太",
+      "text": "您慢点儿走，一共十七级台阶，福尔摩斯小姐已经摘了帽子在暖炉边等您结账呢！",
+      "next": "L10_S02_N061",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L10_S02_N061",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "透过半开门缝，穿磨损褐色厚大衣的杰斐逊·霍普正佝偻着魁梧身躯，一步步踏上贝克街221B的十七级楼梯！",
+      "next": "L10_S02_N062",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L10_S02_N062",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "呵……借「寄放重行李」的急单，把血字复仇者直接请进自家客厅。夏洛蒂·福尔摩斯，你这出戏开场得还真是时候……",
+      "next": "L10_S02_N063",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L10_S02_N063",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "晚十一点十分，左臂鲜血浸透黑皮手套，右手紧攥着素数蜘蛛银袖扣与怀中P-137筹码。我深吸一口寒雾，紧随杰斐逊·霍普的背影，踏上了贝克街221B的台阶。",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦河岸区・哈利迪私人旅馆后巷→贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

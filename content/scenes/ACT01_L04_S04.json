@@ -1,0 +1,915 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L04_S04",
+  "volume_id": "ACT01_LOOP04",
+  "title": "猎鹿帽的默契包庇",
+  "source_file": "loop_04_v2_fixed.json",
+  "source_drive_id": "18AuBfYDXnIu_tJjcX0WhtZ54wq7__CBp",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L04_S04_N001",
+  "default_background": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+  "prev_scene": "ACT01_L04_S03",
+  "next_scene": "ACT01_L04_S05",
+  "historical_date": "1881年11月15日 傍晚17:55",
+  "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+  "bgm_id": "bgm_baker_street_mystery",
+  "tooltips": [
+    {
+      "term": "碘酊纱布纤维",
+      "category": "致命物证",
+      "protagonist_note": "上午在贝克街二二一B，华生医生出于医者仁心替我处理手腕擦伤留下的药用纱布。差点成了我在凶宅后厨露馅的催命符，却被夏洛蒂亲手拈进了大衣口袋。"
+    },
+    {
+      "term": "偏斜右脚靴印",
+      "category": "物理约束",
+      "protagonist_note": "我的左手筋脉早废了，发力与逃跑时重心永远不由自主压在右侧，踩出的脚印右深左浅、步幅偏短。夏洛蒂一低头就认出了这是我的记号。"
+    },
+    {
+      "term": "主签章与素数校验码（M-07 / Σ-14｜17-31-89）",
+      "category": "暗网线索",
+      "protagonist_note": "压在黑警残账最后两页的暗红编号签章与古怪素数校验组合。我这种白教堂底层小人哪懂高等数学，只觉得这些冷冰冰的数字透着一股比刀子还瘆人的寒气。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L04_S04_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "前厅地板在轻盈的步履下发出微弱吱呀声。我透过暗格木缝望出去，一顶深灰猎鹿帽的冷硬轮廓掠过昏黄灯光，紧随其后的是华生那顶朴素的深绿医生圆帽。",
+      "next": "L04_S04_N002",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S04_N002",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "哟，福尔摩斯小姐，您可算来了！刚才我和格雷格森正聊到案情突破口呢——您瞧瞧墙上那五个血字「RACHE」，再瞧瞧尸体脚边那枚金婚戒，这不明摆着是「Rachel」没写完吗？",
+      "next": "L04_S04_N003",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L04_S04_N003",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "请把提灯挪开两英尺，警长，你的煤油烟熏得我看不清地板上的雪茄灰。华生，麻烦你替我拿着卷尺的另一端，我想量一量血字离地面的精确高度。",
+      "next": "L04_S04_N004",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S04_N004",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "好的，福尔摩斯。不过我刚蹲下查看了德雷伯先生的遗体——他的嘴唇发紫，面部肌肉僵硬扭曲成极度惊恐的痉挛状，身上确实找不到半点利器或钝器伤痕。",
+      "next": "L04_S04_N005",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L04_S04_N005",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "当我凑近检查他的口腔时，隐约闻到一丝极淡的苦酸气味。从军医的经验判断，这绝非普通心脏骤停，倒更像是某种烈性生物碱或毒药引发的急速窒息。",
+      "next": "L04_S04_N006",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L04_S04_N006",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "精准的医学判断，华生。相比之下，两位警长的想象力倒是更适合去舰队街写三流言情小说。雷斯垂德，你把「RACHE」念成没写完的女人名字「Rachel」，实在令人叹为观止。",
+      "next": "L04_S04_N007",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L04_S04_N007",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "福尔摩斯小姐，你这话是什么意思？难不成这五个字母还能拼出别的女人名字？",
+      "next": "L04_S04_N008",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L04_S04_N008",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「Rache」在德语里意为「复仇」，字母本身就完整无缺。凶手故意用右手食指蘸血在离地六英尺的高度写下这个词，无非是想让苏格兰场往欧洲秘密结社或情杀方向白白浪费精力。",
+      "next": "L04_S04_N009",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S04_N009",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "顺便送你们一条免费情报：真凶身高超过六英尺，脚穿方头皮靴，抽特里奇诺波利雪茄，昨晚乘一辆四轮马车而来——马匹左前蹄钉着一枚崭新的蹄铁。记下来吧，免得明早又抓错人。",
+      "next": "L04_S04_N009A",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S04_N009A",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "胡扯！福尔摩斯小姐，你拿一把黄铜卷尺在墙皮和炉灰上量来量去，就能算出凶手身高超过六英尺、还抽什么特里奇诺波利雪茄？你当我们苏格兰场没见过世面吗！",
+      "next": "L04_S04_N009B",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L04_S04_N009B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "正常人在墙上写字时，字迹高度必定与视线齐平——这行血字离地六英尺有余，且字母边缘残留着长指甲刮破壁纸的浅痕。至于那撮深褐色片状烟灰，全伦敦只有印度特里奇诺波利雪茄会烧成这种脆片。",
+      "next": "L04_S04_N009C",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L04_S04_N009C",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "太不可思议了……福尔摩斯，你甚至还没走出这间客厅，就已经把凶手的体貌、烟草习惯和马车特征拼凑得清清楚楚。",
+      "next": "L04_S04_N009D",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L04_S04_N009D",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "这不过是基础观察，华生。真正滑稽的是，两位领着皇家俸禄的警长站在证据堆里，却忙着替一个虚构的女人「瑞秋」编造情杀剧本。",
+      "next": "L04_S04_N010",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S04_N010",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "格雷格森警长",
+      "text": "噗——听见没有，雷斯垂德？我就说别拿你那套「瑞秋」论调出来丢人现眼！福尔摩斯小姐，您再瞧瞧壁炉边那块松动的地砖，是不是也藏着凶手留下的线索？",
+      "next": "L04_S04_N011",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S04_N011",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "地砖？老房子的石灰砂浆受潮松动再寻常不过，与德雷伯的死因毫无直接干系。倒是两位警长，你们把前门看得死紧，有没有仔细检查过屋后厨房的逃逸路径？",
+      "next": "L04_S04_N012",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S04_N012",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "后厨我刚才已经让巴顿提灯瞧过了，后门锁着铁链，里头除了煤灰和老鼠连个人影都没有。您要是真有兴致钻煤渣堆，尽管请便，我可不奉陪。",
+      "next": "L04_S04_N013",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L04_S04_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂收起卷尺，捏着黄铜柄放大镜径直踱进漆黑的后厨。华生迟疑了一瞬，拎起一盏煤油提灯紧随其后。",
+      "next": "L04_S04_N014",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S04_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "昏黄灯光沿着砖面扫过，最终定格在储煤暗格前的湿煤泥上——半只深陷偏右的破皮靴印旁，一小缕沾着淡黄碘酊的白色棉纱纤维刺眼地挂在煤渣边缘。",
+      "next": "L04_S04_N015",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S04_N015",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "这后厨确实潮湿阴冷得紧，连灶台底下的储煤格都积满了黑水。福尔摩斯，你停在煤槽前面看什么呢？地上有脚印吗？",
+      "next": "L04_S04_N016",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L04_S04_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂停在离暗格不到两步远的泥地前，灰蓝色瞳孔极冷地扫过木板缝隙与我对视一瞬。她没有声张，反而借着转身查看灶台的动作，抬脚用黑皮靴跟重重碾碎了那半只偏斜靴印。",
+      "next": "L04_S04_N017",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S04_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "紧接着她单膝微屈，戴手套的指尖借着拾取墙灰的姿势，悄无声息地把那缕沾着碘酊的白色纱布纤维拈进了自己深灰大衣口袋里。",
+      "next": "L04_S04_N018",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S04_N018",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "她替我碾碎了鞋印，还藏起了纱布！没有揭发，没有声张，甚至连眼皮都没眨一下……这就是我与贝克街大侦探之间第一次心照不宣的「共犯包庇」！",
+      "next": "L04_S04_N019",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L04_S04_N019",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "等等，福尔摩斯……你刚才在泥地上捡了什么塞进口袋？灯光晃过去时，我分明看见那是一小缕白棉纱，而且空气里飘着一股极熟悉的碘酊药水味！",
+      "next": "L04_S04_N020",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L04_S04_N020",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "还有你刚才转身那一步，鞋跟直接把泥地上一枚新鲜的偏斜靴印给碾烂了！福尔摩斯，这可不像你平时保护现场物证的作风——你是不是在瞒着雷斯垂德什么？",
+      "next": "L04_S04_N021",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L04_S04_N021",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "泥土样本而已，华生。布里克斯顿的红黏土混着旧炉灰与腐烂棉絮，受潮发酵后总会散发出类似廉价消毒水的酸腐味，我顺手收一点回去做酸碱对照。",
+      "next": "L04_S04_N022",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S04_N022",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "至于地上那团稀泥，不过是刚才雷斯垂德手下那个毛躁警员进来瞎转悠时踩滑的鞋跟印。这里既没有凶手逃走的痕迹，也没有值得两位警长炫耀的战利品。",
+      "next": "L04_S04_N023",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L04_S04_N023",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……真的只是泥土样本吗？可今天上午在二二一B，我才刚把同款碘酊纱布递给过那个从白教堂来跑腿的克劳先生，他左袖口恰好也受了擦伤……",
+      "next": "L04_S04_N024",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L04_S04_N024",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "华生，你的军医敏锐度用错地方了。全伦敦每家药房都在卖同一种碘酊和漂白纱布。与其怀疑一块发霉的破棉絮，不如帮我把前厅那枚金婚戒的重量与内圈磨损记进你的笔记本。",
+      "next": "L04_S04_N024A",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S04_N024A",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "福尔摩斯，我一向敬重你的判断，可你刚才连放大镜都没对准那枚脚印就直接踩了上去——如果那真是克劳先生留下的，他为什么会偷偷潜进一栋命案凶宅？",
+      "next": "L04_S04_N024B",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L04_S04_N024B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "假设你是对的，华生——一个东区跑腿就算真钻进空宅想顺走两块铜铁，与德雷伯的毒杀案又有何干系？把无辜的小偷交给急于交差的雷斯垂德，只会让真正的凶手趁乱溜走。",
+      "next": "L04_S04_N024C",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S04_N024C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "况且我刚才已经说过，那只是一点混着腐烂棉絮的泥土样本。收起你那套军医式的过度联想吧，我们该去前厅应付两位警长了。",
+      "next": "L04_S04_N025",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L04_S04_N025",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……好吧，也许真是我多心了。前厅里两位警长还在等你做总结，咱们先出去吧。",
+      "next": "L04_S04_N026",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L04_S04_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂经过储煤暗格旁时脚步微不可察地顿了半秒，抬手压了压猎鹿帽檐，清冷的声音恰好清晰穿透薄木板。",
+      "next": "L04_S04_N027",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S04_N027",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "天黑后雾气更重，屋里闷得发慌。等会七点半左右，我打算独自去布里克斯顿大路外侧、第三盏煤气灯底下的僻静雾巷透透气——希望伦敦的老鼠们足够识趣，别让我白等。",
+      "next": "L04_S04_N028",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L04_S04_N028",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "晚上七点半去布里克斯顿路外的雾巷透气？福尔摩斯，那片街区天黑后治安极差，你一个人去太危险了，不如我陪你一起去。",
+      "next": "L04_S04_N029",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L04_S04_N029",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不必。你先坐双轮马车回贝克街，把今天记录的尸检特征整理成清单。我思考棘手难题时，不需要旁边多一双充满善意却喋喋不休的眼睛。走吧。",
+      "next": "L04_S04_N030",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S04_N030",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "提灯光晕退出后厨，前厅响起简短告别与马车驶离的轮声，连同巡警收队抬尸的嘈杂一起渐渐散入晚雾。",
+      "next": "L04_S04_N031",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S04_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我在暗格里又死撑了二十分钟，才推开木板爬出来，退到墙角阴影里掏出油布账本存根，借着窗缝暮光飞快翻到最后两页。",
+      "next": "L04_S04_N032",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S04_N032",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……主签章「M-07 / Σ-14」，十一月十四日，布里克斯顿暗桩清道费，十五英镑？页尾还压着这串鬼画符——17-31-89、43-71-103？一个白教堂巡警，居然跨区替这么个阴森账房卖命？",
+      "next": "L04_S04_N033",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L04_S04_N033",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这账本后面绝对蹲着吃人不吐骨头的大人物。夏洛蒂替我毁迹只是为了这本账，要是全部交出去，她用完我之后一脚把我踢进泰晤士河怎么办？",
+      "next": "L04_S04_CHOICE",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S04_CHOICE",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "距离七点半雾巷交账还有不到一个半小时。你摩挲着油布账本存根最末页那角印着「M-07 / Σ-14」签章残印与素数校验码的纸边，心中既怕夏洛蒂过河拆桥，又怕被她一眼看穿手脚。此刻你打算怎么处理这本滚烫的账本？",
+      "next": "",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "一咬牙用右手小心撕下末页边角带神秘素数编号与半枚暗印的残片，悄悄藏进破皮靴鞋底夹层留作保命私货，再把边缘揉旧伪装成受潮朽烂。",
+          "next": "L04_S04_B1_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "想起夏洛蒂连一粒煤灰都能剥皮的毒眼，不敢在账本上动物理手脚，只把那几串素数编码与日期死死背进脑子里，原封不动上交整本账本。",
+          "next": "L04_S04_B2_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "颤着手抠下最不起眼的半寸编码纸角藏入暗袋，同时脑海里反复回味华生刚才起疑却被夏洛蒂糊弄过去的神情，暗暗记下这位医者的软肋。",
+          "next": "L04_S04_B3_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S04_B1_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手蘸湿泥水润湿末页右下角，极轻地撕下留着「43-71-103」与半枚「Σ-14」暗印的残片，把撕口揉旧沾灰，残片塞进右脚破皮靴鞋垫夹层。",
+      "next": "L04_S04_B1_2",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L04_S04_B1_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……主子吃肉，狗总得给自己藏半块带骨头的渣滓。夏洛蒂·福尔摩斯，你手里攥着我的黑皮手套，那我鞋底也得垫着一张能要命的鬼牌。",
+      "next": "L04_S04_B1_3",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L04_S04_B1_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "虽然我看不懂这串数字背后站着哪路神仙，可连哈格里夫斯都要拿命藏的东西，留一角在自己手里总比两手空空任人宰割强。",
+      "next": "L04_S04_CONV",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L04_S04_B2_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "指尖在纸角停了五秒，冷汗顺着鬓角滑落，我终究还是松开了手——在放大镜底下造假无异于自寻死路。",
+      "next": "L04_S04_B2_2",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S04_B2_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "M-07、Σ-14，十七、三十一、八十九……四十三、七十一、一百零三……十一月十四日，布里克斯顿清道费十五英镑。记死了，一个数字都不能错。",
+      "next": "L04_S04_B2_3",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L04_S04_B2_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "纸片能被搜走，脑子里的东西她总掏不出来。先老老实实把整本账本交上去保住狗命，剩下的留着以后慢慢算。",
+      "next": "L04_S04_CONV",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L04_S04_B3_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我颤着手抠下半寸带编码尾数的碎纸角塞进贴身衣兜，随即用指腹把边缘压平搓脏。",
+      "next": "L04_S04_B3_2",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L04_S04_B3_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……「真的只是泥土样本吗」？呵，华生医生倒是比苏格兰场那群蠢猪敏锐得多，只可惜她太讲体面，夏洛蒂随便一句冷话就把她堵回去了。",
+      "next": "L04_S04_B3_3",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L04_S04_B3_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "夏洛蒂为了包庇我这只脏老鼠，对她撒了第一次谎。体面人最怕的就是信任裂口，今天这缕碘酊纱布，早晚会变成撬动那位女军医的好楔子。",
+      "next": "L04_S04_CONV",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L04_S04_CONV",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "暮色彻底沉进粘稠的煤烟雾里。我绕开前门巡警，从后院倾颓的木栅栏缺口钻出凶宅，压低破软呢帽一头扎进通往布里克斯顿大路的寒风。",
+      "next": "L04_S04_N034",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S04_N034",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "布里克斯顿大路外侧，第三盏煤气灯底下的雾巷……七点半。走吧，去见见我那位刚替我踩碎脚印的危险雇主。",
+      "next": "",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅前厅与后厨",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    }
+  ]
+}

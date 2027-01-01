@@ -1,0 +1,1156 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L03_S01",
+  "volume_id": "ACT01_LOOP03",
+  "title": "黑雾车厢：单手拖痕、松香黑蜡与过度伪造的死穴",
+  "source_file": "loop_03_v2_fixed.json",
+  "source_drive_id": "1jCGq_S0oKq4MQsjYdBE0RV6MPX_YGN9r",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L03_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+  "prev_scene": "ACT01_L02_S05",
+  "next_scene": "ACT01_L03_S02",
+  "historical_date": "1881年11月15日 清晨07:50–08:20",
+  "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+  "bgm_id": "bgm_rainy_alley_dread",
+  "tooltips": [
+    {
+      "term": "干湿界线与拱顶遮蔽",
+      "category": "法医物证",
+      "protagonist_note": "我以为把尸体拖进红砖拱廊能躲开马车灯影，却忘了两米半宽的拱顶也挡住了零点半后的暴雨，把泥痕与碎玻璃原样封存给了这个怪物。"
+    },
+    {
+      "term": "松香黑封蜡与丁香末",
+      "category": "法医物证",
+      "protagonist_note": "松香混油脂不溶于冷水，老巴纳比又偏爱掺印度丁香末盖焦苦味。我怕左手受寒没摘黑皮手套，结果在砖墙和警服硬领上盖了满手铁证。"
+    },
+    {
+      "term": "过度伪造",
+      "category": "推理死穴",
+      "protagonist_note": "把怀表倒拨到十点四十，又花重金买十一点整的烟馆口供——两套假证互相撕咬，反而向夏洛蒂坐实了我真正行凶在十一点十五分之后。"
+    },
+    {
+      "term": "圣巴塞洛缪医院试剂",
+      "category": "人物动线",
+      "protagonist_note": "夏洛蒂故意在拱廊外支开华生去取斯坦福的化学试剂，好腾出一小时空档，在221B客厅关上门单独剥我的皮。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L03_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "清晨七点五十分，黑色双轮马车的折门咔哒合拢，将克勒肯维尔的湿冷晨雾与雷斯垂德的吆喝彻底隔绝在外。狭小车厢颠簸着碾过霍尔本青石板，皮革与潮湿羊毛的气味在暗影里发酵。",
+      "next": "L03_S01_N002",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L03_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我紧缩在车厢左侧角落，右手死死按住膝头破软呢帽的帽檐，将残废左手藏进灰斗篷最深处，连呼吸都刻意放得又轻又浅。",
+      "next": "L03_S01_N003",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L03_S01_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂·福尔摩斯靠在右侧暗红绒垫上，深灰猎鹿帽遮去半截眉眼。她没有看窗外掠过的煤气灯柱，修长苍白的手指正隔着玻璃管轻轻转动一撮暗黑蜡屑。",
+      "next": "L03_S01_N004",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L03_S01_N004",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生被她支去了圣巴塞洛缪医院，这节晃荡的漆黑车厢里只剩我和这个疯女人。只要她敲一下车顶天窗让马车夫改道去苏格兰场，我今晚就得睡进纽盖特死牢。",
+      "next": "L03_S01_N005",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L03_S01_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福、福尔摩斯小姐，马车颠得厉害，外头雾又这样重……您刚才在拱廊外说，要带小的回贝克街核对东区旧账。可小的昨晚送完那盒烟膏，实在没干过别的出格事呀。",
+      "next": "L03_S01_N006",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L03_S01_N006",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "还在演，克劳先生？刚才在雷斯垂德的问讯棚里演完，现在车厢里连半个巡警都没有，你这副缩头缩脑的苦情戏打算演给马车夫的靴底看吗？",
+      "next": "L03_S01_N007",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L03_S01_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小人哪敢在您面前演戏！实在是您刚才在拱廊里盯得我脊梁发冷……哈格里夫斯巡警是白教堂出了名的恶棍，死了活该，可我连左手都是废的，哪有胆子去招惹一位佩着警棍的巡警？",
+      "next": "L03_S01_N008",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L03_S01_N008",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "很好。既然你主动提起了你的左手，那我们就趁着这二十五分钟车程，把你在克勒肯维尔红砖拱廊里留下的每一处蠢笨脚印，逐条剥干净。",
+      "next": "L03_S01_N009",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L03_S01_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "马车猛地碾过一道石辙，车厢灯影剧烈摇晃。夏洛蒂纹丝不动，灰蓝色瞳孔在雾光里冷得像手术台上的钢刀。",
+      "next": "L03_S01_N010",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L03_S01_N010",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "第一条：昨晚十点到十一点一刻，伦敦上空只飘着毛毛细雨；十一点一刻转为中雨；直到凌晨零点三十分之后，才降下足以冲平泥地脚印的倾盆暴雨。",
+      "next": "L03_S01_N011",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L03_S01_N011",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你把哈格里夫斯拖进两米半宽的半封闭红砖拱廊，本意是躲开巡逻马车的灯影。可你忘了，拱顶替你挡住了零点半后的暴雨，把半湿煤渣泥地上的拖拽槽完完整整替我保存到了天亮。",
+      "next": "L03_S01_N012",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L03_S01_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那……那也只能说明凶手把尸体拖进了拱棚躲雨！伦敦东区抢劫杀人的壮汉那么多，怎么就能算到我这副五尺五寸的矮个子头上？",
+      "next": "L03_S01_N013",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L03_S01_N013",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "正因为是壮汉，才拖不出那么寒酸的痕迹。一百七十磅的死尸，若是正常成年男子双手拖曳，双肩受力均衡，靴跟会在泥地里压出两条平行的深槽。",
+      "next": "L03_S01_N014",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L03_S01_N014",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "可拱廊泥地里只有一道极不对称的左偏斜向拖痕，死者警用大衣的右侧领口被单边巨力扯得变形脱线，左侧领口却平整得连一道指抓褶皱都没有。",
+      "next": "L03_S01_N015",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L03_S01_N015",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "再看施力者的脚印：右脚前掌深陷蹬泥、向外打滑半寸，左脚却只是短促的碎步支撑，步幅不足二十六英寸。这说明凶手身高偏矮、右臂孤注一掷发力，而左手——几乎完全丧失了抓握机能。",
+      "next": "L03_S01_N016",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L03_S01_N016",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我的肺像被一只冰冷铁手攥紧。昨晚拖拽时左手旧伤剧痛滑脱，我只能靠右手死拧他右领口硬拽——她仅仅蹲在泥地前看了一眼，就像亲眼站在暗巷里看完了全程！",
+      "next": "L03_S01_N017",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L03_S01_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……福尔摩斯小姐，白教堂码头每年被铁箱砸废左手的苦力没有一百也有八十。单凭一道歪斜的拖痕，您总不能把全东区的残废都押进贝克街吧？",
+      "next": "L03_S01_N018",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L03_S01_N018",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "所以才有了第二条——最令我发笑的一条。拖曳一百七十磅的死尸本就超出了你的体能极限，右脚在湿泥里打滑失衡的那一刹那，你下意识伸出无力的左手掌根，重重撑在了距地三尺高的干燥石灰砖壁上借力。",
+      "next": "L03_S01_N019",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L03_S01_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂抬起那支玻璃管，借着车窗外漏进来的惨白雾光，管壁内侧沾着几粒暗褐色的黏腻碎屑与灰黑粉末。",
+      "next": "L03_S01_N020",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L03_S01_N020",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "石灰砖面干燥吸油，把你黑皮手套掌根的皮革折皱印得清清楚楚。更妙的是，那枚掌根印里混着温热松香黑封蜡、白教堂劣质烟煤炱，还有一丝极细微的印度丁香末。",
+      "next": "L03_S01_N021",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L03_S01_N021",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "克劳先生，需要我提醒你吗？昨晚十点二十五分，你站在贝克街221B书桌前，用那只戴着黑皮手套的左手掌根托着锡盒底边递给我时，盒子底面沾着一模一样的松香黑封蜡与丁香末。",
+      "next": "L03_S01_N022",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L03_S01_N022",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "而且死者警服硬领内侧与黄铜警徽背面，同样蹭着半枚同样的黑蜡印。你右手掰别针腾不开，只好用迟钝的左手掌根去压住警服硬领——左手神经麻木，你甚至没察觉手套底面早已蹭花了一路。",
+      "next": "L03_S01_N023",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L03_S01_N023",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "连掰警徽别针的动作都算出来了！冷汗顺着鬓角滑进领口，湿冷黏腻。我必须硬着头皮辩一句，哪怕只是拖延几分钟摸清她的底牌！",
+      "next": "L03_S01_C01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L03_S01_C01",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "车厢里空气稀薄得像要窒息，夏洛蒂捏着黑蜡玻璃管步步紧逼，每一句都直插你残废左手与黑皮手套的死穴。此刻你打算怎么应对？",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "强压发抖的嗓音装傻狡辩，咬定白教堂好几家烟馆都用同款松香黑蜡，昨晚送完货后手套早被雨水冲干净了。",
+          "next": "L03_S01_B1A_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "刻意缩紧左肩装出凄惨求饶，哀叹自己不过是个挨欺负的残废烟贩，求小姐高抬贵手别拿东区小人物开涮。",
+          "next": "L03_S01_B1B_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "干脆压低声音反将一军，试探问她既已把证据捏在手里，为何不在拱廊当场交给雷斯垂德警长。",
+          "next": "L03_S01_B1C_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L03_S01_B1A_1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐，白教堂商业街那一片，少说有三家烟馆都用劣质松香掺煤灰封锡盒！我昨晚十点半离开您家就顶着雨往东区走，手套早被雨水淋透了，哪还能留着温热封蜡去蹭砖墙呀？",
+      "next": "L03_S01_B1A_2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L03_S01_B1A_2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "松香混动物油脂不溶于冷水，克劳先生，中学化学课本第三页就写着。何况三家烟馆里，只有老巴纳比为了掩盖劣质鸦片的焦苦味，习惯在封蜡里掺廉价印度丁香末。",
+      "next": "L03_S01_B1A_3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L03_S01_B1A_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……您连老巴纳比往封蜡里掺丁香末都知道？！",
+      "next": "L03_S01_M01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L03_S01_B1B_1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐，您真是太高看我这只阴沟老鼠了……我前年冬天在码头让人打断左手筋脉后，连半壶热水都提不起来，平素见着哈格里夫斯大人就腿软，哪有本事把他拖进拱廊还掰歪警徽呀？",
+      "next": "L03_S01_B1B_2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L03_S01_B1B_2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "人在被逼到死角、残废旧伤遭人反拧剧痛时，肾上腺素足以让一只瘦狗咬断猎犬的喉咙。少拿这副可怜巴巴的腔调应付我，它对华生或许有用，对我一文不值。",
+      "next": "L03_S01_B1B_3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L03_S01_B1B_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……看来在您眼里，小人连喊冤的资格都没有了。",
+      "next": "L03_S01_M01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L03_S01_B1C_1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐，您把单手拖痕和黑封蜡说得这样头头是道，刚才在克勒肯维尔拱廊外，雷斯垂德警长就在十步之外。您要是真笃定我是凶手，怎么不直接叫巡警把我铐走？",
+      "next": "L03_S01_B1C_2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L03_S01_B1C_2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "别急着给自己抬价，克劳先生。我没把你交给雷斯垂德，不是因为证据不够，而是因为把你送上绞刑架之前，我需要把整张拼图里最荒唐的第三块也贴到你脸上。",
+      "next": "L03_S01_B1C_3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L03_S01_B1C_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……第三块？",
+      "next": "L03_S01_M01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L03_S01_M01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "马车驶过霍尔本高架桥，车轮发出低沉轰鸣。夏洛蒂微微前倾身子，灰蓝瞳孔在暗影里亮得骇人。",
+      "next": "L03_S01_N024",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L03_S01_N024",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "第三条，也是你昨晚最愚蠢、最致命的败笔——你那块停在二十二点四十分的银壳怀表，以及你花大价钱买来的「二十三点整白教堂烟馆口供」。",
+      "next": "L03_S01_N025",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L03_S01_N025",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那……那有什么不对？雷斯垂德警长亲口核对过！怀表摔碎在十点四十，我十一点整在两英里外的灰雀烟馆烤火喝杜松子酒，老巴纳比、独眼汤姆和两个酒客全都作证！",
+      "next": "L03_S01_N026",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L03_S01_N026",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "雷斯垂德只看表盘上的指针，却不看血泊里的玻璃渣。拱廊里死者头侧那滩血泊，边缘早已半凝结膜，而摔碎的弧形表蒙玻璃片，全都干干净净地浮在血膜表面。",
+      "next": "L03_S01_N027",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L03_S01_N027",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "每一粒碎玻璃底面都没有血液漫流爬升的红色毛细环，表冠侧边还留着单手强行逆拨指针的新鲜金属刮痕。这证明怀表绝不是遇袭倒地时摔碎的，而是死者断气至少七八分钟后，才被人倒拨到二十二点四十、再拿硬物补砸卡死的。",
+      "next": "L03_S01_N028",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L03_S01_N028",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "血膜……毛细爬升环……见鬼！我昨晚听见巡逻马车轮声吓得魂飞魄散，哪知道血泊七八分钟就会结膜！",
+      "next": "L03_S01_N029",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L03_S01_N029",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "更可笑的还在后头。你亲手把死亡时间伪造成了二十二点四十分，转头却在凌晨零点一刻跑回白教堂，花重金买通老巴纳比和独眼汤姆，让他们咬死你「二十三点整」就在烟馆里烤火。",
+      "next": "L03_S01_N030",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L03_S01_N030",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "克劳先生，你自己用那颗发抖的脑袋算一算：从克勒肯维尔到白教堂将近两英里，如果哈格里夫斯真死在二十二点四十，一个二十三点整才进烟馆的人，根本洗不清二十二点四十的嫌疑——你何必多此一举花大钱去买一个二十三点的不在场证明？",
+      "next": "L03_S01_N031",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L03_S01_N031",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "反过来说，若你真在二十三点整就烂醉在烟馆里，又怎么恰好在二十三点十七分才断气的死者身边，留下与你十点二十五分在221B沾上的同源黑封蜡？",
+      "next": "L03_S01_N032",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L03_S01_N032",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "二十二点四十的假怀表，撞上二十三点整的假烟馆口供，两套谎言在时间轴上互相撕咬——在犯罪心理学上，这叫「过度伪造」。只有清清楚楚知道自己行凶时间在二十三点十五分以后的惊弓之鸟，才会画蛇添足到这种地步。",
+      "next": "L03_S01_N033",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L03_S01_N033",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "狭小的双轮马车厢彻底陷入死寂，只剩马蹄敲击湿石板的单调哒哒声。窗外浓雾翻涌，把两排维多利亚灰墙吞成模糊的墓碑轮廓。",
+      "next": "L03_S01_N034",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L03_S01_N034",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "彻底完蛋了。单手拖痕、松香黑蜡、碎玻璃血膜、过度伪造……我自以为天衣无缝的保命连环计，在她眼里根本是一张写满蠢字的认罪书！",
+      "next": "L03_S01_N035",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L03_S01_N035",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……福尔摩斯小姐，车已经快开进牛津街了。既然您连我昨晚几点几分喘气都算得一清二楚，又支开了华生医生，您带我回贝克街221B，总不是为了请我喝一壶锡兰红茶吧？",
+      "next": "L03_S01_N036",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L03_S01_N036",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "当然不是。茶壶归华生管，我只管把你这只沾满污泥的老鼠拎进门廊，再决定是拿苯溶剂把你手套掌根的血蜡洗出来送给苏格兰场，还是留着你去钻另一条更黑的阴沟。",
+      "next": "L03_S01_N037",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L03_S01_N037",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "况且，我刚才说过——哈格里夫斯大衣夹层里缝着的东西，比你这条不值钱的小命有趣十倍。到了221B，你最好把你昨晚从死者怀里扯走的所有纸片和听见的一切风声，老老实实吐出来。",
+      "next": "L03_S01_N038",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L03_S01_N038",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "大衣夹层里的东西……昨晚老巴纳比和独眼汤姆在门外嘀咕过，哈格里夫斯替泰晤士河南岸某位神秘大东家办事，收崭新金镑、带编号账条！难道夏洛蒂手里捏着的就是那位大东家的暗账？",
+      "next": "L03_S01_C02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L03_S01_C02",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "马车即将拐入贝克街，你所有的防线已被夏洛蒂在车厢里剥掉大半，唯独她提及的「大衣夹层证物」透出一丝活命缝隙。下车前你决定：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "咽下冷汗保持沉默，右手不动声色按紧斗篷内袋里藏着的那两页普通规费账，盘算着进屋后再见机行事。",
+          "next": "L03_S01_B2A_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "故作惊惶地顺口试探，问她是不是在死者大衣里翻出了白教堂走私帮的什么黑账，套她对幕后东家了解多少。",
+          "next": "L03_S01_B2B_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "低头认怂示弱，嘴上讨饶说自己绝不敢隐瞒半句，暗中却盘算着一会儿进221B如何替自己谈条活路。",
+          "next": "L03_S01_B2C_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L03_S01_B2A_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我闭紧嘴唇，右手隔着潮湿粗呢按住衣领暗袋里那两页普通规费账，垂下眼帘不再辩解半个字。",
+      "next": "L03_S01_B2A_2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L03_S01_B2A_2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "终于学会闭嘴了？不错。你衣领里揣着的那两页不过是哈格里夫斯敲诈东区小贩的烂账，真正要命的东西，你昨晚根本没摸到边。",
+      "next": "L03_S01_B2A_3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L03_S01_B2A_3",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "连我藏在暗袋里的是普通规费账都猜中了……这女人简直没有死角。",
+      "next": "L03_S01_M02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L03_S01_B2B_1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐，您说的大衣夹层里的东西……莫非是哈格里夫斯跟瓦平码头走私帮勾结的账单？前两天烟馆里倒是有酒鬼吹牛，说他攀上了泰晤士河南边的大财主……",
+      "next": "L03_S01_B2B_2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L03_S01_B2B_2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "哦？泰晤士河南边的大财主？克劳先生，你的耳朵果然比雷斯垂德那群只听警笛的蠢货灵敏得多。留着这句情报，进屋后连本带利说给我听。",
+      "next": "L03_S01_B2B_3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L03_S01_B2B_3",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "她眼神亮了一瞬！果不其然，她真在追查那位幕后大人物——这就是我唯一能吊住狗命的绳子！",
+      "next": "L03_S01_M02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L03_S01_B2C_1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐您别生气，我哪敢在您面前藏私？只要您别把那管黑蜡交给苏格兰场，一会儿进了221B，您问什么我都老老实实答，绝不撒半句谎……",
+      "next": "L03_S01_B2C_2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L03_S01_B2C_2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "一个昨晚刚撒了四套连环谎的烟贩，现在发誓绝不撒谎？你的保证比泰晤士河上的浮冰还薄，克劳先生。",
+      "next": "L03_S01_B2C_3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L03_S01_B2C_3",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "嘲讽吧，只要你还没把我交给警局，我就还有翻盘的缝隙。",
+      "next": "L03_S01_M02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L03_S01_M02",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "上午八点二十分，车速骤缓，马车夫拉紧缰绳，铁轮摩擦路缘石发出刺耳轻响。车厢稳稳停在了贝克街221B那扇熟悉的漆黑木门前。",
+      "next": "L03_S01_N039",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L03_S01_N039",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "双轮马车夫",
+      "text": "贝克街221B到了，福尔摩斯小姐！今早雾浓得化不开，您下踏板当心脚下滑！",
+      "next": "L03_S01_N040",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L03_S01_N040",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂推开折门率先踏下车阶，丢给车夫一枚先令，随后转身站在石阶阴影里，居高临下地盯着缩在车厢里的我。",
+      "next": "L03_S01_N041",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L03_S01_N041",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "下车吧，克劳先生。华生去圣巴塞洛缪医院取试剂，至少还要一个钟头才会回来。我们有充足的时间，在二楼客厅关上门，把你昨晚从十点半开始的每一笔糊涂账彻底清算干净。",
+      "next": "L03_S01_N042",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L03_S01_N042",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我攥紧破软呢帽，拖着发沉的双腿踩下铁踏板，残废左手垂在斗篷暗影里微微发抖。抬头望向二楼拉着半幅窗帘的蒙尘玻璃，那扇橡木门后等着我的，分明是一张冰冷的解剖台。",
+      "next": "L03_S01_N043",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L03_S01_N043",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……请您带路吧，福尔摩斯小姐。",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "行驶中的黑色双轮马车密闭车厢 → 伦敦西区・贝克街221B门前",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    }
+  ]
+}

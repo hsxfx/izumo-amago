@@ -1,0 +1,848 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L07_S05",
+  "volume_id": "ACT01_LOOP07",
+  "title": "破黑伞、鞋油与镜前的廉价绅士",
+  "source_file": "loop_07_v3_final.json",
+  "source_drive_id": "1XPVsqVAJ8ASejw0IRa0SGyzi-LNAcoP3",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L07_S05_N001",
+  "default_background": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+  "prev_scene": "ACT01_L07_S04",
+  "next_scene": "ACT01_L08_S01",
+  "historical_date": "1881年11月17日 晚间18:30–20:30",
+  "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+  "bgm_id": "bgm_eastend_mirror_rehearsal",
+  "tooltips": [
+    {
+      "term": "歪骨破黑伞与擦亮的开裂皮鞋",
+      "category": "伪装道具",
+      "protagonist_note": "花掉所剩不多的先令从旧货贩子老莫斯手里借来的行头。装阔佬只会瞬间露馅，唯有这身寒酸却极力维持整洁的“落魄体面人”壳子，才能完美切入克拉拉的防线。"
+    },
+    {
+      "term": "裂镜前的拙劣排演",
+      "category": "人物侧写",
+      "protagonist_note": "我个子矮、长相阴沉、左手残废，连擦鞋和打领结都吃力万分。可正因为我习惯了在泥沟里讨生活，才最懂得怎么把卑微和体面揉成让人防不胜防的毒饵。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L07_S05_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "晚上六点半，白教堂外围旧货摊点起滋滋冒黑烟的油灯。潮湿帆布棚下堆满发霉大衣、缺齿银叉，以及成捆不知来历的旧黑伞。",
+      "next": "L07_S05_N002",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S05_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我站在老莫斯的摊位前，右手挑挑拣拣地抽出一把伞骨微歪的破旧黑伞，残废左手戴着黑皮手套垂在身侧。",
+      "next": "L07_S05_N003",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S05_N003",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "旧货贩子老莫斯",
+      "text": "哟，这不是克劳小子吗？今儿太阳打西边出来了？往常你路过我摊子连半便士的旧报纸都舍不得瞄一眼，今天怎么倒挑起绅士老爷用的长柄黑伞了？",
+      "next": "L07_S05_N004",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S05_N004",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "少贫嘴，老莫斯。雨下得没完没了，我那件破斗篷快漏成筛子了。这把黑伞伞面虽然补过两针，伞骨也有一根微歪，撑起来倒还算像样。开个实在价，别拿我当西区冤大头宰。",
+      "next": "L07_S05_N005",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S05_N005",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "旧货贩子老莫斯",
+      "text": "嘿，瞧你这挑剔劲儿！这可是上礼拜从查令十字街典当行收来的体面货，黑布没褪成灰，木柄也光溜。买走五个先令，要是你小子手头紧……押三个先令借两天，外加六便士租金！",
+      "next": "L07_S05_N006",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S05_N006",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "五个先令？你怎么不去抢英格兰银行！这伞骨歪得像你那条风湿老腿，一阵大风就能掀翻过去。两先令押金，三便士借我用到后天晚上，再搭我半盒便宜黑鞋油和一条洗干净的旧领结。",
+      "next": "L07_S05_N007",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L07_S05_N007",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "旧货贩子老莫斯",
+      "text": "两先令还想白拿鞋油和领结？克劳，你小子该不会真发了横财，打算明天去西区骗哪家洗衣房小寡妇的嫁妆吧？瞧你这阴沉矮个儿样，穿得再齐整也藏不住东区味儿！",
+      "next": "L07_S05_N008",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S05_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我骗谁也不用你老莫斯操心，说不定是去给书商老爷当临时抄写员呢。两先令六便士，连押带租外加鞋油和那条暗灰旧领结，成交我就掏银子；不成交我转头去街尾找瘸腿犹太人！",
+      "next": "L07_S05_N009",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L07_S05_N009",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "旧货贩子老莫斯",
+      "text": "行行行，算你小子狠，抠门抠到骨头缝里了！拿去拿去，这把歪骨破黑伞、半盒牛脂黑鞋油，还有这条没磨破边的旧领结。丑话说前头，后天晚上见不到伞，押金一分不退！",
+      "next": "L07_S05_N010",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S05_N010",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "放心，伞要是丢了算我的。你这儿有干净点的碎棉布没有？撕一块给我擦鞋用，别连块破布头都要算钱。",
+      "next": "L07_S05_N011",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S05_N011",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "旧货贩子老莫斯",
+      "text": "喏，桌角那块旧亚麻抹布拿去吧！真不知道你这连左手都使不上劲的倒霉蛋，费这么大劲擦鞋打领结是去给谁奔丧。慢走不送啊，克劳“先生”！",
+      "next": "L07_S05_N011A",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S05_N011A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "对了老莫斯，你顺手借我那把硬毛小刷子用两下。我这顶灰软呢帽沿沾了不少威斯敏斯特的煤灰，总得刷干净点才好出门见人。",
+      "next": "L07_S05_N011B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S05_N011B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "旧货贩子老莫斯",
+      "text": "嘿！戴着顶磨白了边的破软呢帽，攥着把歪骨黑伞，再把开裂的廉价皮鞋擦得锃亮……克劳，你这身行头活脱脱就是刚从破产法院里滚出来的落魄抄写员！拿去刷吧，别把毛刷秃了！",
+      "next": "L07_S05_N011C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S05_N011C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "落魄抄写员？哈哈，老莫斯你这张臭嘴难得说句中听的。我要的，可不就是这副寒酸却守礼的体面架子吗？谢了，后天晚上准时还伞！",
+      "next": "L07_S05_N012",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L07_S05_N012",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手数出所剩不多的几个先令拍进他掌心，夹紧破黑伞，将鞋油与旧领结塞进大衣兜，转身融进白教堂冰冷的夜雾。",
+      "next": "L07_S05_N013",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S05_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "七点一刻，我回到东区三楼顶层阴冷逼仄的破租屋。刚点亮桌面半截牛油蜡烛，薄木门外便响起一阵毫不客气的砸门声。",
+      "next": "L07_S05_N014",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S05_N014",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "尖酸房东太太",
+      "text": "克劳！别以为我听不见你上楼的脚步声！这礼拜四个先令的房租拖到明晚就是最后期限，屋里少给我彻夜点蜡烛！刚才楼下还有苏格兰场巡警打听租客，你少给我惹祸！",
+      "next": "L07_S05_N015",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S05_N015",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "房东太太您息怒，我哪敢耽误您的房租？明儿白天替布卢姆斯伯里的书商抄完账单，傍晚就把四个先令一分不少送楼下去。巡警是查码头走私的，我整天安分守己，绝不给您招麻烦！",
+      "next": "L07_S05_N016",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S05_N016",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "尖酸房东太太",
+      "text": "哼，最好是老老实实抄账单！别学街口那些手脚不干净的混混，整天戴着只黑皮手套神神秘秘的。明晚六点前见不到钱，我就把你那堆破衣服全扔进雨沟里！",
+      "next": "L07_S05_N017",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S05_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一定一定，您快下楼烤火去吧，楼道里风大，别冻着您的老寒腿。",
+      "next": "L07_S05_N018",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S05_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "等脚步声远去，我反手插上门闩，拖出那双鞋头开裂的廉价黑皮鞋，拧开牛脂鞋油锡盒，刺鼻的松节油味顿时弥漫开来。",
+      "next": "L07_S05_N019",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L07_S05_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我戴着磨损黑皮手套的左手刚压上鞋面，前年挑断手筋的掌心便传来酸软僵痛，皮鞋差点滑落。我咬牙把鞋顶在桌角，靠僵硬掌根死压住鞋面，右手裹布吃力猛擦。",
+      "next": "L07_S05_N020",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L07_S05_N020",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "十分钟后，开裂的廉价皮鞋竟真被揉出一层湿亮油光。我打好暗灰旧领结、戴正破软呢帽、右手握住歪骨黑伞，站到了墙上那面裂了斜缝的小镜子前。",
+      "next": "L07_S05_N021",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L07_S05_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（对着裂镜压低嗓音，僵硬地脱帽半鞠躬）“冒昧打扰，小姐……这雨越下越大，您怀里的旧书怕是要被屋檐水打湿了。如果不嫌弃，请用这把拙劣的旧伞遮一遮吧。”",
+      "next": "L07_S05_N022",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S05_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（盯着镜中阴沉僵硬的假笑，低声咒骂）呸！太僵了！镜子里这副牵起嘴角的德行活像刚偷完墓地银烛台的守墓人，阴森得连我自己都起鸡皮疙瘩！",
+      "next": "L07_S05_N023",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L07_S05_N023",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（揉了揉发僵的脸颊，对着镜子重新调整）克劳，你个子偏矮、相貌平庸，根本演不出贵族少爷的春风得意。把那股讨好的贼笑收起来，眼睛别往人家脸上黏！",
+      "next": "L07_S05_N023A",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L07_S05_N023A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（垂下眼帘，用右手轻轻护住戴黑皮手套的残废左手，对着裂镜试探语调）“让小姐见笑了，左手前年冬天受过旧伤，一遇阴雨便僵痛难忍，只得常年戴着手套遮丑，还望别吓着您。”",
+      "next": "L07_S05_N023B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S05_N023B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（对着镜子微微颔首，低声推演）好！主动轻描淡写提一句旧伤怕冷，既合情合理地藏住了左手挑断手筋的真相，又能顺势勾起闺秀心底那点无处安放的同情心！",
+      "next": "L07_S05_N023C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L07_S05_N023C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（右手重新握紧歪骨黑伞木柄，压低嗓音练习另一句）“这家旧书店的老板总把最有趣的游记与杂谈藏在最里排书架，若非爱书之人，怕是很难翻到呢。”",
+      "next": "L07_S05_N023D",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S05_N023D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（盯着镜面裂缝轻哼一声）记住，绝不能提苏格兰场，绝不能提雷斯垂德，更不能显得你早就打听过她。一切都得像一场潮湿、体面、恰逢其时的伦敦雨夜巧合。",
+      "next": "L07_S05_C1",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L07_S05_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "对着裂了缝的小镜子，你必须敲定明天周四傍晚在布卢姆斯伯里雨巷偶遇克拉拉时，最不容易让她起戒心的“落魄体面人”演法：",
+      "next": "",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "彻底抹去讨好的假笑，练出一副克制、略带书卷气与疏离感的平淡神色——只谈旧书，绝不逾矩多看她一眼。",
+          "next": "L07_S05_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "刻意放软语调，把自己的矮小阴沉包装成“同样被世道压弯腰的同病相怜者”，用温和示弱卸下她的防备。",
+          "next": "L07_S05_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "重点排练站距与手势：右手撑伞始终保持三步礼貌距离，黑皮手套藏在伞柄阴影下，用近乎古板的维多利亚礼仪换取信任。",
+          "next": "L07_S05_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S05_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我彻底抹平嘴角油滑的弧度，让眼神沉静下来，对着裂镜微微颔首，把视线礼貌地落在镜框下方三寸。",
+      "next": "L07_S05_C1_A2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S05_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（对着镜子放轻嗓音）“请别见怪，小姐。我只是见您手边那本旧游记快被雨丝打湿了，爱书之人实在不忍。这把旧伞借您暂避，我在廊下等雨停便是。”",
+      "next": "L07_S05_C1_A3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S05_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（微微点头低语）这就对了。越是不急着凑近、只敬重书本与礼数，那只整天被父亲斥责的笼中雀，反而越会主动往我这边多看两眼。",
+      "next": "L07_S05_N026",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L07_S05_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我微微收起肩背，让眼底透出几分恰到好处的疲惫与温和，把骨子里的阴鸷藏进一层软绵绵的苦涩里。",
+      "next": "L07_S05_C1_B2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L07_S05_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（对着镜子低柔演练）“寒酸旧伞实在配不上小姐，只是这伦敦的雨总爱欺负没处躲的人。您别怕，我也不过是在书店角落偷半刻喘息的穷记账员。”",
+      "next": "L07_S05_C1_B3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S05_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（轻声冷笑）绝妙。雷斯垂德对她越是高高在上，我这副同样卑微却懂得体谅她窒息感的温和面具，就越像一剂直击心口的甜毒药。",
+      "next": "L07_S05_N026",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L07_S05_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我在逼仄地板上量出三步礼貌距离，右手撑开半边歪骨黑伞遮住戴黑皮手套的残废左手，反复练习生硬却标准的脱帽半鞠躬。",
+      "next": "L07_S05_C1_C2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S05_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（对着镜子一板一眼道）“失礼了，小姐。家父生前常教导，雨夜见淑女困于廊下而不援手，非体面人所为。请允许我将这把旧伞留在您手边。”",
+      "next": "L07_S05_C1_C3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S05_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（低声满意道）礼貌、克制、零冒犯，连她父亲最看重的“体面”二字都成了我的护身符。只要明天她接过这把伞，第一根丝线就系在她手腕上了。",
+      "next": "L07_S05_N026",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L07_S05_N026",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（对着裂镜再演练一句收尾）“不必急着归还，小姐。下周四同一时间，我还会来这家二手书店替雇主核对旧账单……如果您愿意，届时再还我便好。”",
+      "next": "L07_S05_N026A",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S05_N026A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（对着裂镜微微皱眉，再压低半度嗓音）不行，最后那句“下周四同一时间”太急了，万一让她觉得我在打探她的出行规律就糟了。换个更漫不经心的说法……",
+      "next": "L07_S05_N026B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L07_S05_N026B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（对着镜子自然地耸了耸肩）“这把伞实在不值几个钱，小姐若觉得过意不去，改日来书店时顺手寄存在掌柜处便好，我常替人来这儿淘旧账册，迟早能取回。”",
+      "next": "L07_S05_N026C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S05_N026C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（嘴角勾起一丝冰冷满意的弧度）漂亮。既给了她还伞的体面台阶，又没把时间说死，反而让她自己惦记着下回在书店碰面。这才叫放长线。",
+      "next": "L07_S05_N027",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L07_S05_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "墙角铁壳闹钟的指针咔哒挪过八点二十五分。牛油蜡烛烧到最后半寸，火苗在冷风里不安地晃动。",
+      "next": "L07_S05_N028",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S05_N028",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（对着裂镜里的自己低声核对）今天是十一月十七日周三……明天，十一月十八日，正好是周四！傍晚五点整，玛莎太太去药房抓痛风药，整整半小时空窗。",
+      "next": "L07_S05_N029",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L07_S05_N029",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "夏洛蒂在贝克街盯着我，苏格兰场三天内要搜遍码头，走私帮暗哨还在外围转悠。可我手里现在捏着两张暗牌：走私帮的素数排期黑账，以及雷斯垂德关在笼子里的女儿。",
+      "next": "L07_S05_N030",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L07_S05_N030",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "八点三十分整。我在阴冷租屋的裂镜前最后一次整平破旧领结，右手紧紧握住借来的破黑伞，低头看了一眼门边擦得乌亮的廉价皮鞋。",
+      "next": "L07_S05_N031",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S05_N031",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（吹熄残烛前低声落定）明天周四傍晚五点，布卢姆斯伯里雨巷——该请雷斯垂德家的笼中雀，尝尝第一颗温柔毒饵了。",
+      "next": "L07_S05_N032",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L07_S05_N032",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "蜡烛熄灭，青烟散进东区彻骨的寒夜。黑暗中，擦亮的廉价皮鞋与歪骨破黑伞静静立在门边，等待着明日周四傍晚那场精心排演的雨夜偶遇。",
+      "next": "",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "白教堂旧货摊 → 伦敦东区阴冷破租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

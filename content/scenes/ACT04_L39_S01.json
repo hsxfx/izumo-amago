@@ -1,0 +1,2287 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT04_L39_S01",
+  "volume_id": "ACT04_LOOP39",
+  "title": "后台暗火：三分总账与沙龙引信",
+  "source_file": "loop_39_v2_fixed.json",
+  "source_drive_id": "1rhsB0q1kjhOmQDb6X6C_ABdi8kTaSjoZ",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L39_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+  "prev_scene": "ACT04_L38_S04",
+  "next_scene": "ACT04_L39_S02",
+  "historical_date": "1881年12月17日（星期六）09:30–11:15",
+  "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+  "bgm_id": "bgm_irene_opera_conspiracy",
+  "tooltips": [
+    {
+      "term": "三分黑料布局",
+      "category": "舆论杀局",
+      "protagonist_note": "我将从伊芙琳贴身暗袋抽出的加密总账拆为三份互不重叠的致命黑料：报业董事贴现影印本、票号空壳挤兑流言、议会金融委员离岸暗账编号。"
+    },
+    {
+      "term": "霍尔斯特德茶会",
+      "category": "上流暗线",
+      "protagonist_note": "上午十点半于歌剧院西厅举行的贵妇晨间茶会，半数金融城银行家夫人出席，是抢在午间特刊印出前制造恐慌挤兑的最佳引信。"
+    },
+    {
+      "term": "枯干的灰鸢尾",
+      "category": "暗语信物",
+      "protagonist_note": "昨晚泰晤士河四号仓库之死后，艾琳在妆台瓷瓶中保留的旧花梗，既是警示也是我和她之间的危险暗号。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L39_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十二月十七日星期六上午九点半，考文特花园的石板路浸在冷灰色的冬雾里，皇家歌剧院后门铜铃还挂着昨夜的霜露。",
+      "next": "L39_S01_SFX01",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S01_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "硬皮鞋跟踏过潮湿的货道砖缝，远处早市马车的铁箍声沉闷地散进雾墙。",
+      "next": "L39_S01_N002",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我在皇家歌剧院侧巷那扇褪漆铁门前驻足，裸露的右手按住黑色丝绸高礼帽的帽檐，目光飞快掠过对面面包店的二楼百叶窗。",
+      "next": "L39_S01_N003",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L39_S01_N003",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "凌晨一点从泰晤士河下游暗巷回来后，我只合眼了三个小时。肋骨内侧那本加密总账还带着河雾的凉意。",
+      "next": "L39_S01_N004",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L39_S01_N004",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "昨夜莫兰亲手枪毙了伊芙琳·哈蒙德，抢走空壳假匣遁逃。今天太阳升起来，朱迪丝·莫里亚蒂还没来得及清点损失，她的伦敦钱袋子就该见血了。",
+      "next": "L39_S01_N005",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L39_S01_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "戴着磨损黑皮手套的左手软软垂在风衣兜外，我只抬起裸露的右手，在铁门旁第三块凹砖上叩了两短一长。",
+      "next": "L39_S01_SFX02",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L39_S01_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "铁门内侧响起黄铜门闩轻退的咔嗒声，一股脂粉、松香与旧天鹅绒帷幕的气息扑面而来。",
+      "next": "L39_S01_N006",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S01_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "跨过门坎反手带上木门的一瞬，我单用裸露的右手摘下黑色丝绸高礼帽，稳稳挂在后台化妆室门后的铜钩上。",
+      "next": "L39_S01_N007",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S01_N007",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "暗红帷幕隔绝了街巷冷雾，壁灯把镜框边缘照得发黄。妆台上那只细颈瓷瓶里，枯干的灰鸢尾枝梗正安静地立在阴影里。",
+      "next": "L39_S01_N008",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S01_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳没有戴那顶黑羽酒红宽檐礼帽，长发松松挽在脑后，披着一件暗紫绸缎晨袍坐在镜前，指间正转动一枚火漆铜印。",
+      "next": "L39_S01_N009",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L39_S01_N009",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "九点三十二分，你比约定的时刻早了三分钟。看样子，那只从死人怀里摸出来的铁皮匣子，昨晚让你睡得很踏实？",
+      "next": "L39_S01_N010",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L39_S01_N010",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "早到三分钟，是为了确认鲍街拐角没有生面孔盯梢。艾德勒小姐，那只灰鸢尾枯了，我倒替你换了点更耐烧的柴火。",
+      "next": "L39_S01_N011",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S01_N011",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "少跟我打哑谜，克劳先生。今天一早全伦敦的码头都在传四号仓库昨夜走了水、死了个查不清来路的女人。你动静闹得可不小。",
+      "next": "L39_S01_N012",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L39_S01_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "闹得越大，苏格兰场越会替我封锁现场，莫兰上校也就越不敢回头复查尸体口袋。现在，只剩下我们两人怎么分这头死鲸的肉了。",
+      "next": "L39_S01_N012B",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S01_N012B",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "你把她最后一条干净水路都断了，昨晚那场火一烧起来，查尔斯街今早难道还没派人出来嗅味道？",
+      "next": "L39_S01_N012C",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L39_S01_N012C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "派了。我出门时，贝克街对面的煤店门口多了个假装补鞋的瘦汉子。可惜他们都在盯贝克街和四号仓库，没人料到我早上九点半会钻进皇家歌剧院。",
+      "next": "L39_S01_N013",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S01_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我走到红木长桌旁落座，把那只套着磨损黑皮手套的废手搁在膝上，单用裸露的右手从大衣内袋抽出那本硬封加密总账。",
+      "next": "L39_S01_SFX03",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S01_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "厚实的亚麻账页在桌面摊开，干燥的炭墨味与隔夜河泥的腥气瞬间混在一起。",
+      "next": "L39_S01_N014",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S01_N014",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这本总账昨晚你只匆匆扫过前三页。我回到寓所后花了两小时，按着伊芙琳的暗记，把它拆成了三份互不重叠的致命黑料。",
+      "next": "L39_S01_N015",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S01_N015",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳起身走近长桌，暗紫绸缎裙摆轻轻扫过地毯，她俯身垂眸，目光像锋利的银剪般落向桌面并排摆放的三只牛皮纸信封。",
+      "next": "L39_S01_N016",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L39_S01_N016",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "三份？你向来喜欢把一枚炸药搓成三根引信。说说看，你打算先炸哪一根？",
+      "next": "L39_S01_N017",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L39_S01_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "第一份，递给《泰晤士报》副主编——三家伦敦报业董事的受贿回执，还有他们用空头汇票非法贴现的完整影印本。",
+      "next": "L39_S01_N018",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S01_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "平时这些董事替朱迪丝压下所有东区暗账的风声，连警长递上去的追查简讯都能被他们压进废纸篓。",
+      "next": "L39_S01_N018B",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S01_N018B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "今天午间特刊一印出来，股东和读者会先扑上去撕咬这几位董事，他们为了自保，只会比谁都快地把查尔斯街撇得干干净净。",
+      "next": "L39_S01_N018C",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S01_N018C",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "那三家报社的董事名单，你核对过笔迹吗？伦巴第街的票据房可不是好糊弄的，少一枚复核暗章，副主编就不会敢往排字架上送。",
+      "next": "L39_S01_N018D",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L39_S01_N018D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我不但核对过，还把他们去年十月在贴现单背面的红墨水私戳一并影印了下来。副主编拿到手，只需派跑腿去贴现行对一眼存根就能坐实。",
+      "next": "L39_S01_N018E",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S01_N018E",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "连红墨水私戳都留着？伊芙琳替女皇管了这么多年黑账，临死前恐怕做梦都想不到自己替你攒了这么大一份嫁妆。",
+      "next": "L39_S01_N018F",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L39_S01_N018F",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "她太忠心了，所以把所有命门都缝在贴身暗袋里。可惜忠心在暗巷里最不值钱，一旦东窗事发，死人最先被翻个底朝天。",
+      "next": "L39_S01_N019",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L39_S01_N019",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "有趣。报社的笔杆子向来最怕沾上自己的脏墨水。你甚至没用她的名字，只用董事们偷贴现的账单，就废掉了她的半张嘴。",
+      "next": "L39_S01_N019B",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L39_S01_N019B",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "那第二份呢？如果还是纸面影印本，光靠《泰晤士报》副主编可吓不倒金融城里那群老狐狸。",
+      "next": "L39_S01_N020",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L39_S01_N020",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "第二份不需要纸面证据，只需要嘴皮子。我整理了法兰克福票号在伦敦的承兑缺口，正好借你歌剧院贵妇沙龙的茶杯散出去。",
+      "next": "L39_S01_N021",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S01_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "法兰克福那家老字号替她托着伦敦六成的流动现银，表面上信誉无懈可击，其实账面上有七万英镑是靠空壳提单顶着的。",
+      "next": "L39_S01_N021B",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S01_N021B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "只要贵妇们的丈夫在午饭前听到空壳承兑四个字，票据经纪人就会像惊弓之鸟一样争相挤兑。",
+      "next": "L39_S01_N022",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S01_N022",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "七万英镑的窟窿，只要有一成人在今天上午同时上门要现钱，柜台就得当场关门。你倒是把伦敦上流社会那点虚荣和怯懦算计透了。",
+      "next": "L39_S01_N022B",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L39_S01_N022B",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "那么第三只信封里，装的就是最要命的尾巴了？",
+      "next": "L39_S01_N023",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L39_S01_N023",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "第三份匿名寄往英格兰银行清算司——两位议会金融委员名下的离岸暗账编号。每一串数字都能直接咬回法兰克福票号。",
+      "next": "L39_S01_N024",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L39_S01_N024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "议会老爷平时最爱讲体面和程序，可一旦清算司顺着编号摸到海外铁路债券的贴息猫腻，谁也别想再用议会豁免权当挡箭牌。",
+      "next": "L39_S01_N024B",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S01_N024B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先斩她的喉舌，再放干她的现银，最后借帝国官署的手彻底封死她的退路。三份黑料互不重叠，抓住了哪一根都休想扯出全貌。",
+      "next": "L39_S01_N025",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S01_N025",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳没有立刻去碰那三只信封，反而轻轻挑起眉梢，指尖在桌沿轻叩了一下，目光悄无声息地滑向我压在袖口下的原件总账。",
+      "next": "L39_S01_N026",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L39_S01_N026",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "很漂亮的杀局，克劳先生。不过你漏算了一件小事——这三份黑料一旦撒出去，万一那位女皇查到源头是我，我拿什么保命？",
+      "next": "L39_S01_N026B",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_seductive"
+    },
+    {
+      "id": "L39_S01_N026B",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "她可不会讲伦敦绅士那套绅士风度。真查到皇家歌剧院头上，我连买张船票跑路的机会都没有。",
+      "next": "L39_S01_N027",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L39_S01_N027",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "来了。她根本不满足于只当一个递信的掮客，她想借着保命的名头，把总账原件扣进自己手里当筹码。",
+      "next": "L39_S01_C1",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳的目光死死钉在我的加密总账原件上。我该如何分配这三份黑料并守住手里的筹码：",
+      "next": "",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "冷笑着将原件合拢塞回内袋，直言原件只能留在死角最深的人手里，只允许她过目沙龙流言那一页。",
+          "next": "L39_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "大方撕下报业董事那页影印副联推给她，换她亲手把贵妇沙龙的挤兑流言在十一点前铺遍梅菲尔。",
+          "next": "L39_S01_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "故意示弱咳嗽一声，说我这双残废左手连原件都藏不稳，若女皇追杀起来我比她先死在暗巷里。",
+          "next": "L39_S01_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S01_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露的右手干脆地合上硬封总账，重新滑回风衣内袋，只把第二份写着票号缺口的便签推过桌中线。",
+      "next": "L39_S01_C1_A2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S01_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "原件沾着伊芙琳的血气，留在你这间香气扑鼻的后台只会招灾。你只要拿稳自己那一张牌，就足以让女皇不敢轻动你。",
+      "next": "L39_S01_C1_A3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S01_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "护食护得这么紧，真像一条把骨头埋进烂泥里的瘦狗。你真以为扣着那本原件，我就不能顺藤摸瓜猜出你的底牌？",
+      "next": "L39_S01_C1_A4",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L39_S01_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你可以猜，但猜出来的东西卖不上价钱。唯有白纸黑字的原件能让人闭嘴——而那东西，只有我活着才不会自己冒出来。",
+      "next": "L39_S01_C1_A5",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S01_C1_A5",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "嘴皮子比你那把小算盘还利索。行吧，我倒要看看你能把这块带血的骨头咬出什么响动。",
+      "next": "L39_S01_M1",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L39_S01_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露的右手抽出一张早已备好的报业董事副联，指尖一弹，纸片贴着桌面滑到艾琳手腕前。",
+      "next": "L39_S01_C1_B2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S01_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "原件我留着，这张副联归你当护身符。只要十一点前梅菲尔的贵妇们都在谈论空壳承兑，查尔斯街连反咬的空当都不会有。",
+      "next": "L39_S01_C1_B3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S01_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "肯把报社董事的名字先交出来？克劳先生，你就不怕我反手把它卖给那几位董事，顺便多赚一笔封口费？",
+      "next": "L39_S01_C1_B4",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L39_S01_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你不会。因为董事给的封口费是死钱，而等查尔斯街倒下，整个伦敦城暗市里的消息价码才刚要重新洗牌。",
+      "next": "L39_S01_C1_B5",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S01_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "这才像懂规矩的合伙人。你肯分出一半刀柄，我自然替你把刀锋磨得更亮。",
+      "next": "L39_S01_M1",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_seductive"
+    },
+    {
+      "id": "L39_S01_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我抬起裸露的右手按着胸口低咳两声，把那只套着黑皮手套的废手微微往灯影里缩了一寸，露出一副自顾不暇的寒酸相。",
+      "next": "L39_S01_C1_C2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L39_S01_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "艾德勒小姐，真要论保命，我这双废了半边的手连个杀手都挡不住。原件在我身上，她第一眼只会盯着我咬，反倒替你挡了风口。",
+      "next": "L39_S01_C1_C3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L39_S01_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "少装可怜了，昨天在暗巷里你算计莫兰和雷斯垂德的时候，可半点不像个短命鬼。你心里比谁都清楚，留着原件我才不敢翻脸。",
+      "next": "L39_S01_C1_C4",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L39_S01_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "话别说得这么绝。咱们都是靠耳朵和嘴皮子吃饭的底层人，互留一只眼睛盯着对方，反倒走得更远。",
+      "next": "L39_S01_C1_C5",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S01_C1_C5",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "行，这趟黑锅你先替我背稳。要是真漏了风，我可不会替你收尸。",
+      "next": "L39_S01_M1",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L39_S01_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳收回视线，单手拿起桌面上那张法兰克福票号承兑缺口便签，对着壁灯缓缓看了一遍，唇角的笑意忽然冷了几分。",
+      "next": "L39_S01_M1B",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L39_S01_M1B",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "克劳先生，你的算盘打得很响，但时间表上有一个致命的空档。你知道《泰晤士报》午间特刊几点才上印刷机吗？",
+      "next": "L39_S01_N028",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L39_S01_N028",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "十二点十分，首批报童在舰队街领报，十二点半铺开到金融城。",
+      "next": "L39_S01_N029",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S01_N029",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "没错。可从九点半到十二点十分，整整两个半小时。金融城里的票据经纪人不是聋子，只要《泰晤士报》排字房里走漏半点风声——",
+      "next": "L39_S01_N030",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L39_S01_N030",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "莫里亚蒂安插在交易所的暗桩就能提前五十分钟抛售不记名汇票，把黑钱全倒进大陆清算所。到时候你抓到的只剩一只空壳。",
+      "next": "L39_S01_N031",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_cornered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_cornered"
+    },
+    {
+      "id": "L39_S01_N031",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "她看得真准。我昨晚只顾着把三份黑料拆干净，却忘了排字房和经纪人之间的这五十分钟时间差。",
+      "next": "L39_S01_N032",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S01_N032",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你的意思是，贵妇沙龙的流言不能等午报见刊，必须赶在正午钟声敲响前就先把汇兑窗口堵死？",
+      "next": "L39_S01_N033",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S01_N033",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "更早一点。十点半，霍尔斯特德勋爵的包厢情妇会在歌剧院西厅举办晨间慈善茶会，半数金融城银行家的太太都在场。",
+      "next": "L39_S01_N034",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L39_S01_N034",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "我只要让侍女把一句随口闲话漏进茶杯里——说法兰克福票号的驻伦敦合伙人昨夜携金条潜逃，账面已经空了。",
+      "next": "L39_S01_N034B",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_seductive"
+    },
+    {
+      "id": "L39_S01_N034B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那位驻伦敦合伙人叫克莱因，前天刚借着患病推掉了两次交易所早会。流言只要沾上这半句真事，谁都会信以为真。",
+      "next": "L39_S01_N034C",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S01_N034C",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "真话里掺三分假，最容易让人自己吓破胆。你连人家的病假条都打听清楚了，看来昨夜在暗巷里可没白费工夫。",
+      "next": "L39_S01_N035",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L39_S01_N035",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "女人的茶话会比电报机传得更快。不用等到十一点半，银行家的夫人们就会逼着丈夫派马车去伦敦金融城抢着提现。",
+      "next": "L39_S01_N036",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S01_N036",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "这样一来，交易所自己就会乱成一锅粥。等午报真的登出来，恐慌只会叠上恐慌，谁也没有胆子在挤兑潮里替莫里亚蒂承兑那些烫手汇票。",
+      "next": "L39_S01_N036A1",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L39_S01_N036A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "记住，传话的时候绝不要提查尔斯街，也不要提朱迪丝·莫里亚蒂这个名字。只谈票号空壳，只谈克莱因失踪。",
+      "next": "L39_S01_N036A2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S01_N036A2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "明白。提了女皇的名字，大家只会以为是政敌造谣；不提她的名字，大家只会以为自己明天就要破产。人心永远只信自己的钱包。",
+      "next": "L39_S01_SFX03B",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L39_S01_SFX03B",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "走廊外忽然响起两声轻促的叩门声，隔着门板传来舞台杂役小心翼翼的询问。",
+      "next": "L39_S01_N036B",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S01_N036B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "舞台杂役",
+      "text": "艾德勒小姐，西厅慈善茶会的茶具已经备好了，霍尔斯特德勋爵夫人问您十点半能否过去唱一段小调？",
+      "next": "L39_S01_N036C",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S01_N036C",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳连眼皮都没抬，顺手将桌上的便签拢入袖口，嗓音瞬间切换成歌剧院里那种慵懒而迷人的女中音。",
+      "next": "L39_S01_N036D",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L39_S01_N036D",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "替我回复夫人，我换好披肩就过去，顺便请她帮我留个靠窗的好位置——今天的伦敦雾太重，正好需要点热闹新闻暖暖身子。",
+      "next": "L39_S01_N036E",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L39_S01_N036E",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门外脚步声轻轻远去，化妆室里的暖黄壁灯依旧静谧，刚才那一瞬的紧绷仿佛从未存在过。",
+      "next": "L39_S01_N037",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S01_N037",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "瞧见了吗？我刚替你补上了最后一道引信。现在轮到你回答我——等下午一点整座城市都乱起来，你打算躲在哪个鼠洞里数钱？",
+      "next": "L39_S01_N038",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L39_S01_N038",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我不躲。一点半，我正好要去帕尔迈尔大街走一趟。",
+      "next": "L39_S01_N039",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S01_N039",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳转动火漆铜印的指尖骤然停住，镜灯在她眸底映出一丝锐利的惊诧。",
+      "next": "L39_S01_N040",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_cornered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_cornered"
+    },
+    {
+      "id": "L39_S01_N040",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "帕尔迈尔大街？你疯了吗？你要把第三份东西亲手送到第欧根尼俱乐部那位胖爷手里？",
+      "next": "L39_S01_N041",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_cornered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_cornered"
+    },
+    {
+      "id": "L39_S01_N041",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "英格兰银行清算司查账需要三天，我等不起三天。只有迈克罗夫特·福尔摩斯能在一小时内让白厅和财政部同时签字。",
+      "next": "L39_S01_N042",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S01_N042",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "你是真不怕死，还是真把那位大人物当成了你的打手？他可不是你在苏格兰场随便哄两句就能听话的小警官。",
+      "next": "L39_S01_N042B",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L39_S01_N042B",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "你踏进那座死寂大厅的时候，连帽檐都不准戴着。他只需看你一眼，就能把你口袋里那本总账的来历猜个七七八八。",
+      "next": "L39_S01_N043",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_cornered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_cornered"
+    },
+    {
+      "id": "L39_S01_N043",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "她只猜对了一半。迈克罗夫特绝不会替我做事，但他会替大英帝国的体面和议会稳定做事。我只要把毒饵挂在帝国的鱼钩上就够了。",
+      "next": "L39_S01_C2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳敏锐地嗅出了我将借白厅之力收网的企图，眼神里既有欣赏也有一丝危险的试探。我该如何回应：",
+      "next": "",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "坦承我借的是帝国体面的势，并承诺事成后将查封令生效前两小时的空窗期情报优先卖给她。",
+          "next": "L39_S01_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷声提醒她我们现在是同一根绳上的蚂蚱，我若在第欧根尼俱乐部出了事，下一刻被灭口的就是她。",
+          "next": "L39_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "轻描淡写地带过迈克罗夫特，转而点出她刚才替我补上引信的手腕，顺势拉近两人之间的共谋默契。",
+          "next": "L39_S01_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S01_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我从不指望那位胖爷当我的打手，我卖的是议会的颜面。查封令生效前，金融城会有两个小时的混乱空窗——第一手消息我只留给你。",
+      "next": "L39_S01_C2_A2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S01_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "两个小时足够我在交易所外头转手三笔冷门空单，顺便替你盯着查尔斯街有谁想趁乱卷款溜走。",
+      "next": "L39_S01_C2_A3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L39_S01_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "聪明。赚钱的同时替我把门缝看死，这就是我喜欢和聪明女人做买卖的原因。",
+      "next": "L39_S01_C2_A4",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S01_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "这话我爱听。你越来越懂得怎么让人甘心陪你走在刀尖上了。",
+      "next": "L39_S01_M2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_seductive"
+    },
+    {
+      "id": "L39_S01_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "怕什么？我若真折在帕尔迈尔大街，他顺着报社和茶会那两条线查过来，第一个收拾的就是你这间皇家歌剧院后台。",
+      "next": "L39_S01_C2_B2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L39_S01_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "真是个令人讨厌的实话。你这人最擅长的，就是把别人拖进你的泥潭里一起呼吸。",
+      "next": "L39_S01_C2_B3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_cornered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_cornered"
+    },
+    {
+      "id": "L39_S01_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "泥潭里虽然脏，可总比被那位女皇挂在路灯上干净。咱们只要一起把她拖下来，就没有人有资格清点咱们鞋底的泥。",
+      "next": "L39_S01_C2_B4",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S01_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "算你狠。你最好真能活着走出那扇铜门，别连累我改名换姓逃去巴黎。",
+      "next": "L39_S01_M2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L39_S01_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "大人物的脑子我管不着，我只看眼前。艾德勒小姐，能把一场街头黑吃黑剪成全城贵妇的茶余闲谈，伦敦城里除你之外再没第二个。",
+      "next": "L39_S01_C2_C2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S01_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "会哄人的坏蛋可比笨蛋危险多了。刚才是谁还在把原件藏得死紧，转头就又说起漂亮话了？",
+      "next": "L39_S01_C2_C3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_seductive"
+    },
+    {
+      "id": "L39_S01_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "原件归原件，默契归默契。放眼全城，能在三分钟内替我补上五十分钟死穴的，只有你一个。",
+      "next": "L39_S01_C2_C4",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S01_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "收起你那套恭维吧，先管好自己的脖子。别让我明天只能在讣告栏里看见你的名字。",
+      "next": "L39_S01_M2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L39_S01_M2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我拿起桌上的火漆蜡条，单用裸露的右手靠近壁灯灯焰烘烤，等暗红的蜡油滴满第一只牛皮纸信封口，再稳稳按上无纹铜印。",
+      "next": "L39_S01_SFX04",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S01_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "微热的蜡油发出极轻的滋响，硬封信口迅速凝出暗沉的圆印。",
+      "next": "L39_S01_N044",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S01_N044",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳安静地立在桌旁看着我单手封信，视线忽然落在我垂在桌沿下、包着磨损黑皮手套的左手上，停顿了足足两秒。",
+      "next": "L39_S01_N045",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L39_S01_N045",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "一八七九年冬天白教堂那件事，留下的疤到现在阴雨天还疼吗？",
+      "next": "L39_S01_N046",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L39_S01_N046",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我按住铜印的右手顿了一瞬，随即面不改色地把蜡条搁回铜碟里。",
+      "next": "L39_S01_N047",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S01_N047",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "筋脉断了就废了，不会疼，只会冷。倒是艾德勒小姐，忽然问起陈年旧伤，不像你的作风。",
+      "next": "L39_S01_N048",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S01_N048",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "因为我在想，一个连自己残废左手都能藏成诱饵的男人，一旦真把朱迪丝·莫里亚蒂逼到绝境，会是个什么下场。",
+      "next": "L39_S01_N049",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L39_S01_N049",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "克劳先生，听我一句劝。今天你拔光了她的报社、票号和议会靠山，她就不再是那个坐在黑板前写方程式的女皇了。",
+      "next": "L39_S01_N050",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_cornered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_cornered"
+    },
+    {
+      "id": "L39_S01_N050",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "一旦她的羽翼被拔光，这只困兽反扑起来，第一个咬碎的喉咙，就是离她最近的人。",
+      "next": "L39_S01_N050B",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_cornered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_cornered"
+    },
+    {
+      "id": "L39_S01_N050B",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "她失去伊芙琳之后，眼里已经容不下多余的棋子了。今天这三刀落下去，她会用全部的恨意去寻找那个躲在幕后的执刀人。",
+      "next": "L39_S01_N051",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L39_S01_N051",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "离她最近的人？傍晚五点半，我就打算亲自走进查尔斯街那座公馆。她若想咬碎我的喉咙，我倒要看看她的牙口还剩几分。",
+      "next": "L39_S01_N052",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L39_S01_N052",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "化妆室的挂钟发出轻缓的齿轮咬合声，指针稳稳逼近十一点，窗外的雾光依旧阴沉如铁。",
+      "next": "L39_S01_C3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S01_C3",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳冷锐地提醒我女皇反扑的致命风险。离室前，我该如何落下最后一句定音：",
+      "next": "",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "低笑一声，说我从来不赌她会不会咬我，我只负责在她张嘴之前先抽掉她的骨头。",
+          "next": "L39_S01_C3_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "点头收下她的好意，告诉她若我今晚没能从查尔斯街走出来，歌剧院枯萎的灰鸢尾下会留给她最后一份礼物。",
+          "next": "L39_S01_C3_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "面无表情地反问她，比起担心我被咬碎，她是不是更怕女皇倒台前先顺手掀翻歌剧院。",
+          "next": "L39_S01_C3_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S01_C3_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我不赌她会不会咬我。我只负责在她张开嘴之前，把她能撑住身子的每一根骨头都一根根抽出来。",
+      "next": "L39_S01_C3_A2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L39_S01_C3_A2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "疯子。偏偏我就喜欢疯得很有条理的那一种。",
+      "next": "L39_S01_C3_A3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L39_S01_C3_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "等她连站起来都要扶着桌沿的时候，就不会有多余的力气扑过来咬人了。",
+      "next": "L39_S01_C3_A4",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S01_C3_A4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "但愿如此。要是今晚查尔斯街出了什么响动，别忘了替我留个前排座位。",
+      "next": "L39_S01_M3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L39_S01_C3_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你的提醒我记下了。要是今夜我没能活着走出查尔斯街，记住翻一翻那只灰鸢尾瓷瓶的底座——我不会亏待合伙人。",
+      "next": "L39_S01_C3_B2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S01_C3_B2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "少说这些不吉利的遗言，我可不想替你收拾烂摊子。你这人欠我的账还没结清，没资格先死。",
+      "next": "L39_S01_C3_B3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L39_S01_C3_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "能被艾德勒小姐惦记着讨债，我大概能多撑两条命。",
+      "next": "L39_S01_C3_B4",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S01_C3_B4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "少贫嘴。早点回来结账就是了。",
+      "next": "L39_S01_M3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L39_S01_C3_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "与其操心我的喉咙，艾德勒小姐不如管好后台的暗门。要是女皇真发了疯，烧掉一间歌剧院可比杀我省事多了。",
+      "next": "L39_S01_C3_C2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S01_C3_C2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "放心，真到了那一天，跑得最快的肯定是我，绝不是你。我这双鞋跟可比你那双硬皮靴利索得多。",
+      "next": "L39_S01_C3_C3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L39_S01_C3_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那就好。聪明人总该替自己留一扇不用敲就能推开的门。",
+      "next": "L39_S01_C3_C4",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S01_C3_C4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "彼此彼此。记住，别在帕尔迈尔大街说漏嘴。",
+      "next": "L39_S01_M3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L39_S01_M3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露的右手将封好的第一、第三只牛皮纸信封分别揣入大衣内外口袋，又把第二份茶会便签留在桌角。",
+      "next": "L39_S01_N053",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S01_N053",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "十一点十五分了。第一名信差现在应该已经抵达舰队街门口，剩下的交给你，艾德勒小姐。",
+      "next": "L39_S01_N054",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S01_N054",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "去吧。等午间的钟声敲响，伦敦金融城就会听见玻璃碎掉的声音。",
+      "next": "L39_S01_N055",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L39_S01_N055",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "走到门边，我单用裸露的右手从铜钩上取下黑色丝绸高礼帽，稳稳扣回发顶，轻轻按实帽檐，随后拉开暗室木门。",
+      "next": "L39_S01_SFX05",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L39_S01_SFX05",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "木门在背后合拢，考文特花园阴冷潮湿的冬雾重新裹住了我的肩领。",
+      "next": "L39_S01_N056",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S01_N056",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "报社的墨水和贵妇的舌头都已经上膛了。接下来，该去帕尔迈尔大街，请那位大人物替我扣动最后一把锁。",
+      "next": "",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "皇家歌剧院侧巷门外（室外戴帽：我gentleman_tophat）→后台密室（显式摘帽：我hatless_dark，艾琳backstage_hatless）→侧巷门外（11:15离室重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    }
+  ]
+}

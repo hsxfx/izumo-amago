@@ -1,0 +1,1648 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT04_L37_S04",
+  "volume_id": "ACT04_LOOP37",
+  "title": "雾夜出口与河畔孤灯：明夜四号仓库的死局",
+  "source_file": "loop_37_v2_fixed.json",
+  "source_drive_id": "1qYi6-G3lU4E15wVFR78qX5C2l2ziDNMQ",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L37_S04_N001",
+  "default_background": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+  "prev_scene": "ACT04_L37_S03",
+  "next_scene": "ACT04_L38_S01",
+  "historical_date": "1881年12月16日（星期五）01:15–02:00",
+  "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+  "bgm_id": "bgm_baker_street_cold_aftermath",
+  "tooltips": [
+    {
+      "term": "夏洛蒂的疑心",
+      "category": "理性裂痕",
+      "protagonist_note": "她敏锐嗅出今晚 14 分钟错位绝非偶然，仿佛有一只熟悉她习惯的手提前清扫了棋盘。"
+    },
+    {
+      "term": "泰晤士河四号仓库",
+      "category": "下一卷坐标",
+      "protagonist_note": "朱迪丝唯一信任的女心腹（泰晤士河仓库总管）明夜 23:00 验货点，验货暗码：双潮退七，灰灯落三。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L37_S04_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十二月十六日星期五凌晨一点十五分，伦敦的冬雾不仅没有散去，反而在煤气灯的惨白光晕里凝成了厚重的灰墙。",
+      "next": "L37_S04_SFX01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S04_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "远处教堂的钟声隔着湿冷的浓雾闷闷传来，一声长，一声短，像是敲在潮湿的石板路上。",
+      "next": "L37_S04_N002",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S04_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我从地铁出口的铁栅阴影里缓缓走出，全程戴着笔挺的黑色丝绸高礼帽，裸露的右手插在温暖的大衣口袋里，稳稳贴着那张硬纸残页。",
+      "next": "L37_S04_N003",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S04_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂早已等在街角那盏摇晃的煤气灯下，她同样戴着深灰猎鹿帽，双手拢在毛呢大衣里，帽檐阴影遮住了大半双锐利的灰眼睛。",
+      "next": "L37_S04_N004",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L37_S04_N004",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "比我想象的慢了五分钟，克劳先生。我还以为你在暗道里捡到了什么舍不得放下的战利品。",
+      "next": "L37_S04_N005",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L37_S04_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐说笑了，暗道里除了刺鼻的硝烟就是湿冷的煤渣。我这副身子骨经不起折腾，自然走得慢些。",
+      "next": "L37_S04_N006",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S04_N006",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "经不起折腾的人，今晚倒是选了一个绝佳的站位。既没挨到一颗流弹，又恰好能把整场围捕尽收眼底。",
+      "next": "L37_S04_N007",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L37_S04_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "底层人求活，向来只挑最安全也最清楚的角落。何况真正的猎手是小姐您，我不过是替苏格兰场指了指路标。",
+      "next": "L37_S04_N007A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S04_N007A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "路标？你知不知道雷斯垂德临上马车前跟我说什么？他说如果没有你中午递进白厅的那半页线报，今晚他们根本连煤渣专列停在哪儿都不知道。",
+      "next": "L37_S04_N007B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L37_S04_N007B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长太客气了。真正的功劳在于小姐您把那几处可疑的铁梯和转弯角度串联起来，我不过是顺手卖了个人情。",
+      "next": "L37_S04_N007C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S04_N007C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "吉迪恩，你卖人情的时候，从来都会先把自己的退路擦得一干二净。今晚雷斯垂德甚至没来得及问你，你为什么恰好出现在阿尔德盖特支线。",
+      "next": "L37_S04_N007D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L37_S04_N007D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "因为我受白厅委托盯着叛徒的尾巴，警长心知肚明，自然不需要多此一举。",
+      "next": "L37_S04_N007E",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S04_N007E",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "我刚才沿着铁梯一路走上来，闻到了两种截然不同的烟草味。一种是白厅文书常抽的廉价弗吉尼亚丝，另一种是东区码头潮湿的劣质黑叶。",
+      "next": "L37_S04_N007F",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L37_S04_N007F",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这正好说明叛徒确实是在这里接头的，福尔摩斯小姐。",
+      "next": "L37_S04_N007G",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S04_N007G",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不止如此。砖柱下方还留着一只被人踢进阴影里的空黄铜火柴盒，以及一处刚被皮鞋边缘蹭平的煤渣凹印。",
+      "next": "L37_S04_N007H",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L37_S04_N007H",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "暗道里黑灯瞎火的，十几个警员冲来冲去，踢飞个火柴盒、踩平几块煤渣再正常不过了。",
+      "next": "L37_S04_N007I",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S04_N007I",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "是啊，正常极了。正常到连你大衣下摆溅上的那几滴泥点，都刚好避开了铁梯下方最厚的那滩油水。",
+      "next": "L37_S04_N007J",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L37_S04_N007J",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我说过，我这副残废身子骨经不起摔跤，所以站得最远，泥点自然也最少。",
+      "next": "L37_S04_N008",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S04_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她没有接话，反而踩着薄霜往前迈了半步，两人的影子在潮湿的鹅卵石上骤然拉近，几乎重叠在煤气灯的边缘。",
+      "next": "L37_S04_N009",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L37_S04_N009",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "克劳，别用哄雷斯垂德的那套说辞来敷衍我。今晚那场大获全胜，干净得让人发冷。",
+      "next": "L37_S04_N010",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L37_S04_N010",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "三页海军部潜艇图纸原封不动归位，东区三处中转据点悉数捣毁。依我看，白厅的老爷们今晚该睡得很香。",
+      "next": "L37_S04_N011",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S04_N011",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "白厅可以睡得很香，但我不行。我检查了那名死士头目的怀表和信号火柴——他们的河口接应船，不早不晚，刚好错位了整整 14 分钟。",
+      "next": "L37_S04_N011A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L37_S04_N011A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "我还去问了车站的司炉工，煤渣专列过弯降速的时间是十一点十分，分秒不差。也就是说，问题出在梅菲尔那头算出来的接应时间上。",
+      "next": "L37_S04_N011B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L37_S04_N011B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "既然梅菲尔自己算错了，那不是正说明对方也会犯蠢吗？",
+      "next": "L37_S04_N011C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S04_N011C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不对。那个盘踞在暗处的女人从来不会犯这种低级算术错误。能让她那套精密算盘错位整整 14 分钟的，只有提前在她的账本里动过手脚的人。",
+      "next": "L37_S04_N011D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L37_S04_N011D",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你听过梅菲尔那位女教授做事的规矩吗？她从不留多余的变数，也从不信任侥幸。",
+      "next": "L37_S04_N011E",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L37_S04_N011E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我只听说伦敦地下有张看不见的网，至于织网的人讲什么规矩，我一个怕死的小人物哪里打听得着。",
+      "next": "L37_S04_N011F",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S04_N011F",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "少在我面前装傻，吉迪恩。你明明比谁都清楚，这张网越是精密，只要在一处关键关节上拨偏 14 分钟，整座网就会自己勒死自己。",
+      "next": "L37_S04_N011G",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L37_S04_N011G",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐这番话听着像是夸奖。可惜我连算清自己每月的房租账本都嫌头疼，哪有本事去拨动梅菲尔的钟表。",
+      "next": "L37_S04_N011H",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S04_N011H",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "房租账本？一个连自己口袋里每枚先令怎么花都算得死紧的人，恰恰最懂得在别人的账本里藏一根针。",
+      "next": "L37_S04_N011I",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L37_S04_N011I",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那小姐可得小心了，雾夜里地上碎砖多，要是真有针，可别扎伤了自己。",
+      "next": "L37_S04_N011J",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S04_N011J",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "扎伤我也不要紧。我只怕那根针最后扎回你自己的心口上，到时候，我可不会替你拔出来。",
+      "next": "L37_S04_N012",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L37_S04_N012",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "来了。她的理性就像一把在冰水里磨过的解剖刀，哪怕只沾上一点不合常理的油星，也会立刻顺着刀口刨根问底。",
+      "next": "L37_S04_N013",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S04_N013",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "整整 14 分钟，克劳。既不像是大雾误了船期，也不像是叛徒记错了暗号。仿佛有一只极熟悉我习惯的手，提前替我清扫了整张棋盘。",
+      "next": "L37_S04_N014",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L37_S04_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她微仰起头，帽檐下的目光像寒针一样死死钉在我的眼睛上，等待着我哪怕最轻微的一次眨眼或喉结滚动。",
+      "next": "L37_S04_C1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L37_S04_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂已敏锐嗅出今晚 14 分钟的精准错位绝非偶然，正以极具侵略性的目光试探我。我该如何回应这份裂痕与怀疑：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "神色坦然地把错位归因于大雾潮汐与迈克罗夫特的精算，绝口不提任何超出线人身份的细节。",
+          "next": "L37_S04_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "露出意味深长的浅笑，轻声暗示哪怕真有人在雾里提前扫过棋盘，也只是为了不让福尔摩斯小姐沾上无谓的血。",
+          "next": "L37_S04_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "反客为主地指出她袖口沾着硝烟且精神紧绷，提醒她现在该关心的是如何向华生解释这身煤灰，而非追查阴影。",
+          "next": "L37_S04_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S04_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐，您大概忘了您兄长就在第欧根尼俱乐部里坐镇。再加上今夜泰晤士河逆风起雾，潮水慢上 14 分钟有什么稀奇？",
+      "next": "L37_S04_C1_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S04_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "迈克罗夫特从不会在潮水上下这种细碎功夫，他只会算大英帝国的账本。至于你，克劳，你撒谎时右手拇指总会轻轻摩挲手杖。",
+      "next": "L37_S04_C1_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L37_S04_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这只是天冷时改不掉的小毛病罢了。既然小姐觉得我不够坦诚，下次有这种要命的差事，不妨自己去白厅讨线索。",
+      "next": "L37_S04_C1_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S04_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "好啊，我倒要看看，没有我盯着的时候，你在浓雾里还能藏多久。",
+      "next": "L37_S04_M2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L37_S04_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "就算这浓雾里真藏着一只提前清扫棋盘的手，小姐，它又伤害了您分毫吗？三页图纸回来了，而您的大衣连道口子都没划破。",
+      "next": "L37_S04_C1_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S04_C1_B2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她眼底骤然一紧，仿佛被那句轻飘飘的辩白狠狠蛰了一下，原本冷寂的呼吸瞬间乱了半拍。",
+      "next": "L37_S04_C1_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L37_S04_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你是在承认什么吗，吉迪恩？你知不知道，最让猎手感到恶心的，从来不是猎物逃走，而是有人替猎手先挑好了猎场。",
+      "next": "L37_S04_C1_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L37_S04_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我什么都没承认。我只是个怕冷的小人物，恰好希望贝克街二二一B的灯今晚能安安稳稳亮到天亮。",
+      "next": "L37_S04_M2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S04_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐，您今晚的精神绷得太紧了。看看您的右袖吧，硝烟味重得连我都闻得出，您回去打算怎么向华生医生交代？",
+      "next": "L37_S04_C1_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S04_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "琼有她自己的诊所和账本，她懂得什么时候不该多问。倒是你，你很擅长把别人递来的刀刃再推回对方手里。",
+      "next": "L37_S04_C1_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L37_S04_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我只是习惯了把账算清楚。今晚的账已经两清，小姐拿回图纸，帝国砸了据点，我也保住了这条小命。",
+      "next": "L37_S04_C1_C4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S04_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "两清？在伦敦，从来没有什么真正的两清，克劳。你欠我的那些疑惑，我迟早会一笔一笔讨回来。",
+      "next": "L37_S04_M2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L37_S04_M2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "暗巷里的风忽然加重了些，吹得街角煤气灯罩发出细微的吱呀声，昏黄光影在两人之间微微晃动。",
+      "next": "L37_S04_M2_N01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S04_M2_N01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂沉默了数秒，目光自我的领口缓缓下移，最终短暂地停驻在我那只戴着磨损黑皮手套、始终僵硬垂在身侧的左手上。",
+      "next": "L37_S04_M2_N02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L37_S04_M2_N02",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "一八七九年冬天的伤，到了十二月里一定很疼吧。可奇怪的是，每当整座城市开始流血的时候，你站得却比谁都稳。",
+      "next": "L37_S04_M2_N03",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L37_S04_M2_N03",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "人若是连痛都忍不住，早在白教堂的雪水里冻死了，哪还有机会站在这里陪福尔摩斯小姐看雾。",
+      "next": "L37_S04_M2_N03A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S04_M2_N03A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "我越来越看不透你了，克劳。最初我以为你只是只闻着烟味找活路的灰雀，后来我以为你是只会装腔作势的伪绅士。",
+      "next": "L37_S04_M2_N03B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L37_S04_M2_N03B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那现在呢？在福尔摩斯小姐眼里，我又变成了什么？",
+      "next": "L37_S04_M2_N03C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S04_M2_N03C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "现在我觉得，你站在这场大雾里，比那个躲在梅菲尔黑板后面的女人还要危险几分。",
+      "next": "L37_S04_M2_N03D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L37_S04_M2_N03D",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "对了，明天白厅大概会在早报上刊登一则毫不相干的煤矿塌方新闻，用来遮掩今晚阿尔德盖特支线的枪声。",
+      "next": "L37_S04_M2_N03E",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L37_S04_M2_N03E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "琼·华生医生大概也会在她的笔记本里，写下一个干净利落、充满荣誉感的故事吧。",
+      "next": "L37_S04_M2_N03F",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S04_M2_N03F",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "她只看得见灯照亮的地方，克劳。至于灯照不到的泥沟里究竟死了多少人、少了多少页账，只有我和你知道。",
+      "next": "L37_S04_M2_N03G",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L37_S04_M2_N03G",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "所以才需要像小姐您这样的人站在高处，替整座伦敦守住最后一盏灯。",
+      "next": "L37_S04_M2_N03H",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S04_M2_N03H",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "别把我推得那么干净，吉迪恩。自从你把那盒七分溶液递进贝克街的那天起，我的袖口早就沾上你身上的煤灰味了。",
+      "next": "L37_S04_M2_N03I",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L37_S04_M2_N03I",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "对了，雷斯垂德临走前还嘀咕，说他女儿克拉拉近来在家里越来越沉默，连他书房门锁松了半寸都没察觉。",
+      "next": "L37_S04_M2_N03J",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L37_S04_M2_N03J",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姑娘长大总会有些心事，警长整天忙着抓贼，难免疏忽了家里。",
+      "next": "L37_S04_M2_N03K",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S04_M2_N03K",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "但愿如此。不过我总觉得，最近苏格兰场档案室里少掉的几页旧抄件，和这股大雾一样让人心神不宁。",
+      "next": "L37_S04_M2_N03L",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L37_S04_M2_N03L",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐要是怀疑雷斯垂德宅邸，明早不妨自己去讨杯红茶喝。",
+      "next": "L37_S04_M2_N03M",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S04_M2_N03M",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "我会的。只是我更好奇，明晚的伦敦又会在哪一处仓库里响起不该响的警笛。",
+      "next": "L37_S04_M2_N03N",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L37_S04_M2_N03N",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那就要看东区那些老鼠，今晚被白厅砸了三处窝之后，明天还能忍住多久不动手了。",
+      "next": "L37_S04_M2_N03O",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S04_M2_N03O",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "老鼠急了会咬人，克劳。而人急了，往往会连身边最亲近的影子一起咬断。",
+      "next": "L37_S04_M2_N03P",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L37_S04_M2_N03P",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐的比喻总是这么冷冽，让人连冬天的寒风都觉得暖和了些。",
+      "next": "L37_S04_M2_N04",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S04_M2_N04",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "记住我今晚的话，克劳。无论躲在暗处拨动表针的人是谁，他最好祈祷自己永远不要失手，永远不要漏掉哪怕一根线头。",
+      "next": "L37_S04_M2_N05",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L37_S04_M2_N05",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "因为一旦被我扯住那一根线头，我可不会像白厅那样，只砸掉三处无关痛痒的仓库。",
+      "next": "L37_S04_M2_N06",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L37_S04_M2_N06",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "说完最后一句，她没有再多看我一眼，利落地按正深灰猎鹿帽，转身大步踏进浓厚的黄雾，瘦削的背影很快朝贝克街的方向隐没。",
+      "next": "L37_S04_M2_N07",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L37_S04_M2_N07",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "凌晨一点四十五分，我独自绕开主街的巡警马灯，沿着湿冷的石阶一路走到泰晤士河畔一盏孤零零的煤气灯下。",
+      "next": "L37_S04_SFX02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S04_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "漆黑的河水拍打着石砌堤岸，发出沉重而冰冷的哗啦声，雾气里混着河泥与煤焦油的咸腥气。",
+      "next": "L37_S04_M2_N08",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S04_M2_N08",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "确认四周百步之内再无第二道脚步声，我背靠着冰冷的铸铁护栏，单用裸露的右手探进右侧大衣内袋，缓缓抽出了那张硬纸残页。",
+      "next": "L37_S04_M2_N09",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S04_M2_N09",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "昏暗的琥珀色灯光洒在纸面上。残页右上角印着一枚清晰的暗紫船锚火漆印，下面用极细的钢笔字写着一行货号与交接暗码。",
+      "next": "L37_S04_M2_N10",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L37_S04_M2_N10",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "泰晤士河四号仓库。明夜十一点整。验货暗码——双潮退七，灰灯落三。",
+      "next": "L37_S04_M2_N11",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S04_M2_N11",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这就是朱迪丝·莫里亚蒂唯一信任的女心腹、那位掌管泰晤士河全线暗仓的总管亲笔签发的密令残页。连纸角都带着她惯用的苦橙干花香气。",
+      "next": "L37_S04_M2_N12",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L37_S04_M2_N12",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "今晚借帝国之手砸碎的只是外围三处中转据点，伤得了皮肉却动不了朱迪丝的根本。唯有把她唯一信任的这只左膀右臂彻底斩断，她的心防才会真正漏风。",
+      "next": "L37_S04_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S04_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露右手展开了印有泰晤士河四号仓库明夜验货暗码的密令残页。面对朱迪丝唯一信任的女心腹，我该如何落子明天夜里的死局：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "将暗码熟记于心，决定明天借克拉拉在苏格兰场的盲区悄然递出假查封令，让那位总管在官方铁网下无声灭口。",
+          "next": "L37_S04_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷笑着摩挲纸角，决意明夜亲手设局处决她并伪造成背叛灭口，让朱迪丝怀疑自己的影子也已发臭。",
+          "next": "L37_S04_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "沉静盘算斩断左膀后的连锁雪崩——没了唯一信任的仓库总管，莫里亚蒂那套精密的数学帝国将从内部开始失控。",
+          "next": "L37_S04_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S04_C2_A1",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "克拉拉那把钥匙插在雷斯垂德书房里，不用白不用。只要把四号仓库的暗码塞进苏格兰场夜班巡逻的盲区，再添一笔走私火药的假账……",
+      "next": "L37_S04_C2_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S04_C2_A2",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "明夜十一点，等那位女总管带着账本踏进仓库时，等待她的不会是接货船，而是一场连喊冤都来不及的围剿。",
+      "next": "L37_S04_C2_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L37_S04_C2_A3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手将残页折得方方正正，指腹在干燥的边缘轻轻一压，彻底记牢了每一道笔画的顿挫。",
+      "next": "L37_S04_C2_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S04_C2_A4",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "干干净净，不留我的指纹，不沾我的血。这就是体面绅士杀人最好的法子。",
+      "next": "L37_S04_M3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S04_C2_B1",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "仅仅死掉一个仓库总管还不够。我要让朱迪丝亲眼看见她最信任的心腹手里攥着背叛她的伪证，死在四号仓库冰冷的铁锚底下。",
+      "next": "L37_S04_C2_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L37_S04_C2_B2",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一个自以为算尽人心的女皇，一旦开始怀疑自己最贴身的影子，她的完美数学大厦就已经自己裂开了第一道口子。",
+      "next": "L37_S04_C2_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S04_C2_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露的右手捏住残页下端，隔着寒风将那行验货暗码反复审视了一遍，眼底最后一点属于凡人的怜悯彻底熄灭。",
+      "next": "L37_S04_C2_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L37_S04_C2_B4",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "明天夜里，我就亲手替教授斩断这只她最倚重的左膀。",
+      "next": "L37_S04_M3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S04_C2_C1",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "四号仓库不只是一座库房，它是整个莫里亚蒂帝国在伦敦水陆交接的中枢。而那位女总管，是唯一同时掌握两本暗账与暗号的人。",
+      "next": "L37_S04_C2_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S04_C2_C2",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "今晚的 14 分钟偏移已经让她的模型出现误差；只要明夜这位心腹横死，梅菲尔与东区之间的最后一条神经就会彻底断裂。",
+      "next": "L37_S04_C2_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S04_C2_C3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我望向河对岸黑沉沉的雾幕，用裸露的右手把密令残页缓缓收回贴胸的大衣内袋，戴着黑皮手套的左手依然稳稳护在肋侧。",
+      "next": "L37_S04_C2_C4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S04_C2_C4",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "数学算得出潮汐和列车速度，却永远算不出一个底层蝼蚁的耐心与歹毒。",
+      "next": "L37_S04_M3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L37_S04_M3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "凌晨两点整，河面上的雾气浓得连对岸码头的吊车剪影都彻底吞没，只有河畔那盏孤灯在风里执拗地吐着微黄的光。",
+      "next": "L37_S04_M3_N01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S04_M3_N01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露的右手把残页妥善压进怀里最干燥的内袋，再一次整了整黑色丝绸高礼帽的帽檐，转身迈向通往东区仓库的石板长街。",
+      "next": "L37_S04_M3_N02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S04_M3_N02",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "夏洛蒂在怀疑我，朱迪丝还没察觉自己已经少了一只耳朵。而明天夜里，泰晤士河四号仓库的钟声一响，这场暗局就会真正进入见骨头的阶段。",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦雾夜暗巷→地铁出口外影（全程室外戴帽：我gentleman_tophat，夏洛蒂detective_hat）→泰晤士河畔煤气灯下（01:45）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    }
+  ]
+}

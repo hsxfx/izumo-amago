@@ -1,0 +1,971 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT02_L11_S04",
+  "volume_id": "ACT02_LOOP11",
+  "title": "雨雾回廊再遇笼中雀",
+  "source_file": "loop_11_v2_fixed.json",
+  "source_drive_id": "1ucm55ILPR-ZDZsLGP0NrQGO_La_YjW9x",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L11_S04_N001",
+  "default_background": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+  "prev_scene": "ACT02_L11_S03",
+  "next_scene": "ACT02_L11_S05",
+  "historical_date": "1881年11月21日（周一） 下午15:30–17:15",
+  "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+  "bgm_id": "bgm_cloister_rain_whisper",
+  "tooltips": [
+    {
+      "term": "蕾丝束带闺秀软帽（Bonnet）",
+      "category": "帽子语言",
+      "protagonist_note": "体面人家未婚闺秀出门必戴的束带软帽，也是雷斯垂德套在女儿头上的无形枷锁。"
+    },
+    {
+      "term": "《暗夜庄园的逃亡者》与折角书签",
+      "category": "心理钩子",
+      "protagonist_note": "书只是通俗小说，管用的是“被锁在阁楼的女儿”与她现实处境的重合，用她的委屈当撬棍最省力。"
+    },
+    {
+      "term": "走廊老壁钟后的黄铜钥匙",
+      "category": "关键伏笔",
+      "protagonist_note": "克拉拉亲口透露的书房钥匙藏处。今晚按兵不动，正是把火候留到明晚让她亲手替我开门。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L11_S04_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "下午三点半，细雨夹着灰雾斜斜打在圣乔治教区教堂斑驳的石拱外廊上。相邻的旧书铺木门虚掩，屋檐水滴敲在青石板上，发出清冷单调的脆响。",
+      "next": "L11_S04_N002",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S04_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我站在石柱内侧避雨，右手捏着那本刚从旧书摊淘来的硬壳小说《暗夜庄园的逃亡者》，残废左手覆在乌木手杖铜头上，安静候着脚步声。",
+      "next": "L11_S04_N003",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S04_N003",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "昨天她在书签上只敢写周日午后的书铺时辰，可我早打听过，周一午后老女仆要去市场采买腊肉，她总有半个钟头借着归还教区善本的由头，独自溜过这条石廊。",
+      "next": "L11_S04_N004",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L11_S04_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "细碎而拘谨的皮鞋声由远及近。克拉拉撑着一把素色小伞走入回廊，头戴家规严苛的蕾丝束带闺秀软帽，将大半张苍白秀气的脸掩在帽檐阴影里。",
+      "next": "L11_S04_N005",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L11_S04_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她收起雨伞，无意间抬眸望见石柱下站着的身影，脚步骤然一顿，怀里抱着的蓝布包差点滑脱。",
+      "next": "L11_S04_N006",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_shy"
+    },
+    {
+      "id": "L11_S04_N006",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（睁大湿润的浅褐色眼眸，先盯着笔挺的黑丝绸礼帽与整洁毛呢大衣，半晌才认出帽檐下的轮廓，呼吸微乱）……克、克劳先生？您……您今天怎么穿成这样？",
+      "next": "L11_S04_N007",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_shy"
+    },
+    {
+      "id": "L11_S04_N007",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我刻意放慢动作，用右手稳稳扶住黑丝绸礼帽帽檐，照着西区绅士最规矩却略显僵硬的礼数脱帽微躬致意，随即顺势将礼帽稳稳戴回发顶，残废左手始终藏在大衣暗影里。",
+      "next": "L11_S04_N008",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S04_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（语调温和克制，带着几分刻意拿捏的矜持）午安，雷斯垂德小姐。雨雾这样大，没想到竟在教区回廊里又遇见您。莫非我换了身衣服，反而叫小姐觉得生分了？",
+      "next": "L11_S04_N009",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S04_N009",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（耳尖迅速泛起一层薄红，慌忙低头捏紧帽带下的蕾丝边，声音细得像雨丝）不、不是生分……只是前几晚在布卢姆斯伯里雨巷里，您浑身湿透，戴着那顶旧软呢帽……今天忽然见您戴起黑丝绸礼帽，我一时竟不敢认。",
+      "next": "L11_S04_N010",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_shy"
+    },
+    {
+      "id": "L11_S04_N010",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（装作略带自嘲地轻轻一叹，右手抚平大衣前襟）叫小姐见笑了。先前不过是替律所跑外勤，穿得寒酸些免得招贼；近日接了桩西区旧账整理的正经差事，东家讲究体面，我只好咬牙置办了这身行头。",
+      "next": "L11_S04_N011",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L11_S04_N011",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（悄悄抬眼打量我，眼底的震惊渐渐化作掩不住的好奇与一丝羡慕）这顶礼帽……非常衬您。您走动时的神情，比那些成天来我家客厅高谈阔论的绅士还要沉静。",
+      "next": "L11_S04_N012",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L11_S04_N012",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "瞧她那双眼睛——被关在布卢姆斯伯里红砖笼子里的金丝雀，平时见惯了父亲那副暴躁粗俗的嘴脸，突然看见一只狼狈寒鸦换了身黑羽毛、还会笨拙地行绅士礼，心弦立刻就松了半寸。",
+      "next": "L11_S04_N013",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L11_S04_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手从大衣内袋取出那本《暗夜庄园的逃亡者》，将夹在扉页里的那枚折角象牙色硬纸书签露出一角，递到她身前半尺处停住。",
+      "next": "L11_S04_N014",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S04_N014",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（语气放轻，像是在谈论一件只属于两人的小秘密）昨日匆忙，连书签都没来得及仔细道谢。我顺路在后街书铺找到了这本《暗夜庄园的逃亡者》全本，特意把您折角的那枚书签夹在第七章——不知您读到女主人公逃出阁楼那一节没有？",
+      "next": "L11_S04_N015",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S04_N015",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（听到书名与第七章，纤细指尖猛地蜷缩起来，下意识回头张望空荡荡的回廊尽头，声音发紧）您……您居然真的把那本书找齐了？要是被父亲或者管家婆看见我读这种小说，又要骂我心思浮躁、不守闺训了……",
+      "next": "L11_S04_N016",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_fear"
+    },
+    {
+      "id": "L11_S04_N016",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "就是这里。她说到“父亲”两个字时，肩膀本能地向内缩了一寸，呼吸短促发虚，连握着伞柄的指节都在泛白——那不是敬爱，是常年被关在玻璃罩里的窒息与委屈。",
+      "next": "L11_S04_N017",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L11_S04_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（没有逼近，只微微侧身替她挡住廊外斜飘进来的冷雨，声音低沉而笃定）雷斯垂德小姐，一本写给普通人消遣的旧小说，何至于叫您这样提心吊胆？难不成在令尊眼里，连翻两页故事书都算过错？",
+      "next": "L11_S04_N018",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S04_N018",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（垂下长睫，指尖无意识地摩挲着蓝布包上的针脚，苦涩地摇了摇头）父亲总说，苏格兰场警长的女儿只需安静待在客厅里刺绣、抄圣诗，绝不许打听外头的事，更不许读那些胡思乱想的闲书……",
+      "next": "L11_S04_N019",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_shy"
+    },
+    {
+      "id": "L11_S04_N019",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（声音越压越低，眼底涌起一层极淡的水汽）可这半个月来，他连我下楼倒杯温水都要盘问半天。前天晚上他在书房里发了大脾气，把茶杯都摔碎了，我不过是在门外轻声问了句要不要找医生，他就冲出来厉声斥责我多管闲事……",
+      "next": "L11_S04_N020",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_fear"
+    },
+    {
+      "id": "L11_S04_N020",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "哈！前天晚上发大脾气摔茶杯——刚好对上雷斯垂德被上峰训斥、连夜把红蜡封条案卷抱回书房的时间！这姑娘自己都不知道，她随口吐出的委屈，全是我最肥的饵料。",
+      "next": "L11_S04_N021",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L11_S04_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（顺着她的委屈极轻地叹息，目光温和却精准地锁住她的眼睛）受了委屈还不敢在家里落泪，只能趁雨天溜出来在旧书铺屋檐下喘口气……小姐，您其实比那座庄园里被锁在阁楼上的姑娘，还要辛苦得多。",
+      "next": "L11_S04_N022",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S04_N022",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（猛地一震，仰起脸看我，帽檐下的双眸微微发亮，仿佛头一回被人彻底看穿了心底最隐秘的苦楚）克劳先生……从来没有人对我说过这样的话。家里人都说我衣食无忧，不知足才是不孝……",
+      "next": "L11_S04_N023",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_shy"
+    },
+    {
+      "id": "L11_S04_N023",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（声音低缓下来，像是漫不经心地揭开一层残酷的真相）衣食无忧的瓷娃娃，摆在壁炉架上固然体面，可瓷娃娃没有喘气的权利。小姐，您有没有想过，令尊把您关得越紧、把书房门锁得越死，或许并不是为了保护您？",
+      "next": "L11_S04_N024",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L11_S04_N024",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（呼吸一滞，手指不自觉抓紧了裙摆）您……您这话是什么意思？父亲他是苏格兰场的警长，书房里锁着的，不都是些抓捕罪犯的公事吗？",
+      "next": "L11_S04_C1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_fear"
+    },
+    {
+      "id": "L11_S04_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉心底那道被严苛家规压抑已久的裂口已经张开。我不能操之过急吓跑她，必须用最顺耳的毒糖，把“书房里藏着秘密与不公”的念头精准种进她脑海：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "借《暗夜庄园的逃亡者》的情节温和点拨：世上真正见得光的公义从不怕女儿看一眼，唯独沾了污点与委屈的秘密，才需要高墙和重锁。",
+          "next": "L11_S04_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "夸赞她心思敏锐却被父亲刻意贬低，暗示雷斯垂德是在害怕聪明的女儿看穿他替权贵遮掩的旧账。",
+          "next": "L11_S04_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "亮出覆着黑羊皮手套的残废左手，半真半假地倾诉底层人被一纸锁进抽屉的案卷毁掉一生的苦楚，勾起她的同情与愧疚。",
+          "next": "L11_S04_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S04_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（用右手轻点《暗夜庄园的逃亡者》的书脊，语气像在讲一段温和的旧事）小姐还记得书里第七章吗？庄园主告诉女儿阁楼里全是脏东西，不许她靠近半步——可最后揭开真相时，里面锁着的却是一份被压了十年的冤案契约。",
+      "next": "L11_S04_C1_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S04_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（怔怔盯着我手中的书脊，唇瓣微颤）我记得……那位小姐后来才明白，父亲把她当成不懂事的孩子关起来，只是怕她知道真相后会失望……",
+      "next": "L11_S04_C1_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_shy"
+    },
+    {
+      "id": "L11_S04_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（声音低柔，却字字往她心口里钻）世上真正坦荡的公义，从不怕自己的女儿多看一眼。反倒是那些被人强压下来、连当事人自己都寝食难安的旧账与不公，才需要一层又一层的铁锁去盖住。",
+      "next": "L11_S04_C1_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L11_S04_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（脸色发白，下意识攥紧了手帕）难怪……前天夜里父亲抱着一叠厚牛皮纸袋回来时，神色慌张得像是被人追赶，连蜡封滴在地毯上都顾不得擦……",
+      "next": "L11_S04_C1_A5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_fear"
+    },
+    {
+      "id": "L11_S04_C1_A5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（眼神柔和下来，轻声安抚）嘘，别害怕。我只是心疼您明明什么都没做错，却要替那扇紧闭的书房门承受这么多冷言冷语。",
+      "next": "L11_S04_N045",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S04_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（微微俯身，目光专注得叫人移不开眼，声音诚恳而笃定）雷斯垂德小姐，您并不笨，相反，您比客厅里那些只会附和的夫人小姐都要敏锐。正因如此，令尊才更不敢让您靠近书房。",
+      "next": "L11_S04_C1_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L11_S04_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（脸颊微微发热，又带着几分不敢置信的惶惑）您……您说我敏锐？可父亲天天骂我连家务账都算不明白，只配安分嫁个老实文官……",
+      "next": "L11_S04_C1_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_shy"
+    },
+    {
+      "id": "L11_S04_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（轻轻摇头，语调带着恰到好处的愤慨）那是他们驯服聪明人的老法子——先让您觉得自己无用，您才不会去质疑书房抽屉里那些被权贵压下的不公与秘密。",
+      "next": "L11_S04_C1_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L11_S04_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（瞳孔微微收缩，像是一道冷风吹进了她紧闭多年的心房）被权贵压下的旧账……前天晚上他在书房里踱步到凌晨三点，嘴里一直在骂什么“码头”“封条”“替人顶罪”……",
+      "next": "L11_S04_C1_B5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_fear"
+    },
+    {
+      "id": "L11_S04_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（神色不动，声音放得极轻）您看，您的耳朵和心眼比谁都亮，只是家里从来没人肯听您说一句真话罢了。",
+      "next": "L11_S04_N045",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S04_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我故意将垂在身侧的残废左手微抬半寸，让那只崭新却空荡僵硬的黑羊皮手套在雨廊灰光下短暂一现，随即又克制地垂落回手杖边。",
+      "next": "L11_S04_C1_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L11_S04_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（苦笑一声，声音哑得恰如其分）小姐见过我这只废掉的左手吧？在伦敦，像我这样没有靠山的小人物，往往只因为某位大人物抽屉里压着一纸不公的旧卷宗，一辈子就再也翻不了身。",
+      "next": "L11_S04_C1_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L11_S04_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（目光落在那只黑羊皮手套上，眼眶骤然一热，满脸愧疚与心疼）克劳先生……对不起，我真笨，前几次竟没察觉您的左手受过这样重的伤……",
+      "next": "L11_S04_C1_C4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_fear"
+    },
+    {
+      "id": "L11_S04_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（大度地摇摇头，用右手将书签轻轻按平）这不怪您，小姐。我只是想起，每当一扇体面的书房门被死死锁上，门外总有些无辜的人正在雨里挨冻。您父亲脾气骤变，多半也是被那些见不得光的旧档压得喘不过气。",
+      "next": "L11_S04_C1_C5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S04_C1_C5",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（咬住下唇，原本怯懦的眼神里第一次燃起一星执拗的光）如果……如果父亲书房里真的压着伤害无辜者的不公，难道我就该一辈子装作瞎子和哑巴吗？",
+      "next": "L11_S04_N045",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_devoted"
+    },
+    {
+      "id": "L11_S04_N045",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "回廊外冷雨沙沙作响。克拉拉沉默了足足十秒，双手紧紧攥着那本我递过去的《暗夜庄园的逃亡者》，胸口剧烈起伏了两次。",
+      "next": "L11_S04_N046",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_devoted"
+    },
+    {
+      "id": "L11_S04_N046",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（鼓足平生最大的勇气抬头看我，声音压得极低，带着颤意与孤注一掷的信任）克劳先生……我不知道自己该不该说这些。可我总觉得，这世上除了您，再没有第二个人肯把我当成一个有脑子、有良心的活人看待。",
+      "next": "L11_S04_N047",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_shy"
+    },
+    {
+      "id": "L11_S04_N047",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（神情庄重而克制，右手轻按胸口微欠半身）雷斯垂德小姐，您大可放心。今日在雨廊下您说过的每一个字，都会烂在我肚子里，绝不外泄半句。",
+      "next": "L11_S04_N048",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S04_N048",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（左右瞥了眼雾气弥漫的石阶，凑近半步，几乎是以气声试探着吐露）其实……父亲今天一早就说，今晚轮到他去苏格兰场值夜，一直要到明早换班才会回家。连老女仆九点钟也会锁上厨房门回阁楼歇着……",
+      "next": "L11_S04_N049",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_fear"
+    },
+    {
+      "id": "L11_S04_N049",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "稳住，别露出半点贪婪！千万别催她，让这只小雀自己把钥匙的藏处从嘴里吐出来。",
+      "next": "L11_S04_N050",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L11_S04_N050",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（指尖发凉地抵着书封，像是交出一件沉重秘密般轻声道）他以为我从不留意家里的事，可我早就看见了——他每次锁完书房，都会把那把黄铜钥匙挂在二楼走廊老壁钟的背面暗钩上。",
+      "next": "L11_S04_N051",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_devoted"
+    },
+    {
+      "id": "L11_S04_N051",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "二楼走廊老壁钟背面暗钩上的黄铜钥匙！成了！连撬锁的动静都省了，她甚至还没意识到，自己已经亲手把父亲的咽喉递到了我的掌心里。",
+      "next": "L11_S04_N052",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L11_S04_N052",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（非但没有顺水推舟，反而立刻露出关切而凝重的神色，用右手轻轻摆了摆）小姐，千万别一时冲动！今晚您什么都不要做，也千万别去碰那把钥匙。令尊是老练刑警，哪怕纸页动过半分，他都能一眼看出破绽。",
+      "next": "L11_S04_N053",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S04_N053",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（愣了一下，眼底非但没有失落，反而涌起更深一层滚烫的信赖与依赖）您……您是在担心我会被父亲责罚吗？克劳先生，您真的处处都在替我着想……",
+      "next": "L11_S04_N054",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_shy"
+    },
+    {
+      "id": "L11_S04_N054",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（语气温柔得近乎叹息，恰到好处地埋下明晚的钩子）您的安危比任何旧账都要紧。今晚您且安心读完这本小说，把那枚折角书签收好；等我查清那几桩旧账究竟牵连多深，若真非看不可，明天傍晚我再来教区外廊听您的消息。",
+      "next": "L11_S04_N055",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L11_S04_N055",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（用力点了点头，将《暗夜庄园的逃亡者》紧紧抱在胸前，隔着蕾丝帽檐深深望了我一眼）好……我听您的，克劳先生。明天……明天下午四点，老女仆要去裁缝铺取大衣，我一定准时来这里等您！",
+      "next": "L11_S04_N056",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_devoted"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_devoted"
+    },
+    {
+      "id": "L11_S04_N056",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "远处教堂敲响了四点半的闷钟。克拉拉惊觉时辰已晚，慌忙撑开素色小伞，临走前又回头朝我羞怯而坚定地颔首致意，随即快步消失在灰雾笼罩的街角。",
+      "next": "L11_S04_N057",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_shy"
+    },
+    {
+      "id": "L11_S04_N057",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我独自立在冷雨回廊下，右手慢悠悠扶正了黑丝绸礼帽帽檐，感受着帽檐冰凉而顺滑的丝绸质感，唇角终于彻底撕开一抹森冷笑意。",
+      "next": "L11_S04_N058",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L11_S04_N058",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "今晚不急着动手——欲擒故纵一夜，让她抱着那本小说在失眠和愧疚里自己把那点叛逆心熬得滚烫。等明晚她亲手取下壁钟后的铜钥匙时，她就再也不是雷斯垂德的乖女儿，而是我吉迪恩·克劳的共犯了。",
+      "next": "L11_S04_N059",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L11_S04_N059",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "天色渐沉，煤气灯工正举着长杆沿街点亮路灯。我理了理黑羊皮左手套，踩着从容的步子，踏着暮色赶回贝克街221B复命。",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "圣乔治教区教堂雨雾外廊与旧书铺门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    }
+  ]
+}

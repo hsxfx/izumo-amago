@@ -1,0 +1,2014 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT05_L53_S03",
+  "volume_id": "ACT05_LOOP53",
+  "title": "常明灯下的死讯：幽灵与最后一道等式",
+  "source_file": "loop_53.json",
+  "source_drive_id": "1WGqO-Byv3Hrvw44EFqMYdWQ8oYaQ_DJ1",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L53_S03_N001",
+  "default_background": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+  "prev_scene": "ACT05_L53_S02",
+  "next_scene": "ACT05_L53_S04",
+  "historical_date": "1882年1月15日 星期日 23:00–23:40",
+  "location": "伦敦西郊私宅地下暗室",
+  "bgm_id": "BGM_cellar_sanctum_cello",
+  "tooltips": [
+    {
+      "term": "《海滨杂志》铅字清样",
+      "category": "出版暗线",
+      "protagonist_note": "第一批湿墨试印稿，上面的每一个字都经过华生温柔粉饰与艾琳后台封口，把朱迪丝彻底定死在瀑布之下。"
+    },
+    {
+      "term": "条件概率等式",
+      "category": "心理博弈",
+      "protagonist_note": "她不再企图推翻我的棋盘，而是亲手把自己写进门内与门外的二元世界——只有在我这片屋檐下，她才算活着的整数一。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L53_S03_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年一月十五日，夜十一点整。伦敦西郊私宅一楼密室暗门后，石阶笔直垂向温暖而潮湿的地下暗室。",
+      "next": "L53_S03_N002",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L53_S03_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手同时提稳黄铜暖灯与刚印出的第一份《海滨杂志》清样，磨损的左手黑皮手套垂在大衣缝边，没有借力半寸。",
+      "next": "L53_S03_N003",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_N003",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "铅字油墨的辛辣味混着地下煤火的暖气往鼻腔里钻。上面客厅里的炉火刚烧旺，而这底下，还关着全伦敦最聪明也最死透的那个人。",
+      "next": "L53_S03_N004",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "石阶尽头的厚橡木门虚掩着。我以肩背顶开木门，用右手将暖灯先一步探进去，昏黄光晕立刻漫过整张橡木长桌。",
+      "next": "L53_S03_N005",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝坐在长桌尽头的旧木椅上。她披着灰色羊绒披肩，黑长发未经束起地散在肩头，曾经遮住眉眼的暗紫黑纱早已化作灰烬。",
+      "next": "L53_S03_N006",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L53_S03_N006",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "你比平日晚了七分钟。楼上的壁炉比前几天旺，顺着通风砖缝飘下来的松木烟味也更浓了。",
+      "next": "L53_S03_N007",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "看来即使没有怀表和窗户，莫里亚蒂教授还是能把伦敦西郊的风向和时间算得八九不离十。",
+      "next": "L53_S03_N008",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L53_S03_N008",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "叫我朱迪丝就好。那个姓氏在瑞士的瀑雾里就已经跌下悬崖了，况且我听见了你脚步里多出的一点重量——纸张摩擦袖口的声音。",
+      "next": "L53_S03_N009",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L53_S03_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "耳朵比以前更灵了，也可能是这地下太安静，连煤油灯芯吸油的微响都能数得清。你刚才在听楼上的动静？",
+      "next": "L53_S03_N010",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_N010",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "我听见了艾琳的高跟鞋，克拉拉轻得像猫的步子，还有华生医生把茶杯放偏半寸的轻碰。至于夏洛蒂，她连脚步声都不肯给这栋屋子。",
+      "next": "L53_S03_N011",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "她一向赤脚踩在地毯上烤火。只有你在底下，还得穿这双羊呢软鞋防潮。",
+      "next": "L53_S03_N012",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L53_S03_N012",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "我已经不觉得冷了。你上礼拜让人换了干燥的松木炭，又把那盏常明油灯移近了三寸。这比瑞士的悬崖暖和太多。",
+      "next": "L53_S03_E01",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L53_S03_E01",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上礼拜老管家来添煤的时候，问我地下这间暖室是不是新辟的藏酒窖。我告诉他，里头存的是整座伦敦城最值钱的陈酿。",
+      "next": "L53_S03_E02",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_E02",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "你倒是挺会给幽灵取名字。要是老管家知道这酒窖里坐着个本该葬身瑞士悬崖的通缉犯，手里的煤铲大概会直接掉在地上。",
+      "next": "L53_S03_E03",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L53_S03_E03",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "他拿的是我双倍的月薪，只管低头干活，从来不多问门后面锁着什么。这正是伦敦西郊比东区好用的地方——钱买来的沉默比刀子更稳。",
+      "next": "L53_S03_E04",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L53_S03_E04",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "钱买来的沉默总有过期的一天。真正不会背叛你的，只有共同攥在手里的罪证，以及再也回不到阳光下的同伴。",
+      "next": "L53_S03_N013",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我将暖灯稳稳放在桌角，再用右手把折好的《海滨杂志》铅字清样摊平，推向那盏常明油灯最亮的圆圈中央。",
+      "next": "L53_S03_N014",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_N014",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "琼在贝克街二二一号B刚签完终稿，皇家歌剧院后台也已经把出版商和苏格兰场的嘴同时封死了。这是头一批湿墨清样，我先给你过目。",
+      "next": "L53_S03_N015",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_N015",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一八七九年冬天白教堂的冷刀断了我左手的筋脉，那时候我只求不被吊死在雨巷。谁能想到三年后，我会用这只完好的右手把帝国女皇的讣告推到她眼前。",
+      "next": "L53_S03_N016",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L53_S03_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "常明暖灯下，散落长发的朱迪丝垂眸望着印有自己死讯的铅字清样，桌面炭笔与微光映出彻底卸下王冠的宁静与破碎。",
+      "next": "L53_S03_N017",
+      "background": "CG_05_02_cellar_shattered_queen",
+      "background_path": "res://assets/cgs/CG_05_02_cellar_shattered_queen.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L53_S03_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她没有抬眼怒视，也没有撕碎纸页。修长微凉的指尖轻轻停在那行粗黑铅字标题上——莫里亚蒂教授葬身莱辛巴赫瀑布。",
+      "next": "L53_S03_N018",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_N018",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "排版的铜版字体很工整，墨色比《泰晤士报》更浓一些。华生医生的文笔确实温柔，连写到我跌进漩涡时，都替我留了几分体面。",
+      "next": "L53_S03_N019",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_N019",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你就不打算挑出几个错处？比如这上面根本没提泰晤士河地下暗渠，也没提被调包的瑞士金库密钥。",
+      "next": "L53_S03_N020",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L53_S03_N020",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "为什么要挑错？在民众眼里，世界只需要一条笔直的因果线——善的侦探与恶的教授同归于尽。至于泥浆里的鼠洞，本就不该印在书页上。",
+      "next": "L53_S03_N021",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L53_S03_N021",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "你看这一段，她把我形容成伦敦犯罪网中央那只冷酷的蜘蛛，用精致的数学丝线操纵整座城市。读起来倒像一篇不错的悼词。",
+      "next": "L53_S03_N022",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "琼毕竟是拿手术刀和笔杆子吃饭的体面人，她不懂怎么写一只在暗巷里爬出来的耗子，所以只能把所有的阴影全算到你头上。",
+      "next": "L53_S03_E05",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L53_S03_E05",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "你还记得夏洛蒂在莱辛巴赫瀑布边说的最后一句话吗？她说她终于明白，自己算尽了我的步子，却算漏了送我们上山的那个向导。",
+      "next": "L53_S03_E06",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_E06",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "她嘴上总爱逞强。其实早在泰晤士河暗渠那晚，我就已经把你留在瑞士的退路钥匙换成了废铜。她只是在悬崖边替我演完了最后一场收网戏。",
+      "next": "L53_S03_E07",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L53_S03_E07",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "真残忍啊。你不仅毁了我，还亲手把她那套引以为傲的演绎法变成了你的幌子。世人越是歌颂她聪明绝顶，我们就越显得可笑。",
+      "next": "L53_S03_E08",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L53_S03_E08",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "可笑总比掉头死在绞刑架上强。我从白教堂的泥沟里爬上来，从来没指望别人把我写成高尚的绅士。我要的只是活下去，顺便把你们都留在我身边。",
+      "next": "L53_S03_N023",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L53_S03_N023",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "最讽刺的是，从前我把伦敦当成一张可以精确配平的矩阵，却忘了把一只戴黑皮手套的手算进误差项里。",
+      "next": "L53_S03_N024",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L53_S03_N024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "如果你真把我算进去了，现在坐在这张木椅上盯着灯芯发呆的，就是我了。不过我这人没那么高雅，赢了就喜欢把战利品锁在看得见的地方。",
+      "next": "L53_S03_N025",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L53_S03_N025",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "其实在瀑布前夜，我就觉得沙龙里那块黑板的数字不对劲。可那时候我唯一信任的助手已经死了，我只能逼自己相信模型还是完美的。",
+      "next": "L53_S03_N026",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L53_S03_N026",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一个聪明人最致命的毛病，就是宁愿相信自己算错了小数点，也不肯承认身边的走狗早把你的账本翻烂了。",
+      "next": "L53_S03_N027",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L53_S03_N027",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "你说得对。我把整座帝国的重量压在几条公式上，你却只用一只残废的手和几封假信，就让整张蛛网从正中央塌了下来。",
+      "next": "L53_S03_N028",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L53_S03_N028",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "不过，你给这间暗室添了第三床毛毯，每天傍晚还会换一次新鲜煤块。这不像是对待战利品，更像是怕一只折了翅的鸟冻死在屋檐下。",
+      "next": "L53_S03_N029",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_N029",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "她的声音平得像一潭死水，可每一个字却直往我脊梁骨里钻。裂隙低语甚至不用费力去嗅——那面高不可攀的心之壁早已塌成了平地，只剩她在灰烬里抬头看我。",
+      "next": "L53_S03_N030",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L53_S03_N030",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "死人不会替我复核暗网的账目，也不会在这盏灯底下安静听我说话。只要外面还印着你葬身瀑布，你留在伦敦就比死在瑞士有用得多。",
+      "next": "L53_S03_N031",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L53_S03_N031",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "有用就好。我已经不再害怕听见你算计的语气了……比起外面那个要把我抹除干净的世界，至少你的算盘里，还给朱迪丝留了一格位置。",
+      "next": "L53_S03_F01",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L53_S03_F01",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "其实前几天夜里，我曾顺着通风道闻到过一点淡淡的松木烟香，还有琼带来的医用酒精味。你把她们都照顾得挺好。",
+      "next": "L53_S03_F02",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L53_S03_F02",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "照顾得再好，也不过是怕她们哪天冷醒了，想起自己本来不必困在这栋宅子里。",
+      "next": "L53_S03_F03",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_F03",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "她们不会走的。夏洛蒂离了你就熬不过烟瘾的寒意，琼背着篡改手稿的罪名，艾琳贪恋这场大戏，克拉拉早就把你当成了唯一的光。",
+      "next": "L53_S03_F04",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_F04",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那你呢，朱迪丝？你既不吸食烟土，也不欠谁的诊所名声，你凭什么笃定自己不会走？",
+      "next": "L53_S03_F05",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L53_S03_F05",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "因为我的名字已经印在死亡名单的第一行了。而全伦敦唯一愿意叫我朱迪丝的人，正站在这盏暖灯对面看着我。",
+      "next": "L53_S03_F06",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L53_S03_F06",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "记住了，只要你还愿意留在这个名字底下，楼下这盏灯就永远不会断油。",
+      "next": "L53_S03_N032",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L53_S03_N032",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那份位置可不好占。苏格兰场的档案明天一早就会封库，迈克罗夫特的第欧根尼俱乐部也会在白厅签字结案，从今往后没人会再来找你。",
+      "next": "L53_S03_N033",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_N033",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "连莫兰上校也会信吗？他曾是我手里最稳的那把猎枪，就算怀疑，也该在瑞士山脚多蹲上两个月。",
+      "next": "L53_S03_N034",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L53_S03_N034",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "他只会把枪口对准空气发疯。艾琳已经在歌剧院后台放出了你在瑞士彻底粉身碎骨的风声，克拉拉也把警方派往多佛港的协查令压在了废纸篓里。",
+      "next": "L53_S03_N035",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L53_S03_N035",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "等明年春天，伦敦街头连莫里亚蒂教授这个名字，都不会再被第二个人认真提起。瑞士那几笔不记名金库的款子，也已经换成了我的户头。",
+      "next": "L53_S03_N036",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_N036",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "真干净。干净得像是有人用湿海绵擦掉了整块黑板，连我留在欧洲大陆的最后一道粉笔痕都抹平了。",
+      "next": "L53_S03_E09",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_E09",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "我的女助手死在雨夜的那天，我曾经怀疑过伦敦是不是出了一个比迈克罗夫特更危险的影子。可我查遍了议会和银行，就是没往下水道里看一眼。",
+      "next": "L53_S03_E10",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L53_S03_E10",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "因为你们这些站在高处的人，从来只盯着同一高度的对手。一只左手废了、衣领磨破的小老鼠从脚边溜过去，你们连踩一脚都嫌脏了鞋底。",
+      "next": "L53_S03_E11",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_E11",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "现在这只鞋底踩碎了我的帝国。说出来你可能不信，输给你这样一个人，反倒比死在夏洛蒂手里更容易让我死心。",
+      "next": "L53_S03_E12",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L53_S03_E12",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "死心就好。至少死心之后，你不用再在深夜里醒来，一遍遍复盘到底哪一步走错了。因为从头到尾，错的只有你太相信规则。",
+      "next": "L53_S03_N037",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L53_S03_N037",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "我曾经以为，失去那顶暗紫黑纱礼帽会是比死亡更难堪的羞辱。可真正摘下来之后才发现，原来没有帽檐遮挡，反而看得更清楚。",
+      "next": "L53_S03_N038",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L53_S03_N038",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "看清楚什么了？看清楚你面前站的不是什么英雄，只是个怕死贪财、连左手都抓不住杯柄的底层恶棍？",
+      "next": "L53_S03_N039",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L53_S03_N039",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "看清楚只有这个恶棍，在全世界都迫不及待把我写进讣告的时候，还愿意提着一盏暖灯走下石阶。",
+      "next": "L53_S03_C01",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L53_S03_C01",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "面对静静读完死讯的朱迪丝，我打算如何剥开她最后一层理性防线？",
+      "next": "",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "用右手把炭笔推到她手边，逼她亲手算出自己在伦敦还剩几分活路。",
+          "next": "L53_S03_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "端起温热的红茶推到她指尖，平淡告诉她迈克罗夫特与苏格兰场已为她备好墓碑。",
+          "next": "L53_S03_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L53_S03_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手从笔筒里抽出那截短炭笔，轻轻滚过湿墨清样，停在她苍白的手腕边缘。",
+      "next": "L53_S03_C1_A2",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L53_S03_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "既然你一辈子都信数学，那就自己算一次。推开这扇木门，伦敦还有几个人愿意承认你是活着的朱迪丝？",
+      "next": "L53_S03_C1_A3",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L53_S03_C1_A3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她低头望着那截粗黑炭笔，指尖微微一颤，却没有躲闪，缓慢地将炭笔拾进掌心。",
+      "next": "L53_S03_C1_A4",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L53_S03_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "白厅和俱乐部给我的权重是零，警署档案里记下的是死亡，街上的报童明天只会高喊莫里亚蒂覆灭。",
+      "next": "L53_S03_C1_A5",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L53_S03_C1_A5",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "至于我昔日的那些门徒，如果发现我既没有钱也没有武器，只会抢着把我卖给苏格兰场换赏金。",
+      "next": "L53_S03_C1_A6",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L53_S03_C1_A6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "听起来很残忍，可这反而是你这辈子最诚实的一次演算。现在你知道门外是什么气候了。",
+      "next": "L53_S03_C1_A7",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L53_S03_C1_A7",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "是的。以前我总想证明世界离不开我的公式，现在才发现，只要这盏灯还亮着，零和一的边界其实简单得可笑。",
+      "next": "L53_S03_C1_A8",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_C1_A8",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那就别再算门外了。算清楚这间地下室里谁说了算，就足够你过完下半辈子。",
+      "next": "L53_S03_M01",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手将桌边尚带余温的红茶杯推近半寸，瓷底轻擦橡木，发出一声低沉的脆响。",
+      "next": "L53_S03_C1_B2",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "喝一口吧。迈克罗夫特已经让白厅备好了一块不刻真名的石碑，苏格兰场的档案室也把你的案底永远锁进了黑箱。",
+      "next": "L53_S03_C1_B3",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L53_S03_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "他们连墓志铭都替我省下了么？真是符合大英帝国官僚体面的收尾方式，既省钱又体面。",
+      "next": "L53_S03_C1_B4",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L53_S03_C1_B4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她双手捧起茶杯，借着那一点微弱的热气暖住发凉的指节，眼底最后一点冷光渐渐融化在雾汽里。",
+      "next": "L53_S03_C1_B5",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L53_S03_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "外面已经有一座没有名字的坟墓了，那坐在这张桌子后面喝茶的我，究竟算什么呢？",
+      "next": "L53_S03_C1_B6",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_C1_B6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "算一个从坟墓里被我单独截留出来的幽灵。只要我不点头，连上帝也别想收走你。",
+      "next": "L53_S03_C1_B7",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L53_S03_C1_B7",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "真像底层赌徒说的话……可偏偏，我如今唯一能抓住的筹码，只剩你这只没戴手套的手。",
+      "next": "L53_S03_C1_B8",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L53_S03_C1_B8",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "赌徒至少知道什么时候该收手。而我从一开始，就没打算把赢来的筹码再放回牌桌。",
+      "next": "L53_S03_M01",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_M01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝垂下眼帘，用右手握住那截黑炭笔，在《海滨杂志》清样宽阔的雪白页边，一笔一划落下工整的符号。",
+      "next": "L53_S03_N040",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_N040",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "煤火在壁砖后偶尔爆出一声轻响。炭粉摩擦粗棉纸的沙沙声，在寂静的地下暗室里显得格外清晰。",
+      "next": "L53_S03_N041",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L53_S03_N041",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我俯身靠近半步，暖灯的琥珀色边缘映照出她写下的那最后一道条件等式，没有一个字流露出怨恨或逃亡的算计。",
+      "next": "L53_S03_N042",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_N042",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "看清楚了吗？若条件置于这扇门外，世人眼中的莫里亚蒂教授生存概率恒等于零——她是铅字里早已溺毙的幽灵。",
+      "next": "L53_S03_N043",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L53_S03_N043",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "可若条件限定在这片阴影屋檐之下、限定在你这盏常明灯的半径里……朱迪丝的存在概率，才是唯一的整数一。",
+      "next": "L53_S03_N044",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L53_S03_N044",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "全伦敦最有权势的数学大脑，曾经用三百个暗桩算计帝国的脉搏；如今却用一截廉价炭笔，把自己彻底折进了我给她的四面石墙里。",
+      "next": "L53_S03_N045",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L53_S03_N045",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你把自己的后半生写成一道没有退路的等式，就不怕哪天我嫌你碍事，把这盏灯也吹灭吗？",
+      "next": "L53_S03_N046",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_N046",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "如果你真想吹灭它，早在瑞士的崖边你就不会让暗网的马车截住我，更不会让我安安静静读完这份清样。",
+      "next": "L53_S03_N047",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_N047",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "况且我比任何人都清楚，你舍不得。夏洛蒂需要你当唯一的热源，华生需要你掩盖愧疚，艾琳需要你陪她演戏，而我……我是你赢下整盘棋最好的证明。",
+      "next": "L53_S03_N048",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L53_S03_N048",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "看来即使没有那顶礼帽，你的眼睛还是毒得让人发怵。没错，只要我还戴着那顶黑丝绸高帽走出这扇门，我就需要你替我看清雾里的每一个死角。",
+      "next": "L53_S03_N049",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L53_S03_N049",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "那你以后每逢月初，就把白厅和泰晤士河码头的暗账带下来。我不用知道街上发生了什么，只要看着数字，就能替你算出谁在撒谎。",
+      "next": "L53_S03_N050",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L53_S03_N050",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你就这么急着替新东家卖命？我以为你至少还会保留半个月的沉默，好让我猜猜你到底有没有彻底认输。",
+      "next": "L53_S03_N051",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L53_S03_N051",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "沉默是用来试探对手的。当你把印着我死讯的《海滨杂志》摊在桌上时，我们之间就已经没有输赢了，只剩屋檐和栖身的人。",
+      "next": "L53_S03_E13",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_E13",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "你以后真打算一直这么安静地藏在伦敦西郊？迈克罗夫特虽然签了结案文件，可他的怀疑从来不会彻底睡着。",
+      "next": "L53_S03_E14",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_E14",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "他怀疑也没用。苏格兰场没有证物，报界没有缺口，贝克街只剩下空屋和华生的手稿。帝国的影子政府再聪明，也抓不到一个不存在的幽灵。",
+      "next": "L53_S03_E15",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L53_S03_E15",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "况且，他最疼爱的妹妹已经死在了他的卷宗里。只要夏洛蒂不走出这扇门，迈克罗夫特就会永远守着他那块体面的墓碑发呆。",
+      "next": "L53_S03_E16",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L53_S03_E16",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "没错。他以为自己保住了大英帝国的秩序，却不知道整座雾都的夜晚，早就换了另一双眼睛在盯着。",
+      "next": "L53_S03_N052",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L53_S03_N052",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "以前我站得太高，总觉得风是从四面八方吹过来的，冷得连呼吸都带着铁锈味。如今退进这片地底，反而听不到那些吵闹的算计了。",
+      "next": "L53_S03_N053",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L53_S03_N053",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "说完，她轻轻将清样的白边折角抚平，连同那截磨钝的黑炭笔一起，稳稳推到了我的右手前方。",
+      "next": "L53_S03_N054",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L53_S03_N054",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "外界的那个我已经被你杀死了，现在坐在你面前的朱迪丝，连呼吸和余生都只归这盏灯管辖。名字也好，骄傲也好，全交给你保管。",
+      "next": "L53_S03_N055",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_N055",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "没有咆哮，没有哀求，也没有廉价的讨好。这是高傲女皇在心之壁彻底化为齑粉后，唯一体面而令人战栗的依附。",
+      "next": "L53_S03_C02",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_C02",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她将写满等式的清样折角推回桌沿，我该如何收下这份交托？",
+      "next": "",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "用右手按住那行炭笔等式，承诺这盏灯与她的真名永远只归这间暗室所有。",
+          "next": "L53_S03_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "flag",
+              "flag_id": "FLAG_JUDITH_CAPTIVE_CELLAR",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "提醒她即便没有礼帽与姓名，她仍是唯一能听懂我算盘声的共犯。",
+          "next": "L53_S03_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "flag",
+              "flag_id": "FLAG_JUDITH_CAPTIVE_CELLAR",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L53_S03_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手稳稳压住那行尚带炭粉气息的等式，指腹沾上一抹洗不掉的灰黑。",
+      "next": "L53_S03_C2_A2",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这份清样不会离开这幢宅子。往后全伦敦只认得瀑布下的教授，至于活着的朱迪丝，这盏灯只为你一个人亮着。",
+      "next": "L53_S03_C2_A3",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_C2_A3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她的肩线肉眼可见地松弛下来，微微俯身，苍白的前额几乎触到我右手手背的温热皮肤。",
+      "next": "L53_S03_C2_A4",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L53_S03_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "那就一言为定。不要让外面的风雪再吹进这间屋子，也不要让任何人知道，我还在这里替你数着心跳。",
+      "next": "L53_S03_C2_A5",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L53_S03_C2_A5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "放心，这栋屋子的门锁比瑞士银行的金库还要结实，而钥匙永远挂在我大衣最里面。",
+      "next": "L53_S03_C2_A6",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L53_S03_C2_A6",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "我知道。我听见它在你衣袋里轻轻撞击铜纽扣的声音了，那比任何证明都让人安心。",
+      "next": "L53_S03_M02",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手将清样轻轻折好收起，指尖却故意在那截黑炭笔上停了半息，才抬眼望进她空茫的瞳仁。",
+      "next": "L53_S03_C2_B2",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L53_S03_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "没有礼帽和王冠也没什么不好。至少在这座雾都里，往后还能听懂我算盘里每一个脏数的人，只剩你一个。",
+      "next": "L53_S03_C2_B3",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L53_S03_C2_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "那双原本沉寂如井水的眼睛里，忽然极轻地闪过一丝暖黄灯影，嘴角弧度淡得几乎像错觉。",
+      "next": "L53_S03_C2_B4",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "如果连共犯都算不上，我大概真的只剩一把骨灰了。谢谢你还愿意在黑夜里，留我替你校对这些肮脏的数字。",
+      "next": "L53_S03_C2_B5",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_shattered"
+    },
+    {
+      "id": "L53_S03_C2_B5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不必谢我。我给的每一寸庇护，从来都有对应的价码，往后你的脑子就是最好的租金。",
+      "next": "L53_S03_C2_B6",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_C2_B6",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "这笔租金我付得起。只要你别忘了每个冬天下来换一次灯油，我就永远不会欠你半分。",
+      "next": "L53_S03_M02",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L53_S03_M02",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "上去吧。楼上那四位小姐大概都在壁炉旁等你了，夏洛蒂今晚又没睡好，你该去给她一点暖气。",
+      "next": "L53_S03_N056",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_N056",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你倒是连楼上的温度都替我算好了。灯油我已经让老管家续满，待会我给你带两块黄油面包和热牛奶下来。",
+      "next": "L53_S03_N057",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L53_S03_N057",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "顺便带一册新印的《探案集》吧。我也想仔细看看，我在别人笔下究竟死得有多漂亮。",
+      "next": "L53_S03_N058",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L53_S03_N058",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "可以，不过读完别再拿炭笔在上面批注了。那本书要是流传出去半页，全伦敦的侦探迷都得跟着发疯。",
+      "next": "L53_S03_N059",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_N059",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "我向你保证。这世上的历史既然已经由华生医生写定了，我只需要安安静静待在你的注脚里。",
+      "next": "L53_S03_G01",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_G01",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哦，对了。明天早晨老管家会把一箱新到的红茶和几本旧数学手札送下来，省得你整天盯着这四面石墙数砖缝。",
+      "next": "L53_S03_G02",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_G02",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "谢谢。其实盯着砖缝也没什么不好——至少这里没有钟摆催我赶往下一场谋杀，也没有人再期待我永远无所不能。",
+      "next": "L53_S03_G03",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_hollow"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_hollow"
+    },
+    {
+      "id": "L53_S03_G03",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那你就安心做个只会替我算暗账的普通房客吧。晚安，朱迪丝。",
+      "next": "L53_S03_G04",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L53_S03_G04",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "晚安。明天见，屋檐的主人。",
+      "next": "L53_S03_N060",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_judith_captive_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_captive_hatless_calm"
+    },
+    {
+      "id": "L53_S03_N060",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手提起黄铜暖灯与写满炭笔等式的清样，转身踏上通往一楼的冷硬石阶。",
+      "next": "L53_S03_N061",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L53_S03_N061",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "厚橡木门在我身后合拢，把常明暖灯和那只折翅女皇彻底锁进了伦敦地底。而我怀里揣着的，已经是五女归位的最后一块拼图。",
+      "next": "",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦西郊私宅地下暗室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    }
+  ]
+}

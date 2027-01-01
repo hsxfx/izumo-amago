@@ -1,0 +1,888 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L08_S04",
+  "volume_id": "ACT01_LOOP08",
+  "title": "灰雾暗流：走私帮的杀机与夹击",
+  "source_file": "loop_08_v2_fixed.json",
+  "source_drive_id": "176gqf-i-lcdU9HZ6pMTN_O1j2MrX-FZO",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L08_S04_N001",
+  "default_background": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+  "prev_scene": "ACT01_L08_S03",
+  "next_scene": "ACT01_L08_S05",
+  "historical_date": "1881年11月18日 18:25–19:30",
+  "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+  "bgm_id": "bgm_thames_fog_threat",
+  "tooltips": [
+    {
+      "term": "莱姆豪斯码头悬赏与素数暗账",
+      "category": "码头暗线",
+      "protagonist_note": "“铁钩”巴克开出二十金镑悬赏追杀泄露 P-137 / P-149 / P-151 暗账与筹码的内鬼，且背后牵涉“上头的大人物”。"
+    },
+    {
+      "term": "苏格兰场双区复核告示",
+      "category": "警方危机",
+      "protagonist_note": "雷斯垂德在白教堂与克勒肯维尔张贴十金镑悬赏，锁定“矮个儿、左手不便、戴磨损黑皮手套”，明后天便要带队搜查。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L08_S04_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我搭两便士公共马车并顶雨快步赶回东区，六点二十五分折返泰晤士河岸与白教堂旧巷。冬雨化作刺骨灰雾，空气里重新浮起煤烟、腐鱼与劣质酒的酸臭。",
+      "next": "L08_S04_N002",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我挟着破黑伞压低帽檐钻进白教堂外沿暗巷，左手前年冬天挑断手筋的旧伤被江风吹得阵阵抽痛。",
+      "next": "L08_S04_N003",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L08_S04_N003",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "街角平时扎堆赌骰子的脚夫全没了影，这股死寂劲儿不对头。得找个黑市熟脸打听风声。",
+      "next": "L08_S04_N004",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L08_S04_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "刚绕过烂泥酒馆后门，熟识的黑市跑腿仔瘦猴阿尔菲正缩在煤箱后猛灌烈酒，听见脚步声猛地一哆嗦。",
+      "next": "L08_S04_N005",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N005",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦猴阿尔菲",
+      "text": "谁？！别过来，老子兜里连半个法新都没剩……呃，是你啊，克劳？你他妈走路怎么像鬼飘一样没动静，差点把老子的魂吓飞出去！",
+      "next": "L08_S04_N006",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N006",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "把你的破嗓门压低点，阿尔菲。大冷天缩在煤箱后头喝马尿似的劣质酒，连大路都不敢站，你是又偷了码头的煤块，还是欠了哪个地下赌档的印子钱？",
+      "next": "L08_S04_N007",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S04_N007",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦猴阿尔菲",
+      "text": "去你的吧！这节骨眼谁还有命偷煤块啊？克劳，你这两天是不是躲在西边哪个寡妇被窝里没出来？泰晤士河岸和白教堂早就翻天了，你还敢戴着破帽子瞎逛荡！",
+      "next": "L08_S04_N008",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "少卖关子。我这两天替西边几家当铺抄旧账，刚回东区。怎么了，难道是前天夜里哈利迪旅馆死美国阔佬的案子，把苏格兰场的条子全惹毛了？",
+      "next": "L08_S04_N009",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L08_S04_N009",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦猴阿尔菲",
+      "text": "旅馆死美国佬关咱们东区屁事！真正要人命的是莱姆豪斯三号码头那帮走私的疯狗！他们昨晚半夜把灰雀烟馆的后院翻了个底朝天，连掌柜老烟鬼的门牙都敲掉三颗！",
+      "next": "L08_S04_N010",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N010",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "莱姆豪斯三号码头砸了灰雀烟馆？我脚底猛地一凉——难道我拿走黄铜筹码的事这么快就漏了底？",
+      "next": "L08_S04_N011",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L08_S04_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "灰雀烟馆不是月月给三号码头上供吗？走私帮吃饱了撑的，半夜砸自家收货洗账的烟馆干什么？",
+      "next": "L08_S04_N012",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S04_N012",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦猴阿尔菲",
+      "text": "还不是因为里头出了吃里扒外的叛徒！码头上管账的独眼头目发了疯似的放话，说有人出卖了灰雀烟馆，不但偷走了夜船的素数暗账，还顺走了一块验货用的黄铜筹码！",
+      "next": "L08_S04_N013",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N013",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……素数暗账？验货筹码？莱姆豪斯那帮扛麻袋的糙汉子，连自己名字都写不全，还搞得懂什么素数不素数的？你别是灌了假酒听岔了吧。",
+      "next": "L08_S04_N014",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L08_S04_N014",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦猴阿尔菲",
+      "text": "我听岔个屁！今儿晌午码头帮最狠的打手“铁钩”巴克就在河岸酒馆拍着桌子骂娘，我缩在吧台边亲耳听见的！他说什么 P-137、P-149、P-151 这几趟夜船的暗账全漏了风！",
+      "next": "L08_S04_N015",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N015",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦猴阿尔菲",
+      "text": "巴克把一把刚磨得锃亮的剥皮尖刀往木桌上一插，吼着说上头的大人物动了真火，悬赏二十个金镑——活要见人，死要见尸，非把那个出卖灰雀烟馆、拿走筹码的叛徒剥皮抽筋不可！",
+      "next": "L08_S04_N015A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N015A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "等等，三号码头的夜船平时连河警都不敢碰，不就是仗着他们换船期换得勤吗？怎么丢了一块破铜牌，就急得连二十个金镑都肯往外撒？",
+      "next": "L08_S04_N015B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L08_S04_N015B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦猴阿尔菲",
+      "text": "你傻啊克劳！听酒馆里跑船的伙计说，那块编号 P-137 的黄铜筹码是三号码头对暗号的死信物，连着后面 P-149 和 P-151 两趟大货！筹码落进外人手里，整条暗线随时会被条子端了老窝！",
+      "next": "L08_S04_N015C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N015C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦猴阿尔菲",
+      "text": "巴克放了狠话，明晚涨潮前要是找不回筹码、抓不着内鬼，他们就把沃平到白教堂所有给灰雀烟馆跑过腿的穷鬼挨个拎去码头沉江！你说我能不躲煤箱后头喝闷酒吗？",
+      "next": "L08_S04_N016",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N016",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "二十个金镑！在白教堂五个先令就能买条人命，二十个金镑够整条河岸的亡命徒把地砖掀翻！而且巴克提到“上头的大人物”……这素数暗账背后水深得吓人。",
+      "next": "L08_S04_N017",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L08_S04_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "二十个金镑可真够黑道上疯一阵子的。那帮码头疯狗有没有放出话来，说那个偷筹码的叛徒长什么模样？别回头把咱们这些无辜跑腿的也当成替死鬼宰了。",
+      "next": "L08_S04_N018",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S04_N018",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦猴阿尔菲",
+      "text": "他们正满世界撒网呢！灰雀烟馆的跑堂小伙计被巴克打断了两根肋骨，只吐出说前几天有个缩头缩脑的家伙总在烟馆后门鬼混，个头偏矮、穿磨损黑斗篷，好像有一只手还不太利索……",
+      "next": "L08_S04_N019",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我死死咬住后槽牙，垂在斗篷里的残废左手掌心全是冷汗，黑皮手套黏在皮肤上像一层冷蛇皮。",
+      "next": "L08_S04_N020",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L08_S04_N020",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦猴阿尔菲",
+      "text": "哎……克劳，你刚才脸色怎么唰一下白得跟死人似的？说起来，你个头也不高，大冷天穿这件破斗篷，左手还常年戴着黑皮手套……你前几天没往灰雀烟馆后门凑吧？",
+      "next": "L08_S04_N021",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N021",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "瘦猴嘴碎又贪财，绝不能让他动拿我去换二十镑的心思。必须立刻把水搅浑，顺手掏出苏格兰场那边的动静。",
+      "next": "L08_S04_C1",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L08_S04_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "瘦猴阿尔菲正上下打量我的旧斗篷与黑手套。我必须立刻打消他的猜忌，并摸清码头帮与苏格兰场两头的搜捕范围：",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "掏出两枚铜便士拍进他手心，骂娘抱怨自己也怕被码头帮当替死鬼抓走，套问具体搜查地界",
+          "next": "L08_S04_N022",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷笑一声反将一军，谎称自己下午在西边看见码头帮暗哨鬼鬼祟祟，彻底转移他的注意力",
+          "next": "L08_S04_N024",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "装作冻得打摆子，含糊推说自己左手早废了不敢沾烟馆是非，只问街上巡警如今严不严",
+          "next": "L08_S04_N026",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N022",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手摸出两枚油污铜便士拍进阿尔菲掌心，挤出一副又丧又恼的混混腔调。",
+      "next": "L08_S04_N023",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L08_S04_N023",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "呸！我要是真偷了码头帮的筹码和暗账，还至于穷得在这儿跟你吹冷风、穿这身补丁斗篷？我脸色难看，是怕这帮不长眼的疯狗把老子当替死鬼拖进河里喂鱼！他们眼下主要盯哪几条街？",
+      "next": "L08_S04_N027",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L08_S04_N024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "省省你那点酒糟脑子吧，阿尔菲。我要是真惹了莱姆豪斯那帮杀才，早买船票滚去利物浦躲命了。我脸色沉，是因为我刚从西边回来，一路上尽撞见码头帮的生面孔在瞎转悠，心里发毛！",
+      "next": "L08_S04_N025",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L08_S04_N025",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦猴阿尔菲",
+      "text": "连西边也有他们的人在转悠？！妈呀，这帮水鬼真是疯透了！怪不得老子连河岸码头都不敢靠近半步，生怕被他们顺手拖进暗巷切了手指头问话！",
+      "next": "L08_S04_N027",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N026",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "少拿我开涮了，我这只左手前年冬天让人挑断了筋，连把菜刀都攥不稳，哪儿来的狗胆去捋灰雀烟馆的虎须？我是被这鬼雨淋透了冷得发抖。你快说，码头帮之外，街上条子这会儿严不严？",
+      "next": "L08_S04_N027",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L08_S04_N027",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦猴阿尔菲",
+      "text": "行行行，算我多嘴，你那只残废手确实干不了那种提着脑袋的买卖。看在老熟人的份上，我实打实告诉你——“铁钩”巴克眼下把三号码头、白教堂东口和河岸几家黑店全盯死了，专查落单的矮个儿生面孔。",
+      "next": "L08_S04_N028",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N028",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦猴阿尔菲",
+      "text": "可比码头帮更邪门的是苏格兰场！今天下午四点刚过，白教堂和克勒肯维尔的巡警全倾巢出动了，挨条巷子往砖墙上糊新的悬赏告示，闹得满街狗都不敢叫！",
+      "next": "L08_S04_N029",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N029",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "苏格兰场往白教堂和克勒肯维尔贴悬赏告示？他们不都忙着查那个旅馆血字案吗，怎么突然跑到咱们东区穷巷子里撒网了？",
+      "next": "L08_S04_N030",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L08_S04_N030",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦猴阿尔菲",
+      "text": "哪儿是为了什么美国阔佬啊！是为了前阵子死在克勒肯维尔雨巷里那个黑心巡警——叫哈格里夫斯的！听说苏格兰场有个姓雷的大警长发了狠，要重新复核杀警案！",
+      "next": "L08_S04_N031",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N031",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦猴阿尔菲",
+      "text": "告示上白纸黑字印着悬赏十个金镑，征集案发当晚在白教堂和克勒肯维尔一带出没的可疑矮个儿男子线索，还特意标红写了什么“磨损黑皮手套”和“旧斗篷”！",
+      "next": "L08_S04_N032",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N032",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "十个金镑归苏格兰场，二十个金镑归莱姆豪斯码头帮——我这条烂命，一夜之间在黑白两道标出了三十金镑的价码！",
+      "next": "L08_S04_N033",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L08_S04_N033",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……哈格里夫斯那黑心东西生前在东区收保护费收得最狠，死了居然还值十个金镑？苏格兰场连他背地里干的那些脏事都不查，光顾着拿东区穷鬼顶缸？",
+      "next": "L08_S04_N034",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L08_S04_N034",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦猴阿尔菲",
+      "text": "谁说不是呢！不过我在酒馆听两个喝高了的旧巡警嚼舌根，说苏格兰场内部其实也在犯嘀咕，怀疑哈格里夫斯是不是跟泰晤士码头走私帮分赃不均，才让人在雨巷里敲碎了脑袋。",
+      "next": "L08_S04_N034A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N034A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "分赃不均？这么说，苏格兰场压根也没抓着实锤，纯粹是两边瞎撞？那帮码头疯狗知道条子怀疑到他们头上了吗？",
+      "next": "L08_S04_N034B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L08_S04_N034B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦猴阿尔菲",
+      "text": "巴克那帮蠢货哪儿顾得上管条子怎么想！他们满脑子只想着把偷走 P-137 筹码的内鬼剁碎了向上头交差！两边现在都红了眼，谁挡道谁倒霉！",
+      "next": "L08_S04_N035",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N035",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦猴阿尔菲",
+      "text": "行了克劳，前头巷口巡警的皮靴声快过来了，我得钻回地窖躲酒去。看在老交情的份上劝你一句，这几天把你那只破黑手套藏严实点，别往码头和克勒肯维尔凑，免得两头挨刀！",
+      "next": "L08_S04_N036",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N036",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "瘦猴阿尔菲把酒瓶塞进破棉袄，弓着腰一溜烟扎进臭气熏天的窄巷深处。",
+      "next": "L08_S04_N037",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N037",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "七点零五分，我贴着湿冷墙根摸到白教堂与克勒肯维尔交界街角，果然在昏黄煤气灯下看见了浆糊未干的苏格兰场悬赏告示。",
+      "next": "L08_S04_N038",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N038",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我停在十步外的砖墙阴影里，远远听着告示下两名巡警和一个拾荒老汉的对话。",
+      "next": "L08_S04_N039",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L08_S04_N039",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "拾荒老汉",
+      "text": "啧啧，十个金镑哪！巡警老爷，您给念念后头那行小字，是不是抓着个矮个儿、戴旧黑手套的东区穷鬼送去白厅，就能立马领到十枚亮闪闪的金币？",
+      "next": "L08_S04_N040",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N040",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻巡警甲",
+      "text": "去去去，老家伙少发白日梦！要的是案发当晚在克勒肯维尔雨巷和灰雀烟馆附近见过嫌疑人的实证！大冷天还得挨条巷子贴这破告示，雷斯垂德警长真是把咱们往死里折腾！",
+      "next": "L08_S04_N041",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N041",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻巡警乙",
+      "text": "小点声吧你，别叫探长听见！今天早上警务委员把雷斯垂德警长叫进办公室训了个狗血淋头，说要是连自己手下巡警死在东区都抓不到凶手，苏格兰场的脸就彻底踩进泥里了。",
+      "next": "L08_S04_N042",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N042",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻巡警甲",
+      "text": "哼，哈格里夫斯自己手脚就不干净，东区谁不知道他暗地里收莱姆豪斯走私船的孝敬？依我看八成就是码头帮那群亡命徒干的，偏偏警长死盯着什么“左手不便、戴磨损黑手套的矮个男子”复核！",
+      "next": "L08_S04_N042A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N042A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻巡警乙",
+      "text": "嘘，这话在白厅可别乱嚼！格雷格森警长这几天正抢着办布里克斯顿和哈利迪旅馆那两桩美国佬命案，风头全被他占尽了。雷斯垂德警长憋着一肚子火，非要把哈格里夫斯这桩杀警案办成铁案不可！",
+      "next": "L08_S04_N042B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N042B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "拾荒老汉",
+      "text": "哎哟喂，两位老爷，这么说来，那位雷斯垂德警长是铁了心要抓个东区矮个儿回去顶罪交差啰？那十个金镑的赏钱，苏格兰场可别回头赖账呀！",
+      "next": "L08_S04_N042C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N042C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻巡警甲",
+      "text": "赖你个头！只要你提供的是真线索，能让警长把凶手送上新门监狱的绞刑架，十枚金镑一个子儿都不会少你的！少废话，赶紧滚回家去，别在告示底下碍事！",
+      "next": "L08_S04_N043",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N043",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻巡警乙",
+      "text": "少发牢骚了。雷斯垂德警长已经下了死命令，明后两天他把自家书房里那批复核卷宗整理完毕，就要亲自调人把白教堂和灰雀烟馆周边翻个底朝天。走吧，再去下个路口贴两张！",
+      "next": "L08_S04_N044",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N044",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "拾荒老汉",
+      "text": "嘿，两位老爷慢走！十个金镑啊……老头子我今儿夜里得多睁着眼，专挑矮个儿戴黑手套的穷小子盯梢啰！",
+      "next": "L08_S04_N045",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L08_S04_N045",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "巡警皮靴声远去，我背抵冰冷红砖墙，冷汗瞬间浸透贴身里衣，顺着脊梁骨一道道往下滑。",
+      "next": "L08_S04_N046",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L08_S04_N046",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "码头帮的剥皮尖刀与雷斯垂德书房里的复核卷宗正从两头夹死我！明后天就要大搜查，等克拉拉慢慢卸防远水救不了近火——回租屋，把这两头恶狼按到一块儿互咬！",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "泰晤士河岸雾巷 → 白教堂外沿与克勒肯维尔街角告示栏",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    }
+  ]
+}

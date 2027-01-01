@@ -1,0 +1,1723 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT04_L39_S04",
+  "volume_id": "ACT04_LOOP39",
+  "title": "贝克街的灯火与欧陆时刻表",
+  "source_file": "loop_39_v2_fixed.json",
+  "source_drive_id": "1rhsB0q1kjhOmQDb6X6C_ABdi8kTaSjoZ",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L39_S04_N001",
+  "default_background": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+  "prev_scene": "ACT04_L39_S03",
+  "next_scene": "ACT04_L40_S01",
+  "historical_date": "1881年12月17日（星期六）21:30–22:30",
+  "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+  "bgm_id": "bgm_221b_hearth_tension",
+  "tooltips": [
+    {
+      "term": "欧陆轮渡时刻表",
+      "category": "关键伏笔",
+      "protagonist_note": "夏洛蒂已将其与旧皮箱并排放在221B茶几上，计划在三日内主动设局引莫里亚蒂离英决战。"
+    },
+    {
+      "term": "右袖石灰粉",
+      "category": "微物线索",
+      "protagonist_note": "查尔斯街老宅门廊留下的浅灰痕迹，被夏洛蒂一眼识破，却反而被我顺势化作撬动她决意的饵料。"
+    },
+    {
+      "term": "华生的道德溃堤",
+      "category": "暗线推进",
+      "protagonist_note": "明知此去海峡彼岸凶多吉少，华生仍因达特穆尔与伪造尸检报告的共犯愧疚而主动向我寻求依靠。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L39_S04_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十二月十七日星期六夜里九点半，贝克街两侧的煤气灯在湿冷雾气里晕出昏黄光圈，二二一B二楼窗帘后透着跃动的炉火。",
+      "next": "L39_S04_SFX01",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S04_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手轻轻叩响贝克街的棕漆木门，没过半分钟，楼道里便传来熟悉的急促脚步声。",
+      "next": "L39_S04_N002",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S04_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "踏上十七级咯吱作响的窄木楼梯时，我仍戴着笔挺的黑色丝绸高礼帽，黑皮手套遮掩的废左手僵硬地贴在腰侧。",
+      "next": "L39_S04_N003",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L39_S04_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "跨入温暖的二楼客厅门槛，我单用裸露的右手摘下黑色丝绸高礼帽，轻手轻脚挂在门边的黄铜衣帽钩上，微微垂下眼帘。",
+      "next": "L39_S04_N004",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S04_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "客厅墙面上钉满了今日的《泰晤士报》午间号外与泰晤士河四号仓库简报，壁炉烧得正旺，却压不住空气里紧绷的焦灼。",
+      "next": "L39_S04_N005",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S04_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂没有戴猎鹿帽，乌黑长发松散地垂在深色居家大衣肩头，眼底带着连日未眠的青影，目光却亮得像两柄薄冰手术刀。",
+      "next": "L39_S04_N006",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L39_S04_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生同样摘了圆帽，披着深灰羊毛披肩坐在壁炉旁的旧皮扶手椅上，指节无意识地绞着手帕，神色写满难以言说的焦虑。",
+      "next": "L39_S04_SFX02",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L39_S04_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "炉膛里的煤块啪地爆出一粒火星，照亮茶几一角那只已收拾好的棕色旧皮箱与欧陆轮渡时刻表。",
+      "next": "L39_S04_N007",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S04_N007",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "旧皮箱，欧陆轮渡时刻表。好一个夏洛蒂·福尔摩斯——全伦敦都在替她鼓掌，只有她自己早就嗅到了垂死野兽的腐臭，准备主动设局引敌离英。",
+      "next": "L39_S04_N008",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S04_N008",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生，您这么晚还肯过来，真是太好了。快坐到火边来吧，您大衣袖口全是雾水，今晚比昨夜还要冷得多。",
+      "next": "L39_S04_N009",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L39_S04_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生客气了。全城都在议论《泰晤士报》午间那场大挤兑，我怕你们这边刚收完网还有什么零碎杂事要跑腿，就特意绕过来看看。",
+      "next": "L39_S04_N009A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S04_N009A",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "您瞧瞧这面墙……从下午三点开始，夏洛蒂就把所有号外全钉上去了。她说只有把每张纸都摆在眼前，才不会漏掉那头毒蛇的尾巴。",
+      "next": "L39_S04_N009B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L39_S04_N009B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "墙上贴着的那张油墨字条，是泰晤士河四号仓库的简报吧？听说昨夜东侧铁门被撞破时，连煤气灯都被打碎了。",
+      "next": "L39_S04_N009C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S04_N009C",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "雷斯垂德警长中午亲自送来的。死掉的女人叫伊芙琳·哈蒙德，苏格兰场从她大衣内衬里只翻出半角沾满煤灰的空白验算纸残边，真正写着算式的那半张早在警队撞门前便不翼而飞了。",
+      "next": "L39_S04_N009D",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L39_S04_N009D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "半角沾灰的空白残边？那想必是……垫底裁剩下的废纸吧。码头那些跑船的女人，口袋里总爱塞点旧欠条和废票根。",
+      "next": "L39_S04_N009E",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L39_S04_N009E",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不，克劳。雷斯垂德只当是撕碎的废纸，可我对着侧光照了那道压痕，就知道被抽走的那半张写的是数学算式。有人在处决她的时候，故意给查尔斯街留了一封挑衅信。",
+      "next": "L39_S04_N009F",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L39_S04_N009F",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "果然还是瞒不过夏洛蒂的眼睛。幸好她不知道是谁放的那张纸条，只当是莫里亚蒂阵营内部起了咬死心腹的恶狗。",
+      "next": "L39_S04_N010",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S04_N010",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "坐吧，吉迪恩。既然你来了，顺便帮我把桌上那叠多佛尔港的潮汐简报递过来——用你的右手就好。",
+      "next": "L39_S04_N011",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L39_S04_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我刻意放缓动作，单用裸露的右手拿起那叠薄纸递到她手边，垂在膝边的黑皮手套废手连一丝多余的颤抖都没有。",
+      "next": "L39_S04_N012",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S04_N012",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "伦敦金融城今天倒是很配合。三家报业董事认罪，两位议员装病避客，迈克罗夫特甚至难得没有拖延财政部的红漆印章。",
+      "next": "L39_S04_N012A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L39_S04_N012A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "连酒馆里那些平日只会骂税官的码头工，今天下午都在传诵小姐的大名。听说雷斯垂德警长连夜把四号仓库的封条换成了双倍铜锁。",
+      "next": "L39_S04_N012B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S04_N012B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "双倍铜锁拦不住莫里亚蒂。四号仓库真正值钱的账册根本不在苏格兰场手里——伊芙琳·哈蒙德死前，早就有人把最核心的那本暗账抽走了。",
+      "next": "L39_S04_N012C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L39_S04_N012C",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "抽走了？不是苏格兰场抄走了吗？那份《泰晤士报》午间特刊上的名单又是从哪儿来的？",
+      "next": "L39_S04_N012D",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L39_S04_N012D",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "从我那位无所不知的兄长办公桌上。可迈克罗夫特也不肯告诉我他的线人是谁，只淡淡说了一句，伦敦很快就要安静下来了。",
+      "next": "L39_S04_N012E",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L39_S04_N012E",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "好一个迈克罗夫特，替我把尾巴扫得干干净净。只要这两兄妹之间还隔着一层帝国的机密雾气，谁也拼不出背后那只黑手的全貌。",
+      "next": "L39_S04_N013",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S04_N013",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "夏洛蒂，既然莫里亚蒂的资金链已经被斩断，苏格兰场也在封锁码头，我们为什么不能留在伦敦等他们落网？为什么偏偏要收拾行李？",
+      "next": "L39_S04_N014",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L39_S04_N014",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "等？华生，你把那位数学教授想得太体面了。被逼到绝境的蜘蛛不会在破网里饿死，它会顺着最细的那根丝爬下来，直接咬断我的喉咙。",
+      "next": "L39_S04_N015",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L39_S04_N015",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "只要我还在伦敦，她就能躲在暗巷、烟雾与枪手后面随时发动偷袭。三天之内，我会主动放出假线索，把她引去海峡彼岸。",
+      "next": "L39_S04_N016",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L39_S04_N016",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "可那是异国他乡……没有雷斯垂德警长，没有白厅的接应，甚至连我手里的药箱都——",
+      "next": "L39_S04_N017",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L39_S04_N017",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "正因如此，她才会跟着我上船。雪山深处的空气足够冷，也足够安静，再也没有无辜的伦敦市民会被卷进她的算式里。",
+      "next": "L39_S04_N017A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L39_S04_N017A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐，小的虽不懂大道理，可听说欧陆那边冬天封山，驿站连热汤都难找。您真打算一个人带着华生医生往那么偏僻的地方钻？",
+      "next": "L39_S04_N017B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L39_S04_N017B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "偏僻才好。越是荒凉的地方，人影就越少，莫兰上校的狙击枪就越无处藏身。只要我先把她钉死在窄道上，就轮不到她算计我了。",
+      "next": "L39_S04_N018",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L39_S04_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂忽然停住翻动时刻表的指尖，那双锐利的灰眼眸猛地抬起，精准钉在我右侧大衣袖口那一道极淡的白灰擦痕上。",
+      "next": "L39_S04_N019",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L39_S04_N019",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "好毒的眼睛。刚才在查尔斯街擦过门廊灰墙时留下的半寸石灰尘，竟然被她隔着六英尺炉火一眼抓住了。还好我早备好了说辞。",
+      "next": "L39_S04_N020",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L39_S04_N020",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "吉迪恩，你今晚是从西边绕过来的？你右侧袖口粘着梅菲尔区老建筑才常用的细腻石灰粉，还混着一股……冷透了的煤烟味。",
+      "next": "L39_S04_C1",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L39_S04_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂的鹰眼死死锁住了我袖口的灰痕，我该如何既化解她的怀疑，又亲手把她推向欧陆决战的悬崖：",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "坦然承认傍晚去了西区电报局外打探消息，顺势透露莫里亚蒂残党正在四处寻找一场不受英国律法约束的决战。",
+          "next": "L39_S04_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "反客为主地望向桌角旧皮箱与时刻表，温柔而锋利地问她：当真舍得把华生医生也拖进海峡彼岸的死局吗？",
+          "next": "L39_S04_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "苦笑着说自己在帕尔摩尔街墙根躲了一阵雾，只怕第欧根尼俱乐部的大胜反而会逼得那位女皇提前发疯。",
+          "next": "L39_S04_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S04_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐真是瞒不住半点。我傍晚确实绕去了梅菲尔区外围的电报分站，想替您听听那几家报业董事到底有没有逃去西区。",
+      "next": "L39_S04_C1_A2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L39_S04_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我在砖墙后面躲马车时蹭了一袖子灰。不过我也听见两个醉醺醺的信差说，有人开高价在找能绕开白厅监管的渡船。",
+      "next": "L39_S04_C1_A3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S04_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "绕开白厅监管……看来我的预感丝毫未偏。她已经在替自己铺最后的逃生索了。",
+      "next": "L39_S04_C1_MERGE",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L39_S04_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐眼力如炬，我傍晚确实在西区墙根躲了会儿冷风。不过比起我袖口这点灰，我更担心桌上那只已经扣上铜扣的皮箱。",
+      "next": "L39_S04_C1_B2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S04_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您执意要在三天内引她去海峡彼岸，那华生医生呢？她陪您在伦敦咽下了那么多苦水，这次难道还要跟着去雪山深处涉险？",
+      "next": "L39_S04_C1_B3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L39_S04_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生，别这么说……我已经没有退路了，从荒原那个夜里烧掉纸页开始，我和她早就拴在同一条船上了。",
+      "next": "L39_S04_C1_MERGE",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L39_S04_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我傍晚路过帕尔摩尔街旧墙外，想看看白厅马车的动静，躲雨时靠在灰墙上蹭脏了袖口，没敢提前跟您吹嘘。",
+      "next": "L39_S04_C1_C2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L39_S04_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "只是我心里一直发毛。把那位教授逼得连壁炉都烧不起了，她若是不顾一切在伦敦拉人垫背，谁能拦得住？",
+      "next": "L39_S04_C1_C3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S04_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "所以才绝不能留在伦敦。我要在她彻底发疯烧毁这座城之前，亲手把战场挪到海峡彼岸的无人荒崖去。",
+      "next": "L39_S04_C1_MERGE",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L39_S04_C1_MERGE",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂的呼吸忽然微微一滞，细长的指节猛地按住桌沿，似乎有一阵极细的失温寒意顺着疲惫的脊背爬上了肩头。",
+      "next": "L39_S04_N021",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L39_S04_N021",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "夏洛蒂！你从昨天清晨到现在只喝了两杯冷茶，脸色白得像纸一样，别再硬撑着看那些船期表了！",
+      "next": "L39_S04_N022",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L39_S04_N022",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "我没事，华生。只是……刚才那一瞬间，我忽然觉得自己好像和她一样，已经被关在一张看不见的铁网里了。",
+      "next": "L39_S04_N023",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L39_S04_N023",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "达特穆尔那一夜我亲手烧掉了不该烧的东西，今天又借迈克罗夫特的脏手封死了金融城……华生，有时候连我都分不清，我现在究竟还是不是原来的我。",
+      "next": "L39_S04_N023A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L39_S04_N023A",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "别这么折磨自己……如果那天我不拦着你，如果达特穆尔的雾没那么浓，也许我们也不会走到这一步。",
+      "next": "L39_S04_N023B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L39_S04_N023B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不，华生。你太干净了，干净得不该陪我站在这种地方。可如果连你都退开了，我就真的只剩一个人面对那面冷冰冰的镜子了。",
+      "next": "L39_S04_N023C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L39_S04_N023C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐，镜子里的影子再怎么吓人，只要炉火还亮着，就不会冷到骨头里。您和医生这么多年相互扶持，哪里会变成一个孤家寡人？",
+      "next": "L39_S04_N023D",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S04_N023D",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "听见了吗，夏洛蒂？克劳先生都这么说……哪怕前头真的只有暴风雪，我也绝不会丢下你一个人上船的。",
+      "next": "L39_S04_N023E",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L39_S04_N023E",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "……对。只要你们都在我看得见的地方，就算真要坠进深渊，我也能在合眼之前亲手拽着莫里亚蒂一起落下去。",
+      "next": "L39_S04_N024",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L39_S04_N024",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "裂痕已经深到了骨髓里。那个高高在上的理性神探，如今连炉火暖意都抓不住，只能在愧疚与执念之间一点点发冷、一点点破碎。",
+      "next": "L39_S04_N025",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S04_N025",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "夏洛蒂，别说胡话。那些脏事……也有我的一份。那份伪造的尸检报告是我亲手签的字，我们谁也不比谁干净了。",
+      "next": "L39_S04_N025A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L39_S04_N025A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，您和小姐已经救了整座伦敦了。那些见不得光的污迹，就让它留在火炉灰里吧，没必要连着您自己也烧进去。",
+      "next": "L39_S04_N025B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S04_N025B",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生……只有您还会把这说得这么轻巧。可每次我拿起钢笔想写下这一案的经过，笔尖总是抖得像在沾别人的血。",
+      "next": "L39_S04_N025C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L39_S04_N025C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "别写了，华生。等这一局真正落幕之前，一个字也别往原稿纸上落。有些真相，永远只配留在烟灰和寒雾里。",
+      "next": "L39_S04_N025D",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L39_S04_N025D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "医生，明天是星期日，街上教堂钟声一响，大家都盼着歇口气。您今晚早点睡，别再盯着壁炉熬干了眼泪。",
+      "next": "L39_S04_N026",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S04_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "炉膛里的火焰微微矮了下去，将墙面上那些《泰晤士报》号外映得忽明忽暗，像一层贴在玻璃上的旧血痂。",
+      "next": "L39_S04_N027",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S04_N027",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "吉迪恩，明天是十二月十八日，星期日。多佛尔港周一早上的渡船还有空舱位，我需要一个不起眼的脚夫先替我们去查令十字车站踩点。",
+      "next": "L39_S04_N027A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L39_S04_N027A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不要在售票窗口直接报我的真名。用贝克街旧货行的假抬头去订两张头等包厢票，再留一张三等车厢散票——我要看看谁会咬上这张饵。",
+      "next": "L39_S04_N027B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L39_S04_N027B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小的明白。假抬头订包厢，散票引蛇出洞。小姐连退路和诱饵都算到骨头缝里了，小人一定办得滴水不漏。",
+      "next": "L39_S04_N027C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S04_N027C",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "夏洛蒂，三等车厢那张散票是打算留给谁的？难道你真的指望莫里亚蒂本人亲自混在行李车厢里跟我们上船？",
+      "next": "L39_S04_N027D",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L39_S04_N027D",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不，三等票是留给莫兰上校或者他剩下的眼线的。只要有人去票务行查过那张散票，查尔斯街就会立刻知道我走的是多佛尔线。",
+      "next": "L39_S04_N027E",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L39_S04_N027E",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你是故意把猎手引到自己身后……夏洛蒂，万一火车还没驶出肯特郡，莫兰就在黑暗的隧道里开枪了呢？",
+      "next": "L39_S04_N027F",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L39_S04_N027F",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "他不会。莫里亚蒂绝不允许别人抢走她的终局。她要的不是一颗冷子弹，而是亲眼看着我走进她设下的冰雪棋盘。",
+      "next": "L39_S04_N027G",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L39_S04_N027G",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "听得小人脊背都凉透了……两位聪明人下棋，偏偏要把咱们这些凡夫俗子夹在棋子缝里碾。",
+      "next": "L39_S04_N028",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L39_S04_N028",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你敢跟我一起离开伦敦吗？哪怕对面不是什么体面的茶会，而是她最后布下的枪口？",
+      "next": "L39_S04_C2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L39_S04_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂与华生都在火光里等待我的答案。明天就是收紧最后死结的时刻，我该如何答复，将两头猛兽一起锁进欧陆死局：",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "立刻俯身应承，主动请缨明早去查令十字车站与船务行核对班次，做一个最温顺精密的引路犬。",
+          "next": "L39_S04_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "先柔声安抚忧心忡忡的华生，把愧疚与托付压到她肩上，让医者亲自开口恳求我陪她们同行。",
+          "next": "L39_S04_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "先露出底层小人畏惧枪火的退缩，等夏洛蒂用近乎病态依赖的目光盯着我时，再咬牙叹息着屈服。",
+          "next": "L39_S04_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S04_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐说哪里话。我这条命早就拴在贝克街二二一B的炉子边了，您往哪儿走，我就往哪儿替您探路。",
+      "next": "L39_S04_C2_A2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S04_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "明天一早我就去查令十字车站盯着头班欧陆联运的票务窗口，顺便帮您看看有没有生面孔在打听多佛尔港的船期。",
+      "next": "L39_S04_C2_A3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S04_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "很好。有你替我盯着前站，我至少不用担心背上再被人无声无息地捅上一刀。",
+      "next": "L39_S04_C2_MERGE",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L39_S04_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，您别一直揪着手帕。真到了海峡彼岸，小姐的脾气谁也拉不住，总得有个人在旁边替您盯着黑灯瞎火的驿站门闩。",
+      "next": "L39_S04_C2_B2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S04_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生……谢谢您。我真的不敢想只有我们两个人面对莫里亚蒂会变成什么样……求您，务必陪我们一起走这一趟。",
+      "next": "L39_S04_C2_B3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_blush"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_blush"
+    },
+    {
+      "id": "L39_S04_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "医生都这么开口了，我这个小人就算再怕冷，也没有推辞的道理。",
+      "next": "L39_S04_C2_MERGE",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S04_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐，实话跟您说，我这只废手连把茶壶都端不稳，要是真在雪山深处碰上莫兰的步枪，我恐怕只会拖你们的后腿。",
+      "next": "L39_S04_C2_C2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L39_S04_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "别丢下我……吉迪恩，我不是要你替我挡子弹。我只是……不想在那条只有冰雾的路上，连一个真正知道我秘密的人都找不到。",
+      "next": "L39_S04_C2_C3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L39_S04_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……真拿您没办法。既然您这么说，就算前头是万丈深渊，我也陪您走到底。",
+      "next": "L39_S04_C2_MERGE",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S04_C2_MERGE",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我去楼下问哈德森太太讨一壶刚烧开的热茶，顺便把临街的门闩再查一遍……你们两个先在炉边暖暖吧。",
+      "next": "L39_S04_SFX03",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L39_S04_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生的脚步声渐渐消失在木楼梯转角，客厅里只剩下壁炉煤块低沉的爆裂声。",
+      "next": "L39_S04_N029",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S04_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂抱着双膝望向昏黄的炭火，散落的黑发被热气微微吹拂，茶几上那份欧陆轮渡时刻表在阴影里泛着刺眼的惨白。",
+      "next": "L39_S04_N030",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L39_S04_N030",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "明天，十二月十八日星期日。等教堂晚钟一响，我就会把那份看似破绽百出的假行踪递进邮筒。",
+      "next": "L39_S04_N030A",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L39_S04_N030A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "如果迈克罗夫特派人来问，你就说我带着华生去海边散心躲雾了。他那么聪明，不会真的拦住我。",
+      "next": "L39_S04_N030B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L39_S04_N030B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐放心，我连您桌上那张轮渡时刻表的折角都记不清，大人物问起来，我只管摇头装傻。",
+      "next": "L39_S04_N030C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S04_N030C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你倒是越发懂得怎么在夹缝里活命了，吉迪恩。只是有时候我看着你低头的样子，总会想起白教堂那个雪夜。",
+      "next": "L39_S04_N030D",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L39_S04_N030D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐还提那时候干什么……我这只左手一到冬夜就发酸，早就认命了，能替您烧炉子、跑跑腿，已是天大的体面。",
+      "next": "L39_S04_N030E",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L39_S04_N030E",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "体面？伦敦早就没有体面了。我烧了证据，华生改了报告，迈克罗夫特借了脏刀，我们全都站在一滩发黑的泥水里。",
+      "next": "L39_S04_N030F",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L39_S04_N030F",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "泥水里才暖和，小姐。真要站到高处吹雪风，反而连落脚的地方都没有。",
+      "next": "L39_S04_N030G",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S04_N030G",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "……你说得对。所以这一次，我不要再留什么余地了。等把她逼出伦敦，我和她之间总得有一个人永远留在雪山深处。",
+      "next": "L39_S04_N031",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L39_S04_N031",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "伦敦太吵了，吉迪恩。等我们到了海峡彼岸，一切就会彻底安静下来——要么她死，要么我们一起掉进灰里。",
+      "next": "L39_S04_N032",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_broken"
+    },
+    {
+      "id": "L39_S04_N032",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "放心吧，小姐。明天的信，我亲自替您看着它落进该去的邮筒。谁也别想在这场局里提前退场。",
+      "next": "L39_S04_N033",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S04_N033",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "火光映在我裸露的右手掌心里，泛着温热却阴冷的暗红。磨损黑皮手套包裹的左手安安静静伏在膝上，像一枚早已上好发条的锁扣。",
+      "next": "L39_S04_N034",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L39_S04_N034",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "壁炉挂钟的铜针悄然指过十点半，贝克街的浓雾越发厚重，将整座二二一B温柔而冷酷地吞没。",
+      "next": "L39_S04_N035",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S04_N035",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一个在查尔斯街的冷灰里发誓折断宿敌的翼骨，一个在贝克街的炉火边收拾好了开往欧陆的皮箱。",
+      "next": "L39_S04_N036",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L39_S04_N036",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "明天，十二月十八日星期日。我将亲自收紧最后一道死结，把这两头高傲得令人窒息的猛兽，同时逼向无法回头的欧陆死局。",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B门外（室外戴帽：我gentleman_tophat）→二楼客厅室内（显式摘帽：我hatless_dark，夏洛蒂indoor_hatless，华生clinic_hatless）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    }
+  ]
+}

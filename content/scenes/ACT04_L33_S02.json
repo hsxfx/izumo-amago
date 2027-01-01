@@ -1,0 +1,2929 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT04_L33_S02",
+  "volume_id": "ACT04_LOOP33",
+  "title": "帝国的称重：银柄手杖与三份密档",
+  "source_file": "loop_33_v2_fixed.json",
+  "source_drive_id": "1e1uEsGkpEHoKEQAtqlgiRoW86gWammmG",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L33_S02_N001",
+  "default_background": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+  "prev_scene": "ACT04_L33_S01",
+  "next_scene": "ACT04_L33_S03",
+  "historical_date": "1881年12月11日（周日）15:00–16:15",
+  "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+  "bgm_id": "bgm_mycroft_cold_interrogation",
+  "tooltips": [
+    {
+      "term": "布鲁斯-帕廷顿潜艇密件",
+      "category": "帝国机密",
+      "protagonist_note": "海军部失窃半页的外围流转抄本，纸张水印与铁胆墨证实漏口不在苏格兰场。"
+    },
+    {
+      "term": "BP-04 未启封密电",
+      "category": "考题交接",
+      "protagonist_note": "四点一刻拍在桌上的外围密电抄件与铁路货运时刻表，限时四十五分钟验明我的价值。"
+    },
+    {
+      "term": "磨损黑皮手套",
+      "category": "旧伤铁律",
+      "protagonist_note": "1879年冬白教堂左手筋脉旧伤，常年只戴左手黑皮手套，一切操作均单用裸露右手。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L33_S02_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "宾客室宽敞却冷得像石窖。壁炉里几块无烟煤闷着火苗，长桌对面高背椅上坐着一座庞大的身影。",
+      "next": "L33_S02_SFX01",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S02_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "橡木落地挂钟敲响三声沉闷铜鸣，余韵铺满厚地毯。",
+      "next": "L33_S02_N002",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S02_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特·福尔摩斯双手交叠在银柄手杖上，未曾起身，只用灰眼睛冷冷打量我。",
+      "next": "L33_S02_N003",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_N003",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "坐吧，克劳先生。在伦敦，能让我在礼拜日下午离开楼下阅读室半个钟头的人，一年到头也凑不满五指之数。",
+      "next": "L33_S02_N004",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手拉开扶手椅，先欠半身才落座，将黑皮手套裹着的左手搁在膝头。",
+      "next": "L33_S02_N005",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您太抬举我了，福尔摩斯先生。我不过是个跑腿打杂的普通人，接了传召函，自然得把每一秒都算准。",
+      "next": "L33_S02_N006",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_N006",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "普通人？萨维尔街老裁缝的剪裁确实体面。可您的右肩略微偏低，袖口留着长期握持硬物的压痕，左臂却从肘部开始死沉沉地贴着大衣。",
+      "next": "L33_S02_N007",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L33_S02_N007",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "您的靴尖在门外沾了帕尔迈尔大街的煤灰霜，领口熨烫得过于刻意，像一只刚学会用刀叉却还没褪掉泥浆腥气的野狗。",
+      "next": "L33_S02_N008",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯先生眼神如炬，什么都瞒不过您。只是野狗也分两种——一种只会在阴沟啃骨头，另一种懂得替主人把门外的脏东西叼远一点。",
+      "next": "L33_S02_N009",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S02_N009",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "替主人？呵呵，克劳先生，您说话很有趣。可惜，在帝国眼里，舍妹不是需要一条野狗护食的闺阁小姐。她是伦敦最精密的一台分析机器。",
+      "next": "L33_S02_N010",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L33_S02_N010",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "机器需要机油、精确的数据和绝对干净的齿轮。而您，克劳先生，您身上沾满了伦敦东区的潮湿铁锈味——那会让齿轮卡死。",
+      "next": "L33_S02_N011",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生，再精密的机器也总得有人替它扫掉工作台底下的铁屑。若是连扫地的人都没有，齿轮恐怕早晚会被灰尘咬坏。",
+      "next": "L33_S02_N011A",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_N011A",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "巧言令色，克劳先生。扫地的人只拿扫帚，绝不会把自己的脏指纹留在机器的发条盒上。",
+      "next": "L33_S02_N011B",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L33_S02_N011B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我左手有旧伤，戴着黑皮手套连发条都拧不动，哪敢碰那位小姐的精密机件？",
+      "next": "L33_S02_N011C",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S02_N011C",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "您在装糊涂。整座伦敦城里，最危险的手往往不是能扣动扳机的那只，而是能把一页黑账悄悄塞进灰烬里的那只。",
+      "next": "L33_S02_N011D",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N011D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "若真如您所说，那我这把破扫帚恐怕也算帮了帝国一个小忙——至少没让多余的灰尘飘到您的书桌上。",
+      "next": "L33_S02_N011E",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_N011E",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "有没有帮忙，不是靠您一张嘴说的。咱们一份一份对账，从德文郡开始。",
+      "next": "L33_S02_N011F",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_N011F",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "洗耳恭听，福尔摩斯先生。",
+      "next": "L33_S02_N012",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_N012",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特将桌上并排三份牛皮纸档案袋往前推了半寸，第一份盖着红墨水印戳。",
+      "next": "L33_S02_N013",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_N013",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "昨天中午，外交部的一位年轻秘书刚刚调走了这份卷宗。德文郡列车乘客名单、格林盆无名浮尸摘要，还有一纸干净得像赞美诗的结案报告。",
+      "next": "L33_S02_N014",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N014",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "今晨全伦敦都在称赞华生医生的文笔，称赞《巴斯克维尔的猎犬》完美落幕。可我很好奇——十二月八日夜晚，沼泽风里为何多了一股焦糊的棉布味？",
+      "next": "L33_S02_N015",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_N015",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "沼泽夜雾潮气重，守夜人常烧泥炭和旧麻袋驱虫，混进点棉絮气味不算稀奇。至于华生医生的文章，我这种粗人读起来只觉酣畅淋漓。",
+      "next": "L33_S02_N016",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_N016",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "不要用糊弄苏格兰场新人的话来应付我，克劳先生。我问的是那份本该出现在结案附件里的物证清单——它少了一页，而那天您恰好站在火堆旁。",
+      "next": "L33_S02_N017",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯先生，达特穆尔风那么大，吹飞一页写满烂泥和狗毛的草稿纸，总不至于惊动白厅吧？",
+      "next": "L33_S02_N017A",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S02_N017A",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "如果吹飞的只是狗毛，我当然不会浪费礼拜日下午的茶歇时间。可那晚沼泽南侧的驿站电报员记下了三件怪事。",
+      "next": "L33_S02_N017B",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N017B",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "第一，帕丁顿夜班专列多出一张没有登记姓名的返程硬票。第二，格林盆外围捞起一具泡得发白的浮尸，怀表却停在十二月七日。",
+      "next": "L33_S02_N017C",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_N017C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "荒原上常有走丢的矿工和流浪汉，怀表进水停摆，或是车票记漏了，在冬天并不稀奇。",
+      "next": "L33_S02_N017D",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_N017D",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "稀奇的是第三件——华生医生连夜送报馆的手稿里，所有可能指向“另一名死者”的字句都被她用钢笔刮得干干净净。",
+      "next": "L33_S02_N017E",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L33_S02_N017E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生是个讲究体面的作家，先生。她只是替读者删掉了无关紧要的血污罢了。",
+      "next": "L33_S02_N017F",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S02_N017F",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "删掉血污，还是遮盖一只沾血的旧手套？您心里最清楚，克劳先生。",
+      "next": "L33_S02_C1",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "第一份档案袋停在右手边不到一尺处。面对达特穆尔焦味与失踪附件的追问，我该如何守住防线：",
+      "next": "",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "卑微认下搬运杂物的边角角色，将所有异常全推给斯台普顿与沼泽磷火，捧高迈克罗夫特的大局观。",
+          "next": "L33_S02_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": -3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "借华生笔下体面结案的舆论声势反将一军，暗示若白厅硬要翻德文郡旧账，最受损的是福尔摩斯小姐的声誉。",
+          "next": "L33_S02_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "精准点出帕丁顿专列名单上某处日期错漏，表明德文郡那晚有人先一步替白厅清场，将嫌疑引向暗处。",
+          "next": "L33_S02_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S02_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯先生，我不敢瞒您。那晚我确实在火堆边帮忙处理过几件沾满泥浆和腐臭的破烂，都是斯台普顿留在沼泽棚里的脏衣服。",
+      "next": "L33_S02_C1_A2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生写给全伦敦的报导总得干净体面些。要是把腥臭细节全塞进早报，读者怕是连早饭都要咽不下去，也显得不够衬托您的家声。",
+      "next": "L33_S02_C1_A3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S02_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "倒是懂事得让人挑不出毛病。为了体面二字，连烧掉一页附件都能被您说得像替内阁擦皮鞋一样顺理成章。",
+      "next": "L33_S02_C1_A4",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L33_S02_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小人物的本分就是看清风向。体面归福尔摩斯小姐和华生医生，至于那些上不得台面的灰烬，自然该烂在沼泽里。",
+      "next": "L33_S02_C1_A5",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C1_A5",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "好一个“烂在沼泽里”。只怕有些灰烬哪怕沉到泥底，也未必烧得干净，克劳先生。",
+      "next": "L33_S02_C1_A6",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_C1_A6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生放心，达特穆尔的冬雨一浇，连鬼魂都留不下脚印。",
+      "next": "L33_S02_C1_A7",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C1_A7",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "但愿如此。否则我也不介意亲手替德文郡补写一份脚注。",
+      "next": "L33_S02_C1_A8",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L33_S02_C1_A8",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不敢劳烦先生动笔，那点粗活我一人承担便是。",
+      "next": "L33_S02_M01",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯先生，少了一页清单是事实，但今晨全城百姓都为魔犬案告破拍手叫好，这也是事实。政客们需要的是漂亮答案。",
+      "next": "L33_S02_C1_B2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S02_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "倘若白厅这时候非要把达特穆尔翻个底朝天，查出来斯台普顿之外还有什么见不得光的泥污，丢脸的恐怕不只是我这只野狗。",
+      "next": "L33_S02_C1_B3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C1_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特眉峰骤沉，银柄手杖叩在地板上发出闷响。",
+      "next": "L33_S02_C1_B4",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_angry"
+    },
+    {
+      "id": "L33_S02_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "您在拿舍妹的清誉跟我讨价还价，克劳先生？胆子倒比您刚从白教堂爬出来时肥了一大圈。",
+      "next": "L33_S02_C1_B5",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_angry"
+    },
+    {
+      "id": "L33_S02_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不敢威胁您，先生。我只是把一笔摆在台面上的体面账算给您听——谁都不希望昨天的头版在明天变成笑话。",
+      "next": "L33_S02_C1_B6",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C1_B6",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "希望您自己也别变成明天早报底部那行不起眼的无名溺亡启事，克劳先生。",
+      "next": "L33_S02_C1_B7",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_C1_B7",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我水性差，最怕泰晤士河的冷风，所以才更卖力地替体面人把账本擦干净。",
+      "next": "L33_S02_C1_B8",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S02_C1_B8",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "最好把您的这份聪明留到下一页档案上，克劳先生。",
+      "next": "L33_S02_M01",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯先生，既然您调阅了帕丁顿专列名单，不知是否留意过十二月七日那班夜车的补票存根？上面的铅笔日期被人改过一次。",
+      "next": "L33_S02_C1_C2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "哦？说下去。我倒想听听，您从列车存根里看出了什么门道。",
+      "next": "L33_S02_C1_C3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "真正把沼泽搅浑、又想赶在天亮前擦干净痕迹的人，并不在格林盆火堆旁。有人先一步替德文郡做了清场，却故意留下焦味引白厅往我身上查。",
+      "next": "L33_S02_C1_C4",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L33_S02_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "推卸得极其漂亮。把一桩失火案转手嫁祸给一个看不见的幽灵，这招在伦敦码头倒是常用。",
+      "next": "L33_S02_C1_C5",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L33_S02_C1_C5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "幽灵也好，同行也罢，先生。只要您查一查外交部那位秘书调档前接过的电报，就知道我有没有瞎编。",
+      "next": "L33_S02_C1_C6",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S02_C1_C6",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "有意思。我会让电报局翻出十二月九日到十日的全部底单，希望您的记性配得上您的胆量。",
+      "next": "L33_S02_C1_C7",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_C1_C7",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小人物别的本事没有，唯独对那些想把黑锅往我头上扣的日付记得最牢。",
+      "next": "L33_S02_C1_C8",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C1_C8",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "那便继续保持这份清醒吧，后面还有更难啃的骨头。",
+      "next": "L33_S02_M01",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L33_S02_M01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特将第一份档案推回左侧，手指轻点中间那份灰褐色卷宗。",
+      "next": "L33_S02_N018",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_N018",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "达特穆尔离伦敦有两百英里，鞭长莫及，姑且算您运气好。那么，咱们来谈谈前天晚上发生在家门口的事吧。",
+      "next": "L33_S02_N018A",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N018A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "前天晚上？先生指的是十二月九日？那天伦敦雾大得伸手不见五指，我早早就回屋歇下了。",
+      "next": "L33_S02_N018B",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_N018B",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "歇下了？呵呵，克劳先生，您在贝克街与白厅街角之间来回走动的频率，比伦敦塔桥的守夜人还要准时。",
+      "next": "L33_S02_N018C",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L33_S02_N018C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我只是夜间睡不着，爱在雾里散散步，顺便透口气罢了。这总不犯大英帝国的律法吧？",
+      "next": "L33_S02_N018D",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S02_N018D",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "律法不管散步，但我管那些在白厅墙根底下散步、顺便把档案科书记官吓得人间蒸发的人。",
+      "next": "L33_S02_N018E",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N018E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生说笑了。我连一只受惊的野猫都未必抓得住，更何况一个成年的苏格兰场书记官？",
+      "next": "L33_S02_N019",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_N019",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "十二月九日夜，白教堂几份积年旧档被内务督察突然贴了封条。同一天晚上，苏格兰场档案科书记官马丁·克劳福德离开值班室后便人间蒸发。",
+      "next": "L33_S02_N020",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_N020",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "巧的是，当晚泰晤士河下游有一艘开往安特卫普的货船提前两小时拔锚。舱单多了一只无标木箱，而值夜警员恰好喝醉睡死了过去。",
+      "next": "L33_S02_N021",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L33_S02_N021",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "克劳先生，苏格兰场最近还把您的名字塞进了“特邀外勤顾问”的提名单里。雷斯垂德警长对您赞不绝口，他的千金似乎也对您信赖有加。",
+      "next": "L33_S02_N022",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "雷斯垂德警长心善，赏我一口饭吃罢了。至于克劳福德书记官，那位先生平日爱在酒馆赌马，或许是欠了船运商的债，自己躲去大陆避风头了。",
+      "next": "L33_S02_N023",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_N023",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "伦敦每年都有十几个小职员扛不住赌债坐船溜去安特卫普，我实在不觉得这有什么值得白厅挂心。",
+      "next": "L33_S02_N024",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S02_N024",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "够了！收起您这套市井说辞！我真正想问的，根本不是一个区区小书记官的去向！",
+      "next": "L33_S02_N025",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_angry"
+    },
+    {
+      "id": "L33_S02_N025",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "我是想问您——一八七九年冬天白教堂留下的那条废手，凭什么能把夏洛蒂这台帝国最精密的机器，拖进烟土戒断的失温夜和达特穆尔的泥潭？",
+      "next": "L33_S02_N026",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N026",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "您以为我不知道二二一B的烟雾浓度在过去两个月变了多少？您以为我不知道是谁在她最失温的时候，递去了她最不该碰的东西？",
+      "next": "L33_S02_N026A",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N026A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯先生，您把话说得太重了。夏洛蒂小姐若真想碰什么，这伦敦城里没有一个人拦得住她；她若不想碰，我也逼不动半分。",
+      "next": "L33_S02_N026B",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_N026B",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "逼不动？那就用诱饵去钓！用断档、用寒夜、用那些廉价的同情心去填满一个天才最脆弱的缝隙！",
+      "next": "L33_S02_N026C",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_angry"
+    },
+    {
+      "id": "L33_S02_N026C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生，您是她的兄长，住在这个温暖干燥的俱乐部里俯瞰全伦敦。可您上一次去二二一B听她咳得睡不着觉，是什么时候？",
+      "next": "L33_S02_N026D",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L33_S02_N026D",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "宾客室里的空气骤然一滞。迈克罗夫特垂在银柄手杖上的指节微微发白，却没有立刻驳回。",
+      "next": "L33_S02_N026E",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_pain"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_pain"
+    },
+    {
+      "id": "L33_S02_N026E",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "……我的职责是替帝国守住棋盘，而不是坐在壁炉边替舍妹数咳嗽声。更轮不到您来提醒我怎么做兄长。",
+      "next": "L33_S02_N026F",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N026F",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "是我僭越了，福尔摩斯先生。我只是想说，有些冷意若是连您都顾不上，总得有人替她挡一阵风。",
+      "next": "L33_S02_N027",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_N027",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "这才是他今天真正想捏死我的理由。无关杀警，无关克劳福德——他察觉到夏洛蒂失控了，而所有线头都指向了我。",
+      "next": "L33_S02_C2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L33_S02_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特的审视已压到咽喉前。面对关于白教堂旧伤、克劳福德与夏洛蒂戒断的质问，我该如何周旋：",
+      "next": "",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "坦然提起1879年冬白教堂旧伤，以一条残废左臂换个跑腿饭碗自污示弱，将失踪彻底推给东区债主。",
+          "next": "L33_S02_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "把焦点引回苏格兰场档案科的腐朽漏风，暗示封存白教堂旧档反而替白厅堵住了一个隐患。",
+          "next": "L33_S02_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "假意惊惶咳嗽拖延半息，借喘息冷不丁反问：他真正担心的究竟是克劳福德，还是夏洛蒂的七分溶液。",
+          "next": "L33_S02_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S02_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我缓缓抬起戴黑皮手套的左手，停了一秒又顺从地放回膝上，挤出苦笑。",
+      "next": "L33_S02_C2_A2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯先生，一八七九年冬天白教堂那道刀伤废了我的左手筋脉，我连茶杯都攥不稳，哪有本事操纵夏洛蒂小姐那样聪明的人物？",
+      "next": "L33_S02_C2_A3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我不过是在她嫌伦敦太冷、太无聊的时候，恰好知道哪条暗巷能弄到暖手的东西。至于克劳福德，东区债主收账向来比警察利索。",
+      "next": "L33_S02_C2_A4",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S02_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "示弱得真顺口。可您越是把自己踩进泥里，我越觉得二二一B客厅里那把火，就是您用这只废手添的柴。",
+      "next": "L33_S02_C2_A5",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L33_S02_C2_A5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "添柴也好，扫灰也罢，总归得有人站在炉子旁边看着火候，免得屋子里的人真正冻死。",
+      "next": "L33_S02_C2_A6",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C2_A6",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "夏洛蒂不需要一个小偷替她暖手，克劳先生。",
+      "next": "L33_S02_C2_A7",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_C2_A7",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生说得极是。可有时候，炉火快灭的时候，哪怕是一块湿柴，也比空荡荡的房间强上几分。",
+      "next": "L33_S02_C2_A8",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C2_A8",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "湿柴只会冒出呛人的黑烟。而我今天就要称一称，您究竟还值不值得留在这间屋子里。",
+      "next": "L33_S02_M02",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯先生，您不妨换个角度看。苏格兰场档案科漏风已经不是一天两天了，克劳福德经手过的旧档，有多少偷偷流出过大街？",
+      "next": "L33_S02_C2_B2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L33_S02_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "白教堂的陈年烂账被内务督察贴上封条，对白厅而言难道不是一件省心事？至少没必要的谣言，再不会飘进议会老爷耳朵里。",
+      "next": "L33_S02_C2_B3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S02_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "您在替帝国算利弊？记住，什么时候该用封条，什么时候该用绞索，由白厅决定，还轮不到顾问提名人替我做主。",
+      "next": "L33_S02_C2_B4",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我不敢做主，先生。我只是庆幸那几页纸已经锁进铁柜——毕竟有些旧疮疤一旦揭开，连最体面的人也嫌腥气。",
+      "next": "L33_S02_C2_B5",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C2_B5",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "倒算一句实话。这笔账我先记在旁边，等会儿再跟您一并清算。",
+      "next": "L33_S02_C2_B6",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_C2_B6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "随时恭候先生翻账。",
+      "next": "L33_S02_C2_B7",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C2_B7",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "至于雷斯垂德警长和他的女儿，我劝您也收起那些见不得光的小动作。苏格兰场的门楣虽矮，却不是您用来搭桥的木板。",
+      "next": "L33_S02_C2_B8",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L33_S02_C2_B8",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生误会了，我一向敬重警长一家，从未有过半分逾矩之想。",
+      "next": "L33_S02_M02",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我假意脸色一白，裸露右手抵住唇边低低咳了两声，肩背微微弓起。",
+      "next": "L33_S02_C2_C2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L33_S02_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "咳……请原谅，先生，十二月的雾气伤肺。只是听您刚才那句话，我倒糊涂了——您叫我来，究竟是为了一个小书记官……",
+      "next": "L33_S02_C2_C3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L33_S02_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "还是说，您心里也很清楚，二二一B的七分溶液之所以断过档，是因为夏洛蒂小姐需要一个真正不会背叛她的阴影？",
+      "next": "L33_S02_C2_C4",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L33_S02_C2_C4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特指节极轻微地收紧了一瞬，眼底闪过阴郁，很快又被冰层覆盖。",
+      "next": "L33_S02_C2_C5",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_pain"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_pain"
+    },
+    {
+      "id": "L33_S02_C2_C5",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "慎言，克劳先生。您还不够格评论我妹妹的精神状态。也不够格拿“不会背叛”四个字来给自己镀金。",
+      "next": "L33_S02_C2_C6",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_C2_C6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "是我失言了，福尔摩斯先生。请当我刚才只是被冷雾呛昏了头。",
+      "next": "L33_S02_C2_C7",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C2_C7",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "在这间宾客室里，没有哪一句话能靠“呛昏了头”敷衍过去。您再敢越雷池半步，我不会顾及舍妹的看法。",
+      "next": "L33_S02_C2_C8",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_C2_C8",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "谨记先生的教诲。往下我只谈案情，不再提二二一B半个字。",
+      "next": "L33_S02_M02",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_M02",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特缓缓吐出一口长气，重新靠回高背皮椅，怒意退去，只剩冷酷的计算。",
+      "next": "L33_S02_N030",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_N030",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "室内一时静得只剩下挂钟滴答声。火光短暂舔亮了桌面第三份暗红色封皮的档案。",
+      "next": "L33_S02_N031",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S02_N031",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "不管您有多卑微，或者有多阴险，有一点您倒是说对了——眼下伦敦城里最让我头疼的，并不是达特穆尔，也不是白教堂。",
+      "next": "L33_S02_N032",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_N032",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "他抽出几张淡蓝抄写纸滑到我右手边，边缘留着半枚残缺的海军部暗纹印戳。",
+      "next": "L33_S02_N033",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N033",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "三天前，海军部与白厅内部失窃了半页机密抄件。项目代号“布鲁斯-帕廷顿”——一艘足以颠覆英吉利海峡制海权的新式潜艇设计外围流转抄本。",
+      "next": "L33_S02_N033A",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N033A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "新式潜艇……先生，您刚才说的是“足以颠覆制海权”？这种东西一旦流出英吉利海峡，别说我这种小人物，就连内阁老爷也睡不安稳吧？",
+      "next": "L33_S02_N033B",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L33_S02_N033B",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "所以我才说，达特穆尔与白教堂的烂账加起来，也比不上这半页淡蓝抄写纸的分量。",
+      "next": "L33_S02_N033C",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N033C",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "若在四十八小时内查不清这半页纸是通过哪条线溜出白厅的，海军部的保密预算、内阁的脸面，甚至大英帝国在欧洲大陆的筹码，都会被撕开一道口子。",
+      "next": "L33_S02_N033D",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_N033D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "听起来像是有人故意在圣诞节前夕，替白厅准备了一份烫手的礼物。",
+      "next": "L33_S02_N033E",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S02_N033E",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "这份礼物若真炸开了，克劳先生，您以为您能躲在贝克街的烟雾里独善其身吗？",
+      "next": "L33_S02_N034",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L33_S02_N034",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯先生，您让我看这种要掉脑袋的海军部机密，未免太看得起我了。我连潜艇长什么样都没见过，只看得懂上面密密麻麻的编号。",
+      "next": "L33_S02_N035",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L33_S02_N035",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "我不需要您懂潜艇图纸，克劳先生。我需要您那双沾满伦敦阴沟泥水的眼睛，帮我确认一件事。",
+      "next": "L33_S02_N036",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L33_S02_N036",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "起初我们以为泄密口出在苏格兰场或码头税关，就像您昨晚对付克劳福德那样。但核对完所有经手印戳之后，我发现事情远没那么简单。",
+      "next": "L33_S02_N037",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N037",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生的意思是，真正动了铁柜的人，手伸得比苏格兰场和白教堂还要高得多？",
+      "next": "L33_S02_N038",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_N038",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "您不妨自己看纸，克劳先生。这间屋子隔音很好，您可以放心说出您那点市侩的直觉。",
+      "next": "L33_S02_N038A",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N038A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生既然允许我放肆，那我倒想先问一句：这份外围抄本平日里锁在谁的手里？",
+      "next": "L33_S02_N038B",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_N038B",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "海军部机要室副主任与外交部东欧科各执一份副件，原本绝不会经过苏格兰场或码头警署。",
+      "next": "L33_S02_N038C",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_N038C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那可真巧。这半页纸边缘连半分汗渍折痕都没有，说明偷它的人不是趁乱塞进怀里的粗人，而是从容铺平、挑完最关键几行才收走的。",
+      "next": "L33_S02_N038D",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S02_N038D",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "继续说。您这双只看惯东区黑市账本的眼睛，倒是挑到了一个内务督察漏掉的细节。",
+      "next": "L33_S02_N038E",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N038E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "而且它缺的正好是编号尾页与铁路驳运暗码。偷走整份图纸会立刻引发全城戒严，只抽走半页外围抄本，却能让白厅内部自己猜忌起来。",
+      "next": "L33_S02_N038F",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L33_S02_N038F",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "猜忌？呵呵，看来克劳先生对人心那点阴暗算计，确实比普通绅士透彻得多。",
+      "next": "L33_S02_N038G",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L33_S02_N038G",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小人物每天都要防着被人出卖，自然一眼就看得出哪把刀子是专门用来挑拨离间的。",
+      "next": "L33_S02_C3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C3",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "暗红色的海军部外围抄本就在指尖下微颤。我该如何借机套出白厅泄密链路，摸清那只看不见的算计之手：",
+      "next": "",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "装作对军械一无所知的胆小市侩，仅凭裁缝与抄写员的眼力点出纸张水印与墨色异常，诱他自行说出漏口。",
+          "next": "L33_S02_C3_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": -1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "大胆指出苏格兰场外围根本摸不到这份抄本的流转印戳，顺势反推白厅内部有高阶影子在蓄意放水。",
+          "next": "L33_S02_C3_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "低调退让半步，提出愿替白厅在东区黑市暗中核查抄本去向，以卑微效忠换取他亲口透露泄密时间窗。",
+          "next": "L33_S02_C3_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S02_C3_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我不懂军械，可我认识纸和墨。这张抄本右下角的淡蓝水印，比外交部昨日调档用的纸还要贵重三分。",
+      "next": "L33_S02_C3_A2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C3_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "而且那行编号收笔用的是法国铁胆墨，干得极快，没有一丝晕染。苏格兰场那种廉价蘸水笔，写不出这么干净的勾勒。",
+      "next": "L33_S02_C3_A3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S02_C3_A3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "好眼力。不错，这条漏口根本不在苏格兰场，也不在白教堂。",
+      "next": "L33_S02_C3_A4",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_C3_A4",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "撬开海军部铁柜的，是另一只藏在幕布后面的算计之手。它不抢整张图纸，偏偏只抽走外围半页流转抄本，像在精准测试我们电报线的反应速度。",
+      "next": "L33_S02_C3_A5",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_C3_A5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "测试白厅的反应速度……看来那位藏在雾里的先生，胃口比我们想象中还要大。",
+      "next": "L33_S02_C3_A6",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L33_S02_C3_A6",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "胃口再大，也得有吞得下去的喉咙。而您，克劳先生，恰好是我手边一块可以用来试探深浅的石头。",
+      "next": "L33_S02_C3_A7",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_C3_A7",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "只要先生别把我随手扔进河心，当块探路石我也乐意之至。",
+      "next": "L33_S02_M03",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S02_C3_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯先生，何必绕弯子？这份抄本连外围传递都必须过海军部与内阁双印，苏格兰场的小人物连闻一下纸味都不配。",
+      "next": "L33_S02_C3_B2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L33_S02_C3_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "如果它真的流出了半页，只有一个解释：白厅内部有人配合，或者有人在暗处搭了一套比您的情报网更冷酷的算盘。",
+      "next": "L33_S02_C3_B3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S02_C3_B3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "您比我想象的更敢猜，克劳先生。不错，白厅内部确实有一只看不见的算计之手正在撬动海军部图纸，它每一步都算在我们的钟表前面。",
+      "next": "L33_S02_C3_B4",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_C3_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "难怪您宁肯在礼拜日下午放弃午睡，也要传召我这个沾满泥灰的污点来谈话。",
+      "next": "L33_S02_C3_B5",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C3_B5",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "自知之明倒是越来越足了，克劳先生。",
+      "next": "L33_S02_C3_B6",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L33_S02_C3_B6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "人在屋檐下，总得先看清头顶悬着的是哪一把刀，才好决定往哪边低头。",
+      "next": "L33_S02_C3_B7",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C3_B7",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "那么您最好低下头，仔细看看我接下来要放在您面前的东西。",
+      "next": "L33_S02_M03",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_C3_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我不配评断白厅内情。可若您需要一双不引人注目的耳朵去东区黑市与码头打听这份抄本的下落，我愿效犬马之劳。",
+      "next": "L33_S02_C3_C2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C3_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "只是想请先生示下，这半页纸是在哪个钟点脱离监控的？免得我像无头苍蝇一样撞错了门。",
+      "next": "L33_S02_C3_C3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_C3_C3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "倒是殷勤。记住，如果您真敢拿这半页抄本去黑市换私利，泰晤士河底的淤泥会比绞刑架更适合您。",
+      "next": "L33_S02_C3_C4",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L33_S02_C3_C4",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "抄件失窃于十二月八日午夜到九日凌晨之间——恰好就是德文郡烧起大火的那一夜。苏格兰场碰不到那里，另有算计之手借机调虎离山。",
+      "next": "L33_S02_C3_C5",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_C3_C5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "十二月八日午夜……看来德文郡那场火，不只烧给了我们几个人看。",
+      "next": "L33_S02_C3_C6",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L33_S02_C3_C6",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "东区的耳目或许能查到一些残渣，但真正能决定胜负的线索，往往就躺在这张长桌上。",
+      "next": "L33_S02_C3_C7",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_C3_C7",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我听凭先生吩咐。不知先生需要我怎么查？",
+      "next": "L33_S02_M03",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_M03",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露右手将淡蓝抄本轻轻推回桌面原位，眉眼重新垂成一片谦卑的平静。",
+      "next": "L33_S02_M03A",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_M03A",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "克劳先生，您刚才的每一句回应，我都听得很仔细。既没有像东区混混那样只会发誓赌咒，也没有像苏格兰场官僚那样死抱规章不放。",
+      "next": "L33_S02_M03B",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_M03B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯先生过奖了。能活到今天，不过是学会了在说话之前先听清楚对方鞋底踩的是哪块地板。",
+      "next": "L33_S02_M03C",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_M03C",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "很好。那么在您离开这间屋子之前，我需要确认一件事——当有人在暗处撬动帝国的锁眼时，您这把脏钥匙，究竟还能不能替我探一探锁芯的深浅。",
+      "next": "L33_S02_M03D",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L33_S02_M03D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "只要先生别在我探锁芯的时候突然拧断钥匙柄，我倒是很乐意效劳。",
+      "next": "L33_S02_M03E",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S02_M03E",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "能不能保住钥匙柄，要看您接下来的眼力配不配得上您的野心。",
+      "next": "L33_S02_SFX02",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "橡木落地挂钟发出一声低沉当鸣——长针精准越过四点一刻。",
+      "next": "L33_S02_N040",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S02_N040",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "下午四点十五分。壁炉火苗已缩成暗红一小团。",
+      "next": "L33_S02_N041",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S02_N041",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯先生，挂钟已过四点一刻。若您没有别的吩咐，我是否可以先告辞了？外头雾气渐重，怕耽误了晚班马车。",
+      "next": "L33_S02_N042",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_N042",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特从内袋摸出一只火漆未启的海军部原封信袋，连同一份摊开的 BP-04 外围流转抄件单页与一叠铁路货运时刻表并排摆在长桌中央。",
+      "next": "L33_S02_SFX03",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L33_S02_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "银柄手杖尖端在橡木桌面上轻敲两下，笃、笃。",
+      "next": "L33_S02_N043",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L33_S02_N043",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "先别忙着起身，克劳先生。刚才不过是替您称一称分量，算不上真正的谈话。",
+      "next": "L33_S02_N044",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N044",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "这只未启封的海军部原封信袋里是布鲁斯-帕廷顿潜艇外围密电正本，编号 BP-04；旁边是一份供您当场查验的 BP-04 外围流转抄件单页，以及过去七天帕丁顿至泰晤士河口的全部铁路货运时刻表。",
+      "next": "L33_S02_N045",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N045",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生这是打算当场考我？可惜我只是个替贝克街打杂的粗人，连海军部密电抄件里的门道都未必看得懂。",
+      "next": "L33_S02_N046",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L33_S02_N046",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "我给您四十五分钟，到五点整为止。既然您刚才嘴皮子利索得像萨维尔街的律师，那就用这四十五分钟向我证明——",
+      "next": "L33_S02_N047",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L33_S02_N047",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "您这个沾满东区泥浆的“黑手套污点”，到底值得留下来继续替夏洛蒂当一把脏手，还是今晚就该安安静静地消失在泰晤士河雾里。",
+      "next": "L33_S02_N047A",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N047A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生打算怎么验收我的答案？若我猜错了这叠时刻表里的玄机，门外那两位穿黑呢大衣的先生就会直接请我喝河水吗？",
+      "next": "L33_S02_N047B",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_N047B",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "不必麻烦门外两位。这幢楼底下有直通白厅后巷的暗道，马车随时备着。您只管细看旁边这份 BP-04 外围抄件单页，原封信袋别碰，用您的右手，别碰脏了桌子。",
+      "next": "L33_S02_N047C",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L33_S02_N047C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "四十五分钟，到五点整。若我真的算出了那只幕后算计之手留下的破绽，福尔摩斯先生又打算拿什么来酬谢一条脏狗？",
+      "next": "L33_S02_N047D",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L33_S02_N047D",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "您的酬劳就是——明天早上还能像个绅士一样，继续戴着那顶黑色丝绸高礼帽走出贝克街。这对您而言，已经是最昂贵的赏赐了。",
+      "next": "L33_S02_N047E",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L33_S02_N047E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "成交，先生。能留着这颗脑袋看明天的早报，确实很划算。",
+      "next": "L33_S02_N048",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L33_S02_N048",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "四十五分钟。真正的赌局，才从四点一刻开始。我把右手稳稳按在桌沿，迎住了他毫无温度的目光。",
+      "next": "",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街第欧根尼俱乐部二楼宾客室（全程室内无帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    }
+  ]
+}

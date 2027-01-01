@@ -1,0 +1,2285 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT04_L40_S01",
+  "volume_id": "ACT04_LOOP40",
+  "title": "雾巷杀机：查令十字街角的无声气枪",
+  "source_file": "loop_40_v2_fixed.json",
+  "source_drive_id": "1yIwub2P1NKmY9OaNYaiy7_3wM_F9HzR_",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L40_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+  "prev_scene": "ACT04_L39_S04",
+  "next_scene": "ACT04_L40_S02",
+  "historical_date": "1881年12月18日（星期日）08:30–10:15",
+  "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+  "bgm_id": "bgm_baker_street_fog_suspense",
+  "tooltips": [
+    {
+      "term": "全城绞杀令",
+      "category": "敌方反扑",
+      "protagonist_note": "朱迪丝在查尔斯街沙龙资金链断裂后发动的疯狂反击，抛弃了上流体面，以失控马车与街头冷枪无差别绞杀贝克街众人。"
+    },
+    {
+      "term": "改造无声气枪",
+      "category": "致命武器",
+      "protagonist_note": "莫兰上校的招牌杀器，用压缩气体替代火药发射重型铅弹，在冬雾街角仅发出沉闷气响，极难在第一时间判断弹道。"
+    },
+    {
+      "term": "欧陆轮渡时刻表",
+      "category": "诱敌线索",
+      "protagonist_note": "夏洛蒂昨晚摆上茶几的航海班次，今早踩点本意是诱敌试探，却反被莫兰抢先一步设下十字街角伏击。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L40_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十二月十八日星期日上午八点半，伦敦的雾气沉得像一块浸透煤灰的湿毯，查令十字车站外的煤气灯在白昼里仍泛着病黄的微光。",
+      "next": "L40_S01_SFX01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L40_S01_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "三双靴子先后碾过结霜的鹅卵石路面，远处蒸汽机车的汽笛被厚重雾墙捂得闷哑。",
+      "next": "L40_S01_N002",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L40_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低黑色丝绸高礼帽的帽檐，裸露的右手按在大衣口袋里的轮渡时刻表折角上，磨损黑皮手套裹着的左手软软垂在身侧。",
+      "next": "L40_S01_N003",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_N003",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "昨夜十点半在贝克街二二一B，夏洛蒂把旧皮箱摆上茶几，决意三天内逼莫里亚蒂去海峡彼岸了账。我顺口答应今早陪她来查令十字踩点。",
+      "next": "L40_S01_N004",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L40_S01_N004",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "可我在查尔斯街沙龙亲手点了那么大一把火，朱迪丝断了外围资金链与法兰克福票号，今天早上她怎么可能老老实实待在书房里算账？",
+      "next": "L40_S01_N005",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂戴着深灰猎鹿帽，灰呢斗篷下摆掠过湿冷的雾气，她停在维多利亚街角的报摊前，冷淡地扫视着对面屋檐。",
+      "next": "L40_S01_N006",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L40_S01_N006",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "吉迪恩，你走得太慢了。昨晚你拍胸脯说能把晨间第一班欧陆邮轮的货运衔接摸清，现在站在这条雾巷里又在数什么？",
+      "next": "L40_S01_N007",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L40_S01_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐您走得跟风似的，我这条短腿实在跟不上。而且今早这条街的早茶摊一个没开，连卖《泰晤士报》的报童都不见影儿，我心里发毛。",
+      "next": "L40_S01_N008",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L40_S01_N008",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "吉迪恩说得没错，夏洛蒂。周日早上查令十字外围再冷清，也不该连一个巡街的警员都看不见。我的右手刚才一直贴着大衣里的手枪柄。",
+      "next": "L40_S01_N009",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L40_S01_N009",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "苏格兰场的巡警昨晚多半是被那几份黑料闹得彻夜未眠，今早偷懒也属常态。华生，你把神经绷得太紧，连雾气里飘过的煤炭味都要怀疑了吗？",
+      "next": "L40_S01_N010",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L40_S01_N010",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我不是怀疑煤炭味……我是害怕那个人真像昨晚你说的那样，把伦敦整座城市变成她的棋盘。我们这样大摇大摆过街，太冒险了。",
+      "next": "L40_S01_N011",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L40_S01_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生心软谨慎，是好事。小姐您虽然算无遗策，可昨晚那份《泰晤士报》号外刚把人逼上绝路，疯狗咬人从来不看体面不体面的。",
+      "next": "L40_S01_N011B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L40_S01_N011B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "她不是疯狗，她是把整个伦敦地下都编进一张蛛网的女人。资金链一断，她确实会在几个小时内失去报馆和议会的掩护，可她手里还有别的牙。",
+      "next": "L40_S01_N011C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L40_S01_N011C",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你是指那些退役的雇佣兵和暗网枪手……昨晚我替你整理皮箱时，手心全是冷汗。我们真的非得把战场拉到查令十字街上吗？",
+      "next": "L40_S01_N011D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L40_S01_N011D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "医生，不是小姐把战场拉出来的，是查尔斯街那边已经关不住笼子了。早些时候我在门口看见卖早奶的马车夫连停都没停就鞭马冲过去了。",
+      "next": "L40_S01_N011E",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_N011E",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "哦？连一个底层的送奶工都嗅出了不对劲，这说明伦敦的空气确实变臭了。吉迪恩，说说昨晚你在邮筒边还有没有见到别的可疑脚印。",
+      "next": "L40_S01_N011F",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L40_S01_N011F",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我哪敢凑得太近呀，小姐。昨晚雾大得连煤气灯罩都看不清，我只瞥见对面鞋铺门口站着个矮个子男人，一直盯着咱们二楼的窗帘缝。",
+      "next": "L40_S01_N011G",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L40_S01_N011G",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "昨晚真的有人在楼下盯梢？你怎么今早出门前不立刻告诉我！",
+      "next": "L40_S01_N011H",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L40_S01_N011H",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "医生，我说了您又能怎样？叫雷斯垂德警长派两队人马堵住贝克街？昨晚那阵仗，谁知道苏格兰场里头有没有人家养的耳朵。",
+      "next": "L40_S01_N011I",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L40_S01_N011I",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "他做得没错，华生。在这种关头惊动苏格兰场，只会让朱迪丝提前把棋子缩回去。我们必须让她以为贝克街还没察觉她的反扑。",
+      "next": "L40_S01_N012",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L40_S01_N012",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "她若真成了疯狗，那反倒省了我的事。我最怕她依旧躲在查尔斯街的黑板后面写算式——只要她敢露头，这一局就能提前收网。",
+      "next": "L40_S01_N013",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L40_S01_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我借着咳嗽低头，目光穿过雾隙锁住街角对面一栋四层砖楼的阁楼百叶窗，那道木缝比周遭的旧窗新擦去了一层灰霜。",
+      "next": "L40_S01_N014",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_N014",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不仅如此。斜对面煤渣堆旁停着一辆没挂号牌的黑色双轮马车，马嘴上套着厚布套，连打喷嚏的声响都压住了。",
+      "next": "L40_S01_N015",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_N015",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那是莫兰的味儿。四号仓库那个寒夜里，他连毙自己人的时候，身上就飘着一股擦枪用的廉价鲸油与湿火绒的腥臭。",
+      "next": "L40_S01_N016",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L40_S01_N016",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐，咱们要不要先退回拱廊底下？我刚才踩到一块松动的地砖，听见马车夫甩鞭子之前先勒了一下嚼口，那畜生急得直刨蹄子。",
+      "next": "L40_S01_N017",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L40_S01_N017",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你倒是比以前更会挑时候发抖了。好吧，说说看，你这双在白教堂泥沟里磨出来的眼睛，今天又闻出什么脏东西了？",
+      "next": "L40_S01_N018",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L40_S01_N018",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "等等，我也听见了——左边岔道里似乎有铁蹄磕在石板上的闷响，速度不正常！",
+      "next": "L40_S01_C1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L40_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "查令十字街角杀机已现，黑色双轮马车蓄势待发，对面阁楼的百叶窗擦得太干净。我该如何应对这眨眼即至的伏击：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "低声提醒夏洛蒂对面阁楼百叶窗的反常，催她立刻靠向砖墙死角，绝不直穿开阔十字路口。",
+          "next": "L40_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "故意装成脚底打滑的胆小随从，右手死死扯住大衣下摆发出惊叫，借混乱逼两人停步后退。",
+          "next": "L40_S01_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "借口提醒华生注意马车蹄铁异常，顺势将她的站位引向拱门内侧，自己留半步探明高处弹道。",
+          "next": "L40_S01_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L40_S01_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低嗓音，只用裸露的右手朝斜对面阁楼极其隐蔽地指了半寸，戴着黑皮手套的左手则纹丝不动地贴在肋旁。",
+      "next": "L40_S01_C1_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐，别看地面了。四楼西侧那扇百叶窗中间少了半寸灰霜，风没吹动，里面有只眼睛正借着木缝往下量咱们的步子。",
+      "next": "L40_S01_C1_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你竟比我先留意到了那条抹灰的缝……是鲸油与老式狙击手的呼吸习惯。退后，别站在街灯的垂直阴影底下！",
+      "next": "L40_S01_C1_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L40_S01_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "天哪，你是说楼上藏着枪手？吉迪恩，我们怎么会一头撞进死口袋里……",
+      "next": "L40_S01_C1_A5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L40_S01_C1_A5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别慌，医生。只要咱们抢在马车冲过来之前贴进墙根，高处那位就只能打中一阵冷雾。",
+      "next": "L40_S01_M1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L40_S01_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我故意在结霜的石板沿上踩空半步，整个人狼狈地朝后仰倒，裸露的右手胡乱抓住旁边的铁栅栏稳住身形。",
+      "next": "L40_S01_C1_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L40_S01_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哎哟！这破石板滑得跟抹了猪油似的！小姐快拉一把，我的残废左手使不上劲儿，这一下差点把胯骨摔裂了！",
+      "next": "L40_S01_C1_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L40_S01_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "蠢货，站稳了！——不对，你刚才倒下去的时候，眼睛根本没看脚下的砖缝，你在盯着街口对面那辆停死的双轮马车！",
+      "next": "L40_S01_C1_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L40_S01_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "夏洛蒂，别骂他了，那辆马车的车帘刚刚动了一下！它不是停着，它在蓄力！",
+      "next": "L40_S01_C1_B5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L40_S01_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我的姑奶奶们，管它蓄什么力，先往墙根底下躲再说吧！我这条老命可经不起铁轮子碾！",
+      "next": "L40_S01_M1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L40_S01_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我借着整理帽檐的空当，不着痕迹地往华生身前靠了半寸，裸露的右手轻轻虚扶一下她的袖口，示意她退入石门凹槽。",
+      "next": "L40_S01_C1_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L40_S01_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，您往门洞里站站。那辆马车的马掌绑了破布，跑起来没声音，这可不是伦敦正经车夫的规矩。",
+      "next": "L40_S01_C1_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "吉迪恩，你又把自己摆在最危险的地方……别管我，你自己快退回来！我手里有枪，我能护住侧面！",
+      "next": "L40_S01_C1_C4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L40_S01_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不必争了。华生退入凹槽，吉迪恩留心左侧——这不是一场街头事故，这是查尔斯街给我们的早安礼。",
+      "next": "L40_S01_C1_C5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L40_S01_C1_C5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这份早安礼可真够厚重的，连马夫都挑了个不要命的疯子。小姐，抓紧您的帽檐。",
+      "next": "L40_S01_M1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L40_S01_M1",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "狂暴的铁蹄声骤然炸裂雾墙，那辆黑色双轮马车像一头脱缰的铁兽直冲十字街角而来！",
+      "next": "L40_S01_N019",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L40_S01_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "马车车夫压低帽子看不清面目，皮鞭狠抽马臀，铁轮碾碎水洼溅起一片黑水，几乎贴着三人的衣角呼啸掠过。",
+      "next": "L40_S01_N020",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L40_S01_N020",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "小心上面！屋檐——屋檐的砖块松了！",
+      "next": "L40_S01_SFX02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L40_S01_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "几块沉重的红砖擦着铁皮排水管砸落，在夏洛蒂方才站立的青石板上摔得粉碎。",
+      "next": "L40_S01_N021",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L40_S01_N021",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂反应快极了，脚跟一旋避开坠砖，可恰恰就是这半步偏移，将她的侧脸暴露在了斜对面阁楼的直线视野里。",
+      "next": "L40_S01_SFX03",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_withdrawal"
+    },
+    {
+      "id": "L40_S01_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "浓雾上方传来一声极其沉闷、宛如铁管漏气般的短促气响，紧接着砖墙迸出一蓬刺眼的白灰。",
+      "next": "L40_S01_N022",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L40_S01_N022",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一枚沉重的铅弹贴着夏洛蒂右耳鬓角掠过，削断两缕黑发，狠狠钉进她身后潮湿的砖缝里。",
+      "next": "L40_S01_N023",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L40_S01_N023",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "那一瞬我连呼吸都停了，残废的左手被黑皮手套死死裹着绝不能发力，我单凭裸露的右手猛地攥住夏洛蒂的手腕！",
+      "next": "L40_S01_N024",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L40_S01_N024",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我借着冲力狠狠一拽，和她一同滚进报摊后侧那堆潮湿黑煤袋的死角里，煤灰瞬间扑了我满脸。",
+      "next": "L40_S01_SFX04",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L40_S01_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "麻袋发出沉闷的扑响，黑色的煤粉在冷雾里散成一小团浑浊的烟幕。",
+      "next": "L40_S01_N025",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L40_S01_N025",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "咳……吉迪恩！你的手劲怎么——不对，你刚才只用了右手，你的左臂护在胸前连抬都没抬一下……",
+      "next": "L40_S01_N026",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_broken"
+    },
+    {
+      "id": "L40_S01_N026",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐别动！别探头！那不是火药枪，是改造的无声气枪！那老畜生正在换气阀，下一发连两秒钟都不用！",
+      "next": "L40_S01_N027",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L40_S01_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "四楼阁楼百叶窗后，莫兰上校单眼贴着冰冷的黄铜瞄准镜，军呢大衣领口立得笔直，嘴角没有一丝波澜。",
+      "next": "L40_S01_N028",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L40_S01_N028",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "差了一寸半。那个戴高礼帽的矮子倒是条好狗，反应比查令十字的耗子还快。不过，煤堆挡得住铅弹吗？",
+      "next": "L40_S01_N029",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L40_S01_N029",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "夏洛蒂！你的耳际见血了！趴低，我摸到了手帕——吉迪恩，快按住她的肩膀别让她乱看！",
+      "next": "L40_S01_N030",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L40_S01_N030",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不，别拉我……塞巴斯蒂安·莫兰。只有他能把气枪改到这个射程，只有他在印度猎过猛虎，如今把伦敦的雾巷当成丛林了。",
+      "next": "L40_S01_N031",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L40_S01_N031",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐，莫里亚蒂的全城绞杀令已经下来了。她根本不打算在报馆和议会里跟您讲体面，她要的是我们三个人今天全横着出去。",
+      "next": "L40_S01_N032",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_N032",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "耳边好吵……这枚铅弹离我的太阳穴只差半英寸。原来朱迪丝已经怕到连体面的规则都撕碎了吗？",
+      "next": "L40_S01_N033",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_withdrawal"
+    },
+    {
+      "id": "L40_S01_N033",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "夏洛蒂，你的手在发抖……听我的，我们先退进后面的窄巷，从地铁工地旁绕回贝克街！",
+      "next": "L40_S01_N033B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L40_S01_N033B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不是害怕……华生，只是耳膜里像灌满了冷铅。从前我在客厅里算准过无数场谋杀，从来没哪一次离自己的颈动脉这么近。",
+      "next": "L40_S01_N033C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_withdrawal"
+    },
+    {
+      "id": "L40_S01_N033C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这就是查尔斯街跟白厅最大的不同，小姐。议会老爷们输了棋会递辞呈，莫里亚蒂输了棋会直接拔掉棋手的呼吸。",
+      "next": "L40_S01_N033D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_N033D",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "都是我的错……如果昨晚我没劝你把邮轮时刻表摊开检查，今早我们根本不用出现在查令十字！",
+      "next": "L40_S01_N033E",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L40_S01_N033E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别把罪名全往自己身上揽，医生。就算咱们今天躲在贝克街二楼烤火，莫兰的铅弹早晚也会穿过那扇玻璃窗。早点见血，早点醒神。",
+      "next": "L40_S01_N033F",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L40_S01_N033F",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "呵……醒神。你倒是说得轻巧，吉迪恩。你刚才扑过来的时候，右手抓得我腕骨生疼，可你的左手却软得像截枯枝。",
+      "next": "L40_S01_N033G",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L40_S01_N033G",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "白教堂那个雪夜留下的老毛病，一到腊月就跟废铁似的使不上劲儿。好在右手还能替小姐抓稳衣角，没让那颗铅弹钻进您的脑壳。",
+      "next": "L40_S01_N033H",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L40_S01_N033H",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "记住，你欠我的账本里又添了一行——不是你救了我，是我还没允许你在这场棋局里提前退场。",
+      "next": "L40_S01_N034",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L40_S01_N034",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不能回贝克街！刚才那辆马车撞完没停，是绕去北口堵门了！咱们现在要是往回跑，正好钻进他们的口袋阵！",
+      "next": "L40_S01_N035",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_N035",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "夏洛蒂的呼吸乱了，骄傲的大侦探第一次在纯粹的冷血暴徒面前尝到了死亡擦耳的寒意。我嗅到了那股甜腥的裂隙。",
+      "next": "L40_S01_N036",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_N036",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "理性之壁只要裂开一条缝，煤灰和血气就能顺着缝隙往里灌。此刻正是把这根针扎得更深的时候。",
+      "next": "L40_S01_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L40_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "煤堆死角里硝烟未散而气枪冷弹蓄势待发，夏洛蒂呼吸微颤、华生满手是血地焦急按住她。我该如何稳住局面并悄悄撕开夏洛蒂的防线：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "低声冷笑说体面的侦探也躲不过黑巷里的冷枪，用刺痛她骄傲的话语逼出她骨子里的狠劲。",
+          "next": "L40_S01_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "用裸露的右手稳稳压住她冰凉的斗篷领口，把呼吸贴近她耳侧低语战术安排，独占她此刻的依赖。",
+          "next": "L40_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "瑟瑟发抖地把废掉的左手缩回胸前，卑微哀求小姐别抛下我这只没用的耗子，反激起她的保护欲与失控感。",
+          "next": "L40_S01_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L40_S01_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我抹去眉骨上的黑煤灰，裸露的右手紧贴地面石缝感受着远处铁蹄震动，嘴角扯起一丝冰冷的笑意。",
+      "next": "L40_S01_C2_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L40_S01_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐，您在书房里看透了全伦敦的谎言，可您忘了——莫兰上校这种人根本不跟您讲逻辑，他只讲一枚铅弹钻进脑壳的价钱。",
+      "next": "L40_S01_C2_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你以为我在怕他？我只是……我只是在恼怒自己差了半秒。再给我半秒，我就能算出他那扇阁楼窗口的风速和仰角！",
+      "next": "L40_S01_C2_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L40_S01_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "吉迪恩，别再用话激她了！她耳朵上的血还在往领口渗，我们得立刻活下去再谈算不算得出角度！",
+      "next": "L40_S01_C2_A5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L40_S01_C2_A5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "放心吧，医生，活着才好记仇。只要小姐肯把这口恨意憋住，留到海峡对面再连本带利还给查尔斯街。",
+      "next": "L40_S01_M2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L40_S01_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我往夏洛蒂身旁靠拢半寸，裸露的右手稳稳按住她发抖的深灰斗篷领口，把她往煤袋最深处压低了三分。",
+      "next": "L40_S01_C2_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L40_S01_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别看天上，看我。耳垂擦破点皮不要紧，重要的是心跳别乱。现在只有我这张脏脸挡在您前头，您就老老实实听我数拍子。",
+      "next": "L40_S01_C2_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "……你的掌心全是煤灰和冷汗，吉迪恩。可奇怪的是，这比华生的手帕更能让我清醒过来。好，我听你的，数几下？",
+      "next": "L40_S01_C2_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_withdrawal"
+    },
+    {
+      "id": "L40_S01_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我……我来盯住右侧的货栈门缝。你们俩动作快点，刚才巷尾好像有人吹了一声铜哨。",
+      "next": "L40_S01_C2_B5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L40_S01_C2_B5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "数到三，我一踢翻铁桶，您带着华生医生往西侧煤气厂的暗巷钻。千万别回头。",
+      "next": "L40_S01_M2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L40_S01_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把戴着磨损黑皮手套的残废左手紧紧蜷在胸口，身子缩成一团，眼底却冷冷静静地计算着头顶百叶窗的阴影。",
+      "next": "L40_S01_C2_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L40_S01_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐，我怕得腿都软了……刚才拽您那一下差点把我右肩扯脱臼。您千万别扔下我，我死了倒没什么，可谁还替您跑那些见不得光的腿？",
+      "next": "L40_S01_C2_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L40_S01_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "闭嘴，谁说我要扔下你了！白教堂那个雪夜我没让你死，今天更轮不到莫兰的冷弹决定你什么时候退场！",
+      "next": "L40_S01_C2_C4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_broken"
+    },
+    {
+      "id": "L40_S01_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "吉迪恩，别说傻话……要不是你刚才冒死把夏洛蒂扑开，我们现在连说话的机会都没了。",
+      "next": "L40_S01_C2_C5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_blush"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_blush"
+    },
+    {
+      "id": "L40_S01_C2_C5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "听见小姐这话，我这颗破心脏总算落回肚子里一半了。那么现在，咱们得想个法子让楼上那位把眼睛从您身上挪开。",
+      "next": "L40_S01_M2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L40_S01_M2",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雾巷两端隐隐传来两声极短促的铜哨呼应，暗网的杂鱼正从两侧包抄合围。",
+      "next": "L40_S01_N037",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L40_S01_N037",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "报摊上的油布被冷风掀得啪嗒作响，刚才那枚铅弹打裂的墙灰还在簌簌往下落。",
+      "next": "L40_S01_N038",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L40_S01_N038",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不能再耗下去了。三个人挤在煤堆里是活靶子，莫兰的气枪不需要火药闪光，他有的是耐心等咱们露头。",
+      "next": "L40_S01_N039",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_N039",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你想怎么做？刚才那声哨响来自北侧和东侧，南边靠近泰晤士河岸的货栈岔道目前还是空的——但那里离阁楼最远，也最没有遮挡。",
+      "next": "L40_S01_N040",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L40_S01_N040",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "正因如此，那条路最适合当诱饵。莫兰今天是为了杀光贝克街的喘气货来的，只要他看见我这顶黑礼帽往南跑，他就绝不会放过我。",
+      "next": "L40_S01_N041",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L40_S01_N041",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你疯了吗！你一个人去引开莫兰？他连夏洛蒂都敢打冷枪，你连一只完好的左手都没有，怎么逃得过他的瞄准镜！",
+      "next": "L40_S01_N042",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L40_S01_N042",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "医生，我是老鼠，不是孔雀。孔雀在雾里容易显眼，老鼠钻进泥沟里连猎犬都闻不着味。你们俩往西侧退进大教堂街，那里人多，他不敢当街开枪。",
+      "next": "L40_S01_N043",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_N043",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "吉迪恩·克劳，你听清楚——我不需要一个死掉的共犯。如果你敢横尸在南岸暗巷里，我永远不会原谅你的自作聪明。",
+      "next": "L40_S01_N043B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L40_S01_N043B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐您这话真叫人受宠若惊。放心吧，我这条命舍不得丢在冷石板上，我还得留着眼睛看您把查尔斯街那位女皇拖进尘埃里呢。",
+      "next": "L40_S01_N043C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L40_S01_N043C",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "等等，你们俩说话为什么总是透着一股……像是在共享某个我不知道的秘密？吉迪恩，你到底还要引夏洛蒂走到多深的地方去？",
+      "next": "L40_S01_N043D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L40_S01_N043D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "医生，不是我在引她，是伦敦的雾把咱们三个人全赶进一条死胡同了。昨晚在炉火边，您不是也默许了要让莫里亚蒂付出代价吗？",
+      "next": "L40_S01_N043E",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_N043E",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "别问了，华生。他是个卑劣的实用主义者，但在生死一线的时候，卑劣往往比骑士精神管用得多。你只需告诉我西侧那条巷口能不能通到大教堂街。",
+      "next": "L40_S01_N043F",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L40_S01_N043F",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "能……穿过前面的煤气厂铁栅栏再右拐就是主干道，星期天做礼拜的马车很快就会经过那里。",
+      "next": "L40_S01_N043G",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L40_S01_N043G",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那就足够了。等我出去挨他一发冷弹，莫兰一定会顺着南岸追过来。到时候你们连头都别回，混进人群就是活路。",
+      "next": "L40_S01_N044",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_N044",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "多么动听的威胁啊，大侦探。你连共犯这两个字都毫不避讳地吐出来了。我要的就是你把这条命跟我死死绑在同一条船上。",
+      "next": "L40_S01_N045",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L40_S01_N045",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "而且，我不往南跑，怎么去泰晤士河边接应克拉拉？今天这局棋，每一步都得踩在刀刃上。",
+      "next": "L40_S01_N046",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_N046",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "阁楼窗缝后的枪管缓缓下压了半寸，莫兰冷哼一声，低声咒骂了一句该死的伦敦冬雾。",
+      "next": "L40_S01_N047",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L40_S01_N047",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "缩在煤堆后面装死？没关系，底下那三个蠢货马上就到。只要有一只兔子先跳出来，我保证打断他的膝盖骨。",
+      "next": "L40_S01_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L40_S01_C3",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "撤离在即，西侧浓雾已能掩护夏洛蒂与华生遁走，我决定亲自露头引开莫兰的狙击视线。临别前，我该如何给夏洛蒂留下一枚最锋利的心理钉子：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "将口袋里折好的半张欧陆轮渡时刻表塞进她掌心，低语让她务必按原计划离英，绝不回头。",
+          "next": "L40_S01_C3_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "嗤笑自己只是条替她多买一天性命的野狗，让她记住今天这笔血账必须在海峡对面亲手讨回来。",
+          "next": "L40_S01_C3_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 6
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷声警告她若敢回头看我一眼就毁了整盘死局，逼她在愧疚与理智撕扯中独自奔向雾海。",
+          "next": "L40_S01_C3_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L40_S01_C3_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手迅速抽出大衣兜里那张印着欧陆轮渡班次的纸角，不由分说塞进夏洛蒂微凉的掌心里。",
+      "next": "L40_S01_C3_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L40_S01_C3_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐，这张时刻表您收好。伦敦这潭水太臭，三天之内您必须把那位女皇逼到海峡对面去。只要您还站着，我就死不了。",
+      "next": "L40_S01_C3_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_C3_A3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你竟连这时候都还在替我算轮船班次……吉迪恩，我会在安全的地方等你带来查尔斯街的回音。若你失约，我掘地三尺也会把你找出来。",
+      "next": "L40_S01_C3_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L40_S01_C3_A4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "上帝保佑你，吉迪恩……夏洛蒂，快走，雾要散一点了！",
+      "next": "L40_S01_C3_A5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L40_S01_C3_A5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "放心吧，医生，上帝从来不管白教堂出身的家伙，我的命硬着呢。",
+      "next": "L40_S01_M3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L40_S01_C3_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低黑礼帽檐遮住眼神里的阴寒，裸露的右手撑在湿漉漉的煤袋边缘蓄势待发，语气轻浮却透着股发狠的冷。",
+      "next": "L40_S01_C3_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L40_S01_C3_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别摆出那副施舍的表情，小姐。我本来就是白教堂的野狗，今天替您咬住莫兰这口毒牙，好让您攒足力气去海峡对面折断那位教授的脊梁。",
+      "next": "L40_S01_C3_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L40_S01_C3_B3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不准再说自己是野狗……这笔血账我记下了。朱迪丝·莫里亚蒂既然想玩脏的，我就陪她玩到死！",
+      "next": "L40_S01_C3_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_broken"
+    },
+    {
+      "id": "L40_S01_C3_B4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "吉迪恩，你一定要活着回来！二二一B的炉火还等着你呢！",
+      "next": "L40_S01_C3_B5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L40_S01_C3_B5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那炉火可得烧旺点儿，医生，河岸边冷得很。",
+      "next": "L40_S01_M3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L40_S01_C3_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我猛地站直了半截身子，眼神冷硬地钉在夏洛蒂那双微红的灰眸上，丝毫没有昨晚在客厅里那副卑微的模样。",
+      "next": "L40_S01_C3_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_C3_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "听清楚了，小姐。您带着华生立刻往西走，谁要是敢回头看我一眼，莫兰的枪口就会立刻调转过去。别毁了我辛苦搭好的台子。",
+      "next": "L40_S01_C3_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_C3_C3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "……你连命令我的口气都学会了，吉迪恩。好，我不回头。但你最好清楚，这盘棋没有你，我赢了也没有意义。",
+      "next": "L40_S01_C3_C4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_withdrawal"
+    },
+    {
+      "id": "L40_S01_C3_C4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "对不起，吉迪恩……总是让你一个人去挡在最前面。",
+      "next": "L40_S01_C3_C5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L40_S01_C3_C5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "少说废话，跑！",
+      "next": "L40_S01_M3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L40_S01_M3",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我一脚狠狠踹飞报摊脚边的空铁皮桶，金属桶在鹅卵石上翻滚着发出刺耳的哐啷巨响。",
+      "next": "L40_S01_N048",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L40_S01_N048",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "趁着铁桶声吸引注意的瞬间，夏洛蒂拉起华生的手臂，两道身影迅速贴着阴影融进了西侧浓厚的雾墙之中。",
+      "next": "L40_S01_N049",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L40_S01_N049",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我深吸一口冰冷的煤雾，故意挺直矮小的脊背迈出煤堆半步，裸露的右手按住高礼帽朝四楼阁楼遥遥晃了一下。",
+      "next": "L40_S01_SFX05",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L40_S01_SFX05",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "第二声沉闷的气响骤然撕破空气，铅弹擦着我右肩呢子大衣的缝线飞过，将后方木门框凿出一条长长的木刺。",
+      "next": "L40_S01_N050",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L40_S01_N050",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "小杂种，你居然敢冲我晃帽子！别让他跑向河岸，东边和北边的人立刻给我合围追上去！",
+      "next": "L40_S01_N051",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L40_S01_N051",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "上午十点十五分，我头也不回地扎进查令十字南侧那条漆黑湿冷的货栈暗巷，把莫兰的怒火与枪口一同拖离了贝克街的方向。",
+      "next": "L40_S01_N052",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L40_S01_N052",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "跑吧，吉迪恩。在莫兰追上你之前，你还得去贝克街外围绕上一圈，彻底把这群疯狗的嗅觉牵到泰晤士河边去。",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "查令十字车站外雾巷与维多利亚街角（室外全程戴帽：我gentleman_tophat，夏洛蒂detective_hat，华生doctor_hat，莫兰colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    }
+  ]
+}

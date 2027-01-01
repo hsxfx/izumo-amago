@@ -1,0 +1,1705 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT04_I04_S02",
+  "volume_id": "ACT04_INTERLUDE04",
+  "title": "贝克街静夜：余烬前的药箱与最后铜扣",
+  "source_file": "interlude_04_v3_fixed.json",
+  "source_drive_id": "1pSG8v-D2WFYX6yNT24UvC_27O0NQ_hT0",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "I04_S02_N001",
+  "default_background": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+  "prev_scene": "ACT04_I04_S01",
+  "next_scene": "ACT04_I04_S03",
+  "historical_date": "1881年12月22日（星期四）01:00–02:30",
+  "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+  "bgm_id": "bgm_221b_midnight_ashes",
+  "tooltips": [
+    {
+      "term": "渡海应急控量药瓶",
+      "category": "核心道具",
+      "protagonist_note": "浓度压至五成半的暗琥珀色应急药瓶，只够压制海风湿冷诱发的戒断震颤，却将华生牢牢锁在共犯位置上。"
+    },
+    {
+      "term": "未寄出的原著手稿",
+      "category": "表里暗线",
+      "protagonist_note": "琼·华生写了一半的公开记录，负责替大众掩盖暗面脏局，也记录着她日益崩塌的医者良心。"
+    },
+    {
+      "term": "伪造尸检与荒原旧卷",
+      "category": "把柄铁证",
+      "protagonist_note": "涵盖伦敦太平间伪造尸检与达特穆尔驿站收据的旧案底稿抄本，原件已消失，唯独我握着这最后一把锁。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "I04_S02_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十二月二十二日星期四凌晨一点，贝克街的煤气灯在浓雾里晕出惨黄的毛边，整条街静得只剩下风吹过铁栅栏的呜咽。",
+      "next": "I04_S02_SFX01",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S02_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手在橡木门板上极轻地叩了两下，怕惊醒里间浅眠的人，铜门环几乎没有发出多余的余震。",
+      "next": "I04_S02_N002",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S02_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我站在二百二十一号门廊阴影下，黑色丝绸高礼帽遮住额角寒霜，残废的左手裹在黑皮手套里垂在左侧呢大衣袋口。",
+      "next": "I04_S02_N003",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S02_N003",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "距离拂晓维多利亚车站发车还有不到五个钟头。楼上那位大侦探此刻应该正服完控量药液沉睡着，但我知道，还有一个人绝不会睡。",
+      "next": "I04_S02_SFX02",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "I04_S02_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "房门只开了一道窄缝，门链发出轻微的铁响。随后木门缓缓向内拉开，客厅里透出一线将熄未熄的壁炉红光。",
+      "next": "I04_S02_N004",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S02_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我跨过玄关门槛，用裸露的右手摘下黑色丝绸高礼帽，轻轻挂回门后的铜钩上，连靴跟落地都放轻了半分。",
+      "next": "I04_S02_N005",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "静夜里的客厅没有点煤气壁灯，只有壁炉余烬映着凌乱的橡木桌。里间卧室门掩得严实，里面传来极轻而平稳的呼吸声。",
+      "next": "I04_S02_N006",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S02_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼·华生没戴外出圆帽，深褐色长发略显散乱地挽在颈后。她披着旧羊毛披肩守在炉前，脚边摊着一只敞开的行军医疗箱。",
+      "next": "I04_S02_N007",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I04_S02_N007",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "小声点，克劳先生。夏洛蒂半个钟头前才终于肯躺下，她这三天总共没睡满六个小时。",
+      "next": "I04_S02_N008",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "I04_S02_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我不会吵醒她。华生医生，您这么晚还守在炉火前收拾药箱，是怕明早出发太匆忙，还是根本合不上眼？",
+      "next": "I04_S02_N009",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_N009",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "两者都有。而且我一直在等——我知道你会赶在天亮前再来一次。",
+      "next": "I04_S02_N010",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I04_S02_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她的目光扫过我大衣下摆沾染的潮气，又落在我桌旁那叠用麻绳捆了一半的未寄出手稿上，指尖微微攥紧了披肩边缘。",
+      "next": "I04_S02_N011",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "I04_S02_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "桌上是您写了一半的案情记录？这次打算把维多利亚车站的清晨也写得像英雄远行一样体面吗？",
+      "next": "I04_S02_N012",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_N012",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "别再讽刺我的笔了，克劳！每一次我替你们粉饰太平，写下那些光风霁月的段落，我都觉得自己在给一具活生生的灵魂盖裹尸布。",
+      "next": "I04_S02_N012B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I04_S02_N012B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "恰恰相反，华生医生。伦敦的读者不需要知道暗渠里有灰烬，也不需要知道福尔摩斯小姐断药时手指抖得端不住茶杯。",
+      "next": "I04_S02_N012C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_N012C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "他们只需要一个无坚不摧的传奇。而您手里的鹅毛笔，就是替她挡住流言和绞刑架的那层盾牌。",
+      "next": "I04_S02_N012D",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S02_N012D",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "盾牌？那你呢？你把自己藏在哪一页里了？每一次案件落幕，你的名字从不出现在任何报纸和手稿上，可每一滴脏血都顺着你的手往外渗！",
+      "next": "I04_S02_N012E",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "I04_S02_N012E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "老鼠本来就不该上报纸。光荣归贝克街二百二十一号，脏水归我——这笔买卖对您和她来说，再划算不过了。",
+      "next": "I04_S02_N013",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S02_N013",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您低声些。隔着一扇门板，我不希望福尔摩斯小姐在噩梦里听见自己的朋友在愧疚。",
+      "next": "I04_S02_N014",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S02_N014",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "愧疚？从我签下那份伪造尸检报告的晚上起，愧疚这两个字就已经烂在伦敦太平间的福尔马林味里了！",
+      "next": "I04_S02_N014B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "I04_S02_N014B",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "那天晚上停尸房里冷得像冰窖，你递过来的钢笔沉得像一根铁锚。我明明知道那份验尸单写下去，就再也洗不干净这双手了。",
+      "next": "I04_S02_N014C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I04_S02_N014C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "可您还是签了。因为那天晚上如果死因写成实话，苏格兰场第一个传唤的不是白教堂的混混，而是夏洛蒂本人。",
+      "next": "I04_S02_N015",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_N015",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "后来在达特穆尔荒原，我亲眼看着她把杀警铁证丢进火里……我甚至没有伸手去拦。克劳，我已经认不出镜子里那个军医了。",
+      "next": "I04_S02_N015B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I04_S02_N015B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "镜子里那个军医早就死在阿富汗的风沙里了，华生医生。现在站在这里的，是唯一愿意陪夏洛蒂走进浓雾的人。",
+      "next": "I04_S02_N016",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S02_N016",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "告诉我一句实话——明早这趟开往欧陆的列车，你究竟要把夏洛蒂，还有我，拖进怎样的深渊里？",
+      "next": "I04_S02_N017",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "I04_S02_N017",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "她终于把压在胸口整整两幕的脓疮挑破了。此刻若装作无辜好人去安抚，只会立刻激怒一个濒临崩塌的医生。必须用比外科手术刀更冷的清醒接住她。",
+      "next": "I04_S02_N018",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，您问我想把你们拖进什么深渊之前，不如先问问自己：如果今晚我什么都不做，明早的伦敦会给你们留哪条活路？",
+      "next": "I04_S02_C1",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S02_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼·华生正面剖白了自伪造尸检与荒原焚证以来的痛苦，逼问此行的深渊尽头。该如何接下她的质问：",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "绝不辩解也不装好人，坦承自己就是把她们拉下水的恶棍，但这也是唯一能保夏洛蒂活命的绳索。",
+          "next": "I04_S02_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "用冰冷的现实账本击碎她的幻想，指出莫里亚蒂的暗哨早已锁死贝克街，不动手就会一起死。",
+          "next": "I04_S02_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "轻声指出真正把她拖进泥潭的不是我，而是她自己对夏洛蒂那份绝不肯松手的偏执。",
+          "next": "I04_S02_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S02_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我不辩解，华生医生。我从来就不是什么正派绅士，我只是个从白教堂泥沟里爬出来、手上沾满脏水的坏人。",
+      "next": "I04_S02_C1_A2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S02_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "但我递给你们的每一样脏东西，都在关键时候替夏洛蒂挡住了明枪暗箭。您可以恨我，可您得承认，没有这根黑绳子，她早就被人撕碎了。",
+      "next": "I04_S02_C1_A3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_C1_A3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生的肩膀轻轻一颤，像是想反驳，却被自己喉咙里的干涩堵了回去，目光痛苦地滑向壁炉暗红的炭灰。",
+      "next": "I04_S02_C1_A4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "I04_S02_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你最可怕的地方就在这里……你从不逼我骗自己，却让我连拒绝你的理由都找不到。",
+      "next": "I04_S02_C1_A5",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I04_S02_C1_A5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "因为您是个好医生。好医生只在乎病人能不能喘气，不在乎消毒水闻起来有多刺鼻。",
+      "next": "I04_S02_M1",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S02_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "昨晚街对面停着的那辆重型马车，车厢里坐着莫兰上校的人。如果夏洛蒂留在伦敦，不出三天，她就会死在一扇拉着帘子的窗后。",
+      "next": "I04_S02_C1_B2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S02_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "欧陆不是深渊，伦敦才是。把她们送出国门，至少还能让夏洛蒂喘口气，也让我腾出手来替你们清理门户。",
+      "next": "I04_S02_C1_B3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_C1_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她咬住下唇，苍白的脸上浮起一丝无力的动摇，手指下意识攥紧了医疗箱边缘的帆布提带。",
+      "next": "I04_S02_C1_B4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "I04_S02_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "清理门户……用你的法子？让更多人在黑暗里悄无声息地消失？",
+      "next": "I04_S02_C1_B5",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I04_S02_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "只要消失的不是贝克街二百二十一号的人，您完全可以把它当成一场普通的冬雾。",
+      "next": "I04_S02_M1",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S02_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，别把所有罪名都扣在我一个人头上。太平间的尸检纸是您的手签的，荒原上的火是您站在一旁看着烧完的。",
+      "next": "I04_S02_C1_C2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S02_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "真正让您沉沦的从来不是我，而是您比谁都害怕失去里间睡着的那个人。只要能保住她，您自己就愿意一步步走进泥里。",
+      "next": "I04_S02_C1_C3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "I04_S02_C1_C3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "像是被骤然揭开了最隐秘的伤口，她的耳根与眼眶同时泛起微红，嘴唇抖动了半瞬，却发不出一个完整的音节。",
+      "next": "I04_S02_C1_C4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_blush"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_blush"
+    },
+    {
+      "id": "I04_S02_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "住口……你不准那样说她。我不许你用这种脏嘴去量我守了这么多年的底线。",
+      "next": "I04_S02_C1_C5",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "I04_S02_C1_C5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我只是把您不敢写在手稿里的那一页，当面念给您听罢了。",
+      "next": "I04_S02_M1",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "炉膛里的炭块发出细微的坍塌声，微弱的橙光扫过茶几，将行军医疗箱敞开的黄铜锁扣映得一片冰冷。",
+      "next": "I04_S02_N019",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S02_N019",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "好了，医者良心这种奢侈品，留在伦敦过冬吧。我今夜来，是给您送两样上路用得着的东西。",
+      "next": "I04_S02_N020",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_N020",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我仅用裸露的右手从内袋取出两件物品，轻轻排在茶几木面上：一只暗琥珀色渡海应急药瓶，还有一封封口严密的牛皮纸卷宗袋。",
+      "next": "I04_S02_N021",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_N021",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "左边是控量七分溶液？海风和湿冷最容易诱发她的震颤，我知道你一定会带这个。可右边那封厚纸袋是什么？",
+      "next": "I04_S02_N022",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "I04_S02_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "是能送您上被告席的两样铁证。去年太平间那份伪造尸检报告的原始底稿抄本，还有达特穆尔荒原驿站里您签过字的借马收据。",
+      "next": "I04_S02_N023",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S02_N023",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生的呼吸骤然停滞，目光死死钉在那封牛皮纸袋上，仿佛看见一具沉默的绞刑架突然立在了温暖的客厅中央。",
+      "next": "I04_S02_N024",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "I04_S02_N024",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你……你居然一直留着副本？你刚刚还在说我是你的共犯，转头就拿刀架在我的喉咙上？",
+      "next": "I04_S02_N025",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I04_S02_N025",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "看清楚封口吧，华生医生。我用红火漆死死封住了，苏格兰场档案室里对应的原件，昨晚就已经永远失踪了。",
+      "next": "I04_S02_N026",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_N026",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "留着它不是为了威逼您，而是为了替您把所有退路上的钉子拔干净。只要您带着夏洛蒂平安回来，这辈子都没人能翻出旧账。",
+      "next": "I04_S02_N027",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S02_N027",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……只要带着她平安回来。如果我不收下你的应急药瓶呢？",
+      "next": "I04_S02_N028",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "I04_S02_N028",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那渡海的船舱里，您就只能眼睁睁看着她在戒断高热里抖到握不住手枪。到时候，您拿什么去护着她？",
+      "next": "I04_S02_N029",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S02_N029",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "刀尖已经递到她掌心了。医者的良心和夏洛蒂的性命，这两端只能选一头。只要她亲手接下这瓶药，往后就再也回不到岸上了。",
+      "next": "I04_S02_C2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S02_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "暗琥珀色应急药瓶与旧案封口铁证就摆在华生眼前。该如何推这最后一把，迫使她彻底倒向共犯一边：",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "将药瓶推向敞开的行军医疗箱内侧，低声叮嘱每十五分钟的滴数上限，用专业细节击溃她的防线。",
+          "next": "I04_S02_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "把旧案卷宗往壁炉余烬方向挪了半寸，淡声问她是要当场烧掉保清白，还是收好药瓶保夏洛蒂。",
+          "next": "I04_S02_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "安静退后半步不再开口，将选择权完全留给她与那扇紧闭的卧室门板之间的沉默。",
+          "next": "I04_S02_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S02_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手轻轻推过暗琥珀色药瓶，玻璃底面擦过茶几发出轻微的沙响，恰好停在她指尖一寸之外。",
+      "next": "I04_S02_C2_A2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "浓度压在五成半，只能用温水化开，每次绝不超过四滴。只有您这位军医，才能把这把双刃剑握得不伤着她。",
+      "next": "I04_S02_C2_A3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你连我最改不掉的职业习惯都算进去了……吉迪恩，你真是魔鬼。",
+      "next": "I04_S02_C2_A4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I04_S02_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "魔鬼从不浪费好大夫的手艺。把药收进去吧，天快亮了。",
+      "next": "I04_S02_C2_A5",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S02_C2_A5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她的手在半空悬了两秒，终究缓缓落下，指腹贴住了微凉的暗琥珀玻璃瓶身。",
+      "next": "I04_S02_M2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "I04_S02_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手捏住牛皮纸卷宗的一角，慢慢往壁炉余烬边缘挪了半寸，纸边烤出一股微微的焦香。",
+      "next": "I04_S02_C2_B2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "I04_S02_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您也可以现在就把它抢过去扔进炉子，保住医生最后的体面。然后明天空着手带夏洛蒂去面对海风和冷枪。",
+      "next": "I04_S02_C2_B3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S02_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "别烧……不，别碰那个药瓶！让我自己决定！",
+      "next": "I04_S02_C2_B4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "I04_S02_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我没替您决定。决定权一直在您掌心里，华生医生。",
+      "next": "I04_S02_C2_B5",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S02_C2_B5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她闭上眼深吸了一口带着炉灰味的空气，再睁眼时，眼神里最后一点挣扎悄然塌陷。",
+      "next": "I04_S02_M2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I04_S02_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我收回裸露的右手，安静地向后退开半步，站在壁炉余光够不到的暗影里，不再催促半句。",
+      "next": "I04_S02_C2_C2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……你为什么不说话了？你不打算继续拿那些冰冷的道理压我了吗？",
+      "next": "I04_S02_C2_C3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I04_S02_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不用压了。您心里早就选好了，只不过需要几秒钟，好让过去那个正直的华生医生安安静静地告别。",
+      "next": "I04_S02_C2_C4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_C2_C4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "客厅陷入长达十秒的死寂。里间传来夏洛蒂一声极轻的梦呓，华生的肩背猛地绷直，随即彻底松垮下来。",
+      "next": "I04_S02_C2_C5",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "I04_S02_C2_C5",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……我听见了。别再说了，把药给我。",
+      "next": "I04_S02_M2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I04_S02_M2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "暗琥珀色药瓶最终被放进了行军医疗箱最深层的绒布夹格里，稳稳卡在纱布卷与止血钳之间。",
+      "next": "I04_S02_N029B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S02_N029B",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我走到茶几旁，用裸露的右手轻轻合上医疗箱的皮盖，却刻意留着那枚黄铜卡扣没有压下去，安静地看着她。",
+      "next": "I04_S02_N030",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_N030",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "最后的铜扣，我不替您扣。这一步得由您自己按下去，好让您记清楚，从今夜起，这条船上坐着咱们两个人。",
+      "next": "I04_S02_N031",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_N031",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……克劳，我不会原谅你。永远不会。",
+      "next": "I04_S02_N032",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "I04_S02_N032",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我不需要原谅，华生医生。我只要您把她完好地从欧陆带回来——哪怕折了翅膀，也得喘着气回来。",
+      "next": "I04_S02_N033",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S02_N033",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼·华生俯下身，苍白而微颤的手指覆在冰凉的黄铜卡扣上。停顿了极短的一瞬，她闭上眼，用力压了下去。",
+      "next": "I04_S02_SFX03",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I04_S02_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "咔嗒一声轻响，行军医疗箱的黄铜卡扣严丝合缝地锁死，在静寂的凌晨客厅里格外清晰。",
+      "next": "I04_S02_N034",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S02_N034",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……好了。这下满意了吗？我们都在你那张脏网里了。",
+      "next": "I04_S02_N034B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "I04_S02_N034B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别说得那么难听，华生医生。这张网至少比维多利亚车站外面的冷风暖和些，能替你们兜住掉下去的命。",
+      "next": "I04_S02_N034C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_N034C",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我在药箱夹层里还放了两支止血钳和一卷绷带，如果……如果真在欧陆遇到莫兰上校的人，我希望它们能比这瓶琥珀溶液先派上用场。",
+      "next": "I04_S02_N034D",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I04_S02_N034D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "放心吧，只要您把药箱提稳了，比谁都管用。莫兰的枪口准得很，可他算不到夏洛蒂身边还跟着一个敢把手伸进泥潭里的军医。",
+      "next": "I04_S02_N035",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S02_N035",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我很满意。至于那封旧案卷宗，您不必收着，我离开后自会把它锁进最深的地方，不会落在任何人手里。",
+      "next": "I04_S02_N035B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_N035B",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你打算锁在哪里？如果哪天你出事了，那封卷宗落进苏格兰场手里怎么办？",
+      "next": "I04_S02_N035C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "I04_S02_N035C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那您就更得盼着我平安无事了，华生医生。只要我在伦敦站着，贝克街的旧账就永远不会见光。",
+      "next": "I04_S02_N036",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S02_N036",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "明早六点半维多利亚车站，我们会坐头班欧陆专列离开。你……不会去送行吧？",
+      "next": "I04_S02_N037",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I04_S02_N037",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "当然不会。站台上会有太多双眼睛盯着你们，我只待在伦敦的雾里，替你们守住这间客厅和这条街。",
+      "next": "I04_S02_N037B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S02_N037B",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "桌上的未寄出手稿，我会锁进书桌最下层的抽屉。等我们回来……我会亲自决定怎么写完最后一章。",
+      "next": "I04_S02_N037C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "I04_S02_N037C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那就留到春天再写吧。记住，别写我的名字，也别写今夜这声铜扣响。",
+      "next": "I04_S02_N038",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S02_N038",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "伦敦的雾里？克劳，你接下来还要去见谁？这都已经凌晨两点多了。",
+      "next": "I04_S02_N039",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "I04_S02_N039",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "去替这盘棋钉上最后一枚钉子。早点歇两个小时吧，华生医生，明天的风会很冷。",
+      "next": "I04_S02_N040",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S02_N040",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她没有再挽留，也没有再举起桌上的手稿笔，只是沉默地坐在即将熄灭的炉火旁，一手轻按着锁死的医疗箱皮盖。",
+      "next": "I04_S02_N041",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "I04_S02_N041",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我转身走向玄关，最后回头看了一眼那扇紧闭的卧室门板。里间浅眠的猎犬并不知道，自己的退路与守夜人都已悄然易主。",
+      "next": "I04_S02_N042",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S02_N042",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手摘下铜钩上的黑色丝绸高礼帽，轻手轻脚拉开门跨过门槛，在冬夜刺骨的雾气里重新把礼帽严严实实戴回发顶。",
+      "next": "I04_S02_N043",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S02_N043",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十二月二十二日凌晨两点半，贝克街二百二十一号的橡木门悄然合拢。雾巷尽头，距离破晓发车只剩最后不到五个小时。",
+      "next": "I04_S02_N044",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S02_N044",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "暗渠里的灰冷透了，贝克街的铜扣锁死了。接下来，该去暗巷见那只替我守住苏格兰场的囚鸟，顺便把白厅破晓前的最后一道口子封死。",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B静夜客厅（室外抵门戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，琼·华生clinic_hatless；离室戴帽：我gentleman_tophat；夏洛蒂在里间浅眠不出面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    }
+  ]
+}

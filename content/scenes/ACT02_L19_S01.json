@@ -1,0 +1,1785 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT02_L19_S01",
+  "volume_id": "ACT02_LOOP19",
+  "title": "贝克街晨雾与南岸黑药暗账",
+  "source_file": "loop_19_v2_fixed.json",
+  "source_drive_id": "1uZRp-fD3QF9pNOZKBY8WMAl88yV9v2Ip",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L19_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+  "prev_scene": "ACT02_L18_S05",
+  "next_scene": "ACT02_L19_S02",
+  "historical_date": "1881年12月2日 07:50–10:15",
+  "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+  "bgm_id": "bgm_221b_morning_scheming_fog",
+  "tooltips": [
+    {
+      "term": "爱德华·哈里森医生",
+      "category": "关键目标",
+      "protagonist_note": "华生在阿富汗迈万德战役里的救命恩人，退伍后在南岸黑锚巷九号开办半免费穷人诊所。越是毫无污点的圣人，跌进泥坑时越能让华生道德溃堤。"
+    },
+    {
+      "term": "批号 IN-81-B04（蓝印47号）印度吗啡",
+      "category": "暗网交汇",
+      "protagonist_note": "独眼巴尼假借兰贝斯正规药材行抬头赊给哈里森诊所的三箱印度吗啡之一，货箱红漆 IN-81-B04、瓶底带蓝印海运副码 47，恰好与昨晚阿格拉密仓的黑货暗账重合。"
+    },
+    {
+      "term": "三桅帆地下药栈",
+      "category": "黑市据点",
+      "protagonist_note": "藏在兰贝斯旧船坞后街的地下二道药材栈。独眼巴尼被昨晚的无声冷枪吓破了胆，让我不费吹灰之力就榨出了同批次高纯原液、旧瓶签与红铜票夹中原始进货票据的下落。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L19_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十二月二日，清晨七点五十分。贝克街的灰白冬雾贴着窗棂翻滚，二楼客厅壁炉里新添的煤块噼啪作响。",
+      "next": "L19_S01_SFX01",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "瓷壶倾倒热茶的细响混着壁炉炭火声，漫过满室洋甘菊与酒精气息。",
+      "next": "L19_S01_N002",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我在壁炉旁落座，室内早已摘帽，戴黑羊皮手套的左手垂在膝头，单用右手解开衬衫领口。",
+      "next": "L19_S01_N003",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L19_S01_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生摘下外出圆帽、挽起灰呢袖口，端着碘酒、洁白纱布与温热草药包走到我身侧。",
+      "next": "L19_S01_N004",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L19_S01_N004",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生，昨晚在兰贝斯码头为了替我们挡开砸落的火梁，你右肩擦破的口子还没彻底清创。趁早茶刚泡好，我替你重新上药。",
+      "next": "L19_S01_N005",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L19_S01_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一点皮外擦伤，哪敢劳动华生医生大清早费神。倒是您一夜没合眼，眼底青得吓人，刚又忙着给福尔摩斯小姐煎安神茶。",
+      "next": "L19_S01_N006",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L19_S01_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "扶手椅里的夏洛蒂摘帽散落长黑发，微阖灰眸靠在羊绒毯间，呼吸比昨夜平缓了许多。",
+      "next": "L19_S01_N007",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L19_S01_N007",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "琼，你替他涂碘酒时轻些。他左手本就使不上劲，昨晚若不是靠右肩硬扛住那截木梁，你我此刻怕是都在泰晤士河底喂鱼了。",
+      "next": "L19_S01_N008",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L19_S01_N008",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "昨晚阿格拉密仓那发擦鬓而过的冷枪，果然把这位侦探的戒心震松了一大截，如今竟肯当着华生的面替我说话。",
+      "next": "L19_S01_N009",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L19_S01_N009",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我自然记得这份情。克劳先生，碘酒沾上伤口会有些刺痛，你忍耐一下……昨晚的事，连苏格兰场的结案报告里都没敢提半句。",
+      "next": "L19_S01_N010",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L19_S01_N010",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那是自然，明面上越体面，咱们越安稳。对了，华生医生，这小包是我在西区老药铺配的干洋甘菊，比苦草温和，留给福尔摩斯小姐夜里熏茶。",
+      "next": "L19_S01_N011",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L19_S01_N011",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你有心了。夏洛蒂昨晚肯喝下你递的淡茶，没去碰壁炉架上那只七分溶液注射盒，我已经谢天谢地了。",
+      "next": "L19_S01_N012",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L19_S01_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "只是举手之劳。不过刚才听您提了一句，早饭后还得赶去南岸黑锚巷九号？那一片挨着兰贝斯旧船坞，冬天雾重人杂，您一个人过去不太稳妥吧。",
+      "next": "L19_S01_N013",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L19_S01_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生替我系紧绷带的手指微微一顿，眉宇间强压下去的焦灼瞬间浮了上来。",
+      "next": "L19_S01_N014",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L19_S01_N014",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "不去不行。爱德华·哈里森医生是我当年在阿富汗军医院共事的旧友。迈万德那场血战里，若不是他冒着弹雨把我从死人堆里背回野战帐篷，我早死在沙漠里了。",
+      "next": "L19_S01_N015",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L19_S01_N015",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "原来是过命的战地恩人……听您这语气，当年在迈万德一定吃过不少苦头。他如今也在伦敦行医吗？",
+      "next": "L19_S01_N016",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L19_S01_N016",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "那晚我的左肩被杰扎尔步枪打穿，失血过多发了高热，野战营里只剩最后半支止痛吗啡。爱德华自己左颊也被弹片划开了口子，却硬把那半支吗啡全推给了我。",
+      "next": "L19_S01_N017",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L19_S01_N017",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "退伍回伦敦后，他看不惯西区大医院只认金镑不认命，掏空积蓄在南岸黑锚巷九号租了栋旧砖房，专给码头苦力与穷苦水手半免费看诊。",
+      "next": "L19_S01_N018",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L19_S01_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "在黑锚巷开半免费诊所？那可是兰贝斯最穷的地方，冬天冻伤和湿肺病人排满半条街，正规药房的药价又年年疯涨，他一个人怎么撑得住？",
+      "next": "L19_S01_N019",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L19_S01_N019",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "他这辈子就是太固执、太心善。我前几个月想从稿费和津贴里贴补他几镑买煤和止痛药，他死活不肯收，说战场上救人不是为了回伦敦讨债。",
+      "next": "L19_S01_N020",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L19_S01_N020",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "琼，你刚才说他信里提了一句码头药商催旧账。既然是正规军医出身，怎么会和兰贝斯码头的黑市药贩扯上瓜葛？",
+      "next": "L19_S01_N021",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L19_S01_N021",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "这也正是我心里发毛的地方。爱德华素来严谨，连配药天平的砝码都要每周擦拭校准。可信里他字迹潦草，说半个月前正规药房断了赊账，为了救几个剧痛咳血的水手，被迫从码头赊了批廉价印度吗啡。",
+      "next": "L19_S01_N022",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L19_S01_N022",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "这两天那药商突然改口催双倍货款，还威胁说不还钱就去医学会告发他私用走私药。可我上午必须先去西区交阿格拉案的医疗备忘录，最快下午四点才能赶去南岸。",
+      "next": "L19_S01_N023",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L19_S01_N023",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "廉价印度吗啡，又恰巧出自兰贝斯码头……伦敦的地下药行和昨晚那座烧毁的船坞密仓，恐怕喝的是同一口脏水。",
+      "next": "L19_S01_N023B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L19_S01_N023B",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "夏洛蒂，你的意思是……爱德华买到的那批吗啡，真可能和昨晚船坞里那些见不得光的印度走私货有关？可他根本不知道货源底细啊！",
+      "next": "L19_S01_N023C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L19_S01_N023C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "越是清白贫寒的小诊所，越容易被黑市掮客拿来销赃。琼，你那位老战友心太软，连后屋药房的门怕是都懒得上锁吧？",
+      "next": "L19_S01_N023D",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L19_S01_N023D",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "确实如此……他总说黑锚巷的穷苦人都是老实街坊，白天看诊时前后屋只挂一道布帘，从不防着谁。我劝过他好几回，他只笑我太紧张。",
+      "next": "L19_S01_N023E",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L19_S01_N023E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "乱世里的好人最容易吃暗亏。华生医生，若是码头药贩真拿走私尾货坑了哈里森医生，咱们得赶在苏格兰场察觉前把来龙去脉摸清楚。",
+      "next": "L19_S01_N023F",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L19_S01_N023F",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你说得对。爱德华一辈子清清白白，绝不能晚节不保，更不能为了救穷人背上违禁毒药的罪名……",
+      "next": "L19_S01_N024",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L19_S01_N024",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "战地用最后半支吗啡救过她的恩人，如今却要栽在一瓶印度吗啡上——还有八个小时的真空窗口，这出戏连上帝都写不出更毒的讽刺。",
+      "next": "L19_S01_C1",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L19_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生对爱德华·哈里森的愧疚与担忧已写在脸上，且下午四点前抽不开身。我该用哪种切入方式继续套话，摸清诊所的配药漏洞与接诊细节？",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "顺着“我曾混迹码头药行、懂黑市药商套路”的话头，看似替老医生着想，细问他平时的配药流程与赊账票据。",
+          "next": "L19_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "故意压低声音提起昨晚阿格拉密仓烧掉不少印度黑货，借机试探华生是否愿意为了保护旧友而替他隐瞒违规用药。",
+          "next": "L19_S01_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "以顺路去南岸替福尔摩斯小姐打听黑市药行风声为由，主动揽下先去探路的差事，并向华生讨要一张亲笔便条。",
+          "next": "L19_S01_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，实不相瞒，我早年在东区药行跑过腿，最清楚码头那些药贩子的下作手段。他们专挑心软的老实医生下手，拿粗制原浆冒充稀释药液。",
+      "next": "L19_S01_C1_A2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L19_S01_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "冒充稀释药液？那太危险了！爱德华每天上午十点开诊，都是自己躲在后屋配药室里用黄铜天平称重稀释，再装进棕色小瓶，全靠一本旧皮面配药簿记账。",
+      "next": "L19_S01_C1_A3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L19_S01_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "如果药商故意不给正规检验单，或是私下篡改了批号，老医生光凭肉眼哪分得出印度粗浆的纯度？您记得他通常把进货票据收在什么地方吗？",
+      "next": "L19_S01_C1_A4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L19_S01_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "他习惯把所有进货收据和药材行票据规规矩矩夹在后屋配药桌角的红铜票夹里，屋门从不锁死，只怕耽误急诊拿药……听你这么一说，我心里更踏实不下来了。",
+      "next": "L19_S01_C1_A5",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L19_S01_C1_A5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "后屋配药室、不锁死的门、桌角红铜票夹、棕色玻璃小瓶、旧皮面配药簿。您简直是在亲手把诊所的布防图塞进我手里。",
+      "next": "L19_S01_M01",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L19_S01_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，昨晚兰贝斯船坞那座密仓烧起来之前，空气里除了焦油味，还混着很重的印度生烟土气息。如果哈里森医生的那批廉价吗啡恰好出自同一条线……",
+      "next": "L19_S01_C1_B2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L19_S01_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "不可能……爱德华绝不会明知是走私脏货还去签收！他只是太穷了，看着那些咳血的老水手痛得打滚，实在狠不下心拒诊……",
+      "next": "L19_S01_C1_B3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L19_S01_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "可苏格兰场向来只认物证不认苦衷。要是雷斯垂德警长顺着码头账单摸去黑锚巷九号，您打算怎么替老战友辩护？",
+      "next": "L19_S01_C1_B4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L19_S01_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生，万一那批药真有点来路瑕疵，请你千万先别声张给苏格兰场。他上午十点都在后屋亲自配药，等我下午四点赶过去，我一定劝他把那箱药彻底封存退掉。",
+      "next": "L19_S01_C1_B5",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L19_S01_C1_B5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "只要事关战地恩人，这位恪守誓言的军医立刻动了替人遮掩的念头。第一道裂痕已经渗出凉气，待会儿我再替她添上一具尸体。",
+      "next": "L19_S01_M01",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L19_S01_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐昨晚刚吩咐我盯紧东区码头与黑市药行的风声，我上午正要往兰贝斯跑一趟。不如我先顺路去黑锚巷替您探探口风，也免得药商欺负老医生。",
+      "next": "L19_S01_C1_C2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L19_S01_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "这怎么好意思又麻烦你……可你熟悉南岸那些三教九流的规矩，确实比我贸然闯过去稳妥得多。爱德华上午十点到下午三点都在后屋配药和坐诊。",
+      "next": "L19_S01_C1_C3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L19_S01_C1_C3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生抽出一张印着贝克街抬头的便笺，蘸墨飞快写下几行温和字句，折好递进我右手。",
+      "next": "L19_S01_C1_C4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L19_S01_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "拿着这张便条，爱德华见了我的笔迹就会完全信任你。如果他真被码头药贩骗着收了问题药，请你先稳住他，千万别让苏格兰场的人抓了话柄。",
+      "next": "L19_S01_C1_C5",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L19_S01_C1_C5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手将这张亲笔引荐条收进大衣内袋。留着它自然方便应急，不过真正高明的棋手，绝不会顶着真名踏进一间即将死人的配药室。",
+      "next": "L19_S01_M01",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L19_S01_M01",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "吉迪恩，你上午去南岸查黑市药行时，只准打听外围流向，切记别一个人凑近烧毁的船坞废墟。昨晚那个用无声气枪的退伍老兵，绝不会在伦敦只留一处暗哨。",
+      "next": "L19_S01_M02",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L19_S01_M02",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您放心，福尔摩斯小姐。我惜命得很，绝不拿脑袋去碰硬钉子。您今早安心歇着，有消息我天黑前准时回贝克街禀报。",
+      "next": "L19_S01_M03",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L19_S01_M03",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "路上雾大，千万小心脚下。如果见着爱德华，替我转告他，我下午四点一过就带几瓶正规药房的酒精和奎宁过去看他。",
+      "next": "L19_S01_M03B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L19_S01_M03B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "吉迪恩，顺路去南岸时留意一下黑市吗啡的批号印记。昨晚那张从船坞飞出来的残纸气味不对，我怀疑东区药行最近换了新的海上走私线。",
+      "next": "L19_S01_M03C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L19_S01_M03C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "明白，福尔摩斯小姐。只要南岸那几家地下药栈漏出半点印记和批号，我一定原原本本抄回来呈给您。",
+      "next": "L19_S01_M04",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L19_S01_M04",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一定原话带到，华生医生。您也别太操劳，下午见。",
+      "next": "L19_S01_N025",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L19_S01_N025",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "走下木楼梯推开一楼橡木大门，夹杂着煤烟与河腥气的十二月冬雾瞬间扑面而来。",
+      "next": "L19_S01_N026",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手从门边帽架抓起黑色丝绸高礼帽稳稳扣回头顶，压低帽檐，左手戴磨损黑羊皮手套垂在大衣袋口，步入铅灰浓雾。",
+      "next": "L19_S01_SFX02",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L19_S01_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "铅灰浓雾里传来双轮马车的闷沉铁轮声，街角煤气灯在白昼里仍泛着昏黄。",
+      "next": "L19_S01_N027",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "九点二十五分，滑铁卢桥南岸的雾更脏更厚。拐进三条积满黑雪泥的狭窄死巷，尽头便是半截沉在地下室里的“三桅帆”旧药栈。",
+      "next": "L19_S01_N028",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "听见门内传来急促的撕纸与火盆噼啪声，我抬起右手，用黑檀木手杖柄重重叩响斑驳绿漆门板。",
+      "next": "L19_S01_SFX03",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L19_S01_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "三声木杖叩门声在湿冷砖墙间撞出回音，屋内翻箱倒柜的动静骤然僵住。",
+      "next": "L19_S01_N029",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_N029",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼巴尼",
+      "text": "谁？！今早不开门收货！滚去别处买廉价草药，老子手头半两货都没了！",
+      "next": "L19_S01_N030",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_N030",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "巴尼，别急着烧那几页发霉的码头仓单。昨晚阿格拉旧船坞烧死了个账房，他怀里掉出来一张印着你家暗记的货单，你要不要亲自认认？",
+      "next": "L19_S01_N031",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L19_S01_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门闩哗啦抖着拉开条缝，一张沾满烟灰、左眼蒙着脏皮罩的瘦削男人脸探了出来，独眼里布满惊恐血丝。",
+      "next": "L19_S01_N032",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_N032",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼巴尼",
+      "text": "你……你是西区哪位爷？嘘！快进来，别站在巷口招巡警！昨晚船坞那把火和我巴尼半便士关系都没有！",
+      "next": "L19_S01_N033",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_N033",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我侧身挤进潮湿发霉的地下药栈踢合木门，右手顺势摘下黑色丝绸高礼帽搁在门边木箱上，冷眼扫过地上冒烟的铁盆。",
+      "next": "L19_S01_N034",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L19_S01_N034",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "省省你的鬼话，巴尼。我没空管你和船坞里那位独腿海盗做过几笔买卖，我只问一件事——半个月前，你往黑锚巷九号发的那三箱印度吗啡。",
+      "next": "L19_S01_N035",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L19_S01_N035",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手从大衣内袋抽出昨晚截下的那半张染血海运交割残页，捏着纸角在他独眼前晃了晃，货箱批号“IN-81-B04”与淡紫蓝印副码“47”赫然在目。",
+      "next": "L19_S01_N036",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L19_S01_N036",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼巴尼",
+      "text": "老天爷啊……这张底单怎么会在您手里？！先生，那三箱货真不是我故意坑哈里森医生的！是码头账房硬塞给我的尾货，说再不脱手就要沉河！",
+      "next": "L19_S01_N037",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_N037",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "少废话。把哈里森诊所签收那三箱货的价钱、批号和来龙去脉一字不漏地吐出来。这批号怎么会和昨晚阿格拉密仓的黑货暗账撞在一起？",
+      "next": "L19_S01_N038",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L19_S01_N038",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼巴尼",
+      "text": "我说！十一月中旬兰贝斯寒潮冻倒一大片苦力，正规药房一瓶吗啡要卖十八先令，黑锚巷的哈里森医生穷得连药房大门都进不去，急得四处找人赊账。",
+      "next": "L19_S01_N039",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_N039",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼巴尼",
+      "text": "我正好从阿格拉那条暗线上低价吃进三小箱散装印度货，拢共四镑赊给了他。前两箱都是寻常粗制止痛粉，可第三箱——货箱印着红漆 IN-81-B04、瓶底带蓝印四七号那箱，里头混了货！",
+      "next": "L19_S01_N040",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_N040",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哦？混了什么好东西，让你急着在火盆里烧账本，前两天还写信去诊所逼老医生双倍吐钱？",
+      "next": "L19_S01_N041",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L19_S01_N041",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼巴尼",
+      "text": "那箱底压着两瓶加尔各答原装未稀释的高纯度盐酸吗啡原液，偏偏外面贴的还是“百分之一标准稀释液”的假瓶签！寻常病人喝上半勺就能直接断气！",
+      "next": "L19_S01_N042",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_N042",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼巴尼",
+      "text": "船坞账房三天前查账才发觉发错了一箱，逼我把货追回来或者赔双倍黑金！可哈里森那老实人压根不知箱底混了原液，我不敢明说，只敢写信催双倍货款逼他退货！",
+      "next": "L19_S01_N042B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_N042B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "慢着，你说船坞账房三天前才查出少了一箱高纯度原液？是谁派人去船坞核账的？",
+      "next": "L19_S01_N042C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L19_S01_N042C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼巴尼",
+      "text": "我哪敢打听那位爷的名讳！账房喝醉时只漏过半句，说两天前有个从印度退伍、眼神像老鹰似的冷面军官去密仓查过货，手里总拄着根沉得吓人的黑铁拐杖……",
+      "next": "L19_S01_N042D",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_N042D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "拄着黑铁拐杖的退伍军官……看来昨晚在吊臂上放冷枪的鬼魂，早就盯上这批漏出去的印度原液了。",
+      "next": "L19_S01_N042E",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L19_S01_N042E",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼巴尼",
+      "text": "先生，您行行好！我只是个赚几先令差价的穷药贩，根本惹不起船坞背后的大人物！您千万别把我的真名捅给苏格兰场，也别让那个军官知道货流去了黑锚巷！",
+      "next": "L19_S01_N042F",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_N042F",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你的命值不值钱，取决于你接下来配不配合。既然哈里森压根不知箱底有猫腻，那只 IN-81-B04 的货箱和那张盖章进货票据，此刻都还在他诊所后屋里？",
+      "next": "L19_S01_N042G",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L19_S01_N042G",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼巴尼",
+      "text": "全在！那老顽固前两天才开箱用了头两瓶稀释货，剩下的连着那只红漆 IN-81-B04、瓶底蓝印四七号的货箱全堆在后屋配药室角落，压根没起疑心！",
+      "next": "L19_S01_N043",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_N043",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这么说，老医生至今还蒙在鼓里，以为自己买的是合规的百分之一稀释液？你手里可还留着同批次的加尔各答高纯原液，以及同款旧瓶签？",
+      "next": "L19_S01_N044",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L19_S01_N044",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "巴尼喉结剧烈滚动，独眼里闪过一丝垂死挣扎的贪婪与犹豫，脚步悄悄往放着铁钩的货架边缘挪了半寸。",
+      "next": "L19_S01_N045",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_N045",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼巴尼",
+      "text": "等等，先生……您既不是苏格兰场的穿制服条子，也不是码头账房的熟面孔。您拿走我的货和存根，万一船坞背后那位大人物查下来，我拿什么保命？",
+      "next": "L19_S01_C2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "独眼巴尼起了疑心，正盘算着留一手存根保命。我单靠右手行动，必须立刻用最脏、最致命的暗巷手段让他彻底屈服并闭嘴：",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "右手猛然抄起桌上滚烫的煤油灯罩逼近他仅剩的右眼，逼他立刻交出同批次原液、空白旧标签与收货存根。",
+          "next": "L19_S01_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "右手弹出一枚金镑砸在他脚边，冷声点破昨晚船坞无声冷枪正在清理知情药贩，吓得他立刻交出全套物证连夜逃离伦敦。",
+          "next": "L19_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "假借苏格兰场外围暗桩名义扣下他的总账簿，逼他亲手按手印写下“哈里森明知是走私高纯原液仍蓄意压价收购”的伪证。",
+          "next": "L19_S01_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我左手垂在身侧纹丝不动，右手骤然扣住桌角滚烫的玻璃煤油灯颈，一步跨近，炽热灯焰几乎烤焦他那根独眼睫毛。",
+      "next": "L19_S01_C2_A2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L19_S01_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "巴尼，你左眼已经瞎了，右眼要是再被滚烫煤油浇穿，往后就只能在泰晤士河边摸着墙根乞讨。我数三下，把原液、存根和同款旧瓶签全摆出来。",
+      "next": "L19_S01_C2_A3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L19_S01_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼巴尼",
+      "text": "啊——别烫！先生饶命！东西全在柜台底下的铁皮盒里，我这就全拿给您！一滴不留，一张不藏！",
+      "next": "L19_S01_C2_A4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_C2_A4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "巴尼双膝一软跪在木箱旁，哆哆嗦嗦掀开铁皮盒，捧出一只深褐原液瓶、一卷泛黄旧瓶签与两张哈里森签字的收货存根。",
+      "next": "L19_S01_C2_A5",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_C2_A5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "对付阴沟里的老鼠，一盏滚烫的煤油灯永远比讲道理管用。我右手把东西点清收入大衣暗袋。",
+      "next": "L19_S01_M06",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L19_S01_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手拇指一弹，一枚金镑划过昏暗空气，叮当滚进巴尼沾满煤灰的破靴旁。",
+      "next": "L19_S01_C2_B2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L19_S01_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "昨晚船坞账房不是被火烧死的，是被百码外一发没半点枪声的软铅气枪弹打穿了眉心。那位猎手此刻正按着账单挨个点名，下一个就轮到三桅帆药栈。",
+      "next": "L19_S01_C2_B3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L19_S01_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼巴尼",
+      "text": "无、无声气枪？！老天爷，难怪码头老水手今早都在传鬼魂索命！先生，这枚金镑够我买张去利物浦的末班船票，我今天就卷铺盖滚蛋！",
+      "next": "L19_S01_C2_B4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "聪明人活得久。把那瓶剩下的高纯吗啡原液、旧瓶签和哈里森的收货存根全交给我替你销毁，你立刻滚出伦敦，谁也找不到你头上。",
+      "next": "L19_S01_C2_B5",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L19_S01_C2_B5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "借那位退伍上校的凶名吓跑关键证人，既省了沾血的麻烦，又让苏格兰场往后彻底查无对证。",
+      "next": "L19_S01_M06",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L19_S01_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手将手杖重重一顿，顺势压住他手边那本厚皮总账，嘴角扯出官老爷般的阴冷笑意。",
+      "next": "L19_S01_C2_C2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L19_S01_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你猜苏格兰场重案组为什么还没踹开你这扇破门？因为雷斯垂德警长想先抓那条拿走私药草菅人命的大鱼。你乖乖配合，这本黑账我可以替你抹掉名字。",
+      "next": "L19_S01_C2_C3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L19_S01_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼巴尼",
+      "text": "大、大鱼？您说的是黑锚巷那个老医生？只要不送我上绞刑架，您让我写什么我都写！货和存根我也全交出来！",
+      "next": "L19_S01_C2_C4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_C2_C4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "巴尼抖着手抓起蘸水笔，在账纸上歪扭签下供词、按下黑墨指印，又将原液瓶与旧瓶签双手奉上。",
+      "next": "L19_S01_C2_C5",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_C2_C5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一份按了指印的药贩伪证、一瓶同批次的高纯度吗啡浓缩液、一卷同款旧瓶签。老医生，今天谁也替你洗不白了。",
+      "next": "L19_S01_M06",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L19_S01_M06",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "再确认最后一遍，巴尼。你半个月前送货那天，给哈里森医生留的进货票据长什么样？他收在诊所什么地方？",
+      "next": "L19_S01_M07",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L19_S01_M07",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼巴尼",
+      "text": "我当时为了哄他签收，借了兰贝斯正规药材行的转运抬头，盖了“标准百分之一医用稀释液”的假验货红章！老医生当场签了名，顺手就夹在后屋桌角那个红铜票夹里！",
+      "next": "L19_S01_M07B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_M07B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "印着兰贝斯正规药材行红章与哈里森亲笔签收的原始票据……很好。那你给他的棕色药瓶签，和刚才塞进我兜里这一卷完全一模一样？",
+      "next": "L19_S01_M07C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L19_S01_M07C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼巴尼",
+      "text": "一模一样！都是东区便宜印刷坊印的棕边旧标签，写着“百分之一标准稀释液”，瓶底全带加尔各答海运淡紫蓝印四七号，软木塞上还封着一圈黄蜡！",
+      "next": "L19_S01_M08",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_M08",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "亏得我多问了这一句。很好，今晚天黑前滚出南岸，别让我再在伦敦任何一条巷子里看见你这张独眼脸。",
+      "next": "L19_S01_M09",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L19_S01_M09",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼巴尼",
+      "text": "一定滚！我连夜就搭货船走，绝不回头看半眼！",
+      "next": "L19_S01_M10",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L19_S01_M10",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手将原液瓶与存根藏严，拎起木箱上的黑礼帽推门步回冬雾，右手流畅地将黑色丝绸高礼帽重新戴回头顶压低帽檐，左手黑手套垂在身侧，径直走向黑锚巷。",
+      "next": "L19_S01_N046",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L19_S01_N046",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十点一刻的钟声沉沉撞破南岸浓雾。黑锚巷九号的诊所此刻应当刚刚开门，而我怀里已装好了碾碎一位战地圣人的全部毒药。",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "贝克街221B二楼客厅 → 伦敦冬雾街头 → 兰贝斯南岸三桅帆地下药栈",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

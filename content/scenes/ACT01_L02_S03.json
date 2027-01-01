@@ -1,0 +1,1085 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L02_S03",
+  "volume_id": "ACT01_LOOP02",
+  "title": "晨雾警戒线：雷斯垂德的草率与马车边的笼中雀",
+  "source_file": "loop_02_v3_fixed.json",
+  "source_drive_id": "1r7GM5T1c5iTcdhPOY8v_Ng057IN1Fc2r",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L02_S03_N001",
+  "default_background": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+  "prev_scene": "ACT01_L02_S02",
+  "next_scene": "ACT01_L02_S04",
+  "historical_date": "1881年11月15日・清晨06:45",
+  "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+  "bgm_id": "BGM_rainy_alley_dread",
+  "tooltips": [
+    {
+      "term": "红砖装卸拱廊",
+      "category": "案发现场",
+      "protagonist_note": "克勒肯维尔与霍尔本交界的半封闭砖拱棚，上方两米多宽的拱顶挡住了后半夜暴雨——这救了我，却也让棚里的血泊和墙印原封不动留到天亮。"
+    },
+    {
+      "term": "雷斯垂德警长",
+      "category": "苏格兰场",
+      "protagonist_note": "苏格兰场重案组的精明猎犬，急功近利又极好面子。他越是急着把黑警遇害的丑闻按死成普通劫杀，我这条贱命就越安全。"
+    },
+    {
+      "term": "克拉拉的蕾丝软帽",
+      "category": "体面枷锁",
+      "protagonist_note": "雷斯垂德那个连头都不敢抬的女儿。大清早送壶热茶都要被当众训成罪人，这群体面人把亲骨肉关在笼子里，比白教堂烟馆还令人窒息。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L02_S03_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "清晨六点四十五分，后半夜暴雨已歇，铅灰浓雾死死压在克勒肯维尔与霍尔本交界的红砖屋檐上。",
+      "next": "L02_S03_N002",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低半干的破旧软呢帽，将残废左手缩进磨损斗篷暗袋，混在早起苦力中挪向死胡同口。",
+      "next": "L02_S03_N003",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L02_S03_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "昨晚漆黑的红砖装卸拱廊外已拉起粗麻绳警戒线，三盏未熄的煤气街灯在湿雾里晕出惨黄毛边。",
+      "next": "L02_S03_N004",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_N004",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "送奶工老彼得",
+      "text": "“天杀的，真是哈格里夫斯！我五点半推车路过巷口，瞧见一双警靴从红砖拱棚里头露出来，还当是哪个醉鬼冻死了！”",
+      "next": "L02_S03_N005",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_N005",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "码头搬运工",
+      "text": "“嘘，小声点！这黑心巡警平日里连卖烤栗子的老太婆都要刮走两便士，如今被人砸烂后脑勺塞进卸货拱廊，算不算遭报应？”",
+      "next": "L02_S03_N006",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_N006",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "送奶工老彼得",
+      "text": "“你疯了，巡警就在麻绳那边瞪着呢！听说他裤袋全被翻出来了，先令撒了一地，怀表也砸得稀碎，八成是遇上狠茬子劫财了！”",
+      "next": "L02_S03_N007",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_N007",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "码头搬运工",
+      "text": "“劫财？我看未必光图钱！哈格里夫斯每月十五号到处收黑规费，谁知道昨晚撞上哪个不长眼的硬骨头，一砖头送他见了上帝！”",
+      "next": "L02_S03_N008",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_N008",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "连巷口卖奶的蠢货都一口咬定是劫财。我昨晚那十分钟拼出来的烂戏，至少先糊弄住了这帮底层长舌妇。",
+      "next": "L02_S03_N009",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L02_S03_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我弓起背混在湿羊毛臭气的人群后排，右手抠着潮湿衣襟，隔着麻绳偷瞄拱廊阴影。",
+      "next": "L02_S03_N010",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L02_S03_N010",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巡警麦克唐纳",
+      "text": "“退后！都往后退两步！谁也不许踩过麻绳线！雷斯垂德警长正在里面勘查现场，再往前挤全带回警局吃牢饭！”",
+      "next": "L02_S03_N011",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“别推别推，警官老爷，咱就是路过买块黑面包，腿脚不好走得慢……里头真是哈格里夫斯大人出了事？”",
+      "next": "L02_S03_N012",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L02_S03_N012",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巡警麦克唐纳",
+      "text": "“少打听不该问的！赶紧干活去，别在这儿像群闻见腐肉的乌鸦似的扎堆！”",
+      "next": "L02_S03_N013",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "红砖拱廊深处传来急促皮靴声。瘦削精干、头戴黑色硬礼帽的雷斯垂德警长掀开油布帘大步走出。",
+      "next": "L02_S03_N014",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L02_S03_N014",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“麦克唐纳！我不是吩咐过把闲杂人等清出十码以外吗？要是让舰队街的报社记者嗅到风声，明天早报又要拿苏格兰场当笑柄！”",
+      "next": "L02_S03_N015",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L02_S03_N015",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巡警麦克唐纳",
+      "text": "“是、是，警长！我马上把他们全轰到霍尔本大路去！刚才法医助理威尔逊初步看完了尸体，正等着向您汇报细节。”",
+      "next": "L02_S03_N016",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_N016",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“威尔逊，拣紧要的说！我赶着在晨报截稿前向局长交差，别给我背一整本解剖学课本。”",
+      "next": "L02_S03_N017",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L02_S03_N017",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "法医助理威尔逊",
+      "text": "“警长，死者右侧枕颞部遭受重钝器一次猛击，颅骨骨折致死。裤袋外翻，地面散落七先令三便士，银壳怀表玻璃粉碎，指针停在昨晚十点四十分。”",
+      "next": "L02_S03_N018",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_N018",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "法医助理威尔逊",
+      "text": "“不过有两处地方挺蹊跷——拱棚顶挡住了暴雨，血泊边缘的碎玻璃底面却干净得没沾血，像是死后才砸的；还有滴水线内侧的拖痕明显偏斜向一边……”",
+      "next": "L02_S03_N019",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_N019",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“胡扯什么！一个年轻助理能懂什么街头实战？昨晚十点半以后外面一直下冷雨，劫匪砸晕他后急着拖进拱棚避雨搜身，拖歪两尺有什么稀奇！”",
+      "next": "L02_S03_N020",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L02_S03_N020",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“至于怀表，斗殴时从背心袋里甩出来磕在砖角上，碎玻璃崩到血泊边上罢了！别学某些业余怪胎，把明摆着的劫财斗殴想得神神叨叨！”",
+      "next": "L02_S03_N021",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L02_S03_N021",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "法医助理威尔逊",
+      "text": "“可、可警长，从尸僵进度看，死亡时间也更接近十一点一刻左右……”",
+      "next": "L02_S03_N022",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_N022",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“十一月的冷雨夜里尸温凉得快，差个二三十分钟算什么误差！行了，按昨晚十点四十分左右的东区流氓劫财斗殴立案，立刻把尸体拉回停尸房！”",
+      "next": "L02_S03_N023",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L02_S03_N023",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "听到碎玻璃底面和偏斜拖痕时，我后背瞬间炸起冷汗，残废左手在黑皮手套里僵硬抽搐，只能用右手死死攥紧湿冷的斗篷衣襟。",
+      "next": "L02_S03_N024",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L02_S03_N024",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "好险……还好雷斯垂德急着捂死丑闻，根本不耐烦听法医细节。急功近利的体面人，真是老天赏给老鼠的活路。",
+      "next": "L02_S03_N025",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L02_S03_N025",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巡警麦克唐纳",
+      "text": "“明白，警长！需要立刻封锁白教堂那边的烟馆和酒肆，挨家排查惯偷吗？”",
+      "next": "L02_S03_N026",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_N026",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“封锁个屁！闹得满城风雨让上司问责吗？哈格里夫斯平时管着克勒肯维尔到白教堂这一片的暗桩，手脚本来就不干净，八成是遭了熟面孔黑手。”",
+      "next": "L02_S03_N027",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L02_S03_N027",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“你带人先把他记事本里常打交道的几个底层线人、收赃贩子拎过来问一轮。核对昨晚十点四十分前后谁没有不在场证明，天亮前把嫌疑范围缩到最小！”",
+      "next": "L02_S03_N027B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L02_S03_N027B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巡警麦克唐纳",
+      "text": "“对了警长，刚才局里派骑警送来一份急电——布里克斯顿的劳里斯顿花园街三号空屋也出了命案，格雷格森警长已经赶过去了，正催您过去会合呢！”",
+      "next": "L02_S03_N027C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_N027C",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“什么？！格雷格森那个老狐狸居然抢先一步！麦克唐纳，这桩东区巡警劫杀案必须半小时内草草收口，绝不能让格雷格森在劳里斯顿花园街抢走头功！”",
+      "next": "L02_S03_N027D",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L02_S03_N027D",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巡警麦克唐纳",
+      "text": "“是、是！我这就把哈格里夫斯生前常勒索的几个东区线人全拦下来快问快放，绝不耽误您去布里克斯顿抢大案！”",
+      "next": "L02_S03_N027E",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_N027E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“劳里斯顿花园街三号……哈格里夫斯死前盯的那笔脏账居然就在那栋空屋！天助我也，大警长急着跟同僚争功，哪还有空细查一条黑警的烂命！”",
+      "next": "L02_S03_N028",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L02_S03_N028",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“十点四十分……老巴纳比收了我三枚金镑，把烟馆假口供死死钉在十一点整。这时间差，雷斯垂德八成一口吞下去。”",
+      "next": "L02_S03_N029",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L02_S03_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "巷口浓雾里滚来一阵沉闷车轮声。一辆体面却拘谨的黑色四轮马车停在警戒线斜对面，车门轻响，一名戴着蕾丝束带闺秀软帽的姑娘走下踏板。",
+      "next": "L02_S03_N030",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_N030",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巡警麦克唐纳",
+      "text": "“咦？警长，那不是您家里的马车吗？大小姐怎么大清早跑到克勒肯维尔这种脏地方来了？”",
+      "next": "L02_S03_N031",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雷斯垂德猛地转身，脸色阴沉得像要滴出墨水，硬礼帽下的眉骨死死压低。",
+      "next": "L02_S03_C01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L02_S03_C01",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "巡警正在驱赶前排苦力，而那名戴着蕾丝软帽的姑娘正捧着铜箍保温壶朝马车边走来。我决定：",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "借人群后退挪到马车侧后方的砖柱阴影里，暗中观察雷斯垂德警长和他女儿的对话",
+          "next": "L02_S03_B1A",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "故意发出虚弱咳嗽，弯腰用右手笨拙捡起地上半截湿烟卷，演足病秧子路人的窝囊模样",
+          "next": "L02_S03_B1B",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "趁巡警分神张望马车，飞快扫视红砖拱廊内壁暗角，确认昨晚左手撑墙的位置是否避开了灯光",
+          "next": "L02_S03_B1C",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_B1A",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我顺着人群往墙根砖柱后缩了半步，将矮小身形藏进车厢阴影交界处，冷眼盯着前方。",
+      "next": "L02_S03_B1A_2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L02_S03_B1A_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“呵……苏格兰场的铁面警长也有家眷？瞧他那副恨不得把人塞回笼子里的脸色，体面人的家门里头可真热闹。”",
+      "next": "L02_S03_B1A_3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L02_S03_B1A_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“多看一眼权贵们的软肋从来不吃亏。谁知道哪天绞刑架架到脖子上时，这些琐事能不能派上脏用场。”",
+      "next": "L02_S03_M01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L02_S03_B1B",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我捂嘴连咳两声，刻意让残废左手垂在袖口外晃了一瞬，右手颤巍巍捡起泥水里的湿烟卷。",
+      "next": "L02_S03_B1B_2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L02_S03_B1B_2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "码头搬运工",
+      "text": "“啧，这白教堂来的瘸手烟鬼真够寒酸的，连泥坑里的烟屁股都捡。巡警老爷哪会看得上你这号废物。”",
+      "next": "L02_S03_B1B_3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_B1B_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“可不是嘛，大爷，咱这种残废人有口热气抽就谢天谢地了，哪敢掺和警官大人的事儿……”",
+      "next": "L02_S03_M01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L02_S03_B1C",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "趁巡警扭头看马车的空当，我眯眼盯向拱廊内壁距地三尺高的石灰砖面，心跳如擂鼓。",
+      "next": "L02_S03_B1C_2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L02_S03_B1C_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“拱棚里头光线极暗，雷斯垂德的人只照地面和尸体，根本没抬头看墙面。只要不来疯子拿放大镜舔砖头，那点黑蜡绝不会露馅。”",
+      "next": "L02_S03_B1C_3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L02_S03_B1C_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“老天保佑，赶紧把尸首拉去太平间吧……别再让任何人进那个鬼拱廊了。”",
+      "next": "L02_S03_M01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L02_S03_M01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "马车旁，克拉拉·雷斯垂德小心避开水洼，双手紧捧着裹格子布的铜箍热茶壶，停在警戒线五步外。",
+      "next": "L02_S03_N032",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_shy"
+    },
+    {
+      "id": "L02_S03_N032",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "“父亲……您昨晚接到急报后连晚饭都没用就出了门。母亲说今晨雾重寒气大，嘱咐我坐车顺路给您送一壶热红茶和干围巾，免得您旧胃病又犯。”",
+      "next": "L02_S03_N033",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_shy"
+    },
+    {
+      "id": "L02_S03_N033",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“胡闹！谁准你下车的，克拉拉！我说过多少次，不许靠近苏格兰场办案的任何街区，尤其是克勒肯维尔这种下等人扎堆的泥坑！”",
+      "next": "L02_S03_N034",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L02_S03_N034",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "蕾丝束带软帽下，克拉拉纤细的肩膀猛地一颤，立刻垂下长睫，手指死死攥紧茶壶提手。",
+      "next": "L02_S03_N035",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_fear"
+    },
+    {
+      "id": "L02_S03_N035",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "“对不起，父亲……我只是听车夫说这边离霍尔本主街不远，想着递完茶壶立刻就回马车里，绝不给您添麻烦，也不往里面看……”",
+      "next": "L02_S03_N036",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_fear"
+    },
+    {
+      "id": "L02_S03_N036",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“递完就走？你看看周围站着的都是些什么肮脏面孔！一个维多利亚体面警官的女儿，身上要是沾了白教堂的煤灰味和血腥气，以后还怎么见礼拜堂的太太们？”",
+      "next": "L02_S03_N037",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L02_S03_N037",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "“可是父亲，您的胃药还在围巾口袋里，医生说您不能再空腹喝烈酒……”",
+      "next": "L02_S03_N038",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_fear"
+    },
+    {
+      "id": "L02_S03_N038",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“我的事轮不到你插嘴！茶和药我都不要！老汤普森，你是死人吗？还不把小姐请回车厢锁好门！立刻送她回宅邸练琴抄写《礼仪训诫》，这星期不准再踏出院门半步！”",
+      "next": "L02_S03_N039",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L02_S03_N039",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老车夫汤普森",
+      "text": "“是、是，老爷！小姐，您快上车吧，外头风寒，可别再惹老爷动气了。”",
+      "next": "L02_S03_N040",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_N040",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "“……是，父亲。女儿知错了。您自己多加小心，别着凉了。”",
+      "next": "L02_S03_N041",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_calm"
+    },
+    {
+      "id": "L02_S03_N041",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉抱着没送出去的热茶壶顺从登车。关门前，她浅褐色目光穿过灰雾，与缩在阴影里的我极短暂地错开半秒。",
+      "next": "L02_S03_N042",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_clara_bonnet_hat_shy"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_clara_bonnet_hat_shy"
+    },
+    {
+      "id": "L02_S03_N042",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“克拉拉……雷斯垂德的宝贝女儿。被体面和家规勒得连大气都不敢喘的笼中雀。啧，有意思，可惜我现在连自己的狗命都顾不上。”",
+      "next": "L02_S03_N043",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L02_S03_N043",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“麦克唐纳，别愣着看热闹了！把哈格里夫斯生前那本联络册拿来，看看附近还有哪个线人没归案！”",
+      "next": "L02_S03_N044",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L02_S03_N044",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我趁机悄无声息退到霍尔本大路边缘，一只粗糙大手却猛地从背后扣住了我的右肩。",
+      "next": "L02_S03_N045",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L02_S03_N045",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "东区巡警贝克",
+      "text": "“哟呵！这不是白教堂‘灰雀烟馆’的瘸手跑腿吉迪恩·克劳吗？大清早缩着脖子鬼鬼祟祟往哪儿溜呢！”",
+      "next": "L02_S03_N046",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_N046",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“哎哟，贝克警官，您轻点儿捏，小的这身骨头脆得很……我就是听说哈格里夫斯大人出了不幸，心里难过，过来远远瞅一眼，绝没敢添乱！”",
+      "next": "L02_S03_N047",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L02_S03_N047",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "东区巡警贝克",
+      "text": "“心里难过？哈格里夫斯上星期还骂你小子私藏黑烟土、欠他两镑规费呢！正好，雷斯垂德警长点名查他的线人，跟我进棚子把昨晚行踪交代清楚！”",
+      "next": "L02_S03_N048",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S03_N048",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“带过来！磨磨蹭蹭像什么样子！克劳是吧？进来坐着说话，别以为缩在东区老鼠洞里就能躲过苏格兰场的问讯！”",
+      "next": "L02_S03_N049",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L02_S03_N049",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "躲不过了。深呼吸，记住你现在只是个连猫都能吓尿的瘸手烟贩。只要把老巴纳比那套十一点假口供咬死，就能挺过去！",
+      "next": "L02_S03_N050",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L02_S03_N050",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把肩膀塌得更低，迈着局促小碎步，在巡警推搡下跨过粗麻绳警戒线，走向临时帆布问讯棚。",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔与霍尔本交界・红砖装卸拱廊封锁线外",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    }
+  ]
+}

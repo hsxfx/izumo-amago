@@ -1,0 +1,1887 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT04_L41_S01",
+  "volume_id": "ACT04_LOOP41",
+  "title": "门厅冷枪：撕袖苦肉与混编密报",
+  "source_file": "loop_41_v2_fixed.json",
+  "source_drive_id": "1gQ4qEA9DHxvk-qSIdw9WHcTM55SwNgRZ",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L41_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+  "prev_scene": "ACT04_L40_S04",
+  "next_scene": "ACT04_L41_S02",
+  "historical_date": "1881年12月19日（星期一）10:00–11:45",
+  "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+  "bgm_id": "bgm_moriarty_math_salon",
+  "tooltips": [
+    {
+      "term": "查令十字暗渠擦伤",
+      "category": "苦肉计筹码",
+      "protagonist_note": "十二月十八日白昼躲避莫兰上校气枪狙击与暗渠追兵时右肩留下的真实皮肉擦伤与河泥血痂，被我用来坐实替女皇挡灾的谎言。"
+    },
+    {
+      "term": "三日离英真假混编密报",
+      "category": "毒饵情报",
+      "protagonist_note": "车次、邮船时刻表与华生箱笼全部属实，唯独篡改了夏洛蒂中转暗站与接应暗语，既骗过核验又牢牢牵引朱迪丝的判断。"
+    },
+    {
+      "term": "苏格兰场紫红骑缝章",
+      "category": "压迫物证",
+      "protagonist_note": "白厅内部查封令抄件上的官印残迹，用来提醒莫兰公馆外已布满便衣眼线，封锁其贸然开枪灭口的念头。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L41_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十二月十九日星期一上午十点，梅菲尔区查尔斯街浸在铅灰色的冻雾里。黑铁栅栏外冷寂如墓，只有马蹄铁偶尔在霜湿石板上磕出空响。",
+      "next": "L41_S01_SFX01",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S01_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "硬皮鞋跟踏上花岗岩门阶，煤气街灯的余光在雾气里昏黄发颤。",
+      "next": "L41_S01_N002",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我立在查尔斯街那座黑砖公馆的台阶下，裸露的右手按住黑色丝绸高礼帽的帽檐，余光扫过对面邮筒旁翻看早报的两个灰呢大衣汉子。",
+      "next": "L41_S01_N003",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L41_S01_N003",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "苏格兰场的便衣。帽檐压得太低，皮靴鞋尖却擦得锃亮，连站姿都带着老警卒换岗时的死板节奏。朱迪丝已经是一座四面漏风的孤岛了。",
+      "next": "L41_S01_N004",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L41_S01_N004",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "昨天在查令十字车站外围躲过莫兰的气枪，又借泰晤士暗渠的涨潮副闸脱身，右肩袖口还留着蹭掉皮肉的血痂。今天，这块伤疤就是我最好的通行证。",
+      "next": "L41_S01_N005",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L41_S01_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我故意放沉肩膀，把套着磨损黑皮手套的左手软软垂在风衣外侧，单用裸露的右手抬起黄铜门环，轻叩了两下，隔一息又补了极卑微的半下。",
+      "next": "L41_S01_SFX02",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L41_S01_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "厚重橡木门内响起防盗链拖过铁槽的刺耳磨响，门缝只拉开半掌宽。",
+      "next": "L41_S01_N006",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S01_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "跨入门厅的瞬间，我单用裸露的右手摘下黑色丝绸高礼帽，毕恭毕敬地挂上衣帽架最末端的铜钩，顺手垂低了头颅。",
+      "next": "L41_S01_N007",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_N007",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门厅没有点灯，昔日擦得像黑镜的大理石地砖落了一层薄灰。壁炉里的炭早就熄了，整座公馆冷得像一间提前封顶的石棺。",
+      "next": "L41_S01_SFX03",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S01_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "黑暗的走廊尽头传来一声极轻的金属机括咬合声，冷硬的枪管瞬间从侧翼顶住了我的胸骨。",
+      "next": "L41_S01_N008",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S01_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰上校从门厅阴影里横跨出来，深灰大衣下摆带着火药与雪茄的焦苦味，那张风霜刻满的瘦削脸庞近在咫尺。",
+      "next": "L41_S01_N009",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L41_S01_N009",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "别动，克劳。你这只命硬的老鼠，昨天中午在查令十字车站外围突然钻进地下暗渠，害得我的人在污水里白守了半宿。说，你是不是已经投靠贝克街了？",
+      "next": "L41_S01_N010",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L41_S01_N010",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上校……您、您先把枪口往外挪半寸成吗？我昨晚刚从暗渠副闸爬出来，这会儿肺管子里还灌着河泥，实在禁不起您这一下走火啊！",
+      "next": "L41_S01_N011",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_N011",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "走火？我巴不得一枪崩了你省事。前几天伊芙琳死在四号仓库，昨天你又从我的准星底下溜走。全伦敦都快把查尔斯街围成铁桶了，你今天还敢自己撞上门？",
+      "next": "L41_S01_N012",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L41_S01_N012",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "他急了。这头替女皇咬人的老猎犬，平时最恨的就是猎物脱缰，更怕主子把账算到他头上。这个时候我不能硬顶，越怕死、越像条被打残了腿的狗，他才越信我。",
+      "next": "L41_S01_N013",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L41_S01_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我呼吸发颤，膝盖顺着他顶过来的力道微微打了个踉跄，却仍不敢抬起戴着黑皮手套的左手，只用裸露的右手颤抖着扯向自己右袖纽扣。",
+      "next": "L41_S01_N014",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_N014",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上校，我哪有胆子投靠贝克街？我昨晚之所以宁可跳进臭水沟里淹个半死，就是为了躲开苏格兰场的巡警和贝克街那群瞎眼乌鸦啊！",
+      "next": "L41_S01_N015",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_N015",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "少拿这套下三滥的鬼话糊弄我！贝克街的人昨天连车站西口都没封死，倒是你跑得比受惊的兔子还快。把袖子扯开，让我看看你到底装了什么把戏！",
+      "next": "L41_S01_N016",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L41_S01_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我咬紧牙关，裸露的右手猛地一拽，扯断了风衣与衬衫袖口早已崩裂的线头，将右臂外侧从肘窝到肩膀那道暗红翻卷的擦伤整个摊在冷光里。",
+      "next": "L41_S01_N017",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "皮肉上还沾着洗不净的泰晤士河暗渠黑泥与半干血痂，青紫色的淤肿一直蔓延到肩窝，散发着一股阴冷的腐水腥气。",
+      "next": "L41_S01_N018",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S01_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您瞧瞧这伤口！要不是暗渠里黑得伸手不见五指，巡警的警棍差点就把我右肩敲碎了。连您手下那位在车站放冷枪的弟兄，估计都不知道我替女皇挡了多少刀子！",
+      "next": "L41_S01_N019",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_N019",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "哼，白教堂出来的杂种，皮倒是厚。可伤口能假造，你昨天为什么偏偏往暗渠副闸钻？还不是因为你早在那儿留了退路？",
+      "next": "L41_S01_N020",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L41_S01_N020",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "退路？上校，我这只左手一八七九年冬天在白教堂被人挑断了手筋，连根火柴都攥不住。若我不提前摸熟伦敦底下那些耗子洞，哪天苏格兰场一围捕，我连爬出来报信的命都没了！",
+      "next": "L41_S01_N020B",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_N020B",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "哼，白教堂的账先记着。我只问你一句：昨天中午你在查令十字车站外围，到底看见了什么人？为什么我的气枪刚响，你就准确地拐进了排污井？",
+      "next": "L41_S01_N020C",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L41_S01_N020C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我哪知道是您的气枪！我只听见风声像鞭子似的抽过我耳边，吓得魂飞魄散！抬头就看见对街茶棚底下有两个便衣警长摸向腰带，我不跳排污井，当场就得吃颗铅子儿！",
+      "next": "L41_S01_N020D",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_N020D",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "算你狗运好。不过你从暗渠顺着涨潮副闸逃出去后，昨晚又躲到哪儿去了？别告诉我你在泰晤士河边的破栈桥底下吹了一整宿冷风。",
+      "next": "L41_S01_N020E",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L41_S01_N020E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哪敢吹一整宿啊！我爬上南岸就发了高烧，躲在一家卖廉价杜松子酒的小阁楼里挨到天亮。连换身干衣裳的钱都不敢多花，生怕被巡夜警卒盯上！",
+      "next": "L41_S01_C1",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰上校的枪口仍顶在我的胸口，眼神像盯死一只垂死狐狸。我该如何把这场苦肉计演到他骨头缝里：",
+      "next": "",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "顺势软倒半步捂着右肩痛呼，主动提到昨日车站暗桩走漏风声，逼莫兰先顾虑自己人泄密。",
+          "next": "L41_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "卑微讨好地承认自己贪生怕死，声称只有躲在教授羽翼下才敢活命，把姿态压到尘埃里。",
+          "next": "L41_S01_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "咬牙冷声反问他是否敢在门厅开枪，提醒公馆外全是苏格兰场便衣，枪声只会招来合围。",
+          "next": "L41_S01_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S01_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我嘶地抽了口冷气，右肩猛地一缩，额头渗出的冷汗顺着颧骨滑进衣领，身子却稳稳卡在他枪口不敢轻扣的位置。",
+      "next": "L41_S01_C1_A2",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上校，您刚才说我在暗渠留退路——可您有没有想过，昨天查令十字外围那张网是谁撒的？我才刚摸到贝克街查封令的边，暗哨的哨声就从头顶炸开了！",
+      "next": "L41_S01_C1_A3",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "你的意思是，我手底下有人把风声卖给了苏格兰场？克劳，你要敢在这时候挑拨我的人，我现在就拧断你的脖子。",
+      "next": "L41_S01_C1_A4",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L41_S01_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我哪敢挑拨您的弟兄？我只是个怕死的跑腿人。您自己算算，昨天上午十点我知道查封令签发，十点一刻车站外头就多了六个便衣。除了电报房和外围枪手，谁还能传得这么快？",
+      "next": "L41_S01_C1_A5",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C1_A5",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "……闭嘴。电报房的人我昨晚刚挨个查过一遍，轮不到你一条东区野狗替我操心。",
+      "next": "L41_S01_M1",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L41_S01_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我慢慢弯下腰脊，尽量让自己看起来比实际还要矮小猥琐，裸露的右手死死攥住撕裂的衣袖，像一个刚从刑架上拖下来的逃奴。",
+      "next": "L41_S01_C1_B2",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上校，您瞧不起我怕死，我认了。白教堂熬出来的贱命就是这么不值钱。可正因为怕死，我才更知道伦敦城里只有查尔斯街这棵大树能替我遮住绞刑架！",
+      "next": "L41_S01_C1_B3",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "遮住绞刑架？你以为现在这棵树还能给你多少荫凉？外头那群警犬鼻子都快贴到门缝上了。",
+      "next": "L41_S01_C1_B4",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L41_S01_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "树叶落光了，树根还烂在地底下呢。我昨晚从暗渠爬出来，浑身发抖了一夜，左想右想，除了带伤来找教授，全伦敦还有谁肯留我这条残废喘口气？",
+      "next": "L41_S01_C1_B5",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "哼，倒算你还有点自知之明，知道离开这里你连条野狗都不如。",
+      "next": "L41_S01_M1",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L41_S01_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我停住发抖的呼吸，抬起昏沉发红的眼皮直直望进他那双鹰隼似的冷眼里，声音压得极低，带着一丝死猪不怕开水烫的颤哑。",
+      "next": "L41_S01_C1_C2",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L41_S01_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上校，您要开枪就请趁早。不过我提醒您一句，邮筒旁边那两个翻早报的苏格兰场便衣，手里揣着的不是手铐，是破门锤。",
+      "next": "L41_S01_C1_C3",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L41_S01_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "你找死——你敢拿外头的狗来吓唬我？",
+      "next": "L41_S01_C1_C4",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L41_S01_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我不敢吓唬您，我是怕您一枪打死了我，连带着把门外那群饿狼全招进屋来。到时候教授要怪罪下来，您连给我收尸的工夫都没有，对不对？",
+      "next": "L41_S01_C1_C5",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C1_C5",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "……少跟我耍嘴皮子。再多吐一个字，我拿枪托先敲碎你的下巴。",
+      "next": "L41_S01_M1",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L41_S01_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰上校的枪管终于从我胸口松开了半寸，却仍斜指着我的肋骨，他上下打量我满袖的暗渠淤泥，眼神里的杀意褪了一层，怀疑却仍浓得发黑。",
+      "next": "L41_S01_N021",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L41_S01_N021",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "好，就算你昨天真的是为了躲巡警才跳的暗渠。那你今天两手空空地跑来哭丧，总不能指望教授赏你一碗热汤喝吧？",
+      "next": "L41_S01_N022",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L41_S01_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不敢不敢！我就算再蠢，哪敢空着双手来打扰教授的清静？我这条烂命能从昨天的网眼底下钻出来，靠的不是运气，是替教授抢下了一样要紧东西！",
+      "next": "L41_S01_N023",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_N023",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我小心翼翼地将磨损黑皮手套罩着的废左手贴死在裤缝外侧，单用裸露的右手探进湿漉漉的内衬暗袋，摸出一只裹了三层油纸的扁平封袋。",
+      "next": "L41_S01_SFX04",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L41_S01_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "受潮却依旧紧实的牛皮纸封袋发出一声细微的脆响，油纸表面还留着暗渠铁锈的暗褐色擦痕。",
+      "next": "L41_S01_N024",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S01_N024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这是贝克街未来三天的离英动向密报！从查令十字站台的订票存根，到码头的备用快艇班次，我都冒死记下来抄在里面了。",
+      "next": "L41_S01_N025",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_N025",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "拿来。让我先替教授验验货，看看你这里头塞的到底是金子，还是贝克街故意放出来的毒饵。",
+      "next": "L41_S01_N026",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L41_S01_N026",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "里面七分真、三分假。车次、邮船时刻表和华生的随行箱笼全是真的，唯独换掉了夏洛蒂真正下车中转的暗站与接应暗语。莫兰这种粗人，绝看不穿这种嵌在真话里的针眼。",
+      "next": "L41_S01_C2",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L41_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰上校伸出粗糙的大手来夺那只油纸封袋。我该如何递出这份精心裁剪过的密报：",
+      "next": "",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "缩回半寸右手，赔笑说这封密报沾着机密电码，只能当着教授的面拆封，以免再有外人泄密。",
+          "next": "L41_S01_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "痛快将封袋双手奉上似的递近——仍只用裸露右手托住，口头自嘲连封口火漆都是用白蜡凑合的。",
+          "next": "L41_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "故意提醒莫兰封袋里还夹着一页苏格兰场查封令抄件，让他自己掂量这东西的分量。",
+          "next": "L41_S01_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S01_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手略微往怀里缩了半寸，身子谦卑地弓得更深，脸上挤出一副既惶恐又不敢逾矩的难堪神情。",
+      "next": "L41_S01_C2_A2",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上校，您别怪小的多嘴。这份密报里头牵涉着贝克街的电报暗码，昨夜我连艾德勒那边都没敢漏出半个字。要是这会儿再多一双眼睛看过，回头真走漏了风声，我可赔不起两条命。",
+      "next": "L41_S01_C2_A3",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "你小子竟敢防着我？你在查尔斯街算什么东西，也配跟我谈什么保密规矩？",
+      "next": "L41_S01_C2_A4",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L41_S01_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小的哪敢防着您？小的只是怕自己贱命一条，万一出了差错拖累了上校。您要真想看，等会儿教授拆了封，我跪在旁边给您一字一句念都成啊！",
+      "next": "L41_S01_C2_A5",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C2_A5",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "……滑头的老鼠。等进去之后，我看你在教授那双眼睛底下还能不能把这出戏演圆。",
+      "next": "L41_S01_SFX05",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L41_S01_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露的右手托着牛皮纸袋平稳递到他眼前，戴着黑皮手套的左手依然死死垂在腿侧，分毫没有借力。",
+      "next": "L41_S01_C2_B2",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上校请便，我哪敢瞒您。昨夜在暗渠里泡得久，外头封口是我拿旅馆破蜡烛凑合烫的，看着粗陋，里头的墨迹却保准没糊半笔。",
+      "next": "L41_S01_C2_B3",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "算你识相。不过这蜡印烫得这么歪歪扭扭，倒是真符合你这只单手残废的德行。",
+      "next": "L41_S01_C2_B4",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L41_S01_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上校明鉴，右手既要摁着纸又要滴蜡，实在顾不上体面。只要里头的东西能替教授抢出两天喘息的空当，体面不体面的，小的根本不在乎。",
+      "next": "L41_S01_C2_B5",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C2_B5",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "先别急着讨功。东西是真是假，不是你这张破嘴说了算的。",
+      "next": "L41_S01_SFX05",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L41_S01_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露的右手将封袋举到两人胸口之间的冷光里，让封皮一角那道苏格兰场紫红骑缝章残印刚好映进莫兰眼底。",
+      "next": "L41_S01_C2_C2",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L41_S01_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上校您先瞅一眼这角上的紫印。这是昨天苏格兰场内部传阅的查封令抄件，我拼着被雷斯垂德的人盯死才硬抠出来的。您要是现在拆，千万别把印泥蹭掉了。",
+      "next": "L41_S01_C2_C3",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "苏格兰场的紫红骑缝章？雷斯垂德那个废物，这回居然动了真的内部密令？",
+      "next": "L41_S01_C2_C4",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_fear"
+    },
+    {
+      "id": "L41_S01_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "还不止他呢。我瞧着那张令子背后的签字墨色沉得发黑，像是白厅那位从不露面的大人物点了头。咱们再不早作打算，查尔斯街可就真成了瓮里的鳖了。",
+      "next": "L41_S01_C2_C5",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C2_C5",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "……先别乱嚼舌根，这东西交给教授自己决断。",
+      "next": "L41_S01_SFX05",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L41_S01_SFX05",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "走廊深处那扇沉重的胡桃木门无声向内滑开，一股旧粉笔灰与苦杏仁的冷寂气息顺着门缝漫进门厅。",
+      "next": "L41_S01_M2",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S01_M2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝·莫里亚蒂静静站在数学沙龙的门口。她依然戴着那顶高贵暗紫黑纱贵妇礼帽，细长的身影被室内昏暗煤气灯切出刀锋般的冷冽轮廓。",
+      "next": "L41_S01_N027",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S01_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "宽大的黑板占据了她身后整面墙，密密麻麻的微积分推演与暗红连线在幽光里错落交错，仿佛一张刚刚被人扯断了数根主筋的巨型蛛网。",
+      "next": "L41_S01_N028",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S01_N028",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "塞巴斯蒂安，把你的枪收起来。门厅里的空气已经够浑浊了，我不想再多闻一股劣质火药味。",
+      "next": "L41_S01_N029",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S01_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰上校身躯一震，立刻利落地收回手枪塞进大衣枪套，朝她微微颔首，眼神却仍像淬了毒的钉子般扎在我后颈上。",
+      "next": "L41_S01_N030",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L41_S01_N030",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "教授，这小子昨天在查令十字车站外围滑得像条泥鳅，今天又满身暗渠臭泥地摸上门来。我怀疑他已经跟贝克街——",
+      "next": "L41_S01_N031",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L41_S01_N031",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "你的怀疑太吵了，塞巴斯蒂安。他如果真的彻底倒向贝克街，今天来敲这扇门的就不会是他一个人，而是带着破门锤的苏格兰场警队。",
+      "next": "L41_S01_N032",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S01_N032",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "教授……教授明察！我昨晚真是差点死在暗渠里，才侥幸把这份密报保下来带给您！",
+      "next": "L41_S01_N032B",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_N032B",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "别急着谢我，克劳先生。我没说我信你，我只是说你的死法不该如此嘈杂。至于你右袖上的伤是真是假，我自会亲自验明。",
+      "next": "L41_S01_N032C",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S01_N032C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小的不敢奢求教授立刻信我！哪怕您要叫医生来割开腐肉查验泥沙是不是泰晤士暗渠里的，小的也绝不哼一声！",
+      "next": "L41_S01_N032D",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_N032D",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "演得真够贱的。你以为在白教堂学会了这一套哭嚎，就能蒙住教授的眼睛？",
+      "next": "L41_S01_N032E",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L41_S01_N032E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上校，我哪有本事蒙蔽教授？我只是怕死，怕得连撒谎都不敢留破绽。真要是骗人，哪敢孤身一人往您的枪口上撞啊？",
+      "next": "L41_S01_N033",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_N033",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她的目光穿过黑纱礼帽的薄影，落在我撕开的右袖口与那片暗红发黑的淤泥上，停留了足足三秒，眼底闪过一丝几乎难以察觉的冰凉审视。",
+      "next": "L41_S01_N034",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_calm"
+    },
+    {
+      "id": "L41_S01_N034",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "进来吧，克劳先生。把你的右手和那份油纸封袋一起带进来。塞巴斯蒂安，你退到外廊守着，没有我的铃声，一只苍蝇也不许放进来。",
+      "next": "L41_S01_N035",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S01_N035",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "教授，他虽然废了一只左手，可这种阴沟里爬出来的东西最擅咬主人的喉咙——",
+      "next": "L41_S01_N036",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L41_S01_N036",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "我让你退下，塞巴斯蒂安。需要我把同一个方程式在黑板上重复第二遍吗？",
+      "next": "L41_S01_N036B",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L41_S01_N036B",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "……明白，教授。我就守在门外三步之内。克劳，你要是敢发出半点不该有的响动，我的子弹会直接穿破这扇胡桃木门。",
+      "next": "L41_S01_N036C",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L41_S01_N036C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "劳烦上校挂心，小的连大声喘气都不敢，绝不敢惊扰外廊的清静。",
+      "next": "L41_S01_N037",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_N037",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰上校的喉结狠狠滚动了一下，终究压下满脸的不甘，低头退后三步，沉重的靴跟在空荡荡的走廊上敲出压抑的回响。",
+      "next": "L41_S01_N038",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_fear"
+    },
+    {
+      "id": "L41_S01_N038",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我缩着肩膀，贴着门框边缘极顺从地挪进了数学沙龙，裸露的右手死死护着胸前的油纸封袋，像怕风一吹就会把它弄脏似的。",
+      "next": "L41_S01_C3",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C3",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "踏入数学沙龙的门槛，朱迪丝冷冷盯着我湿淋淋的鞋尖。我该用什么姿态完成入局前的最后一记卑微铺垫：",
+      "next": "",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "立刻停在门毯边缘不敢往前踩脏地毯，沙哑道歉说自己带了一身阴沟泥水玷污了沙龙。",
+          "next": "L41_S01_C3_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "不动声色地瞟一眼黑板上被划断的红线，小声自言自语说没想到连法兰克福那边也停摆了。",
+          "next": "L41_S01_C3_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "单手把油纸封袋平放在离门最近的边桌上，主动退后两步拉远距离，示好自己绝无加害之意。",
+          "next": "L41_S01_C3_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S01_C3_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我硬生生钉死在门内那块旧棕垫上，连右脚尖都不敢越过深红波斯地毯的滚边，卑微地弓下后背。",
+      "next": "L41_S01_C3_A2",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C3_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "抱歉，教授，我靴底还裹着暗渠的臭泥，不敢踩脏您的地毯。我就站在这里回话吧，您要是嫌味儿冲，我站到门廊里去也成。",
+      "next": "L41_S01_C3_A3",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C3_A3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "这间屋子昨天已经够脏了，多你鞋底这一点泥算不得什么。站过来，克劳，我不喜欢仰起或者压低声音对一团阴影说话。",
+      "next": "L41_S01_C3_A4",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S01_C3_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "是、是……教授您吩咐，我就挪到灯影外边，绝不碍您的眼。",
+      "next": "L41_S01_END",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C3_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我怯生生地抬眼扫过那块写满公式的黑板，视线恰好擦过右上角那道被红粉笔狠狠划断的资金链折线，立刻慌张地垂下睫毛。",
+      "next": "L41_S01_C3_B2",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C3_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……天哪，连欧陆那几家老票号也全停了吗？我昨晚还以为只有伦敦这边的几家报社和银行被白厅掐住了脖子……",
+      "next": "L41_S01_C3_B3",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C3_B3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "你的眼睛什么时候变得这么不安分了，克劳先生？黑板上的东西不是给你这种街头算盘看的。",
+      "next": "L41_S01_C3_B4",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L41_S01_C3_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小的该死！小的该死！我只是吓糊涂了，替教授觉得不平——明明只差一步棋，怎么满伦敦的豺狼全在这时候反咬一口……",
+      "next": "L41_S01_END",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C3_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露的右手将那只油纸封袋轻轻搁在门边那张矮脚榆木茶几上，随后老老实实退回半步，将双手轮廓都摊在昏暗煤气灯里。",
+      "next": "L41_S01_C3_C2",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L41_S01_C3_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "密报就放在这儿了，教授。我身上除了这件破风衣和半截撕烂的袖子，连把防身的小刀都没带。您尽管先看，信不过我，随时叫上校进来开枪。",
+      "next": "L41_S01_C3_C3",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_C3_C3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "你总是这么聪明，克劳先生——聪明到知道什么时候该把脖子洗干净送到刀刃底下，好让握刀的人反倒下不去手。",
+      "next": "L41_S01_C3_C4",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S01_C3_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "教授过奖了。我哪有什么聪明，不过是知道在您面前耍花样死得更快，不如老老实实把一条贱命摊在明处。",
+      "next": "L41_S01_END",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L41_S01_END",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝轻轻抬手，指尖搭上身后胡桃木门的黄铜旋钮。门外走廊的阴影彻底断绝，数学沙龙瞬间成了一座只剩我们二人的密闭孤岛。",
+      "next": "L41_S01_SFX06",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L41_S01_SFX06",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门锁轻轻咬合的咔嗒声在死寂的屋里震耳欲聋，连壁钟的秒针声都仿佛在这一瞬骤然放大。",
+      "next": "L41_S01_N039",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L41_S01_N039",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "第一关过了。莫兰那头疯狗被她亲手关在了门外。现在，整座伦敦最孤独、也最危险的女人就在我面前三步之内。接下来，该撕开她最后一道心防了。",
+      "next": "",
+      "background": "BG_moriarty_math_salon",
+      "background_path": "res://assets/backgrounds/BG_moriarty_math_salon.jpg",
+      "location": "梅菲尔区查尔斯街莫里亚蒂公馆外阶（室外戴帽：我gentleman_tophat）→门厅衣帽架摘帽（我hatless_dark，莫兰colonel_coat）→数学沙龙密室（朱迪丝professor_hat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    }
+  ]
+}

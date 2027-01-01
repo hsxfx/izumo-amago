@@ -1,0 +1,1816 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT03_L26_S03",
+  "volume_id": "ACT03_LOOP26",
+  "title": "巴斯克维尔古堡玄关、药房与西侧书房：华生警觉与暗埋濒死伏笔",
+  "source_file": "loop_26_v2_fixed.json",
+  "source_drive_id": "14e55d5zSnzR8XO59ITU6z-Tq3UvSdTWT",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L26_S03_N001",
+  "default_background": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+  "prev_scene": "ACT03_L26_S02",
+  "next_scene": "ACT03_L26_S04",
+  "historical_date": "1881年12月7日 15:00–17:30",
+  "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+  "bgm_id": "bgm_baskerville_hall_rain_suspicion",
+  "tooltips": [
+    {
+      "term": "格林盆泥炭与白磷余味",
+      "category": "细节危机",
+      "protagonist_note": "我冒雨潜探梅里皮特屋后靴底沾了格林盆特有的褐黑泥炭，袖口还残留着白磷油膏的淡蒜臭，险些被警觉的华生当场拆穿去向。"
+    },
+    {
+      "term": "伪造尸检报告旧账",
+      "category": "心理攻心",
+      "protagonist_note": "伦敦诊所那份改过死因的尸检报告是华生挥之不去的道德暗疮。轻描淡写点破这桩旧账，便足以压住她的盘问并加深她的共犯愧疚。"
+    },
+    {
+      "term": "吗啡与氯仿急救皮包",
+      "category": "濒死伏笔",
+      "protagonist_note": "华生随身携带的急救皮包里码着吗啡与氯仿安瓿，加上她见人濒死必冲上前救治的医者执念，正好为我下一局制造假象埋下物理与心理双保险。"
+    },
+    {
+      "term": "单手修剪黄铜风灯",
+      "category": "残手铁律",
+      "protagonist_note": "替亨利爵士检修黄铜防风提灯时，我戴黑皮手套的左手只虚按桌沿借力，全程单用右手拨开快门修剪灯芯，既掩人耳目又稳住爵士准时赴宴。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L26_S03_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十二月七日下午三点整。一点半离了南坡后，为避开黑岩坡望远镜视线，我在暴雨泥地里绕了整整一大圈，直到此刻才推开巴斯克维尔古堡沉重的橡木大门，带进一股混着泥炭腥气的冷风。",
+      "next": "L26_S03_SFX01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "厚重门板在身后合严，外头哗啦作响的雨幕隔成一阵沉闷低鸣。",
+      "next": "L26_S03_N002",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "跨进昏暗玄关，我戴着旧黑皮手套的左手垂在腿侧，单用右手稳稳摘下浸透雨水的黑色丝绸高礼帽，甩去帽檐水珠。",
+      "next": "L26_S03_N003",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L26_S03_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把黑色丝绸高礼帽挂上橡木衣帽架，大衣右袋里用手帕裹紧的白磷粗麻布角与半张「167」便签沉沉坠着衣襟，冰冷硌人。",
+      "next": "L26_S03_N004",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_N004",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巴里摩尔",
+      "text": "克劳先生，您总算回来了！外头下这么大的雨，您连把伞都没带，大衣下摆全是泥浆，快脱下来交给我拿去烤干吧。",
+      "next": "L26_S03_N005",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不必费心，巴里摩尔先生。我不过在庄园外围转了一圈，看看哪段石墙漏风，待会儿自己去药房讨杯热奎宁水喝就行。",
+      "next": "L26_S03_N006",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_N006",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巴里摩尔",
+      "text": "您真是尽心。亨利爵士刚才还在问您去了哪儿。对了，华生医生中午一点刚随莫蒂默医生的空马车折返回来——说是北坡风雪封路，福尔摩斯小姐独自换马赶去车站，托她回古堡照看哭昏的内人与爵士，这会儿正在二楼小药房整理药箱。",
+      "next": "L26_S03_N007",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "伊丽莎夫人情绪好些了吗？昨晚塞尔登的事，您二位先别在爵士面前露出口风，免得平白添乱。",
+      "next": "L26_S03_N008",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_N008",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巴里摩尔",
+      "text": "她哭了半宿，刚喝下华生医生给的安神水睡着。您放心，我绝不会在爵士跟前提起半个字。",
+      "next": "L26_S03_N009",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "沿着橡木楼梯上到二楼，壁灯火苗在穿堂风里轻轻摇晃。小药房的门虚掩着，飘出一股石炭酸与薄荷草药味。",
+      "next": "L26_S03_N010",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手推开门。华生摘了帽子，深栗色长发挽在脑后，正蹲在油灯前清点摊开的胡桃木药箱。",
+      "next": "L26_S03_N011",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生抬头扫过我湿透的大衣肩头，视线很快定在我靴底黏着的褐黑色泥炭与枯石楠碎屑上。",
+      "next": "L26_S03_N012",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L26_S03_N012",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生，巴里摩尔说你九点多就出了门，足足在外头转了快六个钟头。他说你只去庄园外围转转，可庄园石墙边上，长不出格林盆大泥潭东边的黑泥炭。",
+      "next": "L26_S03_N013",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L26_S03_N013",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生真是好眼力。雨太大，路滑得厉害，我绕着坡地多走了两里，鞋底沾上几块泥巴也算不得稀奇吧？",
+      "next": "L26_S03_N014",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L26_S03_N014",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "先别急着敷衍我。你走近一点，袖口上那股呛人的蒜臭味是怎么回事？古堡里可没有这种药材。",
+      "next": "L26_S03_N015",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L26_S03_N015",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "大概是路过哪户农舍的烂蒜堆，或者烂在泥里的死水草吧。荒原这种鬼天气，什么馊味都往衣料里钻。",
+      "next": "L26_S03_N015B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_N015B",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "农舍的烂蒜堆可挂不破精纺羊毛袖口。你右袖肘上沾着新鲜的青苔和灰石粉，那是梅里皮特屋那边老围墙才有的花岗岩碎屑，你去过斯台普顿家附近，对不对？",
+      "next": "L26_S03_N015C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L26_S03_N015C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "德文郡漫山遍野都是带青苔的花岗岩，华生医生跟着福尔摩斯小姐久了，倒也学会拿半撮石粉给人定罪了。我摔了一跤蹭在矮墙上，总不至于要写份口供吧？",
+      "next": "L26_S03_N016",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L26_S03_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生用指尖叩了叩药箱第二格的空木槽。她身旁还摊着一只黑色出诊皮包，里头整齐码着吗啡与氯仿安瓿。",
+      "next": "L26_S03_N017",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L26_S03_N017",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "泥巴和怪味先放一边。离开伦敦前我亲手核对过药箱清单，这里头原本放着两支高浓度镇静滴剂，今早起来就少了一支。",
+      "next": "L26_S03_N018",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L26_S03_N018",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "古堡里除了巴里摩尔夫妇和亨利爵士，会动药箱隔层、又知道哪支滴剂能压住神经震颤的人，满打满算只有两个。夏洛蒂今早半道换马赶去埃克塞特了，剩下那个是谁？",
+      "next": "L26_S03_N019",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L26_S03_N019",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生这么急着审我，莫非觉得我偷了镇静滴剂，是想往亨利爵士的晚茶里下药？我要真想害爵士，何必昨晚还陪着你们在东缘挨冻？",
+      "next": "L26_S03_N020",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_N020",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我没说你要害亨利爵士。可从昨晚枯石坡回来起，我就觉得你在瞒着什么。你凑近斯台普顿替他擦灯罩时，手指在铜框上敲了三下，别以为雾大我就没看见。",
+      "next": "L26_S03_N021",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L26_S03_N021",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "好一个军医出身的眼力。不能让她顺着这条线往下挖，得马上把话头扭回她最疼的那块旧伤上。",
+      "next": "L26_S03_N022",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L26_S03_N022",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生，夏洛蒂半道赶去埃克塞特，眼下古堡里保护亨利爵士的担子全压在我们两个人肩上。如果你在外面碰见了什么，或者你和斯台普顿之间有什么私下交易，现在就告诉我。",
+      "next": "L26_S03_C1",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L26_S03_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生攥着药箱清单步步紧逼，目光在我的泥靴与空掉的镇静滴剂槽位间来回游移。此刻我该借哪一处软肋反客为主，把她的盘问压回去：",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "轻声提起伦敦停尸房那份改过墨迹的尸检报告，点明我们早已在同一条泥船上，追查到底只会把所有人一起拖下水。",
+          "next": "L26_S03_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "顺势把话引向夏洛蒂连夜失温后的戒断反应，宣称拿走镇静滴剂是为防她半路发作，把私心包成替同伴兜底的苦衷。",
+          "next": "L26_S03_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "摊开戴旧手套的残废左手，反问她若不信我为何昨晚还要替爵士隐瞒旧呢大衣的去向，用塞尔登惨死的愧疚刺痛她。",
+          "next": "L26_S03_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，您盘问我的架势，倒让我想起伦敦诊所那个暴雨夜了。您当时签下那份改过死因的尸检报告时，好像也没打算把每笔墨迹都摊到苏格兰场桌上吧？",
+      "next": "L26_S03_C1_A2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L26_S03_C1_A2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生捏着清单的手指一僵，纸页边缘被攥出折痕，唇色褪得发白。",
+      "next": "L26_S03_C1_A3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L26_S03_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生，你何必拿伦敦的事堵我的嘴？那次是为了救无辜的人，这次关系到亨利爵士的性命，我不能眼睁睁看着荒原上再多一具尸体。",
+      "next": "L26_S03_C1_A4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L26_S03_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "正因为不想多一具尸体，我才把那支滴剂收起来，也才冒雨去荒原替你们探路。有些脏活总得有人伸手去沾，您只管握好您的手术刀，别问我鞋底为什么带泥。",
+      "next": "L26_S03_N036",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那支镇静滴剂是我拿的，没错。昨晚凌晨您回房歇着后，福尔摩斯小姐在壁炉边冻得连茶杯都端不稳，您当真以为她今早能安稳坐上回伦敦的马车？",
+      "next": "L26_S03_C1_B2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_C1_B2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生眼底的锋芒软了一半，她低头扫过空出的木槽，呼吸轻了些，神情透出深重自责。",
+      "next": "L26_S03_C1_B3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L26_S03_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "她昨晚又失温了？我太累了，回房倒头就睡，竟然连她发作都没察觉……那你上午去荒原泥潭边，又是为了什么？",
+      "next": "L26_S03_C1_B4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L26_S03_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我怕斯台普顿顺着东缘小路查到马车去向，才特意去泥潭边绕了个圈，把旧脚印踩乱。至于敲灯罩，不过是铜框烫手，您倒真会疑心。",
+      "next": "L26_S03_N036",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您瞧我这只戴黑手套的废手，连把左轮都端不稳，拿什么跟斯台普顿做交易？昨晚塞尔登穿着亨利爵士的旧呢大衣惨死在枯石坡，我们合伙替爵士瞒着没敢说破，怎么今儿单单怀疑起我来了？",
+      "next": "L26_S03_C1_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L26_S03_C1_C2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "提到塞尔登那件浸透鲜血的旧呢大衣，华生肩头一沉，目光避开我的黑手套，落回自己发抖的掌心。",
+      "next": "L26_S03_C1_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L26_S03_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "对不起……昨晚看见塞尔登的惨状，我一整夜都没合眼。我只是怕再出差错，才对你说话重了些。",
+      "next": "L26_S03_C1_C4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L26_S03_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您不用道歉。在这座冷得像冰窖的古堡里，多长个心眼不算错，只是别把刀口对准自己人。",
+      "next": "L26_S03_N036",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_N036",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "药房炭盆快熄了，寒意顺着石板缝往鞋底钻。我提议去西侧壁炉书房烤火，华生拎起出诊急救皮包跟了过来。",
+      "next": "L26_S03_N037",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_N037",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "下午四点整，西侧书房的橡木壁炉烧得正旺，暗红火光把窗外暴雨映得越发阴沉。",
+      "next": "L26_S03_N038",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_N038",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生把黑色急救皮包放在茶几上，替我倒了一杯滚烫红茶，眼底压抑的倦意藏不住了。",
+      "next": "L26_S03_N039",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L26_S03_N039",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "多谢华生医生。您手背还是冰的，先喝两口暖暖身子吧。这古堡夜里湿气太重，连骨头缝都跟着发酸。",
+      "next": "L26_S03_N040",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_N040",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生，你有时说话很刻薄，可刚才有句话你没说错。从在伦敦签下那份报告那天起，我就再也没法理直气壮地站在亮处说话了。",
+      "next": "L26_S03_N041",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L26_S03_N041",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "亮处有什么好站的？站在亮处的人，连自己明天怎么被暗处的狗咬死都不知道。您替朋友挡了一刀，手沾了点墨水，心里反倒比真凶还难受。",
+      "next": "L26_S03_N042",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_N042",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我是医生，不是侦探，更不是暗巷里的掮客。每次签下假证词、瞒下一条人命，我都觉得自己离宣誓时的希波克拉底誓言又远了一步。",
+      "next": "L26_S03_N042B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L26_S03_N042B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "可您当时签下那个名字时，手腕稳得很。您心里比谁都明白，守着干干净净的誓言救不了活人，有时非得把墨水抹黑一点，才能保住您在乎的体面。",
+      "next": "L26_S03_N042C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_N042C",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "别再提那张纸了……到现在我半夜惊醒，眼前还晃着停尸房煤气灯下那道改过的墨迹。我真怕哪一天，自己连救人的手都洗不干净了。",
+      "next": "L26_S03_N043",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L26_S03_N043",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "火光映出她急促呼吸里压抑的苦涩与颤意。她心里正压着两块大石头：伦敦改过死因的尸检报告，和昨晚枯石坡上没能救下的塞尔登。",
+      "next": "L26_S03_N044",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L26_S03_N044",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，您别折磨自己了。昨晚要是您执意把大衣的事捅出去，巴里摩尔夫妇会怎么样？亨利爵士又会怎么样？您瞒下来，才保住了这屋子人的体面。",
+      "next": "L26_S03_N045",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_N045",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "可塞尔登死了。如果我昨晚早半个钟头追上他，或者我多留个心眼，哪怕抢回来半口气……",
+      "next": "L26_S03_N046",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L26_S03_N046",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您总不能每回听见惨叫，都提着药箱往浓雾里冲吧？万一前面是猎人故意下的套，等着把您也一并吞进去呢？",
+      "next": "L26_S03_N047",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_N047",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "话是这么说，可真到了那一刻，脚根本不听脑子使唤。我一闭上眼，就想起阿富汗战场上那些喊着救命的伤兵。",
+      "next": "L26_S03_N048",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L26_S03_N048",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生伸手抚过黑色急救皮包的铜扣，抬眼看我时，原本晃动的愧疚沉成一种近乎固执的清澈。",
+      "next": "L26_S03_N049",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L26_S03_N049",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生，你可能永远理解不了战地军医的毛病。在炮火里，我见过太多明知是伏击还要爬出去拖伤员的同行。",
+      "next": "L26_S03_N050",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L26_S03_N050",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "就算前面是荒原泥潭，就算明知是圈套，只要我亲眼看见有人倒在血泊里喘气，我就绝不可能站在石墙后面袖手旁观。",
+      "next": "L26_S03_N051",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L26_S03_N051",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "这皮包里装着吗啡、氯仿、止血钳和绷带。哪怕我沾过泥水、违过誓言，见人濒死必冲上去救人这件事，是我身上唯一还没烂掉的底线。",
+      "next": "L26_S03_N052",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L26_S03_N052",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您连氯仿都随身带着？那东西味儿冲，在荒原湿冷夜风里用起来，剂量可不好拿捏吧？",
+      "next": "L26_S03_N053",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_N053",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "只要捂住口鼻十来秒，就能让剧痛发狂的伤员迅速沉睡，脉搏放缓，却不会伤及性命。荒原上离医院太远，没它压不住大出血前的休克。",
+      "next": "L26_S03_N054",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L26_S03_N054",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "壁炉橡木柴噼啪炸响。我扫过她敞开一角的皮包缝隙，那排贴着白签的吗啡与氯仿玻璃安瓿正泛着冷光。",
+      "next": "L26_S03_N055",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L26_S03_N055",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "捂住口鼻十来秒就能让人沉睡、脉搏放缓，还不伤性命。加上她见人遇险必冲上前救人的执念，这哪是底线，分明是撬碎夏洛蒂理性外壳最顺手的重锤。",
+      "next": "L26_S03_N056",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L26_S03_N056",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生这份心肠，全伦敦怕是找不出第二个。您放心，今晚若真出了什么意外，我哪怕豁出这只废手，也会替您提着灯照亮脚下。",
+      "next": "L26_S03_N057",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_N057",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "谢谢你，克劳先生。刚才在药房是我太急躁了，夏洛蒂半道换马赶去车站，眼下古堡里能商量事情的也就只有你。",
+      "next": "L26_S03_SFX02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_blush"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_blush"
+    },
+    {
+      "id": "L26_S03_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "走廊外传来一阵沉重皮靴声，紧接着书房门被大步推开。",
+      "next": "L26_S03_N058",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_N058",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "下午四点四十五分。亨利·巴斯克维尔爵士换好深灰格纹毛呢礼服外套走进书房，手里提着一盏黄铜防风提灯。",
+      "next": "L26_S03_N059",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_N059",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "哈，你们俩都在这儿烤火呢！巴里摩尔说克劳先生刚从外头淋雨回来，没着凉吧？外头风大得很，我特意来跟你们打声招呼。",
+      "next": "L26_S03_N060",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_N060",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "爵士，您换上晚礼服了？您今晚该不会真的还要去梅里皮特屋赴斯台普顿的晚宴吧？昨晚刚出了塞尔登的事，外头又下着暴雨！",
+      "next": "L26_S03_N061",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L26_S03_N061",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "华生医生，我知道你是替我担心。可我已经答应了斯台普顿先生和他的妹妹，总不能因为下了场雨就临阵退缩。福尔摩斯小姐今早宁可半道换快马赶去埃克塞特回伦敦、把你托回古堡，说明荒原上没你想的那么玄乎。",
+      "next": "L26_S03_N062",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_N062",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "可是爵士，昨晚惨死在枯石坡的越狱犯，身上穿的是您的旧大衣！万一梅里皮特屋那边藏着什么居心不良的人，您一个人走夜路太危险了！",
+      "next": "L26_S03_N063",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L26_S03_N063",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "越狱犯是失足跌断脖子才被野狗啃咬的，福尔摩斯小姐昨晚亲自验过了！我一个巴斯克维尔家的男人，要是连去邻居家吃顿晚饭都要缩在古堡里发抖，传回加拿大岂不让人笑掉大牙？",
+      "next": "L26_S03_N064",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_N064",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "六点半我准时出门，带好这盏风灯，沿着东缘大路走过去不过二十分钟。克劳先生，你见多识广，说说看，我这个决定不过分吧？",
+      "next": "L26_S03_N065",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_N065",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生，你快替我劝劝爵士吧！斯台普顿先生再热情，这种暴雨天也没必要非选今晚请客啊。",
+      "next": "L26_S03_N066",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L26_S03_N066",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "绝不能拦。夏洛蒂演完假撤退，就是等亨利爵士今晚当活饵；要是硬把爵士扣在古堡，斯台普顿就会缩回壳里，改在明晚单独用暗枪收拾我。",
+      "next": "L26_S03_N067",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L26_S03_N067",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "爵士说得在理。巴斯克维尔家的体面不能丢，既然应了约，准时赴宴才显绅士气度。不过这暴雨夜风硬，您手里这盏风灯的快门好像有点卡涩，不如交给我替您检查一下。",
+      "next": "L26_S03_N068",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L26_S03_N068",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "噢，真是麻烦你了，克劳先生！我刚才也觉得火苗一跳一跳的，放桌上吧，你帮我瞧瞧。",
+      "next": "L26_S03_N069",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_N069",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我走到书案前，戴黑皮手套的左手虚按桌沿借力，单用右手扣住黄铜风灯提环，拨开滚花铜钮掀开灯罩，捏起铜剪利落修掉灯芯炭头。",
+      "next": "L26_S03_SFX03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "黄铜风灯快门咔哒合拢，稳稳锁住一团亮而不晃的暖黄光晕。",
+      "next": "L26_S03_N070",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_N070",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "灯芯修齐了，油捻也拧高了半分，快门卡扣我都拨顺了。您走东缘大路时把提环扣稳，风再大也吹不灭。",
+      "next": "L26_S03_N071",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_N071",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "好手艺！你只用一只手就能把灯芯修得这么齐整，比古堡里的老杂役还利索。华生医生，你瞧，克劳先生都觉得没问题，你也别太紧绷了。",
+      "next": "L26_S03_N071B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_N071B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "说起来，昨天下午我在路口撞见贝丽尔小姐，她脸色白得吓人，还惊慌失措地劝我赶紧离开达特穆尔。斯台普顿先生事后解释说她只是受了惊寒，今晚我正好当面替她带瓶热红酒过去。",
+      "next": "L26_S03_N071C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_N071C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "爵士真是体贴。不过梅里皮特屋向来潮湿，您去了若是没见到贝丽尔小姐下楼作陪，也别太意外，大抵是她哥让她早早歇着了。",
+      "next": "L26_S03_N072",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L26_S03_N072",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "爵士，至少请您答应我，九点以前如果起大雾，就让巴里摩尔套马车去接您，千万不要独自沿着泥潭东缘走回来。",
+      "next": "L26_S03_N073",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L26_S03_N073",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "行，我答应你便是。我先上楼换双防水猎靴，六点半准时出发。两位晚上不必等我，早些歇息！",
+      "next": "L26_S03_N074",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_N074",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "亨利爵士提着修好的风灯退出书房，我收回右手，指腹还残留着煤油与黄铜的冷腥味。",
+      "next": "L26_S03_N075",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L26_S03_N075",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "大摆钟滑过五点。今晚九点半，东缘放犬截杀爵士，西岔口拉绊索顺手灭口我这个残手共犯。我若坐视夏洛蒂死在斯台普顿手里，167素数暗网下一秒就会顺手清理我。",
+      "next": "L26_S03_N076",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L26_S03_N076",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "想活命，就得先借夏洛蒂这把最锋利的刀反杀荒原暗桩，等浓雾吞掉荒原，再把今晚的主导权抢回我自己掌心。",
+      "next": "L26_S03_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L26_S03_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "亨利爵士执意六点半赴宴，斯台普顿九点半就要在东缘放犬并在西岔口布绊索灭口。借着擦拭指尖煤油的空档，我暗自敲定今夜反杀的先手算盘：",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "绝不能坐视夏洛蒂死在斯台普顿手里，今晚主动去黑岩坡递出白磷麻布，借她这把最利的长刀先把荒原暗桩斩断。",
+          "next": "L26_S03_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "不仅要借夏洛蒂反杀暗桩，递情报时还要把167犬哨与连带灭口令牢牢咽下，让她在信息残缺的泥潭里替我挡第一波血光。",
+          "next": "L26_S03_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "把华生一并拉进今晚的暴雨尾随里，既有急救皮包作掩护，真到紧要关头，她冲上前救人的执念就是我撬碎夏洛蒂的最后筹码。",
+          "next": "L26_S03_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_C2_A1",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "只要夏洛蒂还活着，伦敦算主的目光就会紧盯在她身上，腾不出整副手脚来碾死我。借她干掉斯台普顿，再顺手泼干净荒原上的脏水，这笔账怎么算都划算。",
+      "next": "L26_S03_C2_A2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L26_S03_C2_A2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手掏出素白手帕擦净指尖煤油，转身迎上华生满脸忧虑的目光。",
+      "next": "L26_S03_N084",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_C2_B1",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "半真半假的情报最毒。白磷麻布与九点半放犬的钟点足以让夏洛蒂咬死斯台普顿，藏起来的167便签则能让我始终多攥一张保命底牌。",
+      "next": "L26_S03_C2_B2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L26_S03_C2_B2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把擦过煤油的手帕折好收回袋中，神色敛得温和稳重，转向壁炉边的华生。",
+      "next": "L26_S03_N084",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_C2_C1",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "带华生一起去黑岩坡，既能拿她的急救皮包作掩护，又能把夏洛蒂唯一的软肋亲手牵进暴雨泥潭。有那排氯仿安瓿在手边，今晚不管刮什么风我都压得住阵脚。",
+      "next": "L26_S03_C2_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L26_S03_C2_C2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我收拢袖口遮住左手黑皮手套，放缓脚步走到壁炉旁，目光落回华生紧抿的唇角。",
+      "next": "L26_S03_N084",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_N084",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生，你刚才为什么不帮我劝住爵士？你明明也觉得斯台普顿不对劲，就这么眼睁睁放他六点半一个人进梅里皮特屋？",
+      "next": "L26_S03_N085",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L26_S03_N085",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "爵士脾气倔得像德文郡的花岗岩，硬拦只会让他起疑，以为我们藏着什么见不得人的事。在古堡里磨破嘴皮子也没用，顺着他走反而省事。",
+      "next": "L26_S03_N086",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_N086",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "顺着他？那万一今晚泥潭那边真出了事——",
+      "next": "L26_S03_N087",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L26_S03_N087",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "所以我们绝不能留在古堡里干等。华生医生，待会儿六点一刻，我们提前在玄关碰头，等爵士出门，我们就隔着雨雾悄悄跟在他身后。",
+      "next": "L26_S03_N088",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L26_S03_N088",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你打算就靠我们两个人，在暴雨夜里盯着梅里皮特屋？万一斯台普顿真有帮手，或者那头恶犬又从泥潭里扑出来，我们顶得住吗？",
+      "next": "L26_S03_N089",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L26_S03_N089",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "谁说只有我们两个人？记得多穿一件厚大衣，再把您那顶藏蓝圆帽戴稳了。今晚咱们不走东缘大路，先绕上黑岩坡。",
+      "next": "L26_S03_N090",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L26_S03_N090",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "黑岩坡？去梅里皮特屋的小路贴着东缘走，你为什么要特意往黑岩坡那边绕？",
+      "next": "L26_S03_N091",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L26_S03_N091",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "黑岩坡地势高，背风，能一眼望见梅里皮特屋的餐厅窗户。而且，说不定我们在那儿，还能撞见一位本该坐在埃克塞特火车上的老熟人。",
+      "next": "L26_S03_N092",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_N092",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生眸光一动，嘴唇微张，很快想通了关窍，却没把那个名字说出口，只用力把茶几上的黑色急救皮包铜扣按死。",
+      "next": "L26_S03_N093",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L26_S03_N093",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "原来如此……怪不得她今早过了石桥就急着把我打发随莫蒂默医生折返、自己执意独自换马！好，我这就回房拿厚大衣、藏蓝圆帽和左轮手枪，六点一刻准时在玄关等你。",
+      "next": "L26_S03_N094",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L26_S03_N094",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "皮包里的氯仿和绷带也别落下。荒原夜里路滑风大，万一真有人见血，您就是今晚最要紧的救命稻草。",
+      "next": "L26_S03_N095",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L26_S03_N095",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "放心，药箱和枪我都会带齐。只要能护住亨利爵士，淋一场暴雨算不了什么。",
+      "next": "L26_S03_N096",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L26_S03_N096",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "下午五点半，窗外暮色彻底沉进暴雨里。古堡走廊的煤气灯一盏接一盏亮起，昏黄光影投在冰冷石墙上。",
+      "next": "L26_S03_N097",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L26_S03_N097",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "还有四十五分钟出发。大衣右袋里手帕裹紧的白磷麻布与半张167便签沉沉贴在身侧，华生皮包里的氯仿安瓿也已备齐。今夜这盘死棋，轮到我先动子了。",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡橡木玄关 → 二楼小药房 → 西侧壁炉书房（进玄关显式摘帽 → 全程室内摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    }
+  ]
+}

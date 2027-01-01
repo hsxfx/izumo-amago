@@ -1,0 +1,1803 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT05_L46_S01",
+  "volume_id": "ACT05_LOOP46",
+  "title": "伪钥与南崖盲区：怀表银盖下的致命误导",
+  "source_file": "loop_46.json",
+  "source_drive_id": "1Gq6_B1tOwJyGgx3pLh2GEgwwB3MUYiWq",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L46_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+  "prev_scene": "ACT05_L45_S04",
+  "next_scene": "ACT05_L46_S02",
+  "historical_date": "1881年12月25日（星期日）12:15–12:25",
+  "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+  "bgm_id": "bgm_reichenbach_storm_climax",
+  "tooltips": [
+    {
+      "term": "瑞士金库赝品密钥",
+      "category": "物证细节",
+      "protagonist_note": "我借伦巴第街地下作坊翻模调包的铜胎假钥匙，连双锯齿防伪缺口都仿足九成，却足以击穿女皇退路。"
+    },
+    {
+      "term": "十二分钟观测表误差",
+      "category": "核心诡计",
+      "protagonist_note": "昨日在南侧石桥废亭替莫兰挡雨时，我用裸露的右手悄悄篡改山谷钟声校准表，直接诱发今天的致命误射。"
+    },
+    {
+      "term": "怀表银盖暗光信号",
+      "category": "现场手法",
+      "protagonist_note": "借冬日云缝一瞬冷光，右手折向南崖狙击位，让多疑的莫兰把撤离盲区误判为提前清场的指令。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L46_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十二月二十五日，星期日，正午十二点一刻。莱辛巴赫瀑布北侧断崖的风暴卷着冰冷白沫，把整条湿滑栈道劈成绝境。",
+      "next": "L46_S01_SFX01",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L46_S01_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "百丈水柱轰然砸进黑潭，震耳水声压过松涛，崖壁碎石在狂风中噼啪滚落。",
+      "next": "L46_S01_N002",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L46_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝捏着那枚刚被夏洛蒂识破的赝品密钥，指节发白，暗紫黑纱高礼帽被狂风吹得歪斜，帽檐水珠顺着苍白下颌滚落。",
+      "next": "L46_S01_N003",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L46_S01_N003",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "铜胎镀银，连瑞士巴塞尔金库的双锯齿防伪缺口都仿了九成。福尔摩斯小姐，你的眼力确实配得上贝克街的招牌，可惜你还是慢了半步。",
+      "next": "L46_S01_N004",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L46_S01_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂把深灰猎鹿帽压得更低，沾满雨水的披风紧贴肩线，右手五指缓缓扣成巴顿术的起手架势，脚跟稳稳抵住凸起的岩棱。",
+      "next": "L46_S01_N005",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L46_S01_N005",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "慢了半步？教授，真正让人发笑的是，你从伦敦一路逃到阿尔卑斯山，竟没发现贴身保管的退路早就变成一块毫无用处的废铁。",
+      "next": "L46_S01_N006",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L46_S01_N006",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "变量污染而已，算不上败局。金库密钥是假，不代表我在苏黎世没有备用信函，更不代表莫兰上校手里那支改装气枪也是假。",
+      "next": "L46_S01_N007",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_calm"
+    },
+    {
+      "id": "L46_S01_N007",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "南崖风速每秒九米，六百码距离的弹道修正误差不超过半尺。只要我退进身后那道岩缝，你连我衣角都碰不到，南崖就会替我收尸。",
+      "next": "L46_S01_N008",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L46_S01_N008",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "那就退呀，教授。你往后挪半寸，我就会用巴顿术卸掉你支撑重心的右膝。另外提醒你一句，莫兰今天表上的时间，怕是慢得离谱。",
+      "next": "L46_S01_N009",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L46_S01_N009",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "一派胡言！莫兰跟随我十年，每天早晚都会对准伦敦天文台校表。到了迈林根之后，山谷钟声更是我亲口核定的基准！",
+      "next": "L46_S01_N010",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L46_S01_N010",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "基准？你有没有注意到，你左脚鞋跟刚才在湿石灰石上打滑了两次？你在看南崖，比平时多看了三次——你的理性正在替你害怕。",
+      "next": "L46_S01_N011",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L46_S01_N011",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "害怕？可笑的心理学臆测。我查看南崖，只是在等东侧云层裂开那两秒钟的光学窗口。福尔摩斯，你真以为自己能压住我？",
+      "next": "L46_S01_N012",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L46_S01_N012",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "压不压得住，试试不就知道了。倒是你那顶暗紫高礼帽，再被山风吹偏半寸，恐怕就要遮住你看准死亡的视线了。",
+      "next": "L46_S01_N013",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L46_S01_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我蜷在北崖西侧两块湿岩交叠的阴影里，黑丝绸高礼帽紧扣头顶，残废的左手垂在呢大衣左侧袋缝旁，连指尖都没敢挪动。",
+      "next": "L46_S01_N014",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L46_S01_N014",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "旧黑皮手套吸饱了雨水，沉甸甸贴在左腕上。好在真正办事的从来不是这只废手——我裸露的右手早已抵住了怀表那块磨亮的银盖。",
+      "next": "L46_S01_N015",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L46_S01_N015",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "朱迪丝还在拿概率与气枪压夏洛蒂，却不知南崖那头老猎犬，正死死盯着一份被我动过十二分钟手脚的观测表发愁呢。",
+      "next": "L46_S01_N016",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L46_S01_N016",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "再问你最后一次，福尔摩斯。你在伦敦查出的那张账本，究竟是谁替你送进221B的？别告诉我迈克罗夫特亲自去了白教堂。",
+      "next": "L46_S01_N017",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L46_S01_N017",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "我哥哥？他那种坐镇第欧根尼俱乐部的大人物，怎么会愿意沾一身阴沟里的泥水？至于送账本的人，你其实早就见过。",
+      "next": "L46_S01_N018",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L46_S01_N018",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "见过？我身边只有死去的副手和南崖的莫兰！难不成你是说那些连名字都不配记在档案上的街边眼线？他们哪有那种胆子？",
+      "next": "L46_S01_N019",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L46_S01_N019",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "正因为你觉得他们没胆子、不配入眼，你才会在最要命的死角上敞开大门。教授，你输的从来不是智力，而是你的傲慢。",
+      "next": "L46_S01_N019B",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L46_S01_N019B",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "傲慢？福尔摩斯，没有傲慢的人配不上掌控帝国的地下脉搏。你在贝克街靠着一点小聪明和烟雾苟延残喘，不也照样瞧不起那些笨拙的苏格兰场警探？",
+      "next": "L46_S01_N019C",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L46_S01_N019C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "我瞧不起雷斯垂德，可我不会忘了是谁在雨夜替我递出第一块干净的砖头。而你呢？你连替你擦鞋的人叫什么名字都懒得记在脑子里。",
+      "next": "L46_S01_N019D",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L46_S01_N019D",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "记下棋子的名字毫无意义！棋子唯一的价值，就是在需要它挡刀的时候乖乖碎掉。伦敦如此，阿尔卑斯山也是如此！",
+      "next": "L46_S01_N019E",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L46_S01_N019E",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "听见了吗？这正是你我之间最大的差别。我懂得给阴影里的老鼠留一块发霉的奶酪，而你只想把它碾死在皮靴底下。",
+      "next": "L46_S01_N019F",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L46_S01_N019F",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "少说废话！你以为用这套街头哲学就能动摇我的巴顿术节奏？看看你的右手，你在戒断后的寒颤还没彻底退干净呢。",
+      "next": "L46_S01_N019G",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L46_S01_N019G",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "手抖不妨碍我把你送进瀑布底下的冰水里。教授，你还是先担心一下自己那张无所不包的计算表，今天到底漏算了哪一只虫子吧。",
+      "next": "L46_S01_N019H",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L46_S01_N019H",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "漏算？在我的方程里，每一个底层蠢货的活动半径都有明确上限。他们连上山的路费都要找我讨要，哪来的本事算计我？",
+      "next": "L46_S01_N019I",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L46_S01_N019I",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "讨要路费的时候，人总是弯着腰的。弯腰太久，往往比站直了更容易看清你靴底沾着哪座采石场的浅灰石灰泥。",
+      "next": "L46_S01_N020",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L46_S01_N020",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝忽然把赝品密钥甩进翻涌的雾渊，脚尖一拧贴着崖壁滑出半步，右手探入斗篷内衬，准备摸出那面撤离暗号用的袖珍铜镜。",
+      "next": "L46_S01_N021",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L46_S01_N021",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "十二点十五分，云层会在东侧裂开一道窄缝。福尔摩斯，你挡得住我的手杖，挡得住来自对岸六百码外的无声铅弹吗？",
+      "next": "L46_S01_N022",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L46_S01_N022",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "那你不妨把头再抬高一寸，教授。我也想亲眼瞧瞧，当你最引以为傲的精确算计反咬一口时，你的脸色会变得多精彩。",
+      "next": "L46_S01_N022B",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L46_S01_N022B",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "福尔摩斯，你难道真不怕死在这里？一旦你掉进莱辛巴赫，伦敦的报纸只会替你写一段体面的悼词，华生也会在愧疚里慢慢朽烂。",
+      "next": "L46_S01_N022C",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L46_S01_N022C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "怕死？教授，站在你面前的女人，连七分溶液的戒断痛苦都能笑着咽下去。倒是你——你那座用鲜血和算计堆起来的帝国，一旦失了你，明天早上就会被饿狼分食干净。",
+      "next": "L46_S01_N022D",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L46_S01_N022D",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "它不会失了我！今天坠入潭底的只会是你！等莫兰一枪打碎你的肩胛骨，我就立刻穿过北崖窄道下山，乘晚班火车前往巴塞尔。",
+      "next": "L46_S01_N022E",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L46_S01_N022E",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "去巴塞尔？用哪一把钥匙？你刚才亲手扔下去的那块铜胎废铁吗？还是说，你以为瑞士银行的经理会凭着一张空口白话的脸，替你打开地下金库？",
+      "next": "L46_S01_N022F",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L46_S01_N022F",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "只要我人还在，莫里亚蒂这个名字本身就是通行证！至于你，再过半分钟，连呼吸的机会都不会剩下！",
+      "next": "L46_S01_N022G",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L46_S01_N022G",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "半分钟太长了，教授。看一眼东边的天空吧——云层裂开的第一道光，未必是照给你的救命符。",
+      "next": "L46_S01_N023",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L46_S01_N023",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我听着头顶两人刀锋相撞般的对白，右手拇指缓缓抵住怀表机簧，透过岩缝仰望东侧正在被狂风撕开的灰白铅云。",
+      "next": "L46_S01_N024",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L46_S01_N024",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "云缝亮了。最多两秒钟的冬日冷光，正好顺着银盖折向南崖狙击位。只要抢在朱迪丝摸出铜镜前闪出去，莫兰就会先一步扣扳机。",
+      "next": "L46_S01_C1",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L46_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "东侧云缝已开，南崖气枪正对北崖。我该如何用右手怀表银盖反射暗光，诱发莫兰误判？",
+      "next": "",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "稳住右腕，按篡改的十二分钟差角，直闪朱迪丝退路石壁。",
+          "next": "L46_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "连弹两次表盖伪造急促暗号，逼多疑莫兰立刻盲目扣扳机。",
+          "next": "L46_S01_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "让反光擦过夏洛蒂披风边，借她目光无声确认信号落地。",
+          "next": "L46_S01_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L46_S01_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我稳住右腕，将怀表银盖斜倾四十五度，精准迎住那线穿透雨雾的冬光，把一道刺目冷芒直接钉向南崖松林下的暗哨。",
+      "next": "L46_S01_C1_A2",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L46_S01_C1_A2",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "莫兰最信表格和钟声。昨天在石桥废亭替他改过的十二分钟风向表，此刻正把他的准星死死拖向朱迪丝身侧一尺。",
+      "next": "L46_S01_C1_A3",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L46_S01_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "福尔摩斯，你在看什么？难道这片湿岩后面还藏着别的把戏不成？",
+      "next": "L46_S01_C1_A4",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L46_S01_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "没什么，只是在替你数南崖扣扳机的倒计时。教授，把脚收回去——不然碎石头可不认得你是女皇还是教授。",
+      "next": "L46_S01_M01",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L46_S01_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手大拇指飞快磕开又合上银盖，连闪两道急促而尖利的白光，活像紧急撤离前催命的暗号。",
+      "next": "L46_S01_C1_B2",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L46_S01_C1_B2",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "越是多疑的老兵越受不了催促。莫兰生怕自己误了女皇指令，只要瞥见两道急闪，手指就会比脑子先一步扣下去。",
+      "next": "L46_S01_C1_B3",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L46_S01_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "不对！山谷雾里怎么会有双闪信号？我的铜镜明明还握在掌心里，根本没有掀开！",
+      "next": "L46_S01_C1_B4",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L46_S01_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "晚了，教授。你养的那条嗜血猎犬，从来不爱等主人开口喊第二遍。",
+      "next": "L46_S01_M01",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L46_S01_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我刻意让银盖的反光擦过夏洛蒂猎鹿帽檐下方的雨雾，再猛然折向南崖，像是向她递出一份无声的杀局确认。",
+      "next": "L46_S01_C1_C2",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L46_S01_C1_C2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂余光捕捉到来自西侧岩影的冷光，眼底闪过一丝极度危险的亮意，脚尖半分没挪，反而替我挡死了朱迪丝的视线。",
+      "next": "L46_S01_C1_C3",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L46_S01_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "看来阿尔卑斯山的风向站在我这边，教授。你的后路，怕是要比那把假钥匙先一步碎成石渣了。",
+      "next": "L46_S01_C1_C4",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L46_S01_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "虚张声势！莫兰的射界是我亲手复核的，除了你这颗贝克街的脑袋，没人会沦为他的靶心！",
+      "next": "L46_S01_M01",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L46_S01_M01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "与此同时，六百码外的南侧绝壁松林间，雨水顺着冰冷的黑色枪管淌下，遮住了狙击镜边缘的半圈刻度。",
+      "next": "L46_S01_N025",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L46_S01_N025",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰上校半跪在湿苔上，右眼死死贴着黄铜瞄准镜，粗粝的左手摊开那张折旧的观测表，眉头紧锁。",
+      "next": "L46_S01_N026",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L46_S01_N026",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "该死的阿尔卑斯大雾，风向乱得像一锅煮沸的烂泥。奇怪，表格上写的十二点二十七分阵风，怎么才刚过一刻就来了？",
+      "next": "L46_S01_N027",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L46_S01_N027",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "等等，北崖西侧岩缝刚才闪了光！没错，是教授提前发出的清场暗号！这雨幕再厚下去，我可就要彻底看不清人影了！",
+      "next": "L46_S01_N028",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L46_S01_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰不敢怠慢，依照表上被篡改的钟声基准将标尺向左猛拨两格，粗大的食指顶住无声气枪的冰冷扳机。",
+      "next": "L46_S01_N029",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L46_S01_N029",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "拜拜了，贝克街的侦探小姐。十二分钟的风偏修正，足够这颗铅弹替教授清出一条干净利落的退路。",
+      "next": "L46_S01_SFX02",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_mock"
+    },
+    {
+      "id": "L46_S01_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "南崖传来一声被暴雨吞没的沉闷气爆，紧接着铅弹撕裂湿雾，直扑北崖窄道！",
+      "next": "L46_S01_CG01",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L46_S01_CG01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "风暴如幕布般裂开一瞬，无声铅弹擦着朱迪丝的鞋跟轰入湿岩，碎石与水花炸起半人高，彻底切断了她的撤离窄道。",
+      "next": "L46_S01_N030",
+      "background": "CG_05_01_reichenbach_duel",
+      "background_path": "res://assets/cgs/CG_05_01_reichenbach_duel.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L46_S01_N030",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝猛地向内踉跄半步，脚跟几乎踩空！她那顶暗紫高礼帽在气浪与狂风中剧烈一晃，黑纱贴上了惨白的眉梢。",
+      "next": "L46_S01_N031",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_shattered"
+    },
+    {
+      "id": "L46_S01_N031",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "这不可能！弹着点偏左了整整四尺——而且正中我后撤的必经石阶！莫兰从没打偏过这么离谱的一枪！",
+      "next": "L46_S01_N032",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L46_S01_N032",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂在漫天石屑中纹丝未动，只有猎鹿帽檐上的雨珠被震散。她偏过头瞥了一眼被炸塌的半尺窄道，声音冷得像冰。",
+      "next": "L46_S01_N033",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L46_S01_N033",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "不是他打偏了，教授。是你退得太急，撞上了别人替他画好的新靶心。听见石头滚下去的声音了吗？再退一步就是潭底。",
+      "next": "L46_S01_N034",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L46_S01_N034",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "南崖那头，铅云在两秒后轰然合拢，狂风暴雨如白墙般彻底扑灭了视野。莫兰猛地骂了一句脏话，手忙脚乱去擦瞄准镜。",
+      "next": "L46_S01_N035",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_fear"
+    },
+    {
+      "id": "L46_S01_N035",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "见鬼！刚才那一枪怎么好像崩在北崖内侧的岩壁上了？视野全瞎了，风偏和钟声全对不上——到底是谁动过我的观测表？！",
+      "next": "L46_S01_N036",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L46_S01_N036",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "等等……昨天下午在石桥废亭送热敷绷带的那个矮个子残废？不可能，他左手连表夹都捏不住，怎么可能改我的数字？",
+      "next": "L46_S01_N036B",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_fear"
+    },
+    {
+      "id": "L46_S01_N036B",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "该死的伦敦臭虫！如果真是那小子在雨棚底下做了手脚，等这场雾散了，我一定亲手把铅弹打进他那张阴沉的丑脸里！",
+      "next": "L46_S01_N036C",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_angry"
+    },
+    {
+      "id": "L46_S01_N036C",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰上校",
+      "text": "可现在连北崖的石棱都看不见半寸……枪管也冷透了，再盲目开第二枪，弄不好会直接打中教授自己。我只能先撤回石桥等命令！",
+      "next": "L46_S01_N037",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "L46_S01_N037",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "干得漂亮，上校先生。现在你就算把眼珠子贴碎在镜片上，也只能盯着一堵白茫茫的雨墙发抖。北崖彻底只剩我们三个了。",
+      "next": "L46_S01_N038",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L46_S01_N038",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝扶住湿滑的岩壁勉强稳住呼吸，目光像两把冰锥一样刺过雨雾，第一次真正转向西侧那片黑沉沉的岩石阴影。",
+      "next": "L46_S01_N039",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L46_S01_N039",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "不是风速误差，也不是枪管受潮。南崖射出的那一枪，是冲着十二分钟后的阵风窗口打的。谁告诉他现在是十二点二十七分？",
+      "next": "L46_S01_N040",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L46_S01_N040",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "福尔摩斯，是你提前摸上南崖骗过了莫兰？不对，你半小时前还跟我一起站在栈道东端，你根本没有时间过桥！",
+      "next": "L46_S01_N041",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L46_S01_N041",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "当然不是我。我这人虽然爱演戏，但还不屑于淋着雨去讨好莫兰上校。这个问题，你不如亲自问问石头后面那位先生。",
+      "next": "L46_S01_N041B",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L46_S01_N041B",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "石头后面？北崖西侧岩缝不过三尺宽，暴雨早就灌满了石沟，正常人根本不可能在那里蹲上半个钟头还不露声息！",
+      "next": "L46_S01_N041C",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L46_S01_N041C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "所以说，教授，你只熟悉体面人该站在哪里。在伦敦东区的泥沟里待惯了的人，只要一块湿岩，就能憋着气等来你的死期。",
+      "next": "L46_S01_N042",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L46_S01_N042",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我听见朱迪丝陡然绷紧的呼吸声，右手慢条斯理合上怀表银盖，发出一声清脆的咔哒轻响，在风暴间隙显得格外刺耳。",
+      "next": "L46_S01_N043",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L46_S01_N043",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "出来！藏在阴影里的老鼠！别以为借着一场雨和一道反光，就能在我面前装神弄鬼！报上你的名字！",
+      "next": "L46_S01_N044",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L46_S01_N044",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "教授，你一直以为棋盘上只有你和我两个执棋手。可惜，从伦敦东区到莱辛巴赫，真正负责搬空你棋盒的，另有其人。",
+      "next": "L46_S01_N045",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L46_S01_N045",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "别替一个无名小卒贴金了，福尔摩斯！莫里亚蒂的帝国岂是街头下三滥能撼动的？他连我推导出的方程边角都摸不到！",
+      "next": "L46_S01_N046",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L46_S01_N046",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "那你睁大眼睛好好看清楚吧。有时候掀翻整张棋桌的，根本不需要另一个棋王，只要桌脚底下多了一只不肯安分的虫子。",
+      "next": "L46_S01_N047",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L46_S01_N047",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手扶正黑丝绸高礼帽的帽檐，踩着湿滑青苔往石缝外挪了半步，故意让鞋底的碎石发出刺耳的摩擦声。",
+      "next": "L46_S01_C2",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L46_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝后路已断，正死死盯着我藏身的阴影。在正式现身摊牌前，我该如何迈出第一步？",
+      "next": "",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "先抛出一声谦卑轻咳，自嘲只是替大人物收拾残局的小角色。",
+          "next": "L46_S01_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "直接晃动右手里那只骗过莫兰的怀表，逼她先看清时间差。",
+          "next": "L46_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "先与夏洛蒂交换眼神，再慢步站到两女之间的断崖边缘。",
+          "next": "L46_S01_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L46_S01_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "咳咳……教授说得一点不错。像我这种身材矮小、连左手都抬不起来的底层小人，确实读不懂您黑板上那些高深公式。",
+      "next": "L46_S01_C2_A2",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L46_S01_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "可遗憾的是，您那张无所不包的计算纸上，偏偏漏算了一块发霉的面包屑，以及一个为了活命什么都干得出来的怕死鬼。",
+      "next": "L46_S01_C2_A3",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L46_S01_C2_A3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝听见这个熟悉而阴沉的嗓音，瞳孔猛地收缩成针尖，握着手杖银柄的指节发出一声轻响。",
+      "next": "L46_S01_N048",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_shattered"
+    },
+    {
+      "id": "L46_S01_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把右手怀表高高拎出岩影，银质表链在风暴里晃出一道冷弧，表面指针明明还停在十二点二十四分。",
+      "next": "L46_S01_C2_B2",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L46_S01_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "十二点二十四分。教授，您听见了吗？莫兰上校引以为傲的耳朵和眼睛，刚才都被我这支廉价怀表遛了一大圈。",
+      "next": "L46_S01_C2_B3",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L46_S01_C2_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝死死盯着那块在雨中滴水的廉价怀表，像是第一次看见一道根本无法配平的错误方程。",
+      "next": "L46_S01_N048",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_shattered"
+    },
+    {
+      "id": "L46_S01_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我先越过雨水望向夏洛蒂，两人目光在冷雾里轻轻一碰，没有多余寒暄，却像早已在泥潭里签好了血契。",
+      "next": "L46_S01_C2_C2",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L46_S01_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "别站在后面吹冷风了，我的共犯先生。主角既然这么想听答案，你就亲自把账本一页一页念给她听吧。",
+      "next": "L46_S01_C2_C3",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L46_S01_C2_C3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "共犯？福尔摩斯，你竟然放任这个替我跑腿的小丑站在你身边，还叫他共犯？！",
+      "next": "L46_S01_N048",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L46_S01_N048",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我稳稳踏上北侧断崖的正中栈道，黑丝绸高礼帽被狂风压在眉骨上，残废的左手老实贴在腰侧，裸露的右手显得格外从容。",
+      "next": "L46_S01_N049",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L46_S01_N049",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "吉迪恩·克劳！你一个从白教堂阴沟里爬出来的掮客，昨天还跪在雨地里替我递茶，今天拿什么胆子敢站到我和福尔摩斯中间？",
+      "next": "L46_S01_N050",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L46_S01_N050",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "拿什么胆子？大概是拿您刚才亲手扔下瀑布的那把假钥匙，外加您身边那条刚刚打偏了四尺、此刻还在雾里瞎骂的猎犬吧。",
+      "next": "L46_S01_N051",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L46_S01_N051",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "荒唐透顶！你不过是靠着一点偷鸡摸狗的运气，侥幸撞偏了一颗子弹。克劳先生，你难道真以为自己配跟我平起平坐？",
+      "next": "L46_S01_N052",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L46_S01_N052",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我可不敢跟女皇陛下平起平坐。我天生就待在泥里——只是今天，我打算把您的高台也一起拽下来，沾沾伦敦下水道的味道。",
+      "next": "L46_S01_N052B",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L46_S01_N052B",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝",
+      "text": "凭你？昨天在旧宅外廊里，你连直视我眼睛的胆量都没有！现在靠着一张偷改的破纸片，就敢在我面前摆出一副胜者的嘴脸？",
+      "next": "L46_S01_N052C",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L46_S01_N052C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我不是摆给您看的，教授。昨天低头是因为您手里还攥着刀；今天抬头，是因为那把刀已经被我磨断了木柄。",
+      "next": "L46_S01_N052D",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L46_S01_N052D",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂",
+      "text": "听见了吗，教授？你最瞧不起的胆小鬼，往往是最懂得在刀背上抹毒药的人。站稳了——好戏才刚刚开场。",
+      "next": "L46_S01_SFX03",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L46_S01_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "悬崖底下的风浪骤然拔高，像一头张开巨口的野兽，把我们三人的身影死死围在这方寸湿岩之上。",
+      "next": "L46_S01_N053",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L46_S01_N053",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十二点二十五分，南崖盲区彻底锁死。原本只属于双王巅峰智斗的舞台，在这一刻被我这只脏手硬生生撕开了第三道缺口。",
+      "next": "",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "瑞士莱辛巴赫瀑布北侧断崖栈道（室外风暴戴帽：我gentleman_tophat，夏洛蒂detective_hat，朱迪丝professor_hat，莫兰上校colonel_coat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

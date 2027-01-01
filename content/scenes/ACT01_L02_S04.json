@@ -1,0 +1,1033 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L02_S04",
+  "volume_id": "ACT01_LOOP02",
+  "title": "警戒线盘问：瘸手烟贩的卑微戏码",
+  "source_file": "loop_02_v3_fixed.json",
+  "source_drive_id": "1r7GM5T1c5iTcdhPOY8v_Ng057IN1Fc2r",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L02_S04_N001",
+  "default_background": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+  "prev_scene": "ACT01_L02_S03",
+  "next_scene": "ACT01_L02_S05",
+  "historical_date": "1881年11月15日・清晨07:15",
+  "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+  "bgm_id": "BGM_scotland_yard_interrogation",
+  "tooltips": [
+    {
+      "term": "苏格兰场警务记事本",
+      "category": "官方盲区",
+      "protagonist_note": "雷斯垂德最信赖的办案工具，记满了常规时间推算——只要我的假口供严丝合缝塞进他预设的框子里，他就绝不会往框外多看半眼。"
+    },
+    {
+      "term": "灰雀烟馆伪证链",
+      "category": "不在场证明",
+      "protagonist_note": "用哈格里夫斯怀里抢来的三枚金镑买通老巴纳比和独眼汤姆，把凌晨零点一刻入馆提前到昨晚十一点整。这笔买卖原本我以为赚翻了。"
+    },
+    {
+      "term": "左手尺神经旧伤",
+      "category": "物理约束",
+      "protagonist_note": "当年在码头落下的残废，方才在雷斯垂德面前倒成了最好的护身符——谁能想到，它同时也是最致命的签名？"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L02_S04_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "清晨七点十五分，临时支起的灰绿帆布棚挡不住湿冷雾风。棚外十步远，白布遮盖的尸体轮廓横在红砖拱廊阴影里。",
+      "next": "L02_S04_N002",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S04_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手攥着摘下的破软呢帽贴在胸口，残废左手僵硬垂在身侧，刻意露出磨损发亮的黑皮手套。",
+      "next": "L02_S04_N003",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L02_S04_N003",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“吉迪恩·克劳，二十四岁，无正当职业，常年在白教堂商业街替烟馆跑腿倒卖劣质烟丝，偶尔向东区警署卖些街头消息。我念得没错吧？”",
+      "next": "L02_S04_N004",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L02_S04_N004",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“没错、全没错，警长大人您真是明察秋毫！小的就是个靠两条腿挣几个铜板糊口的苦命人，连个正经铺面都租不起，哪敢在您面前撒半句谎！”",
+      "next": "L02_S04_N005",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L02_S04_N005",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“少拍马屁。哈格里夫斯生前备忘录上明明白白写着：‘克劳，十五号，两镑’。今天正好是十一月十五号，而他昨晚死在了这条装卸拱廊里。”",
+      "next": "L02_S04_N006",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L02_S04_N006",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“哎哟警长大人，那是规费、是小的每月孝敬哈格里夫斯大人的茶水钱！我连两镑银子都要省吃俭用攒上半个月，哪敢跟警官大人红脸啊！”",
+      "next": "L02_S04_N006B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L02_S04_N006B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巡警麦克唐纳",
+      "text": "“警长，刚才翻检死者怀里的备忘录时，发现最后两页被人硬生生扯走了，只剩半截沾血的纸角。会不会是熟人为了毁掉欠账记录才下的手？”",
+      "next": "L02_S04_N006C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S04_N006C",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我贴身藏在衣领暗袋里的那两页沾血规费账与折叠纸条仿佛瞬间发烫，胃里猛地一抽，却硬挤出一副茫然发愣的蠢脸。",
+      "next": "L02_S04_N006D",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L02_S04_N006D",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“撕破两页纸有什么稀奇？东区劫匪掏钱袋时手脚粗暴，连他衬衫内袋都扯烂了！你当一条街溜子看得懂警务备忘录上的字吗？”",
+      "next": "L02_S04_N006E",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L02_S04_N006E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“警长大人圣明！小的连《泰晤士报》的头版大字都认不全，哪识得什么备忘录呀！平时交完两镑规费我就赶紧滚蛋，连哈格里夫斯大人多看我一眼都腿软！”",
+      "next": "L02_S04_N007",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L02_S04_N007",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“闭嘴听我问！昨晚十点到半夜两点之间，你在哪儿鬼混？有没有在克勒肯维尔或者霍尔本一带见过哈格里夫斯？”",
+      "next": "L02_S04_N008",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L02_S04_N008",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "绝不能提十点半去过贝克街221B送鸦片烟膏！那位怪胎小姐绝不会替我作证，反而会把黑市走私的脏事全抖出来。",
+      "next": "L02_S04_N009",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L02_S04_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“冤枉啊警长大人！哈格里夫斯大人身高快六尺，膀大腰圆，一只手就能把我像拎小鸡似的提起来！您瞧我这身板，再瞧我这只残废左手……”",
+      "next": "L02_S04_N010",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L02_S04_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我微微抬起套着黑皮手套的左手，勉强曲了曲僵硬不听使唤的无名指与小指，腕骨轻响一声。",
+      "next": "L02_S04_N011",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L02_S04_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“前年冬天在码头卸货时让人打断了手筋，至今连半壶冷水都端不稳。给我十个熊心豹子胆，我也不敢动一位伦敦巡警的一根汗毛啊！”",
+      "next": "L02_S04_N012",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L02_S04_N012",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巡警麦克唐纳",
+      "text": "“别扯这些卖惨的废话！警长问的是你昨晚十点四十分前后到底在哪儿！谁能给你作证！”",
+      "next": "L02_S04_C01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S04_C01",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "麦克唐纳的笔尖悬在记录纸上方，雷斯垂德正冷眼盯着我的嘴唇。我必须抛出早已编好的白教堂不在场证明：",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "老实装怂，咬定昨晚十点半冒雨往白教堂赶，十一点整缩进“灰雀烟馆”烤火烂醉，老巴纳比和伙计都能作证",
+          "next": "L02_S04_B1A",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "抛出十一点烟馆不在场证明的同时，顺嘴暗戳戳提一句哈格里夫斯近来常跟码头走私帮吵架，悄悄把祸水往外引",
+          "next": "L02_S04_B1B",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "装出后怕发抖的模样，哭诉自己巴不得哈格里夫斯长命百岁罩着生意，昨晚十一点起就吓得躲在烟馆炉火边喝劣酒",
+          "next": "L02_S04_B1C",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S04_B1A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“回警官的话，昨晚十点来钟天刚飘毛毛雨，我怕这只残废左手受潮钻心疼，早早就收了摊往白教堂赶，十一点整准时推开了商业街后面‘灰雀烟馆’的门！”",
+      "next": "L02_S04_B1A_2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L02_S04_B1A_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“老巴纳比掌柜、看门的独眼汤姆，还有炉子边两个喝高了的码头搬运工，全看见我从十一点起一直烤火喝杜松子酒到天亮，一步都没迈出过门槛！”",
+      "next": "L02_S04_B1A_3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L02_S04_B1A_3",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“十一点整就在白教堂烟馆……哼，这倒跟咱们在拱廊里看到的怀表时间对得上。从这儿走到白教堂，顶着夜雨怎么也得走上三十五到四十分钟。”",
+      "next": "L02_S04_M01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L02_S04_B1B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“昨晚十一点整我就缩在白教堂‘灰雀烟馆’烤火啦，老巴纳比和独眼汤姆都能给我指天发誓！不过警长大人，有句不该小的多嘴的话……”",
+      "next": "L02_S04_B1B_2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L02_S04_B1B_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“前些日子小的听酒鬼嚼舌根，说哈格里夫斯大人查扣了泰晤士码头那帮走私贩子两箱私盐和洋酒，两边闹得挺僵，会不会是那帮亡命徒下的黑手？”",
+      "next": "L02_S04_B1B_3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L02_S04_B1B_3",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“码头走私帮？哼，倒也不是没可能。哈格里夫斯这蠢货平时手伸得太长，惹上那帮亡命徒迟早出事。麦克唐纳，把这条线也记下来！”",
+      "next": "L02_S04_M01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L02_S04_B1C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“警长大人，小的巴不得哈格里夫斯大人长命百岁呢！每月孝敬他几先令，东区那些小混混才不敢抢我的烟袋。他这一走，小的以后连生计都难保啊！”",
+      "next": "L02_S04_B1C_2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L02_S04_B1C_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“昨晚天冷下雨，我十点半就在回东区的路上冻得直哆嗦，十一点整进了‘灰雀烟馆’就没挪过窝，老巴纳比亲手给我倒的劣质杜松子酒，半屋子人都能作证！”",
+      "next": "L02_S04_B1C_3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L02_S04_B1C_3",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“行了行了，别在这儿挤那几滴鳄鱼眼泪！瞧你这副窝囊样，确实也没胆子干出袭警的买卖。”",
+      "next": "L02_S04_M01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L02_S04_M01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雷斯垂德扫了一眼记事本上的时间换算，嘴角扯起自得弧度，显然已在脑中拼好了现成结论。",
+      "next": "L02_S04_N013",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L02_S04_N013",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“哈格里夫斯的怀表碎在十点四十分，尸体重达一百七十磅，遇袭后还被凶手从滴水线拖进拱棚深处两码多远。就凭你这只废掉的左手？”",
+      "next": "L02_S04_N014",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L02_S04_N014",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“可不是嘛警长！别说一百七十磅，三十磅的煤筐我单靠右手拖两步都得喘半天，哪可能把那么壮实的大人拖进拱棚里！而且十点四十分到十一点整，我长翅膀也飞不回白教堂啊！”",
+      "next": "L02_S04_N015",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L02_S04_N015",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“确实。克勒肯维尔到白教堂将近两英里，你这种穷酸烟贩总不至于花钱雇双轮马车。时间、体格、手伤，没一样对得上。”",
+      "next": "L02_S04_N015B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L02_S04_N015B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“警长您算得太准了！小的昨晚坐不起双轮马车，连两便士的公共马车都舍不得天天搭，两条短腿顶着冷雨走回白教堂，哪有分身术去害人呀！”",
+      "next": "L02_S04_N015C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L02_S04_N015C",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“哼，算你小子走运，昨晚没在霍尔本瞎晃荡。记着，今天早上有更要紧的大案等着苏格兰场，我可没功夫陪你在这儿耗到中午。”",
+      "next": "L02_S04_N016",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L02_S04_N016",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "蠢货。你是没见过人被绞刑架逼到绝境时，光靠一只右手也能把死狗一样的胖巡警硬扯进阴影里。继续这么小看我吧，越轻蔑越好。",
+      "next": "L02_S04_N017",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L02_S04_N017",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巡警麦克唐纳",
+      "text": "“等等，警长。按规矩咱们还是得派人去白教堂‘灰雀烟馆’核实老巴纳比的口供吧？还有——他昨晚既然冒雨赶路，靴底和这只黑皮手套要不要检查一下？”",
+      "next": "L02_S04_N018",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S04_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "麦克唐纳一句话让我心头猛沉！昨晚在排水沟冲血时天太黑，我怕左手受寒根本没摘黑皮手套！",
+      "next": "L02_S04_N019",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L02_S04_N019",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巡警麦克唐纳",
+      "text": "“把手抬起来我看看，克劳。东区那些烟贩最爱在手套里藏脏东西，昨晚要是真没沾血，亮出来在煤油灯下瞧一眼也不费事。”",
+      "next": "L02_S04_C02",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S04_C02",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "煤油灯的光晕已经落到我的左手袖口上。此刻若退缩就是不打自招，我必须在两秒内稳住局面：",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "反而主动把磨损发亮的黑皮手套往灯下凑半寸，自嘲上面抹满防雨黑蜡和烟油，怕臭味熏着警官",
+          "next": "L02_S04_B2A",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "不等对方翻看，立刻连珠炮报出烟馆后门地址、老巴纳比全名与酒客外号，催警方现在就去核对以示清白",
+          "next": "L02_S04_B2B",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "顺势装作左手旧伤受寒抽筋发抖，右手摸出两枚半便士铜板想孝敬巡警买热茶，彻底演活贪生怕死的臭虫",
+          "next": "L02_S04_B2C",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S04_B2A",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我非但没躲，反而苦着脸把黑皮手套往煤油灯前凑近半寸，刺鼻烟草与黑蜡油味立刻扑面散开。",
+      "next": "L02_S04_B2A_2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L02_S04_B2A_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“警官您瞧，小的穷得连新棉套都买不起，为了防寒天天往这破皮子上抹煤油渣和黑蜡，又黏又臭，别熏脏了您尊贵的鼻子！”",
+      "next": "L02_S04_B2A_3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L02_S04_B2A_3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巡警麦克唐纳",
+      "text": "“呸！什么鬼味儿，比泰晤士河退潮后的烂泥还呛人！快收回去，离我远点儿！”",
+      "next": "L02_S04_M02",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S04_B2B",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我挺起微驼的胸膛，装出急于自证清白的焦急模样，右手朝东区方向连连指点。",
+      "next": "L02_S04_B2B_2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L02_S04_B2B_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“警官大人您现在就派人去！白教堂商业街拐进砖窑巷第三道铁皮门，找巴纳比·格林、独眼汤姆和瘸腿乔治，一问便知我昨晚十一点就在里头打呼噜！”",
+      "next": "L02_S04_B2B_3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L02_S04_B2B_3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巡警麦克唐纳",
+      "text": "“行了行了，报这么清楚干什么，吵得我耳朵疼！地址我记下了，午后自然会派人去烟馆走一趟复核！”",
+      "next": "L02_S04_M02",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S04_B2C",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我故意让左手剧烈一抖，右手哆哆嗦嗦从破裤袋里抠出两枚沾满绒毛的半便士硬币往前递。",
+      "next": "L02_S04_B2C_2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L02_S04_B2C_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“哎哟，这风一吹手筋就抽得钻心疼……长官您大清早辛苦了，这两枚铜板不成敬意，买杯热麦酒暖暖身子，小的真是老实本分的良民啊！”",
+      "next": "L02_S04_B2C_3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L02_S04_B2C_3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巡警麦克唐纳",
+      "text": "“滚一边去！当着雷斯垂德警长的面还敢塞臭铜板，嫌牢饭不够吃是不是？！”",
+      "next": "L02_S04_M02",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S04_M02",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雷斯垂德嫌恶地挥手喝退麦克唐纳，随手用铅笔在记事本上重重划掉了我的名字。",
+      "next": "L02_S04_N020",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L02_S04_N020",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“够了麦克唐纳！跟这种连门闩都拧不动的白教堂臭虫浪费什么功夫？他昨晚要是能单手放倒哈格里夫斯，我把这顶硬礼帽当场吞下去！”",
+      "next": "L02_S04_N021",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L02_S04_N021",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "“克劳，滚吧！这几天安分点待在白教堂，要是敢逃出伦敦，苏格兰场照样把你从耗子洞里揪出来。听见没有？”",
+      "next": "L02_S04_N022",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L02_S04_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“听见了、听见了！谢警长大人明察秋毫！谢警长大人饶命——小的这就滚，这就滚回白教堂老老实实卖烟丝！”",
+      "next": "L02_S04_N023",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L02_S04_N023",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我连鞠三个卑微的躬，右手把破软呢帽扣回脑袋，倒退两步才转身低头钻出临时帆布棚。",
+      "next": "L02_S04_N024",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L02_S04_N024",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "脚底重新踩上警戒线外湿漉漉的鹅卵石，身后巡警的呵斥渐渐被晨雾吞没。冷风灌进领口，却吹得我浑身发烫。",
+      "next": "L02_S04_N025",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L02_S04_N025",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "走到十步外无人注意的潮湿砖墙边，我终于止不住肩膀的轻微颤抖，喉咙深处涌上一股近乎扭曲的暗喜。",
+      "next": "L02_S04_N026",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L02_S04_N026",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“呵……哈哈哈……苏格兰场的大警长，穿得人模狗样、连亲女儿都不准沾泥水的体面人，就这么被老子三枚金镑和一只破手套耍得团团转！”",
+      "next": "L02_S04_N027",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L02_S04_N027",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“怀表倒拨到十点四十分，烟馆伪证卡死在十一点整，再加上这副天生矮小残废的窝囊皮囊——完美！简直他妈的天衣无缝！”",
+      "next": "L02_S04_N028",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L02_S04_N028",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“只要把怀里这小包纯烟膏送去贝克街，再猫在白教堂熬过这半个月风头，哈格里夫斯的烂账就彻底烂进土里了！”",
+      "next": "L02_S04_N029",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L02_S04_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我得意地用右手正了正软呢帽檐，刚迈出半步想钻进霍尔本大路的浓雾，一阵清脆急促的马蹄声却骤然劈开雾幕。",
+      "next": "L02_S04_N030",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L02_S04_N030",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一辆漆面锃亮的黑色双轮马车稳稳刹停在封锁线外三步远处，冷冽得令人心悸的气息瞬间压住了整条死巷。",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "克勒肯维尔拱廊外侧・苏格兰场临时问讯棚",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

@@ -1,0 +1,957 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_INT01_S04",
+  "volume_id": "ACT01_INTERLUDE01",
+  "title": "暗巷低语：素数残账与新雇主阴影",
+  "source_file": "interlude_01.json",
+  "source_drive_id": "151FmQJfsNEubh1-eYmm1r11FnmLMBPl4",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "INT01_S04_N001",
+  "default_background": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+  "prev_scene": "ACT01_INT01_S03",
+  "next_scene": "ACT01_INT01_S05",
+  "historical_date": "1881年11月20日 19:00–21:30",
+  "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+  "bgm_id": "bgm_eastend_alley_whispers",
+  "tooltips": [
+    {
+      "term": "素数残账（37-73-109 与 151）",
+      "category": "核心伏笔",
+      "protagonist_note": "从劳里斯顿花园壁炉砖下顺手摸出的半张残账，竟直接戳中了幕后“数学教授”清账暗网的痛脚。只要它还在我怀里，对方的算盘就永远合不拢。"
+    },
+    {
+      "term": "西区歌剧院与私人俱乐部暗流",
+      "category": "势力与暗线",
+      "protagonist_note": "威金斯手下小鬼在斯特兰德大街与帕尔默街摸到的街头风声。下周西区大人物云集的隐秘交易，正适合我戴上第一顶黑礼帽去探探深浅。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "INT01_S04_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十一月二十日，晚七点整。夜雾压低了白教堂后街的煤气灯光，廉价杜松子酒馆后巷弥漫着酸啤酒沫与臭水沟的气息。",
+      "next": "INT01_S04_SFX01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "滴答、滴答——“生锈铁锚”酒馆后墙漏水沟里的脏水砸在石板上，混着酒鬼的嘶吼。",
+      "next": "INT01_S04_N002",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低破软呢帽檐钻进漆黑死巷，残废左手缩在斗篷下，完好的右手掂量着几枚铜便士，冷眼看向墙角那堆发霉空木桶。",
+      "next": "INT01_S04_N003",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "INT01_S04_N003",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别缩在啤酒桶后面装死了，彼得。你靴底那股鱼市烂泥味隔着十步都能熏醒死人——滚出来，几个亮晶晶的铜便士，换你耳朵里今晚最新鲜的风声。",
+      "next": "INT01_S04_N004",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "INT01_S04_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "尖嘴猴腮的线人“老鼠”彼得哆哆嗦嗦探出半张蜡黄的脸，浑身抖得像刚从泰晤士河冰水里捞出来。",
+      "next": "INT01_S04_N005",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N005",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "“老鼠”彼得",
+      "text": "老、老天爷啊！又是您？！先生我求您高抬贵手放过我吧！昨儿上午我照您的吩咐把密报塞给米勒警官，苏格兰场下午就把莱姆豪斯三号码头端了，咱们两清了成不成？",
+      "next": "INT01_S04_N006",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手弹出两枚铜便士叮当落在彼得鞋尖前，又把刚买的小半瓶劣质杜松子酒抛进他怀里。",
+      "next": "INT01_S04_N007",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "INT01_S04_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "两清？你见着巡警都没抖成这副德行，怎么今天听见我的靴子声就吓得腿肚子转筋？喝口酒顺顺气，老实说——是不是铁钩老柯克那帮走私贩子派人来找你算账了？",
+      "next": "INT01_S04_N008",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "INT01_S04_N008",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "“老鼠”彼得",
+      "text": "走私帮算账？嘿，先生您可真高看那帮提铁钩的蠢货了！昨儿傍晚没被巡警按进泥里的那七八个残部，连夜扔下两艘满载私烟的驳船，连铺盖都没卷就逃出伦敦了！",
+      "next": "INT01_S04_N009",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "三号码头是老柯克经营五年的肥肉窝，苏格兰场抓走几个苦力，顶多蹲几个月苦役或者托人保释。他们怎么会吓得连吃饭的家伙都不要、连夜滚出伦敦？",
+      "next": "INT01_S04_N010",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "INT01_S04_N010",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "“老鼠”彼得",
+      "text": "您还不知道？！他们根本不怕苏格兰场那些穿蓝制服的蠢巡警！老柯克的一个堂弟昨晚半夜摸到我表舅杂货铺换干粮，脸白得跟死人一样，嘴里直念叨着“算账的来了、全完了”！",
+      "next": "INT01_S04_N011",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "再加两个便士，把老柯克堂弟的原话一字不差吐出来。谁把那帮砍人都不眨眼的码头亡命徒吓破了胆？",
+      "next": "INT01_S04_N012",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "INT01_S04_N012",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "彼得一把捞起我抛过去的铜便士，贼眼扫过巷口，凑近我肩头压低嗓门吐出一阵阴冷气音。",
+      "next": "INT01_S04_N013",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N013",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "“老鼠”彼得",
+      "text": "是幕后替那位“数学教授”清账的神秘暗哨！听说三号码头只是人家庞大暗网里的一根小指甲盖，老柯克和灰雀烟馆那帮人平时全按上头发的数字排期抽成、销赃、洗黑钱。",
+      "next": "INT01_S04_N014",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N014",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "“老鼠”彼得",
+      "text": "昨儿苏格兰场刚抄完三号码头，天还没亮，白教堂和莱姆豪斯三条暗渠就钻进了一批穿笔挺黑大衣的冷面煞星！他们不救人也不抢船，挨个撬开码头眼线的嘴，满伦敦疯了似的追查一批失踪的账页！",
+      "next": "INT01_S04_N015",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N015",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "追查失踪的账页？老柯克堂弟有没有说，那批账页上写着什么记号，或者缺了哪几页？",
+      "next": "INT01_S04_N016",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "INT01_S04_N016",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "“老鼠”彼得",
+      "text": "说了！那小子抖得水碗都端不稳，说黑大衣暗哨拿着硬皮记事本挨个核对，死命找几页标着古怪素数编号的残账——我记性好，听他念叨了一串鬼数字，叫什么“37-73-109”，还有一页叫“151”！",
+      "next": "INT01_S04_N017",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我呼吸骤然一滞，右手隔着破斗篷死死按住马甲内袋——那半张素数残账此刻烫得像块烧红的铁片。",
+      "next": "INT01_S04_N018",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "INT01_S04_N018",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "37-73-109 与 151！一字不差！我当初在劳里斯顿花园壁炉砖下顺手摸走油布残账，竟直接捅进了幕后“数学教授”的账本心口！",
+      "next": "INT01_S04_N019",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "INT01_S04_N019",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "“老鼠”彼得",
+      "text": "暗哨放出话来，说苏格兰场巡警看不懂那些数字，可偷走素数账页的老鼠一定还藏在伦敦！凡是沾过“37-73-109”和“151”边角的人，抓住直接按“误差”抹掉，沉进泰晤士河喂鳗鱼！",
+      "next": "INT01_S04_N019A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N019A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "苏格兰场满大街抓人都抓不着影子，那帮替“数学教授”清账的暗哨凭什么能在白教堂横着走？他们难道不怕巡警盘查？",
+      "next": "INT01_S04_N019B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "INT01_S04_N019B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "“老鼠”彼得",
+      "text": "盘查？先生您可别逗了！老柯克堂弟说，那些暗哨出手全是崭新的金镑，给酒馆老板和典当行掌柜买闭嘴钱连眼皮都不眨；遇到不肯开口的码头混混，连喊救命的机会都不给，一根细钢丝就解决了，干干净净连血都不溅在黑大衣上！",
+      "next": "INT01_S04_N019C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N019C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "拿金镑买哑巴，拿钢丝清误差……好大的手笔，好冷的算盘。看来三号码头和灰雀烟馆在这张蛛网上，连边角料都算不上。",
+      "next": "INT01_S04_N020",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "INT01_S04_N020",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "“老鼠”彼得",
+      "text": "先生，我彼得胆子小，昨晚听完这风声差点连夜回肯特郡刨土豆去。您昨儿让我送那封密报，该不会……也沾着那位“数学教授”的晦气吧？",
+      "next": "INT01_S04_N021",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "少拿你那颗核桃仁大的脑袋瞎琢磨，彼得。我要是怕什么暗哨，今晚还会拎着酒站在白教堂暗巷里跟你聊天？把刚才那串数字烂在肚子里，敢往外吐半个字，用不着暗哨动手，我先送你见上帝。",
+      "next": "INT01_S04_N022",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "INT01_S04_N022",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "“老鼠”彼得",
+      "text": "不敢不敢！我彼得嘴巴比死人还严！先生要是没别的吩咐，我就先回前头酒馆烤火了……",
+      "next": "INT01_S04_N023",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N023",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别急着滚，站到巷口替我盯三分钟风。看见穿笔挺黑大衣、走路没声响的陌生西区客经过，立刻学两声野猫叫——办妥了，明早再赏你两个便士。",
+      "next": "INT01_S04_N024",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "INT01_S04_N024",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "彼得抱着半瓶杜松子酒连滚带爬缩回巷口阴影，活像一只真正钻进墙洞的灰耗子。",
+      "next": "INT01_S04_SFX02",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "啪嗒！头顶红砖矮墙上传来一声极轻的落地声，几粒碎石灰掉进泥洼。",
+      "next": "INT01_S04_N025",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N025",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "贝克街小分队头目威金斯斜扣破鸭舌帽从墙影里滑出来，嘴里叼着草梗，双手插在旧裤兜里冲我吹了声轻哨。",
+      "next": "INT01_S04_N026",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N026",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "哟，克劳先生！您这身破斗篷配白教堂臭水沟，倒比昨晚站在贝克街煤气灯底下顺眼多了。刚才那个缩头缩脑的尖嘴老头，就是您养在东区的耗子眼线啊？",
+      "next": "INT01_S04_N027",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N027",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你这小鬼耳朵倒是灵，连我折回白教堂都能摸上来。今早福尔摩斯小姐不是已经把昨晚找马车的赏钱和肉派钱结清了吗？大冷天跑这臭暗巷来讨什么账？",
+      "next": "INT01_S04_N028",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "INT01_S04_N028",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "二二一B的账是结清了，帕丁顿面包房的肉派哥几个中午也吃撑了。可我威金斯做的是全伦敦最灵通的消息买卖——听说您今儿下午逛了杰明街的裁缝铺，往后怕是要常往西区跑吧？",
+      "next": "INT01_S04_N029",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N029",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "好家伙，连我逛二手铺子都被你们那帮擦皮鞋的小鬼盯上了。既然你大老远跑来兜售消息，就先亮货色——值钱的，我给亮闪闪的铜便士；不值钱的废话，你自己留着拌冷面包吃。",
+      "next": "INT01_S04_N030",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "INT01_S04_N030",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "两件事打包收您六个便士，童叟无欺！头一件在东区——我手下在白教堂钟楼卖晚报的瘦猴比利，午后瞧见三个穿黑呢大衣、露着银袖扣的怪客，挨家挨户给典当行和酒馆塞钱，打听谁见过带铅笔素数记号的旧账纸。",
+      "next": "INT01_S04_N031",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N031",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这条风声刚才彼得已经卖过我一次了，不值六个便士。说说第二件——西区那头这几天有什么大动静？",
+      "next": "INT01_S04_N032",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "INT01_S04_N032",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "别急嘛，先生！第二件可是连苏格兰场警长都摸不着边的新鲜风声。我手下在斯特兰德大街、考文特花园和帕尔默街擦皮鞋的小鬼们，这两天盯出了一桩怪事。",
+      "next": "INT01_S04_N033",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N033",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "西区皇家歌剧院后街，还有圣詹姆斯街那几家连门童都戴白手套的高档私人俱乐部外头，最近天一擦黑就频频停着不挂家族纹章的漆黑双轮马车。车夫全是闷不吭声的退伍老兵，给小费阔绰得吓人，却严禁任何人靠近车门半步。",
+      "next": "INT01_S04_N034",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N034",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "西区贵族去歌剧院听戏、去私人俱乐部赌牌，坐无纹章马车躲避正妻和记者耳目，有什么稀奇？小鬼，你拿这种花边流言糊弄我，可骗不走六个便士。",
+      "next": "INT01_S04_N035",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "INT01_S04_N035",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "哪儿能是普通偷情啊！帕尔默街一家私人俱乐部的洗碗小子是我铁哥们，昨儿夜里倒炉灰时偷听见两个穿燕尾服的管事低声吵架——说下周皇家歌剧院包厢散场后，几家私人俱乐部要暗中联动，有一场大人物云集的暗流交易！",
+      "next": "INT01_S04_N036",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N036",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "听说是沾着欧陆皇室秘闻、债票还是什么机密照相底片的买卖，连平时绝不露面的外宾信使都提前进了城，几路人马都在暗地里雇耳目、抢筹码。先生，您下周要是换身体面行头往西区钻，这股暗流可比白教堂的脏水深多了！",
+      "next": "INT01_S04_N036A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N036A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "外宾信使、无纹章黑马车、歌剧院包厢散场后的秘密联动……威金斯，你手下那帮洗碗小子和报童，有没有听见他们提过这笔暗流交易究竟落在下周哪天？",
+      "next": "INT01_S04_N036B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "INT01_S04_N036B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "具体哪天晚上连俱乐部管事都在打哑谜，只说下周中旬皇家歌剧院有场压轴大戏，那天夜里散场后，几家私人俱乐部的后巷都会清场。您要是真想凑热闹，记得提前让我哥几个去考文特花园蹲点！",
+      "next": "INT01_S04_N037",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N037",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "皇家歌剧院、私人俱乐部、下周大人物云集的暗流交易……有意思。东区有人满城找素数残账，西区又有人悄悄摆开新牌桌，这伦敦的十一月还真是一刻都不让人闲着。",
+      "next": "INT01_S04_N038",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "INT01_S04_N038",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手数出六枚铜便士在掌心里轻轻一晃，冷眼权衡着东区暗哨与西区流言。",
+      "next": "INT01_S04_C1",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "INT01_S04_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "东区“数学教授”的暗哨步步紧逼素数残账，西区下周又暗流涌动。趁着威金斯与巷口的“老鼠”彼得都在眼前，你决定先落下哪一步暗手：",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "多加两枚便士买通威金斯的报童网，往东区酒馆撒播假风声——说编号 37-73-109 与 151 的残账早被走私帮烧在驳船炉膛里了，先搅浑暗哨的算盘。",
+          "next": "INT01_S04_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "甩给威金斯六个便士打发他继续盯紧西区，转身揪住巷口“老鼠”彼得替警局送密报的把柄，逼他死心塌地替自己反盯东区暗哨动向。",
+          "next": "INT01_S04_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我又多捻出两枚铜便士，连同先前的六枚一起拍进威金斯掌心，嗓音压得极低。",
+      "next": "INT01_S04_C1_A2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "INT01_S04_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "六枚买你的西区风声，多出两枚买你们报童网明早的一句顺口溜。让瘦猴比利和几个码头野孩子在酒馆和典当行外头闲聊时，无意间漏出一句话。",
+      "next": "INT01_S04_C1_A3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "INT01_S04_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "就说昨儿苏格兰场突袭三号码头前，有人亲眼瞧见铁钩老柯克把写着“37-73-109”和“151”的油布账纸塞进运煤驳船炉膛烧成灰了。记住，话要说得像野孩子瞎吹牛，别提我半个字。",
+      "next": "INT01_S04_C1_A4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "INT01_S04_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "嘿，借我们的嘴往那帮穿黑大衣的眼睛里撒煤灰？先生，您这脑子比二二一B那位小姐还损！放心吧，天亮前全白教堂的醉鬼都会信那几页破纸早化成煤烟了！",
+      "next": "INT01_S04_CONV1",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把六枚铜便士抛给威金斯打发他盯紧西区，转身大步折回巷口，单用右手一把攥住“老鼠”彼得的破衣领按在湿砖墙上。",
+      "next": "INT01_S04_C1_B2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "INT01_S04_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "彼得，你以为躲回酒馆就太平了？酒馆伙计可都瞧见是你半夜溜去警局后门给米勒塞的密报。我要是把这消息卖给那些找账页的黑大衣暗哨，你猜你还能活过今晚吗？",
+      "next": "INT01_S04_C1_B3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "INT01_S04_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "“老鼠”彼得",
+      "text": "别、别啊先生！我上有老娘下有赌债，您可千万别把我往火坑里推！您让我干什么我都干，给您当牛做马都成！",
+      "next": "INT01_S04_C1_B4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那就睁大你的耗子眼，从今晚起替我死盯白教堂和莱姆豪斯那些穿黑大衣的暗哨。他们去了哪家酒馆、问了谁的话，每天傍晚留粉笔印报给我——办得好有酒喝，敢漏风声，我就替暗哨省了找人的功夫。",
+      "next": "INT01_S04_CONV1",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "INT01_S04_CONV1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "威金斯把铜便士在手里抛了抛，俏皮地敬了个歪歪扭扭的帽檐礼，一转身敏捷翻上砖墙，眨眼没入翻涌浓雾。",
+      "next": "INT01_S04_N039",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N039",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "威金斯",
+      "text": "走了啊，克劳先生！下周您要是真戴上杰明街的新礼帽去西区听歌剧，别忘了给我们哥几个多留几个热肉派的铜板！",
+      "next": "INT01_S04_N040",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S04_N040",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "东区这条臭水沟，已经快容不下我这只偷了账本的老鼠了。再窝在白教堂里当缩头乌龟，迟早会被“数学教授”的暗哨堵死在床板上。",
+      "next": "INT01_S04_N041",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "INT01_S04_N041",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "既然他们满城找的是穿破斗篷的东区残手老鼠，那明早九点一过，我就彻底把这身皮剥下来烧掉。往后走在西区皇家歌剧院与私人俱乐部外头的，是戴着黑丝绸礼帽的体面助手。",
+      "next": "INT01_S04_N042",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "INT01_S04_N042",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我摸出铁壳怀表瞥了一眼，指针正指向晚上九点半。我合上表盖拉紧破斗篷，踩着湿滑鹅卵石朝白教堂那栋发霉的出租屋走去。",
+      "next": "INT01_S04_N043",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "INT01_S04_N043",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夜雾越发刺骨。白教堂的最后一晚，我还剩一笔拖了一周、该体体面面了结的旧账。",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂“生锈铁锚”廉价杜松子酒馆后暗巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

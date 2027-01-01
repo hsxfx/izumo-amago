@@ -1,0 +1,1365 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L07_S01",
+  "volume_id": "ACT01_LOOP07",
+  "title": "白厅雾雨与苏格兰场外围探底",
+  "source_file": "loop_07_v3_final.json",
+  "source_drive_id": "1XPVsqVAJ8ASejw0IRa0SGyzi-LNAcoP3",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L07_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+  "prev_scene": "ACT01_L06_S05",
+  "next_scene": "ACT01_L07_S02",
+  "historical_date": "1881年11月17日 08:30–11:30",
+  "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+  "bgm_id": "bgm_whitehall_rain_probe",
+  "tooltips": [
+    {
+      "term": "哈利迪私人旅馆与斯坦格森案",
+      "category": "原著案情",
+      "protagonist_note": "凌晨两点多传到221B的加急电报内容。美国阔佬德雷伯的秘书斯坦格森在旅馆遇刺，床头再现血字「RACHE」。两位警长抢得狗咬狗，偏偏没能彻底分散雷斯垂德对黑警案的注意力。"
+    },
+    {
+      "term": "编号 P-149 黄铜号牌",
+      "category": "码头暗线",
+      "protagonist_note": "粗壮跑腿汉子腰间一闪而过的铜牌，与我昨晚交给夏洛蒂的莱姆豪斯筹码（P-137）形制同源。说明东区走私帮已经摸到白厅外围，且同样在盯哈格里夫斯的码头残账。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L07_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十一月十七日早晨八点半，阴冷细雨泡透伦敦白厅。苏格兰场红砖门楼矗立在煤灰与马粪搅成的黑泥尽头，像一座沉默的绞刑台。",
+      "next": "L07_S01_N002",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我缩在苏格兰场斜对面的帆布热茶摊檐下，压低滴水的破软呢帽。右手攥着裂口粗瓷杯取暖，残废左手垂在斗篷阴影里，断筋处隐隐抽痛。",
+      "next": "L07_S01_N003",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L07_S01_N003",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "凌晨两点多才从贝克街221B逃出来。原以为哈利迪旅馆的加急电报会把条子全引去追斯坦格森案，可我这颗提着脑袋过日子的心，半刻也没踏实过。",
+      "next": "L07_S01_N004",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L07_S01_N004",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "热茶摊老太",
+      "text": "哎，戴破软呢帽的小伙子，你这半便士的红茶都续了两回开水啦，茶叶沫子早泡成刷锅水了。再赖在炭炉边占着位子，后头来买姜饼的巡警老爷可要骂我啰！",
+      "next": "L07_S01_N005",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别赶人啊，大娘，这鬼雨下得跟泰晤士河倒灌似的，骨头缝里全是冰碴子。来，再给我切半块热乎的猪油麦饼，钱这就奉上。",
+      "next": "L07_S01_N006",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L07_S01_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手摸出一枚黑铜便士拍在油腻木板上，接过烫手麦饼，全程没让左手离开湿冷的斗篷折痕。",
+      "next": "L07_S01_N007",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S01_N007",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "热茶摊老太",
+      "text": "这还差不多。不过我劝你一句，今早白厅风声紧得很，苏格兰场从天没亮就进进出出跑断了腿。听说旅馆里又死了个美国阔佬，警长们正憋着一肚子邪火呢。",
+      "next": "L07_S01_N008",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "旅馆死阔佬这种大案子，可够重案组忙活一阵子的吧？按理说全伦敦的警力都该扑去查美国佬，怎么今早我路过河岸街，还瞧见巡警挨家挨户盘查白教堂过来的脚夫？",
+      "next": "L07_S01_N009",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S01_N009",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "热茶摊老太",
+      "text": "谁说不是呢！喏，那个刚从警局大门窜出来的电报童提姆，跑得跟被猎狗撵了似的。小兔崽子，今早又替哪个大人物送加急条子去啊？",
+      "next": "L07_S01_N010",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N010",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "电报童提姆",
+      "text": "别提了大娘！给我来半杯最烫的甜茶！昨晚凌晨两点多才刚往贝克街221B跑了一趟加急，天还没亮又被雷斯垂德警长抓去发了两封密电，一封发给白教堂分局，一封发给克勒肯维尔警署！",
+      "next": "L07_S01_N011",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N011",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "白教堂分局，克勒肯维尔警署……嘴里的麦饼瞬间像铅疙瘩堵在喉咙眼。克勒肯维尔正是哈格里夫斯咽气的雨巷，雷斯垂德根本没把那桩黑警命案压下去！",
+      "next": "L07_S01_N012",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L07_S01_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哟，小兄弟腿脚真利索，连贝克街和克勒肯维尔的活儿都归你跑？大娘，这小兄弟的茶钱算我账上，再添一勺红糖。昨晚凌晨去贝克街，那位收电报的大人物没赏你几个铜板？",
+      "next": "L07_S01_N013",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L07_S01_N013",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "电报童提姆",
+      "text": "谢啦好心先生！赏倒是赏了三便士，可把我吓得够呛！楼上那位福尔摩斯小姐大冷天脸色白得像死人，手里还攥着热姜茶杯，接过斯坦格森遇刺的电报连眼皮都没眨，抓起墙钩上的猎鹿帽就要往外冲！",
+      "next": "L07_S01_N014",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N014",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "大侦探都忙着追哈利迪旅馆的美国佬去了，怎么雷斯垂德警长反倒在天亮前给白教堂和克勒肯维尔发密电？莫非东区那边又闹出人命了？",
+      "next": "L07_S01_N015",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S01_N015",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "电报童提姆",
+      "text": "不是新命案，是前几天克勒肯维尔雨巷死掉那个巡警哈格里夫斯！刚才我在值班室门外亲耳听见雷斯垂德拍桌子骂娘，说就算全城都在盯旅馆血字案，杀警的杂碎也绝不能放过！",
+      "next": "L07_S01_N016",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N016",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我住在东区外沿，最怕条子半夜踹门瞎抓替死鬼。小兄弟，你听见他让两边警署重点查什么了吗？我好早点避避风头。",
+      "next": "L07_S01_N017",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S01_N017",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "电报童提姆",
+      "text": "听了个大概！他下死命令让白教堂和克勒肯维尔的探长重新提审那晚路过雨巷的更夫和烟馆跑堂，重点过筛子查矮个儿、常年戴旧黑手套的东区混混！行啦，我得赶紧回邮局交差，先生您慢喝！",
+      "next": "L07_S01_N018",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "电报童一溜烟钻进雨帘。我盯着茶杯里晃动的倒影，右手微微发抖，滚烫茶水溅到虎口也没觉着疼，只觉麻绳仿佛已套上了喉结。",
+      "next": "L07_S01_N019",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L07_S01_N019",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "矮个儿、常年戴旧黑手套、烟馆跑堂……每一个词都像照着我的尸检报告念出来的。要是雷斯垂德顺藤摸瓜查到灰雀烟馆，新门监狱的绞刑架明天就能给我腾出位子。",
+      "next": "L07_S01_N019A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L07_S01_N019A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "热茶摊老太",
+      "text": "小伙子，你脸色怎么唰一下白得像刷了石灰？别吓唬自己啦，哈格里夫斯那黑心巡警死了以后，白厅这些当差的嘴上喊着要抓凶手，背地里可没一个替他掉眼泪的。",
+      "next": "L07_S01_N019B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N019B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "大娘您可别笑话我，我就是冷得胃抽筋。不过听您这口气，那位死掉的哈格里夫斯在警局里风评差成这样，雷斯垂德警长干嘛还非得死磕这案子？",
+      "next": "L07_S01_N019C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L07_S01_N019C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "热茶摊老太",
+      "text": "体面呗！苏格兰场的招牌哪经得起巡警死在暗巷里还破不了案？再说雷斯垂德这两天跟格雷格森抢案子抢红了眼，连着灌了三壶苦咖啡，脾气暴得跟火药桶似的，谁撞枪口上谁倒霉！",
+      "next": "L07_S01_N019D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N019D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "原来如此，官老爷们的脸面比咱们穷人的命金贵多了。大娘，您这儿要是有热姜水，回头我再续半杯暖暖胃。",
+      "next": "L07_S01_N020",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S01_N020",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "九点一刻，苏格兰场铁栅栏发出刺耳拖曳声。一名刚下夜班、满脸络腮胡的老巡警裹着湿透深蓝呢子大衣，骂骂咧咧地直奔热茶摊。",
+      "next": "L07_S01_N021",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N021",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警巴恩斯",
+      "text": "见鬼的十一月！大娘，先给我灌一大杯浓茶，多加两匙黑糖，最好能把鞋底里那股死老鼠味儿给压下去！连熬两个通宵，上头还把咱们当拉磨的驴使唤！",
+      "next": "L07_S01_N022",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N022",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "热茶摊老太",
+      "text": "巴恩斯老爷您消消气，茶这就来！听说您昨夜去哈利迪旅馆守门了？那位美国老爷真像报上说的那样，胸口挨了一刀，墙上还抹着血字？",
+      "next": "L07_S01_N023",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N023",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警巴恩斯",
+      "text": "哼，那事儿归格雷格森和雷斯垂德两位警长抢破头去争，哪轮得到我这种老卒插嘴？烦就烦在，老子刚从旅馆换岗回来，雷斯垂德警长又揪着我核对克勒肯维尔那桩烂账！",
+      "next": "L07_S01_N024",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N024",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我垂下眼皮藏住精光，右手麻利摸出压扁的锡烟盒，里头装着半两呛鼻子的劣质碎烟丝和两根受潮的硫磺火柴。",
+      "next": "L07_S01_N025",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L07_S01_N025",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这位长官辛苦了，这鬼湿气钻进肺管子里最难受。我这儿还有点刚烘过的糙烟丝，虽说比不上您平时抽的好货，好歹能提提神，不嫌弃的话拿去卷一锅？",
+      "next": "L07_S01_N026",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L07_S01_N026",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警巴恩斯",
+      "text": "哦？算你小子有眼力见儿。我兜里那袋烟叶早就叫雨水沤成烂菜帮子了。你干哪行的？大清早蹲在白厅对面，不像正经坐办公室的文员啊。",
+      "next": "L07_S01_N027",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N027",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老巡警巴恩斯捏着我的劣质烟丝，浑浊眼珠上下打量我磨损的斗篷与低垂帽檐。我必须顺势打消他的戒心，套出哈格里夫斯案卷宗的确切下落：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "自称是克勒肯维尔裁缝铺跑腿的，顺嘴附和骂哈格里夫斯生前收黑钱，哄他吐露卷宗去向。",
+          "next": "L07_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "装成替小报打听花边新闻的落魄投稿人，故意贬低格雷格森、吹捧雷斯垂德，激他显摆内幕。",
+          "next": "L07_S01_C1_B1",
+          "effects": [],
+          "conditions": []
+        },
+        {
+          "text": "装作胆小怕事的东区杂货伙计，抱怨巡警查封街巷害自己丢了饭碗，试探复核进展。",
+          "next": "L07_S01_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哪敢冒充老爷啊，我是在克勒肯维尔裁缝铺送成衣的跑腿，等白厅一位书记官签收条。刚才听您提克勒肯维尔，莫非是哈格里夫斯那档子事？说句不中听的，他生前可没少白拿咱们铺子的料子。",
+      "next": "L07_S01_C1_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S01_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警巴恩斯",
+      "text": "嘘！小点声！你小子倒是说中了要害。哈格里夫斯那杂种手脚有多脏，跟码头那帮走私贩子分过多少黑钱，局里谁心里不明白？可雷斯垂德警长偏偏死咬着不放，生怕他那本黑账牵扯出局里的体面人！",
+      "next": "L07_S01_C1_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "啧，怪不得呢！那警局档案室里这会儿肯定堆满了他的卷宗吧？这么大一桩黑账，就不怕里头有人手脚不干净、偷偷给撕了几页？",
+      "next": "L07_S01_C1_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L07_S01_C1_A4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手划亮硫磺火柴，稳稳递到巴恩斯的黑木烟斗口，顺势将残废左臂藏进斗篷阴影里。",
+      "next": "L07_S01_C1_A5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S01_C1_A5",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警巴恩斯",
+      "text": "档案室？屁！雷斯垂德精得跟黄鼠狼似的，哪敢把东西留在人多眼杂的档案室？他连自己手底下的文书都防着呢！",
+      "next": "L07_S01_N028",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "瞒不过长官法眼，我是给《伦敦画报》写边角料的穷稿匠。今儿全城都在吹格雷格森破了布里克斯顿大案，依我看啊，真正顶事儿、肯替弟兄们查黑警血债的，还得数雷斯垂德警长！",
+      "next": "L07_S01_C1_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L07_S01_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警巴恩斯",
+      "text": "哈！你这穷酸笔杆子倒有几分眼色！格雷格森那个蠢货就会对着记者卖弄胡子，雷斯垂德虽然刻薄小气、在家连亲闺女都管得像修女，办起案子来却真是个死咬不松口的梗犬！",
+      "next": "L07_S01_C1_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "连亲闺女都管得像修女？啧，真是个铁面无私的体面人。那他查哈格里夫斯这案子，莫非已经把铁证锁进苏格兰场保险柜了？",
+      "next": "L07_S01_C1_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S01_C1_B4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手划燃火柴替他点烟，心里却像毒蛇吐信般飞快记下“亲闺女”三个字。",
+      "next": "L07_S01_C1_B5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L07_S01_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警巴恩斯",
+      "text": "局里保险柜？格雷格森的眼线到处都是，他才不信警局那把破锁呢！",
+      "next": "L07_S01_N028",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "长官饶命，我就是东区杂货铺的小伙计。这两天巡警把克勒肯维尔街口封得水泄不通，老板骂我送货迟到，差点扣光我半周工钱。这案子啥时候能消停啊？",
+      "next": "L07_S01_C1_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L07_S01_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警巴恩斯",
+      "text": "消停？做你的春秋大梦去吧！东区来的？眼神躲躲闪闪干什么，把帽檐抬高点——算了，看你这副耗子似的怂样也干不出杀警的勾当。",
+      "next": "L07_S01_C1_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_C1_C3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我缩着脖子干笑两声，右手慌忙擦亮火柴递过去替他点烟，后背早已沁出一层冷汗。",
+      "next": "L07_S01_C1_C4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L07_S01_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哪敢哪敢，借我十个胆子也不敢惹穿蓝制服的老爷。我就纳闷，哈格里夫斯死了好几天，卷宗难道还没封存归档？",
+      "next": "L07_S01_C1_C5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L07_S01_C1_C5",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警巴恩斯",
+      "text": "封存？想得美！雷斯垂德警长连警局档案室的文书都不放心，生怕里头有人替东区那帮走私贩子通风报信！",
+      "next": "L07_S01_N028",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N028",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警巴恩斯",
+      "text": "昨晚散班前我亲眼瞧见，雷斯垂德把哈格里夫斯那叠贴着红封条的案卷——包括雨巷石板鞋印拓片、尸检草单，还有白教堂灰雀烟馆周边的口供抄本——全塞进黑牛皮公文包，带回威斯敏斯特私宅连夜翻查去了！",
+      "next": "L07_S01_N029",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N029",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "好家伙，连灰雀烟馆的口供抄本都带回家了？我听说那晚雨巷黑得伸手不见五指，目击证人真能瞧清凶手长什么样？",
+      "next": "L07_S01_N030",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S01_N030",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警巴恩斯",
+      "text": "脸是没瞧清，可巷口那个喝醉的更夫赌咒发誓说，看见个穿破斗篷、个头偏矮的男人仓皇跑出去，左手像是使不上劲、死死垂在身侧！再加上哈格里夫斯生前那笔码头鸦片走私残账，雷斯垂德咬定凶手就藏在白教堂！",
+      "next": "L07_S01_N031",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N031",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "嘶……这、这目击证词可真够细的。那警长老爷把这些要命的卷宗锁在威斯敏斯特私宅里，外人连铁门边都挨不着，倒是万无一失啊。",
+      "next": "L07_S01_N031A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L07_S01_N031A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警巴恩斯",
+      "text": "说起来也怪，哈格里夫斯出事头两天，我还撞见他在白教堂灰雀烟馆后门跟个莱姆豪斯码头的壮汉扯皮，俩人差点动了手。谁知道转过天他就躺进克勒肯维尔烂泥里了。",
+      "next": "L07_S01_N031B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N031B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "莱姆豪斯码头的人？那帮走私贩子手狠着呢，警局难道不先去查码头，反倒揪着白教堂的矮个儿跑堂不放？",
+      "next": "L07_S01_N031C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L07_S01_N031C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警巴恩斯",
+      "text": "查码头？码头水深着呢，没铁证哪敢乱捅马蜂窝！雷斯垂德精明着呢，打算先把白教堂外围的小鱼小虾捏碎了，逼出那本失踪的黑账再顺藤摸瓜！",
+      "next": "L07_S01_N032",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N032",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警巴恩斯",
+      "text": "可不是嘛！他那书房平时连扫地丫头都不许进，钥匙就挂在他自己怀表链子上。再说家里还有个凶神恶煞的老女仆玛莎太太守着，苍蝇飞进去都得挨两扫帚。哟——快看对面台阶，两位大老爷又掐起来了！",
+      "next": "L07_S01_N033",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N033",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "上午十点十五分，苏格兰场厚重橡木门被猛地撞开。两道穿笔挺风衣的身影冲出雨雾门廊，尖锐争吵声穿透雨幕直刺街面。",
+      "next": "L07_S01_N034",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N034",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "格雷格森警长",
+      "text": "雷斯垂德！你别给脸不要脸！劳里斯顿花园街的德雷伯案是我先接手的，哈利迪私人旅馆的斯坦格森也是德雷伯的秘书！你凭什么半夜截走我的电报，抢先一步跑去旅馆指手画脚？",
+      "next": "L07_S01_N035",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N035",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "哈哈，格雷格森，你可真会往自己脸上贴金！要不是你把嫌疑人查彭蒂埃错关在拘留所里沾沾自喜，斯坦格森会死在旅馆床上吗？床头血字「RACHE」可是我亲眼验的，枕边那个装着两颗不明药丸的药盒也是我先封存的！",
+      "next": "L07_S01_N036",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L07_S01_N036",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "格雷格森警长",
+      "text": "哟，你还提那行血字呢？前天在劳里斯顿花园街，是谁信誓旦旦地说凶手打算写女人名字「蕾切尔」，结果被贝克街那位福尔摩斯小姐当面戳穿那是德语「复仇」？你连尸体旁边那枚结婚戒指的来路都没查明白！",
+      "next": "L07_S01_N037",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N037",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "闭嘴！少在我面前提贝克街那个神神叨叨的业余顾问！哈利迪旅馆的门童已经招了，凌晨有个穿棕色大衣的高个男人从二楼水管溜下去！等我把马车行的口供对上，第一个上《泰晤士报》头版的就是我雷斯垂德！",
+      "next": "L07_S01_N038",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L07_S01_N038",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "格雷格森警长",
+      "text": "你少吹牛了！刚才福尔摩斯小姐派人递话过来，说她压根没把你那套蠢推理放在眼里！有本事你把真凶抓进苏格兰场，别光在台阶上像雪貂一样龇牙咧嘴！",
+      "next": "L07_S01_N039",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N039",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "格雷格森警长",
+      "text": "对了，雷斯垂德，局里可都在传你这几天神神秘秘地扣着克勒肯维尔那个死巡警的卷宗不肯交公。怎么，里头藏着什么见不得光的宝贝，连署长都得瞒着，非要抱回你威斯敏斯特家里藏着？",
+      "next": "L07_S01_N040",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N040",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "少挑拨离间，格雷格森！哈格里夫斯遇害案牵扯东区走私暗网，我带回私宅连夜复核是为了防内鬼泄密，署长早就批过条子！你还是先去给查彭蒂埃太太赔礼道歉吧！",
+      "next": "L07_S01_N041",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L07_S01_N041",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "格雷格森冷哼甩袖跳上马车离去。我躲在湿透的帆布帘缝后，盯着脸色铁青的雷斯垂德转向身旁的年轻文书厉声发号施令。",
+      "next": "L07_S01_N042",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L07_S01_N042",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "听好了，霍普金斯！今天下午克勒肯维尔和白教堂送来的新口供，一份也不许留在这栋楼的公文桌上！下班前封进火漆袋，亲自送到我威斯敏斯特宅邸书房去，交给玛莎太太锁好！",
+      "next": "L07_S01_N043",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L07_S01_N043",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻文书",
+      "text": "是，长官！我这就去催白教堂那边加紧抄录。对了，您宅邸的采买马车刚在侧门等着，说是玛莎太太托人捎话，问您今晚回不回去用晚餐，还有大小姐的药茶方子……",
+      "next": "L07_S01_N044",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N044",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "告诉玛莎，我今晚要去哈利迪旅馆复查，不回去吃饭！让她看紧克拉拉，别让那丫头成天捧着不三不四的闲书胡思乱想！一个体面警官的女儿，就该老老实实待在家里绣花读经！",
+      "next": "L07_S01_N045",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L07_S01_N045",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻文书",
+      "text": "明白，长官，我马上去侧门转告采买的老马夫，让他一字不漏带给玛莎太太。",
+      "next": "L07_S01_N046",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N046",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老巡警巴恩斯",
+      "text": "瞧见没，小伙子？那就是咱们的雷斯垂德警长，在局里跟格雷格森斗得像两只斗鸡，回了家对独生女比看守新门监狱还严。行啦，雨小了点，老子得回去补觉啰，谢了你的烟丝！",
+      "next": "L07_S01_N047",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N047",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "巴恩斯长官慢走，路上滑，当心脚下泥水。",
+      "next": "L07_S01_N048",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L07_S01_N048",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "卷宗就在雷斯垂德威斯敏斯特私宅书房里，靠我这只残废左手去硬撬警长门锁纯粹是找死。可再硬的铁壳子也有裂缝——那个被严苛父亲死死关在笼子里的独生女克拉拉，就是他的软肋。",
+      "next": "L07_S01_N049",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L07_S01_N049",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十一点刚过，苏格兰场侧门驶出一辆漆色暗沉的采买小车。就在我起身准备尾随时，街对面湿漉漉的砖巷阴影里，忽然闪过一点刺眼的金属反光。",
+      "next": "L07_S01_N050",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N050",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我迈出的半只脚僵在泥水里。斜对面巷口屋檐下靠着个虎背熊腰的粗壮汉子，披着发霉油布雨衣，正冷冷打量警局大门；袖口缠着湿麻绳，腰间黄铜号牌一闪，隐约刻着「P-149」。",
+      "next": "L07_S01_N051",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L07_S01_N051",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "码头走私帮暗哨",
+      "text": "……看清楚了？刚从侧门出去那辆双轮采买车，就是雷斯垂德威斯敏斯特宅邸的。上面传话，P-149 号仓的货先压住，这几天死盯住警长宅邸的动静。",
+      "next": "L07_S01_N052",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N052",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦小码头跟班",
+      "text": "明白，头儿。哈格里夫斯那黑警死得蹊跷，要是他兜里那本码头残账真落进雷斯垂德书房，咱们莱姆豪斯整条线都得遭殃。您亲自去跟，还是我先回码头报信？",
+      "next": "L07_S01_N053",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N053",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "码头走私帮暗哨",
+      "text": "你滚回莱姆豪斯守着！我远远跟去西区摸清门路。闭嘴，对面热茶摊檐下那个戴破帽子的矮个儿往这边瞄了两眼——别打草惊蛇，你先撤。",
+      "next": "L07_S01_N054",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N054",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "P-149！跟我昨晚交给夏洛蒂的那枚莱姆豪斯黄铜筹码（P-137）同出一源！东区码头走私帮的狼狗居然也嗅到了雷斯垂德书房的味道！",
+      "next": "L07_S01_N055",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L07_S01_N055",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "热茶摊老太",
+      "text": "喂，小伙子，你麦饼吃完了没？怎么突然僵得跟木头桩子似的？对面巷口那个穿油布雨衣的大块头瞪着咱们摊子瞧半天了，你认识他？",
+      "next": "L07_S01_N056",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_N056",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "码头走私帮暗哨阴鸷的目光正扫向热茶摊，而雷斯垂德家的采买马车已经开始缓缓启动。我绝不能被东区帮派盯上，也绝不能跟丢采买车：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "抓起沾灰油纸袋挡住半边脸，弯腰剧烈咳嗽装成病秧子，借路过运煤车掩护绕去追采买车。",
+          "next": "L07_S01_C2_A1",
+          "effects": [],
+          "conditions": []
+        },
+        {
+          "text": "故意大声跟老太讨价还价抱怨半便士找零，装成贪便宜的市井无赖，暗中用余光记死汉子的靴底泥色与走法。",
+          "next": "L07_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "咳咳……咳咳！大娘你瞎说什么呢，我哪认识什么大块头！你这炭炉的煤烟呛得我肺管子都要吐出来了，不喝了，真晦气！",
+      "next": "L07_S01_C2_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L07_S01_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "热茶摊老太",
+      "text": "呸！一身痨病气还嫌我炭炉呛！快滚快滚，别把病气过给老娘的茶壶！",
+      "next": "L07_S01_C2_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_C2_A3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "对面巷口的粗壮汉子见我是个被茶摊轰走的病秧子，鄙夷地撇嘴收回视线。我趁运煤车隆隆驶过，一头扎进雾雨，紧咬住前方采买马车的车辙。",
+      "next": "L07_S01_N057",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L07_S01_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "认识个屁！大娘，你这麦饼少了一角怎么还收我整便士？赶紧补我一勺热茶底子，不然我明天去告诉街角巡警你掺假茶叶！",
+      "next": "L07_S01_C2_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L07_S01_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "热茶摊老太",
+      "text": "好你个穷酸无赖，占了半早上便宜还敢讹老娘！滚蛋，再赖着我拿滚水泼你破斗篷！",
+      "next": "L07_S01_C2_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L07_S01_C2_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我装作恼羞成怒骂骂咧咧往街尾退，余光牢牢记死那汉子靴底的红褐色码头铁锈泥，趁其收回目光，迅速拐进小道追向采买马车。",
+      "next": "L07_S01_N057",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L07_S01_N057",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "雷斯垂德警长，你把要我命的卷宗锁在书房里，又把亲闺女锁在铁栅栏里。我不敢碰你这把硬锁，可我可以先去看看，你那只笼中雀究竟有多想往外飞。",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦白厅・苏格兰场外围热茶摊 → 警局正门与侧巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    }
+  ]
+}

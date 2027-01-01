@@ -1,0 +1,2015 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT03_L30_S01",
+  "volume_id": "ACT03_LOOP30",
+  "title": "巴斯克维尔古堡深夜返程：脱帽定局与冷盆搓泥",
+  "source_file": "loop_30_v2_fixed.json",
+  "source_drive_id": "11BDPt5JFp_9OypW-AHptde79MsiVVDLQ",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L30_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+  "prev_scene": "ACT03_L29_S04",
+  "next_scene": "ACT03_L30_S02",
+  "historical_date": "1881年12月8日 23:40–12月9日 00:35",
+  "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+  "bgm_id": "bgm_baskerville_midnight_aftermath",
+  "tooltips": [
+    {
+      "term": "巴斯克维尔古堡深夜返程",
+      "category": "时间与空间",
+      "protagonist_note": "十一点十五分从格林盆大泥潭东缘启程，沿着湿滑荒原石径走了二十五分钟，十一点四十分抵达古堡花岗岩门廊。室外寒雾逼人，全员戴帽入堡，跨过橡木大门后才按维多利亚体面规矩脱帽。"
+    },
+    {
+      "term": "冷盆黑泥与白磷余灰",
+      "category": "心理溃堤",
+      "protagonist_note": "华生替亨利爵士换完最后一道纱布便反锁房门，在冷水盆里把指节搓得通红。她以为搓掉格林盆的泥浆与白磷蒜臭味，就能洗净今晚在泥潭边保持沉默的罪责。"
+    },
+    {
+      "term": "伦敦南岸诊所验尸复核单抄件",
+      "category": "共犯旧账",
+      "protagonist_note": "华生藏在急救皮包夹层里的那份复核单抄件，是她在伦敦太平间外廊被迫签下的第一道污点。今晚它与沾满黑泥的绷带卷并排摊在灯下，成了压垮她良心的两块墓碑。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L30_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "晚上十一点四十分，马灯长队沿着湿冷的荒原石径转过最后一道花岗岩弯坡，巴斯克维尔古堡黑沉沉的尖顶轮廓从浓雾里浮了出来。",
+      "next": "L30_S01_SFX01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十几双沾满泥浆的皮靴踩上古堡前院的碎石道，杂乱沉重的脚步声混着马灯提环的金属轻响，在寒雾中传开。",
+      "next": "L30_S01_N002",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手扶正沾着湿雾的黑色丝绸高礼帽，残废的左手插在黑呢大衣左袋里避风，与夏洛蒂并肩停在石阶前。",
+      "next": "L30_S01_N003",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L30_S01_N003",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "走过这道石阶就是古堡大门。收起你眼角那点得意，吉迪恩，莫蒂默和德文郡治安警员还跟在后面。",
+      "next": "L30_S01_N004",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L30_S01_N004",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我哪敢得意，福尔摩斯小姐。我这副疲惫受惊的体面模样，可是从梅里皮特屋一路演到古堡门前的。",
+      "next": "L30_S01_N004A",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L30_S01_N004A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "演得再像也别忘了擦靴筒。你右脚鞋帮上还粘着东缘泥洼的白磷焦灰，进门前蹭在石阶刮泥铁条上。",
+      "next": "L30_S01_N004B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L30_S01_N004B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "多谢大侦探提点。顺带一提，您猎鹿帽檐左边也沾了一点煤油烟熏痕，进门脱帽时记得把那面朝里递给巴里摩尔。",
+      "next": "L30_S01_N005",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L30_S01_N005",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "我借着侧身刮鞋泥的工夫瞥了一眼队尾。琼·H·华生压低了那顶藏蓝圆帽，孤零零落在治安警员身后三步远，连寒风吹起她的披肩都没抬手按一下。",
+      "next": "L30_S01_N006",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L30_S01_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生把沉重的急救皮包抱在胸前，大衣下摆溅满格林盆黑泥，藏蓝圆帽的阴影盖住了她半张苍白的脸。",
+      "next": "L30_S01_N007",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L30_S01_N007",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巴里摩尔",
+      "text": "上帝保佑！爵士您总算平安回来了！我和内人听见荒原那边响了枪，急得在门厅来回踱步，壁炉炭火早添得旺旺的了！",
+      "next": "L30_S01_N008",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N008",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "没事了，巴里摩尔，恶犬已经伏诛，巴斯克维尔家的噩梦彻底结束了。快请巴里摩尔太太替斯台普顿夫人备些热汤和干净披肩。",
+      "next": "L30_S01_N009",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N009",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "贝丽尔·斯台普顿",
+      "text": "谢谢您，亨利爵士……我手腕上的麻绳印子还发麻，给府上添了这么大一场乱子，我实在无颜抬头。",
+      "next": "L30_S01_N010",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N010",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "德文郡治安警长",
+      "text": "巴里摩尔先生，今晚我带两名弟兄留在古堡外廊轮值守夜，另外三人已经去梅里皮特屋看守白磷铁锅与失窃皮靴了，通往普林斯敦的路口也设了哨。",
+      "next": "L30_S01_N011",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N011",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "詹姆斯·莫蒂默医生",
+      "text": "克劳先生，进门前我倒想多问一句。刚才斯台普顿沉进格林盆大泥潭前，隔着雾好像嘶喊着什么铁盒与伦敦旧账，你离东缘泥洼最近，听清他喊了什么吗？",
+      "next": "L30_S01_N012",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N012",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫蒂默医生话音刚落，队尾的华生脚步顿住，攥着急救皮包提手的指节绷得发硬，却没有抬头。",
+      "next": "L30_S01_N013",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L30_S01_N013",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "莫蒂默问得正好。华生就在五步之外听着，她只要开口接一句，今晚格林盆边烧掉的灰烬就会立刻翻出火星。",
+      "next": "L30_S01_C1",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L30_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫蒂默医生在石阶前追问斯台普顿沉沼前嘶喊的铁盒与旧账，华生正低头停在队尾。我该怎么当着治安警员的面把话圆过去：",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "轻描淡写推作溺亡疯子的胡话，把警员注意力引回梅里皮特屋的白磷铁锅。",
+          "next": "L30_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "笑着说黑泥几秒就吞净了一切，顺势回头点名问华生刚才在泥洼边听没听清。",
+          "next": "L30_S01_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "把口供权推给夏洛蒂，先催莫蒂默带亨利爵士与斯台普顿夫人进门避寒。",
+          "next": "L30_S01_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "莫蒂默医生多虑了。流沙漫到他胸口时，嘴里全是咬牙切齿的疯话，无非是怨恨伦敦那边催债的旧账，随手甩了个空铁盒想分散警员视线罢了。",
+      "next": "L30_S01_C1_A2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L30_S01_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "德文郡治安警长",
+      "text": "克劳先生说得在理。格林盆那片流沙连野马都能吞下去，他临死胡喊几句不足为奇。梅里皮特屋铁皮棚里的白磷锅和靴子已经够定铁案了。",
+      "next": "L30_S01_C1_A3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "詹姆斯·莫蒂默医生",
+      "text": "也是，那种凶徒临死前什么胡话喊不出来。外头雾气太重，咱们先扶爵士进大厅烤火吧。",
+      "next": "L30_S01_C1_A4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_C1_A4",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "华生全程没吐出一个字。她每多沉默一秒，套在自己脖子上的软绳就勒紧一分。",
+      "next": "L30_S01_M01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L30_S01_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "黑泥三五息就把人吞没了，雾又浓，只听见一阵胡乱咒骂。华生医生后来也折返泥洼边找过福尔摩斯小姐，你听清什么要紧话了吗？",
+      "next": "L30_S01_C1_B2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L30_S01_C1_B2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生肩头轻颤了一下，被众人目光扫过时，藏蓝圆帽下那双一向坦荡的眼睛避开了莫蒂默的视线。",
+      "next": "L30_S01_C1_B3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L30_S01_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……没有。我赶过去时，泥潭边早就只剩残烟和寒雾了，什么也没听见。",
+      "next": "L30_S01_C1_B4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L30_S01_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "詹姆斯·莫蒂默医生",
+      "text": "好吧，看来真是我多心了。华生医生你声音哑得厉害，赶紧进屋喝口热白兰地压压寒气。",
+      "next": "L30_S01_M01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "流沙吞人太快，那些疯话我听得模模糊糊，细节还是等福尔摩斯小姐进屋整理笔录再说。爵士肩伤刚止血，夫人又冻得发抖，进门要紧。",
+      "next": "L30_S01_C1_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L30_S01_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "克劳说得对。斯台普顿不过是个贪图爵产的亡命徒，临死前胡攀伦敦旧债想拖延时间罢了。诸位，请进屋吧。",
+      "next": "L30_S01_C1_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L30_S01_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "詹姆斯·莫蒂默医生",
+      "text": "有福尔摩斯小姐这句话我就放心了。来，亨利爵士，当心石阶湿滑。",
+      "next": "L30_S01_C1_C4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_C1_C4",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "夏洛蒂替我把口子封得滴水不漏。华生站在两步后看着这一幕，嘴唇抿得连一丝血色都没了。",
+      "next": "L30_S01_M01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L30_S01_M01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "沉重的橡木大门在巴里摩尔手中缓缓合拢，门闩落锁，将达特穆尔刺骨的寒雾关在了石墙之外。",
+      "next": "L30_S01_N014",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十一点四十八分，巴斯克维尔古堡大厅壁炉噼啪作响，橘红火光扑散了众人衣襟上的寒潮。",
+      "next": "L30_S01_N015",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N015",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "跨过门槛，我单用右手摘下黑色丝绸高礼帽递给迎上来的巴里摩尔，黑发间散出一股潮冷的荒原草炭味。",
+      "next": "L30_S01_N016",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L30_S01_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂抬手摘下深灰猎鹿帽搁在门廊衣帽架上，微湿的长黑发垂落肩头，炉火映出她略显苍白的颊骨。",
+      "next": "L30_S01_N017",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L30_S01_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生最后走进门厅，默默取下藏蓝圆帽挂在铜钩上，低头掸了掸袖口干涸发灰的泥点，始终没往壁炉这边看。",
+      "next": "L30_S01_N018",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L30_S01_N018",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巴里摩尔太太",
+      "text": "快到炉边坐下吧！热牛肉汤、红糖姜茶和干净羊毛毯全备好了，热水锅也一直架在灶上。斯台普顿夫人，请随我先去偏厅换身暖和衣裳。",
+      "next": "L30_S01_N019",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N019",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "贝丽尔·斯台普顿",
+      "text": "麻烦您了，巴里摩尔太太……杰克他真的沉进格林盆里了吗？他从前天傍晚起就把我反锁在梅里皮特屋二楼，说只要拿到巴斯克维尔家的遗产就能远走高飞。",
+      "next": "L30_S01_N019A",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N019A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巴里摩尔太太",
+      "text": "可怜的夫人，手腕勒成这样还念着那个狠心人。快随我喝碗热汤定定神，这古堡石墙厚实，外头再也没有怪嚎了。",
+      "next": "L30_S01_N020",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N020",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "别再想那个疯子了，贝丽尔。你被他捆在梅里皮特屋楼上吃了那么多苦，今晚就在古堡安心歇着，明早我让律师和莫蒂默医生替你妥善安顿。",
+      "next": "L30_S01_N020A",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N020A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巴里摩尔",
+      "text": "爵士放心，客房壁炉半个钟头前就生旺了，药箱和热毛巾我也叫女仆送进偏厅。警官们辛苦了，厨房备了热麦酒和冷牛肉，请去偏桌用些夜宵吧。",
+      "next": "L30_S01_N021",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N021",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "德文郡治安警长",
+      "text": "多谢管家。莫蒂默医生，我先趁热把今晚的现场口供清点一遍。黑獒尸身、白磷硫磺混合油膏、梅里皮特屋铁皮棚里的失窃皮靴，还有斯台普顿沉沼的方位，天亮前得写进草录。",
+      "next": "L30_S01_N021A",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N021A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "德文郡治安警长",
+      "text": "另外，格林盆南边普林斯敦监狱那边也传回信了，先前越狱的塞尔登跌崖坠亡一案已经销档，如今巴斯克维尔恶犬案也算尘埃落定，郡法官明早准能松口气。",
+      "next": "L30_S01_N021B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N021B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "詹姆斯·莫蒂默医生",
+      "text": "那头黑獒颈毛里沾的白磷油膏气味刺鼻得很，我刚才凑近看了一眼，连爵士大衣袖口都蹭上了点点磷灰。这回物理化学证据确凿，再没人敢拿百年鬼魅传说吓唬德文郡的农人了。",
+      "next": "L30_S01_N022",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N022",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "詹姆斯·莫蒂默医生",
+      "text": "好，我正好也得起草一份正式结案医疗附注，说明查尔斯爵士心脏骤停与亨利爵士今晚的爪伤，明早请华生医生一并复核签字。华生医生，劳烦你先替爵士重新清创包扎。",
+      "next": "L30_S01_N022A",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N022A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "有劳你了，华生医生。今晚若不是你一直守在西墙接应，又顶着浓雾替我止血，我怕是要在荒原上失血冻僵了。",
+      "next": "L30_S01_N023",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N023",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "爵士客气了，这是医者分内之事。请到窗边灯下坐着，我替您把荒原上临时扎的绷带拆下来换新的，伤口还得用温盐水冲一遍。",
+      "next": "L30_S01_N023A",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L30_S01_N023A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "詹姆斯·莫蒂默医生",
+      "text": "华生医生，你刚才听见我提明早签结案医疗附注了吗？你的手怎么凉得这么厉害，需要我替你搭把手吗？",
+      "next": "L30_S01_N023B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N023B",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "不用，莫蒂默医生。您先和警长核对斯台普顿沉沼的口供吧，附注的事天亮再说。我一个人包扎得过来。",
+      "next": "L30_S01_N024",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L30_S01_N024",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生提着急救皮包走到长桌边，取出碘酒瓶与纱布。她拆旧绷带时动作依旧麻利，只是指尖沾着洗不净的灰黑泥痕，偶尔发抖。",
+      "next": "L30_S01_N025",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L30_S01_N025",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "吉迪恩，借一步说话。",
+      "next": "L30_S01_N026",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L30_S01_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我跟着夏洛蒂退到壁炉西侧的橡木屏风阴影里。离得近了，我清楚看见她垂在身侧的右手正在细密发颤。",
+      "next": "L30_S01_N027",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L30_S01_N027",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "荒原那股劲头一散，寒颤这就找上门了？你大衣还没脱透，指尖已经凉得发青了。",
+      "next": "L30_S01_N028",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L30_S01_N028",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "少操心我的手。在格林盆打空六发弹仓又吹了三个钟头冷风，戒断反扑早晚会来。我待会儿直接去西侧书房，把明早应付治安署的陈述草稿写完。",
+      "next": "L30_S01_N029",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L30_S01_N029",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "斯台普顿沉沼前吐出普利茅斯邮局的死信箱和 167 钢印，那条线我得趁记忆清楚记下来。等明天回伦敦，算主那边绝不会善罢甘休。",
+      "next": "L30_S01_N029A",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L30_S01_N029A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "两份旧案抄本烧干净了，可那位伦敦算主既然连白教堂的泥脚印都能摸到，回伦敦后递过来的刀子只会比荒原恶犬更狠。",
+      "next": "L30_S01_N029B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L30_S01_N029B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "所以回到贝克街之前，我们身后的退路必须绝对干净。我绝不允许德文郡这边留下一星半点能递到伦敦的活口供。",
+      "next": "L30_S01_N029C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L30_S01_N029C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "刚才莫蒂默提明早签医疗附注时，你瞧见华生的脸色了吗？她连跟老熟人搭话的力气都没了，只顾着埋头撕纱布。",
+      "next": "L30_S01_N029D",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L30_S01_N029D",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "她心里装着两本账：一本是伦敦南岸诊所的，一本是今晚格林盆火堆边的。天亮前这两本账要是撞在一起，她要么彻底闭嘴，要么发疯掀桌。",
+      "next": "L30_S01_N030",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L30_S01_N030",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "她嘴上硬撑着要整理卷宗，眼底那层灰雾却已经开始发散。离开了七分溶液和我的药盒，这位贝克街神探今晚在书房里撑不了太久。",
+      "next": "L30_S01_N031",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L30_S01_N031",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不过在回伦敦之前，客厅灯下那位医生可比算主更近。瞧瞧华生给爵士系绷带的手法，她连蝴蝶结都打歪了两次。你打算放着她不管，还是今晚就把嘴封死？",
+      "next": "L30_S01_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L30_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂戒断寒颤已露苗头，却还盯着不远处沉默包扎的华生试探我的打算。我该怎么回她：",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "让她先回西侧书房烤火歇着，我待会儿带点温白兰地和干净纱布上去安抚华生。",
+          "next": "L30_S01_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "点破她自己戒断反扑在即，劝她把书房门锁好，楼上那点残局交给我这只脏手。",
+          "next": "L30_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷笑说华生在泥潭边没喊住警员，如今就更喊不出口了，我上去替她把台阶拆干净。",
+          "next": "L30_S01_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你先回西侧书房烤火，把湿外套换下来。华生心里堵着火，等她替爵士包完退回房间，我拎瓶温白兰地和干净纱布上去探探口风，免得她天亮前说漏嘴。",
+      "next": "L30_S01_C2_A2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L30_S01_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "拎白兰地去探口风？吉迪恩，你这副替我料理后院的体贴劲儿，装得倒越来越像那么回事了。别把她逼急了，明天还得靠她替莫蒂默签医疗附注。",
+      "next": "L30_S01_C2_A3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L30_S01_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "放心，对付心软的医者，用刀子反倒下乘。我只带酒和旧账上去。",
+      "next": "L30_S01_C2_A4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L30_S01_C2_A4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂极轻地哼了一声，没再多言，转身沿着昏暗廊道走向西侧书房。",
+      "next": "L30_S01_M02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L30_S01_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你右手虎口已经在抽筋了，夏洛蒂。回书房把门锁严，别让巴里摩尔或治安警员撞见你戒断发作。楼上那点脏活，原本就该归我这只脏手收拾。",
+      "next": "L30_S01_C2_B2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L30_S01_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你眼睛倒是毒。今晚在泥潭边把副本递给你之后，我也确实懒得再去听华生讲什么医者誓言了。你处理完楼上，顺路来书房给我倒杯热水。",
+      "next": "L30_S01_C2_B3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L30_S01_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "记下了。书房壁炉别忘了多添两块泥炭，我办完事就过去。",
+      "next": "L30_S01_C2_B4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L30_S01_C2_B4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂拢紧灰呢大衣领口，脚步略显僵硬地穿过拱门，独自隐入西侧书房的方向。",
+      "next": "L30_S01_M02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L30_S01_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "治安警员就在三十码外提着灯，她那时都没喊出声，现在进了温暖古堡就更喊不出口了。我等会儿上去，顺手把她心里最后那点幻想踩碎，省得后患。",
+      "next": "L30_S01_C2_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L30_S01_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你对人心的恶毒劲儿，倒真没让我失望。随便你去磨她的骨头，只要别闹出动静惊动楼下警员，也别把她彻底逼疯，明天结案还用得着她。",
+      "next": "L30_S01_C2_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L30_S01_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我有分寸。彻底听话的共犯，可比疯掉的证人好用得多。",
+      "next": "L30_S01_C2_C4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L30_S01_C2_C4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂深深看了我一眼，转身走进通往西侧书房的昏暗廊道。",
+      "next": "L30_S01_M02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L30_S01_M02",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十二月九日零点十五分，壁炉大钟敲过零点一刻。大厅里的喧闹渐渐沉了下来。",
+      "next": "L30_S01_N032",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N032",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "多谢你，华生医生！经你重新上药包扎，肩头清爽多了。巴里摩尔太太刚把热汤端来，你也快喝一碗暖暖身子吧。",
+      "next": "L30_S01_N033",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N033",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "不必了，爵士。伤口明天早晨换一次药即可，若有低热请立刻叫莫蒂默医生。我衣服和手上全是泥，先回楼上洗漱休息了。",
+      "next": "L30_S01_N034",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L30_S01_N034",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生匆忙扣上急救皮包的黄铜卡扣，没跟莫蒂默多寒暄，也没朝我投来半眼，径直拎着皮包快步登上橡木主楼梯。",
+      "next": "L30_S01_N035",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L30_S01_N035",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "詹姆斯·莫蒂默医生",
+      "text": "华生医生今晚受的惊吓怕是不轻，脸色白得像石膏。巴里摩尔，劳烦待会儿让人给二楼临时医务室添一壶热水。",
+      "next": "L30_S01_N036",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N036",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巴里摩尔",
+      "text": "是，莫蒂默医生。刚才我瞧华生小姐脸色差，她一进门廊我就先吩咐女仆提着热水壶跟上二楼去了——瞧，女仆刚下楼来，正朝我摇头，说是华生小姐一进屋就把门从里头反锁了，只隔着门说冷盆里的水够用。",
+      "next": "L30_S01_N036A",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N036A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "詹姆斯·莫蒂默医生",
+      "text": "反锁门用冷水洗？伦敦来的医生还真是执拗。罢了，等她睡一觉缓过神来就好，明早签署医疗附注前我再找她。",
+      "next": "L30_S01_N036B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N036B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "克劳先生，福尔摩斯小姐怎么也早早回了西侧书房？今晚你们二位替巴斯克维尔家除了大害，明早临行前，我定要备一份厚礼和支票酬谢各位。",
+      "next": "L30_S01_N036C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N036C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "爵士太客气了。福尔摩斯小姐破案后向来喜静，趁脑子清楚要把明早递交治安署的陈述理顺。至于酬金，等明早她用过早餐，您再亲自与她商议便好。",
+      "next": "L30_S01_N036D",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L30_S01_N036D",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "德文郡治安警长",
+      "text": "爵士早些歇着吧。我这就带弟兄先巡一圈北翼外廊和马厩，半个钟头后再回来换班，确保古堡今夜万无一失。",
+      "next": "L30_S01_N036E",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N036E",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "有劳警长费心了。巴里摩尔，扶我回卧房吧，刚才在荒原上绷紧了弦，这会儿松下来肩头倒真有些发酸。",
+      "next": "L30_S01_N036F",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N036F",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "詹姆斯·莫蒂默医生",
+      "text": "我也去偏厅把今晚的伤情记录誊清，免得明早郡法官派人来取件时手忙脚乱。克劳先生，你也早些回房歇息，别着了凉。",
+      "next": "L30_S01_N036G",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N036G",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "多谢莫蒂默医生挂念，我喝口热酒暖暖身子就上楼。",
+      "next": "L30_S01_N037",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L30_S01_N037",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "连热水都不肯收，反锁门用冷水洗。好医生这是在拿德文郡的冰水惩罚自己呢。越是急着洗干净的人，心里那块污渍越洗不掉。",
+      "next": "L30_S01_N038",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L30_S01_N038",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "巴里摩尔先生，厨房温着的那瓶陈年白兰地还有剩吗？我想讨一小瓶，再要两卷干净干纱布，免得待会儿我也受寒发烧。",
+      "next": "L30_S01_N039",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L30_S01_N039",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巴里摩尔",
+      "text": "有的，克劳先生！酒壶刚在灶台边焐得温热，纱布就放在储物柜上层，我这就给您拿来。您左手不方便，我替您把瓶塞拧松些吧？",
+      "next": "L30_S01_N039A",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N039A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "有劳巴里摩尔先生细心，拧松半圈就成。今晚辛苦你们夫妇了，早些歇着吧。",
+      "next": "L30_S01_N040",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L30_S01_N040",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "几分钟后，我单用右手接过温热的扁口白兰地酒瓶，顺手将两卷干纱布塞进大衣右袋，残废的左手隔着破旧黑皮手套稳稳垂在身侧。",
+      "next": "L30_S01_N041",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L30_S01_N041",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "亨利爵士已被巴里摩尔扶去卧房，莫蒂默与治安警长挪去偏厅核对口供，西侧书房门缝透出一线孤灯，夏洛蒂正在里头强撑着写陈述。",
+      "next": "L30_S01_N041A",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L30_S01_N041A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巴里摩尔",
+      "text": "克劳先生，东侧楼梯的壁灯油量快见底了，我待会儿去添些灯油。二楼今晚风大，您回房时当心脚下。",
+      "next": "L30_S01_N041B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N041B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "多谢巴里摩尔先生，我记着路，不用麻烦您陪我上去了。外头那两位警官刚转去马厩，您也快回房陪巴里摩尔太太歇着吧。",
+      "next": "L30_S01_N041C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L30_S01_N041C",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "巴里摩尔一退进下人房，整个大厅与楼梯间就彻底空了出来。楼下西侧书房门紧闭着，现在二楼那间临时医务室就是一座孤岛。",
+      "next": "L30_S01_N042",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L30_S01_N042",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我算准外廊巡夜治安警员转过北翼回廊的空档，放轻皮鞋脚步，贴着阴影悄无声息地踏上二楼橡木走廊。",
+      "next": "L30_S01_N043",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L30_S01_N043",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "零点三十分，二楼尽头的临时医务室房门紧闭。门板厚重，却仍挡不住里头传出的急促水声。",
+      "next": "L30_S01_SFX02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门后响起陶盆里冷水剧烈搅动的哗啦声，夹杂着肥皂磕碰瓷壁的闷响与压抑的急促喘息，一遍又一遍，停不下来。",
+      "next": "L30_S01_N044",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N044",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "都过去一刻钟了还在搓。格林盆的黑泥和白磷余灰早该冲干净了，她现在搓掉的，怕是自己手背上的皮。",
+      "next": "L30_S01_N045",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L30_S01_N045",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我将温热酒瓶暂夹在右臂弯与肋侧之间腾出右指，屈起裸露的右手指节，在橡木门板上极轻地叩了两下。",
+      "next": "L30_S01_SFX03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L30_S01_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "笃、笃。两声克制低沉的叩门声落下，屋里翻搅冷水的水声戛然而止。",
+      "next": "L30_S01_N046",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N046",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "谁？巴里摩尔先生，我说过今晚不需要热水了，请回吧。",
+      "next": "L30_S01_N047",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L30_S01_N047",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "是我，华生医生。吉迪恩·克劳。巡夜警员刚转去北廊，你最好把门打开，我不想在走廊里扯着嗓子和你谈伦敦的旧账。",
+      "next": "L30_S01_N048",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L30_S01_N048",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "滚开，克劳！我今晚什么也不想听你胡说八道，回你自己的房间去！",
+      "next": "L30_S01_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L30_S01_C3",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生隔着门板驱赶我，声音沙哑却透着发虚的底气。我得在巡夜警员折返前让她主动拉开铜闩：",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "放缓语气说我带了温白兰地和干纱布，提醒她别让沾泥的绷带卷落进莫蒂默眼里。",
+          "next": "L30_S01_C3_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "低声提夏洛蒂此刻正独自锁在西侧书房忍受戒断寒颤，问她真不管老友死活了吗。",
+          "next": "L30_S01_C3_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷冷提醒她，冷水搓破皮也洗不掉伦敦南岸诊所那份验尸复核单上的亲笔签名。",
+          "next": "L30_S01_C3_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_C3_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别急着赶人，华生医生。我只带了一瓶温白兰地和两卷干纱布。你皮包里那卷沾满格林盆黑泥的绷带，明早要是被莫蒂默瞧见，可不好解释你半夜去过东缘泥洼。",
+      "next": "L30_S01_C3_A2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L30_S01_C3_A2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……你连我把泥绷带收进皮包侧袋都看见了？",
+      "next": "L30_S01_C3_A3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L30_S01_C3_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我左手虽然废了，眼睛还算够用。开门吧，外面风冷。",
+      "next": "L30_S01_M03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L30_S01_C3_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你可以把我赶走，华生医生。可楼下西侧书房里，夏洛蒂刚发作完戒断寒颤，正一个人硬撑着写明早的结案陈述。你不打算问问她明天怎么应付治安署吗？",
+      "next": "L30_S01_C3_B2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L30_S01_C3_B2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "夏洛蒂又犯寒颤了？你为什么不去书房守着她，偏偏跑到我门前来！",
+      "next": "L30_S01_C3_B3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L30_S01_C3_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "因为她让我先来把你这边安顿妥当。把闩拉开，我们进去说。",
+      "next": "L30_S01_M03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L30_S01_C3_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "冷水搓破手皮也洗不掉墨水，华生医生。伦敦南岸诊所那份被迫签字的验尸复核单抄件，你今晚是不是又拿出来摊在灯下了？",
+      "next": "L30_S01_C3_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L30_S01_C3_C2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "闭嘴！走廊上随时有人经过，你别站在外头喊！",
+      "next": "L30_S01_C3_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L30_S01_C3_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那你还不快把门打开？我手上还拎着给你的温酒和干纱布呢。",
+      "next": "L30_S01_M03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L30_S01_M03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门后沉默了几秒，黄铜插销终于发出一声干涩的摩擦轻响，厚重的橡木门向内拉开半扇。",
+      "next": "L30_S01_N049",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L30_S01_N049",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生站在昏暗油灯的逆光里，脱了外套的衬衣袖口高高挽起，一双被冷水搓得通红肿胀的手正往下滴着发灰的水珠。",
+      "next": "L30_S01_N050",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L30_S01_N050",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我越过她单薄的肩头望进屋内。白瓷水盆里的冷水浑浊发黑，飘着细碎白磷灰渣；书桌灯下，南岸诊所的验尸复核单抄件正压在今晚那卷沾泥绷带旁。",
+      "next": "L30_S01_N051",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L30_S01_N051",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "零点三十五分，好医生还在对着冷水盆和旧纸片发呆。看来我这瓶温白兰地，送得正是时候。",
+      "next": "L30_S01_N052",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L30_S01_N052",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "进来把门关上。克劳，你要说什么，趁现在一次性说完。",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "达特穆尔荒原石径 → 巴斯克维尔古堡门厅与大厅 → 二楼临时医务室门外（23:40–23:47室外全员显式戴帽，23:48踏入古堡大门后严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    }
+  ]
+}

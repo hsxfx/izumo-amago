@@ -1,0 +1,1601 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L05_S02",
+  "volume_id": "ACT01_LOOP05",
+  "title": "绝境反咬与莱姆豪斯码头摸桩",
+  "source_file": "loop_05_v3_final.json",
+  "source_drive_id": "1xJq_Qojx9fJz3hSkmqdInpX7gLsyoASa",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L05_S02_N001",
+  "default_background": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+  "prev_scene": "ACT01_L05_S01",
+  "next_scene": "ACT01_L05_S03",
+  "historical_date": "1881年11月16日 上午09:15–午后15:10",
+  "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+  "bgm_id": "bgm_limehouse_wharf_ambush",
+  "tooltips": [
+    {
+      "term": "莱姆豪斯码头（Limehouse Wharf）",
+      "category": "地理现场",
+      "protagonist_note": "伦敦东区泰晤士河北岸最鱼龙混杂的旧船坞区，常年浓雾锁江、鸦片烟栈与走私暗仓林立。苏格兰场巡警夜晚都不敢单人深入这片腐朽木栈道。"
+    },
+    {
+      "term": "半克朗银币（Half-Crown）",
+      "category": "时代风物",
+      "protagonist_note": "面值两先令六便士的维多利亚银币，相当于东区码头苦力整整两天的血汗工钱。用来当诱饵钓独眼汤姆这种贪财老狗，足够让他脑子发昏半分钟。"
+    },
+    {
+      "term": "黄铜走私筹码（P-137）与油纸货单",
+      "category": "核心物证",
+      "protagonist_note": "哈格里夫斯生前暗藏在莱姆豪斯三号码头七号旧系船柱里的保命后手。黄铜筹码正面凿刻编号 P-137，背面沾满暗煤灰，与油纸货单同为地下数学账网白手套在码头交割私货的铁证。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L05_S02_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "上午九点一刻，灰黄豌豆汤雾仍压在白教堂屋檐上。商业街拐角的老酒铺刚推开半扇木门，空气里飘满酸馊麦芽与廉价烟草味。",
+      "next": "L05_S02_N002",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我躲在酒铺斜对面的旧货暗巷口，右手捏着白粉笔在红砖墙根画下歪斜三角框，填上「37」「19」两个素数，再添一道指向煤棚的箭头。",
+      "next": "L05_S02_N003",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L05_S02_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "随后我将那枚仅剩的半克朗银币包进旧油纸，故意露出半道亮银边塞进砖缝，缩进暗巷煤棚阴影握紧磨尖铁柄。",
+      "next": "L05_S02_N005",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L05_S02_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "九点二十八分……半克朗是我兜里最后的家当，肉疼得很。来吧，汤姆，让我瞧瞧你这只独眼，是认主子快，还是认银子快。",
+      "next": "L05_S02_N005A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L05_S02_N005A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "老巴纳比当我是只会缩在阴沟里发抖的残废跑腿，那位幕后算账先生也当我是随手可弃的替罪羊——今天我就先从他们最贪财的线人身上咬下第一块肉。",
+      "next": "L05_S02_N006",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S02_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "没过三分钟，雾里响起拖沓皮靴声。独眼汤姆缩着肩膀蹭到酒铺墙根，浑浊左眼猛地盯住那道白粉笔印。",
+      "next": "L05_S02_N007",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L05_S02_N007",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼汤姆",
+      "text": "咦……三角框加37、19？那位算账先生手底下的人今早怎么换了素数记号，还画了个往旧货暗巷煤棚拐的箭头？",
+      "next": "L05_S02_N008",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N008",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼汤姆",
+      "text": "（弯腰凑近砖缝，独眼瞬间放光）嚯！油纸包里还夹着一枚亮闪闪的半克朗？！看来今早事儿急，上面的贵人先赏了跑腿费！",
+      "next": "L05_S02_N009",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "他左右瞄了一眼没人，一把抠出半克朗揣进裤兜，顺着假粉笔箭头猫腰钻进幽暗逼仄的煤棚死巷。",
+      "next": "L05_S02_N010",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L05_S02_N010",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼汤姆",
+      "text": "喂……瘦高爷，您在煤棚里头吗？灰雀烟馆老巴纳比的回信我带来了！信上说今晚准保把那个瘸手送烟仔绑好了交出去，绝不误事——",
+      "next": "L05_S02_SFX01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "噗——冰冷尖锐的铁柄狠狠抵进厚呢大衣后腰。",
+      "next": "L05_S02_N011",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我从煤堆阴影无声闪出，残废左手缩在斗篷里，右手握紧磨尖煤铲铁柄死死顶住他右侧肾窝。",
+      "next": "L05_S02_N012",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L05_S02_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别转身，汤姆。把你刚揣进裤兜的半克朗和老巴纳比的回信一块儿老实交出来——不然我右手一用力，这根锈铁条就能扎穿你的腰子。",
+      "next": "L05_S02_N013",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S02_N013",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼汤姆",
+      "text": "（浑身一僵，听出声音后猛地咬牙冷笑）……操！我当是谁呢，原来是你这只瘸手老鼠吉迪恩！敢拿半克朗和假粉笔印涮老子？！",
+      "next": "L05_S02_N014",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N014",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼汤姆",
+      "text": "小子，你左手是个废的，右手顶多拿根破铁条装腔作势！信不信老子挨你一记浅伤，转头就能拧断你的脖子拿去领赏钱？！",
+      "next": "L05_S02_N015",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N015",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这老狗一眼摸准我左手使不上双臂死力。绝不能真跟他滚在泥里肉搏，必须立刻从骨头缝里把他彻底压垮！",
+      "next": "L05_S02_C1",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L05_S02_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "独眼汤姆肌肉紧绷，正蓄力准备反肘撞开你抢夺铁柄。你左手残废无法硬拼蛮力，必须瞬间祭出最毒辣的手段镇住这条东区老狗：",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "冷笑报出死令编号「37-73-109」与灰雀窝十二镑暗渠规费，假传中间人查内鬼的死令，吓唬他私吞哈格里夫斯遗物已被盯死。",
+          "next": "L05_S02_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "低声甩出雷斯垂德今晚突袭的死讯，威胁已将他收脏钱的证词写进匿名举报信，逼他拿哈格里夫斯的秘密来换一条活路。",
+          "next": "L05_S02_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "先下手为强：趁他回头发力的刹那，右手猛地扬出袖口里攥着的干煤灰混生石灰渣，直扑他唯一完好的左眼再踩腕逼供。",
+          "next": "L05_S02_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "动一下试试，汤姆。37、73、109——老巴纳比每月十二镑暗渠规费，上回瘦高个儿赏你的三先令，你以为我怎么知道得一清二楚？",
+      "next": "L05_S02_C1_A2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L05_S02_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼汤姆",
+      "text": "（浑身猛地一震，反肘僵在半空）你……你怎么连37-73-109都知道？！老巴纳比明明没给你看过那张纸！",
+      "next": "L05_S02_C1_A3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "因为「算账先生」根本没打算只抓我一个！上面怀疑哈格里夫斯死前把走私铜牌和备用黑账漏给了东区线人，故意拿这枚半克朗试你是不是贪财内鬼！",
+      "next": "L05_S02_C1_A4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S02_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你刚才可是毫不犹豫把银币揣进兜里了。想让我把你贪赃枉法的事儿原封不动报给那位瘦高清道夫，还是现在老实交代哈格里夫斯生前把东西藏哪儿了？",
+      "next": "L05_S02_C1_A5",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L05_S02_C1_A5",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼汤姆",
+      "text": "（膝盖一软差点跪进泥洼，抖着嗓子求饶）别、别报上去！我没私吞！哈格里夫斯那鬼东西我连碰都没敢碰，我全说、我全说还不成吗！",
+      "next": "L05_S02_C1_END",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你尽管拧断我的脖子，汤姆！只是动手前最好想清楚——雷斯垂德今晚九点就要带苏格兰场重案组抄平灰雀烟馆，你以为老巴纳比保得住你？",
+      "next": "L05_S02_C1_B2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L05_S02_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼汤姆",
+      "text": "少他妈吓唬老子！上面说了交出你就能平事，关我屁事！",
+      "next": "L05_S02_C1_B3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "平事？我昨晚已经托贝克街的熟人备好了一封匿名证词——白教堂灰雀烟馆守门人独眼汤姆长期替黑警哈格里夫斯通风报信，前夜还帮凶手销赃！",
+      "next": "L05_S02_C1_B4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S02_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "只要我今晚没把这封信撤回来，你和我一块儿上纽盖特绞刑架！你想替老巴纳比和算账先生背锅，还是把哈格里夫斯生前留的后手告诉我，各留一条生路？",
+      "next": "L05_S02_C1_B5",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L05_S02_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼汤姆",
+      "text": "（独眼瞪得快凸出眼眶，喉结剧烈滚动）你个阴损透顶的瘸手毒蛇……行！算老子栽在你手里！你想知道哈格里夫斯的底细，我告诉你！",
+      "next": "L05_S02_C1_END",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "就在独眼汤姆怒吼回肘的瞬间，我抢先半步后撤，右手从袖口扬出干煤灰混生石灰渣，劈头砸向他左眼！",
+      "next": "L05_S02_C1_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L05_S02_C1_C2",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "扑通——！独眼汤姆捂脸惨叫，重重栽进冰冷泥洼。",
+      "next": "L05_S02_C1_C3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼汤姆",
+      "text": "啊——我的眼睛！操你祖宗的吉迪恩，你往老子眼里撒了什么鬼东西？！疼死我了！",
+      "next": "L05_S02_C1_C4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_C1_C4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我一脚踩死他乱抓的右手手腕，右手把锋利煤铲铁柄直接贴上他颤抖的颈动脉。",
+      "next": "L05_S02_C1_C5",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L05_S02_C1_C5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "只是点煤灰掺墙皮石灰，死不了人，过会儿拿凉水冲冲就行。可你要是再敢嚎一声，下一秒扎进你喉咙的就不是石灰了——老实回答我的问题！",
+      "next": "L05_S02_C1_C6",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L05_S02_C1_C6",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼汤姆",
+      "text": "（鼻涕眼泪糊了一脸，连连喘气求饶）别扎、别扎！我认栽！你想问什么我都说，饶了我这只招子吧！",
+      "next": "L05_S02_C1_END",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_C1_END",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我稍松半寸力道，铁柄仍抵在他要害，右手从他指缝里一把夺回半克朗与老巴纳比的回信。",
+      "next": "L05_S02_N016",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S02_N016",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "算你识相。现在告诉我两件事：第一，给老巴纳比塞封蜡死令的幕后中间人是什么路数？第二，哈格里夫斯生前在东区留了什么保命的脏货？",
+      "next": "L05_S02_N017",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S02_N017",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼汤姆",
+      "text": "咳咳……那位中间人我压根没见过真容！每次都是手底下一个瘦高个儿东区打手来传话，脸长得像冻硬的冷猪肉，腰里总别着一把银柄左轮。",
+      "next": "L05_S02_N018",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N018",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼汤姆",
+      "text": "白教堂这帮老油条背地里都叫他背后主子「算账先生」或者「白手套账房」。听说人家连码头船期、警长巡逻表都能用素数算成账本，谁敢坏规矩就沉河！",
+      "next": "L05_S02_N019",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N019",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "少废话，这些虚头巴脑的我知道。说哈格里夫斯！他生前替账网收了那么多规费，被逼急了难道就没留一点反咬上面白手套的把柄？",
+      "next": "L05_S02_N019A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S02_N019A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼汤姆",
+      "text": "把柄？我、我哪知道黑警的私房事啊！哈格里夫斯平日里凶得像条疯狗，喝多了也只知道骂娘，我真不知道——",
+      "next": "L05_S02_N019B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N019B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（铁柄尖往前轻轻一送，隔着厚呢衣抵得他倒抽凉气）别装傻，汤姆！哈格里夫斯光泰晤士河三号仓私货放行抽成就拿三十镑，你当他真会白白替上面卖命不留后手？",
+      "next": "L05_S02_N019C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L05_S02_N019C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "前阵子他在灰雀窝灌醉了，是不是抓着你吹过牛？你这只独眼最爱偷听醉鬼说漏嘴——再敢吞吞吐吐，我先挑断你右脚筋！",
+      "next": "L05_S02_N020",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S02_N020",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼汤姆",
+      "text": "留了！他真留了一手！大概五天前，哈格里夫斯在灰雀窝喝高了，抓着我衣领骂街，说上面那个白手套最近要吞并东区所有烟土暗渠，迟早会卸磨杀驴！",
+      "next": "L05_S02_N021",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "他把把柄藏在哪儿了？说具体位置，敢少说一个字，我现在就让你这只残存的左眼也见不到明天的太阳。",
+      "next": "L05_S02_N022",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L05_S02_N022",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼汤姆",
+      "text": "莱姆豪斯码头！就在莱姆豪斯码头最东头那条烂木栈道尽头，第七根缠着生锈铁箍的旧系船柱里！",
+      "next": "L05_S02_N023",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N023",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "旧系船柱？里面藏着什么？怎么认得出来？",
+      "next": "L05_S02_N024",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S02_N024",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼汤姆",
+      "text": "哈格里夫斯醉话里漏了底——木桩背河那面铁箍下头有个凿松的暗格木塞，里头藏着一枚编号 P-137 的黄铜走私筹码，还有一张油纸裹着的备用黑账交接单！",
+      "next": "L05_S02_N025",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N025",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼汤姆",
+      "text": "那枚铜牌是账网白手套在码头接私货的信物，油纸单上记着今晚接货船主的暗记和白手套交接点！哈格里夫斯原本打算留着它逼上面分他两成干股！",
+      "next": "L05_S02_N025B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N025B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "黄铜筹码上刻着什么记号？油纸货单又是谁的笔迹？说清楚，别拿假货诓我去送死！",
+      "next": "L05_S02_N025C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S02_N025C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼汤姆",
+      "text": "我哪敢诓您！哈格里夫斯说铜牌是六角形的，正面凿着「P-137」素数编号，背面沾着煤灰听说还暗刻着怪数；油纸单则是白手套签的货仓交割单，连驳船潮汐都写在上头！",
+      "next": "L05_S02_N025A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N025A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……莱姆豪斯码头，七号旧系船柱，走私铜牌和备用黑账交接单。哈格里夫斯这条死黑警，倒是在阴间替我备好了一把反捅白手套的刀。",
+      "next": "L05_S02_N027",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L05_S02_N027",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "只要抢在今晚雷斯垂德突袭前摸到铜牌和货单，把祸水反手扣回账网自己的白手套头上，苏格兰场有了大鱼，哪还有空盯死我？",
+      "next": "L05_S02_N028",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L05_S02_N028",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（把半克朗重新弹回独眼汤姆怀里，冷笑）这半克朗赏你买块热猪油敷脸。老巴纳比这封回信我替你撕了。听清楚——今天上午你根本没见过我。",
+      "next": "L05_S02_N029",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L05_S02_N029",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "独眼汤姆",
+      "text": "（慌忙攥住银币连连点头，眼神飞快瞟过巷口）是、是！我什么都没看见，也什么都没说！吉迪恩爷，您大人有大量，放我滚吧！",
+      "next": "L05_S02_N030",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N030",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "滚回灰雀窝去。要是让我知道你敢向那个瘦高打手漏半个字，今晚沉进泰晤士河底喂鳗鱼的，就是你和老巴纳比两个。",
+      "next": "L05_S02_N031",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S02_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "独眼汤姆连滚带爬逃进浓雾。我撕碎回信丢进阴沟，却隐隐不安——这老狗怕我，更怕有枪的瘦高打手，必须立刻动身去莱姆豪斯码头！",
+      "next": "L05_S02_N033",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L05_S02_N033",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十一月十六日，午后两点十五分。从白教堂商业街徒步转乘运煤马车赶了近两英里东区泥路，我终于踏进浓雾锁江的莱姆豪斯三号码头。",
+      "next": "L05_S02_SFX02",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "呜——呜——远处河心传来沉闷压抑的蒸汽驳船汽笛。",
+      "next": "L05_S02_N034",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N034",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我裹紧破斗篷压低帽檐，顺着弥漫鱼腥与煤焦油臭味的石阶，摸向码头最东侧荒废泊位。",
+      "next": "L05_S02_N035",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L05_S02_N035",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "码头搬运工甲",
+      "text": "见鬼的浓雾……这天气连河对岸的煤气灯都瞧不见，三号泊位那艘走私鸦片茶砖的驳船怕是要等涨潮才靠岸了吧？",
+      "next": "L05_S02_N036",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N036",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "码头搬运工乙",
+      "text": "嘘！闭上你的臭嘴！前两天巡河水警刚在瓦平捞上来一具泡烂的死尸，听说连衣兜都被翻空了。别打听不该打听的船，烤你的炭火去！",
+      "next": "L05_S02_N036A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N036A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "码头搬运工甲",
+      "text": "嘿，我这不是闲聊嘛。不过说真的，刚才有个穿长呢大衣的瘦高个儿往东头烂栈道那边晃了一圈，眼神冷得跟太平间验尸官似的……",
+      "next": "L05_S02_N036B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N036B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "码头搬运工乙",
+      "text": "管他是谁，东头七号木桩那边早烂透了，连老鼠都不往那儿钻！快搬煤去，工头来了又扣工钱！",
+      "next": "L05_S02_N037",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N037",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我心头微微一凛，借着成排发霉木箱绕过炭盆边的搬运工，踏上那条年久失修、笔直伸向浑浊河心的狭窄旧木栈道。",
+      "next": "L05_S02_N040",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S02_N040",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "栈道宽不过五尺，两侧毫无护栏。第七根腐朽松木桩孤零零立在尽头，腰部缠着两道锈铁箍，底下是漆黑翻涌的泰晤士河涨潮暗流。",
+      "next": "L05_S02_N041",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N041",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我半跪在结霜湿木板上，左手掌根与肘部隔着黑皮手套抵住木桩稳住重心，右手探向背河一侧铁箍下方——果然摸到一块泡胀的凿松木塞！",
+      "next": "L05_S02_N042",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L05_S02_N042",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "找到了……木塞泡胀卡死在铁箍下面。哈格里夫斯，你藏得倒真刁钻——可我这只废手一借力就钻心抽筋，单靠右手得费点劲。",
+      "next": "L05_S02_N045",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L05_S02_N045",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把左手肘死压在膝盖上当支点，右手抽出磨尖的煤铲铁柄，狠狠插进发胀腐木缝隙一点点撬动。",
+      "next": "L05_S02_SFX03",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S02_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "嘎嘣——腐朽木塞松动半寸，露出一道黑黝黝的方孔暗格。",
+      "next": "L05_S02_N047",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N047",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "深褐油纸包……里头露出一角黄铜冷光！正面赫然刻着「P-137」的黄铜走私筹码，背面蒙着一层暗煤灰，旁边紧裹着油纸货单——有了它，今晚死的就是账网的白手套！",
+      "next": "L05_S02_SFX04",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L05_S02_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "吱呀……二十步外的浓雾深处，木栈道忽然极轻地沉响了一声。",
+      "next": "L05_S02_N048",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N048",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我脊背寒毛瞬间炸立！潮水拍桩声盖住了一切，刚才那声轻响究竟是涨潮顶撞朽木，还是有人踩上了栈道？",
+      "next": "L05_S02_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L05_S02_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "浓雾深处传来若有似无的朽木承重声，暗格里的黄铜走私筹码与油纸货单近在咫尺。你半跪在狭窄栈道尽头，决定：",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "顾不上回头观望，咬牙用右手一口气将黄铜筹码与油纸货单全数抠出塞进内袋，同时压低重心向缆绳堆翻身隐蔽。",
+          "next": "L05_S02_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "飞快抓出筹码和油纸单攥紧，故意粗声咳嗽咒骂河水打湿了破靴子，装作迷路的捡炭穷鬼试探雾里来者底细。",
+          "next": "L05_S02_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "用左肩与左手肘死抵住潮湿木桩稳住重心，右手抓出证物胡乱塞进怀里，顺手反握磨尖煤铲铁柄藏在斗篷袖影下准备拼命。",
+          "next": "L05_S02_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手五指探进潮湿暗格，一把将沉甸甸的黄铜走私筹码与油纸货单连根抠出，刚想往湿麻缆堆翻滚——",
+      "next": "L05_S02_C2_A2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S02_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "到手了！刻痕清晰得很——快撤，雾里有冷烟草和枪油味！",
+      "next": "L05_S02_C2_END",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L05_S02_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手飞快抠出黄铜筹码与油纸货单攥进掌心，故意弓背剧烈咳嗽，装出老肺痨似的沙哑嗓音嘟囔。",
+      "next": "L05_S02_C2_B2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L05_S02_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "咳咳……见鬼的涨潮水，连块能烧火的干木头都漂没了！雾这么大，再不回去要冻掉脚趾头喽……",
+      "next": "L05_S02_C2_B3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L05_S02_C2_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "浓雾里没有任何水警呵斥，只有一双踩着沉稳节奏的窄底皮靴，悄无声息停在了我身后两步处！",
+      "next": "L05_S02_C2_END",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L05_S02_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我硬咬着牙用左肩与左手肘死死抵住腐朽木桩稳住重心，右手抓出 P-137 筹码与油纸货单塞进内袋，反手抄起地上磨尖铁柄！",
+      "next": "L05_S02_C2_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L05_S02_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（压低嗓音对着白雾冷喝）谁在后头鬼鬼祟祟的？滚出来！",
+      "next": "L05_S02_C2_C3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S02_C2_C3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "回答我的是脚下朽木板猛然一沉——那道瘦长黑影借着浓雾掩护，竟已贴到我触手可及的背后！",
+      "next": "L05_S02_C2_END",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L05_S02_C2_END",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十一月十六日午后三点十分，浓雾漫过泰晤士河面。我刚用右手从莱姆豪斯三号码头七号旧系船柱暗格里抠出编号 P-137 的黄铜走私筹码与油纸货单。",
+      "next": "L05_S02_SFX05",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_SFX05",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "咔哒——！一声清脆、冰冷、绝不可能听错的左轮手枪击锤压响，骤然贴着我的耳后炸开。",
+      "next": "L05_S02_N050",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N050",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "浓雾被一道瘦长阴冷的身影劈开。替地下数学中间人办事的瘦高东区打手迈步而出，黑洞洞的枪口顶住我的后脑，将我死死堵在狭窄的河岸木栈道尽头。",
+      "next": "L05_S02_N051",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N051",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦高东区打手",
+      "text": "别乱动，瘸手老鼠。你右手那截破铁柄要是敢往上抬半寸，你的脑浆就会和泰晤士河的浑水混成一团。",
+      "next": "L05_S02_N052",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N052",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（喉咙干涩发紧，左手在黑皮手套里僵硬微颤）……独眼汤姆？那个贪财的老狗收了我的半克朗，转头就把我卖给你了？",
+      "next": "L05_S02_N053",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L05_S02_N053",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦高东区打手",
+      "text": "半克朗买一条命，你未免太小看「算账先生」的价码了。汤姆一拐出旧货暗巷就乖乖把假粉笔印的事儿全抖了出来——他比你聪明，知道谁的枪口更冷。",
+      "next": "L05_S02_N053A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N053A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哼……我就知道那条老狗接银币时眼珠子乱转没安好心。你脚上那双钉着半月铁掌的窄底短靴，清晨也是你往灰雀烟馆地窖门缝里塞的封蜡死令吧？",
+      "next": "L05_S02_N054",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S02_N054",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦高东区打手",
+      "text": "眼力倒毒，可惜用错了地方。先生原本只打算让你体面地替雷斯垂德顶了哈格里夫斯的案子，好歹留你一条全尸上纽盖特绞刑架。",
+      "next": "L05_S02_N055",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N055",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦高东区打手",
+      "text": "谁料你这只残废老鼠不识抬举，既敢在老巴纳比面前掀桌子，还敢摸到莱姆豪斯码头来刨哈格里夫斯留下的旧桩——这可就由不得你挑死法了。",
+      "next": "L05_S02_N055A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N055A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你们「算账先生」手伸得可真够长。连哈格里夫斯醉后藏在七号烂木桩里的保命筹码，都算计得一清二楚？",
+      "next": "L05_S02_N055B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S02_N055B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦高东区打手",
+      "text": "先生从不靠猜，只看账面余数。哈格里夫斯死了，三号仓那笔三十镑的抽成缺口还在，走私铜牌又没交回——只要在独眼汤姆那儿稍微一问，就知道你这瘸手老鼠会往莱姆豪斯钻。",
+      "next": "L05_S02_N055C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N055C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦高东区打手",
+      "text": "其实你挺可怜的，吉迪恩·克劳。左手废成这样，拼命想从阴沟里爬出来喘口气，结果每一步都踩在别人提前画好的算式里。",
+      "next": "L05_S02_N056",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N056",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（强迫狂跳的心脏慢下来，右手暗暗将那枚 P-137 黄铜筹码与油纸货单攥紧）等等！你们主子要的无非是平账、不让雷斯垂德查到白手套头上——杀了我，账可平不了！",
+      "next": "L05_S02_N056A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L05_S02_N056A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦高东区打手",
+      "text": "哦？一只连左手都握不紧拳头的东区野鼠，临死前还想教先生怎么平账？省省力气吧，泰晤士河涨潮正急，你的尸体明天就会飘出伦敦港。",
+      "next": "L05_S02_N056B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N056B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "飘出伦敦港也抹不掉我昨晚留下的后手！你以为我为什么敢一个人大白天跑来莱姆豪斯摸桩？真当我没给自己买一份买命的保险？",
+      "next": "L05_S02_N057",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L05_S02_N057",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "瘦高东区打手",
+      "text": "闭嘴。死人不需要替先生算账。现在，用你那只完好的右手，慢慢把刚从木桩里抠出来的黄铜筹码和油纸货单举过头顶——然后乖乖滑进泰晤士河里喂鱼。",
+      "next": "L05_S02_N058",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L05_S02_N058",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "冰冷枪口狠狠往前一顶硌痛我的颅骨，窄底皮靴踩得朽木栈道咯吱悲鸣；身后三步外，便是深不见底、浓雾翻滚的泰晤士河深水。",
+      "next": "L05_S02_N060",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L05_S02_N060",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……呼。行，你想拿回这枚 P-137 黄铜筹码和油纸货单可以。但在你扣动扳机前，最好先听听我昨晚把哈格里夫斯另一半壁炉残账，亲手交给了伦敦城里的哪一位贵客。",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "伦敦东区・白教堂旧货暗巷 → 莱姆豪斯三号码头腐朽木栈道尽头",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    }
+  ]
+}

@@ -1,0 +1,856 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_INT01_S05",
+  "volume_id": "ACT01_INTERLUDE01",
+  "title": "第一幕落幕：老鼠的账本",
+  "source_file": "interlude_01.json",
+  "source_drive_id": "151FmQJfsNEubh1-eYmm1r11FnmLMBPl4",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "INT01_S05_N001",
+  "default_background": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+  "prev_scene": "ACT01_INT01_S04",
+  "next_scene": "ACT02_L11_S01",
+  "historical_date": "1881年11月20日 22:00–23:30",
+  "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+  "bgm_id": "bgm_candlelight_metamorphosis",
+  "tooltips": [
+    {
+      "term": "四个先令的欠租",
+      "category": "社会风貌",
+      "protagonist_note": "一八八一年白教堂潮湿阁楼的周租。几天前它还能逼得我低头陪笑，今晚不过是我指缝里随手拍出去的四枚银先令。"
+    },
+    {
+      "term": "老鼠的账本（三件信物）",
+      "category": "核心伏笔",
+      "protagonist_note": "半张素数残账连着暗网杀机，折角书签连着警长宅邸内线，二手男装铺定金收据连着明早九点的阶层蜕皮。从明天起，西区的牌桌上有我一张椅子了。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "INT01_S05_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十一月二十日，晚十点整。白教堂这栋年久失修的红砖出租屋飘着湿煤渣、发霉墙纸与劣质肥皂味。",
+      "next": "INT01_S05_SFX01",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "咯吱、咯吱——腐朽的松木楼梯板在靴底发出刺耳呻吟。",
+      "next": "INT01_S05_N002",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手扶着黏腻栏杆走上三楼转角，一团冒黑烟的煤油灯光猛地堵死了阁楼门口。",
+      "next": "INT01_S05_N003",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "INT01_S05_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "尖刻老房东希金斯太太系着油渍灰围裙，一手高举煤油灯、一手叉腰，那张皱成苦瓜似的脸在火光下格外尖酸。",
+      "next": "INT01_S05_N004",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_N004",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "希金斯太太",
+      "text": "好啊，吉迪恩·克劳！你还知道回这个破屋子来！昨儿早晨你隔着门板怎么发誓的？说凑不齐四个先令的欠租就自己卷铺盖滚蛋——现在都几点了？十点了！",
+      "next": "INT01_S05_N005",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_N005",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "希金斯太太",
+      "text": "整栋楼就属你这间阁楼最晦气！前两天半夜里飘出焦纸和劣质朗姆酒味儿，楼下还有苏格兰场巡警来打听过东区闲汉，你倒好，一连两天鬼影子都见不着！",
+      "next": "INT01_S05_N006",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_N006",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "希金斯太太",
+      "text": "我今儿把话撂这儿：要么现在立刻把四个先令拍到我掌心里，要么老娘立刻叫楼下扫烟囱的汉子把你那口破木箱掀进雨沟里！一只左手残废的穷酸鬼，欠租还敢跟我摆谱不成？",
+      "next": "INT01_S05_N007",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_N007",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我没有像十天前那样缩脖子陪笑，反而缓缓直起脊背、微抬下巴，脸上挂起下午在二手裁缝铺穿衣镜前现学现卖的冰冷体面微笑。",
+      "next": "INT01_S05_N008",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "INT01_S05_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "晚上好，希金斯太太。您这一连串高亢尖利的嗓门，若是拿去白教堂鱼市叫卖烂鲱鱼，生意一定比收房租红火得多。不过很遗憾，今晚您怕是要白跑一趟楼梯了。",
+      "next": "INT01_S05_N008A",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "INT01_S05_N008A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "对了，希金斯太太，您刚才提我那只残废左手时，眼神倒挺痛快。可惜白教堂这栋漏水破楼里，靠一只右手就能挣出西区金镑的人，您这辈子怕是头一回见吧？",
+      "next": "INT01_S05_N008B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "INT01_S05_N008B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "希金斯太太",
+      "text": "呸！挣出西区金镑？你少在这儿吹大气泡了！昨儿早上连四个先令都拿不出来，躲在门后头跟缩头乌龟似的求宽限，今儿个倒敢站在楼梯口拿西区腔调唬老娘？",
+      "next": "INT01_S05_N009",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_N009",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "希金斯太太",
+      "text": "你……你这小赤佬吃错什么药了？！穷得叮当响还敢跟房东太太顶嘴？哼，我就知道你掏不出钱，等着老娘明天一早换锁把你那堆破烂全——",
+      "next": "INT01_S05_N010",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我没等她把威胁说完，完好的右手从容探进旧马甲口袋，摸出四枚擦得雪亮的银先令与一枚光洁铜便士。",
+      "next": "INT01_S05_SFX02",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "INT01_S05_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "叮！叮！叮！叮！四声清越的银币敲击声接连在楼梯木扶手上炸开。",
+      "next": "INT01_S05_N011",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "请点清楚，希金斯太太。一、二、三、四——四枚货真价实的足色银先令，一分不少，结清本周全部欠租。旁边多出来那枚铜便士不用找了，算我赏给您买两盎司好灯油，省得楼道里老冒刺鼻黑烟。",
+      "next": "INT01_S05_N012",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "INT01_S05_N012",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "尖酸刻薄的希金斯太太彻底僵住了。她举着煤油灯的手停在半空，死死盯着扶手上泛着银光的四枚先令，又抬头撞上我毫无温度的礼貌笑眼，张着嘴一时语塞。",
+      "next": "INT01_S05_N013",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_N013",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "希金斯太太",
+      "text": "这……这四枚全是新铸的亮银先令？你……克劳先生，您……您这眼神和说话腔调怎么跟昨天判若两人？难道您真在西区哪位大老爷府上谋到体面差事了？",
+      "next": "INT01_S05_N014",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_N014",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我替哪位贵人办事，按伦敦西区的规矩是不便向房东透露的。顺便告知您一声，这间潮湿阁楼我只住到明天早晨八点半——往后您不必再费心盯着门锁，也不必劳烦扫烟囱的汉子搬箱子了。",
+      "next": "INT01_S05_N015",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "INT01_S05_N015",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "希金斯太太手忙脚乱把四枚银先令扫进围裙兜，脸上的凶相瞬间荡然无存，挤出一张近乎谄媚的笑脸。",
+      "next": "INT01_S05_N016",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_N016",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "希金斯太太",
+      "text": "哎哟喂！瞧我这张臭嘴，克劳先生您可千万别跟老妇人一般见识！早知道您攀上了西区的高枝儿，我哪敢大晚上在楼梯口嚷嚷呀！明早走之前要不要我给您烧壶滚烫红茶、煎两块培根垫垫肚子？",
+      "next": "INT01_S05_N016A",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_N016A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "希金斯太太",
+      "text": "要我说呀，克劳先生您本来就看着不像白教堂这帮粗坯！昨儿那几个巡警来楼下打听闲汉时，我还帮您说了好几句好话，说三楼这位租客最文静安分，整日里只帮西区书商抄写账目呢！",
+      "next": "INT01_S05_N016B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_N016B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哦？那可真是多谢希金斯太太费心替我遮掩了。不过您大可放心，巡警查的是莱姆豪斯码头的走私贩子，跟我这种替西区贵人跑腿的体面助手半点瓜葛都没有。",
+      "next": "INT01_S05_N016C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "INT01_S05_N016C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "希金斯太太",
+      "text": "那是自然，那是自然！只是克劳先生您明早真要退租呀？二楼朝南刚空出一间带小铁炉子的好屋子，房租只多两个先令，您要不要——",
+      "next": "INT01_S05_N017",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不必劳烦了，希金斯太太。我习惯在西区体面茶室用早点。夜深露重，您老早些回楼下安歇吧——若是这几天有穿黑大衣的陌生人来打听从前的房客，您就说这间阁楼早就不住人了。",
+      "next": "INT01_S05_N018",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "INT01_S05_N018",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "希金斯太太",
+      "text": "明白，明白！克劳先生您放心，我希金斯太太别的本事没有，拿了体面钱嘴最严实！您早些歇着，早些歇着！",
+      "next": "INT01_S05_N019",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我极轻地点了点头，单用右手拧开生锈铜锁闪进漆黑阁楼，反手关上门板，啪嗒插死了沉重的铁门闩。",
+      "next": "INT01_S05_SFX03",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "INT01_S05_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "咔哒——铁门闩滑进凹槽，把楼梯外讨好的脚步声彻底隔绝。",
+      "next": "INT01_S05_N020",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_N020",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我背靠门板，单用右手缓缓摘下沾满雨泥与煤灰的破旧软呢帽，随手抛向墙角旧铁床。",
+      "next": "INT01_S05_N021",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT01_S05_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "呵呵……四枚银先令，外加一副从二手裁缝铺穿衣镜里现学现卖的冷脸，就把压了我两年的老货吓得改口叫“克劳先生”。伦敦城这吃软怕硬的畜生窝，原来如此简单。",
+      "next": "INT01_S05_SFX04",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT01_S05_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "嗤——我单用右手划燃硫磺火柴，点亮了斑驳木桌上那截只剩两寸的牛油残烛。",
+      "next": "INT01_S05_N022",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_N022",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我拉过垫砖头的木凳坐下，残废左手平放膝盖，右手从旧马甲内袋逐一取出三样物件，在摇曳残烛下于桌面一字排开。",
+      "next": "INT01_S05_N023",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT01_S05_N023",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "左边是劳里斯顿花园壁炉砖下抢出的半张素数残账（清晰写着“37-73-109”与“151”）和 P-137 铜筹码；中间是克拉拉下午四点塞来的折角书签；右边是苏豪区二手男装铺红戳鲜明的二金镑定金收据。",
+      "next": "INT01_S05_N024",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_N024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "瞧瞧这一桌子的家当吧，吉迪恩……这才是真正属于阴沟老鼠的秘密账本。十几天前，我还是个被黑警踩在雨巷泥水里、天天梦见纽盖特绞刑架的残废穷鬼。",
+      "next": "INT01_S05_N025",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT01_S05_N025",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "左边这半张素数残账，牵着幕后“数学教授”全城追查的命门误差；中间这枚折角书签，是苏格兰场警长掌上明珠隔着铁栅栏递出的第一道信任缝隙；右边这张定金收据，是我明早九点换皮进西区的门票。",
+      "next": "INT01_S05_N026",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT01_S05_N026",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "夏洛蒂以为用五枚金镑和随时能收紧的绞索就能驯服我；华生以为写完歌颂侦探的英雄传奇，伦敦暗巷就太平了；雷斯垂德以为抄了三号码头就能高枕无忧地领功。",
+      "next": "INT01_S05_N027",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT01_S05_N027",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "可他们谁都没算到，真正同时捏着素数残账、连着白教堂暗巷线人、又悄悄撬开警长宅邸门缝的人，是我这只左手残废、谁都瞧不起的东区老鼠。",
+      "next": "INT01_S05_N027A",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT01_S05_N027A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "前年冬天在码头让人挑断左手手筋那晚，我缩在臭水沟里以为自己这辈子只能烂死在白教堂。现在倒要谢谢那一刀——废了一只手，反倒逼得我比那些四肢健全的蠢货多长了十个心眼。",
+      "next": "INT01_S05_N027B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT01_S05_N027B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "克拉拉递过来的这枚折角书签，不是什么廉价的温情施舍，而是插进苏格兰场盲区的一把软钥匙；至于这半张素数残账，只要我攥得够紧，早晚能用它撬动西区那张大牌桌。",
+      "next": "INT01_S05_N028",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT01_S05_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "残烛噼啪爆出微弱灯花，将我的影子拉得细长扭曲。我俯下身，完好的右手食指在三件信物上方缓缓悬停。",
+      "next": "INT01_S05_C1",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT01_S05_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "残烛即将燃尽，明早九点便是脱胎换骨的界线。面对桌上一字排开的三件信物，你心中最笃定的念头是：",
+      "next": "",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "用右手食指轻敲二手男装铺的定金收据——从明天起彻底收起东区老鼠的畏缩与侥幸，把体面礼仪与冰冷微笑打磨成滴水不漏的护身面具。",
+          "next": "INT01_S05_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "用右手食指轻轻压住素数残账与折角书签——礼帽和大衣不过是混进西区剧场的戏服，真正的底牌是把高高在上的体面人一个个拽进我的账本里。",
+          "next": "INT01_S05_C1_B1",
+          "effects": [],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手食指轻轻敲击在那张硬纸板定金收据上，眼神在烛火下冷得像打磨光滑的铅灰石。",
+      "next": "INT01_S05_C1_A2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT01_S05_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "东区那套缩头缩脑的活法，今晚就彻底埋在这间发霉阁楼里。西区体面人最吃规矩、礼节与不动声色的从容——只要我把“体面助手”的面具焊死在脸上，就没人能看穿面具底下藏着什么毒牙。",
+      "next": "INT01_S05_C1_A3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT01_S05_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "左手残废改不了，身量偏矮改不了，可走路的姿态、说话的腔调、掏出金镑时的眼神全都能练。明早九点穿上改平左肩的深灰大衣，我要让西区所有人都习惯这张无可挑剔的冷脸。",
+      "next": "INT01_S05_CONV1",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S05_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手食指滑过素数残账的粗糙纸边，又极轻掠过克拉拉那枚带着干花墨香的折角书签，唇角扯出一抹残忍笑意。",
+      "next": "INT01_S05_C1_B2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "INT01_S05_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一顶黑丝绸礼帽买不来尊严，它只是让我大摇大摆走到体面人背后的通行证。无论是贝克街那位自负的侦探、她身边满口仁义的女医生，还是素数蛛网背后的“数学教授”——既然都要拿小人物当棋子，就别怪我反手掀了整张棋盘。",
+      "next": "INT01_S05_C1_B3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "INT01_S05_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "活下来只是最廉价的起点。我尝过借刀杀人的甜头，也见过体面人伪装底下的裂缝。下周皇家歌剧院与私人俱乐部的暗流刚要起风，我这只老鼠可不打算只捡残羹冷炙。",
+      "next": "INT01_S05_CONV1",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT01_S05_CONV1",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "当——当——远方圣保罗大教堂方向传来沉闷钟声，穿过厚重夜雾敲过深夜十一点半。",
+      "next": "INT01_S05_N029",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S05_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手将半张素数残账、P-137筹码、克拉拉的折角书签与二手男装铺定金收据叠齐，用防潮油纸包好，贴身塞回旧马甲最里层的暗袋。",
+      "next": "INT01_S05_N029A",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S05_N029A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "白教堂的湿煤雾、发霉的铁床、楼道里永远散不掉的烂白菜味儿，还有每次见着巡警就下意识发颤的膝盖——今夜一过，全留在这间四个先令一周的臭阁楼里吧。",
+      "next": "INT01_S05_N029B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT01_S05_N029B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "外面全城都在找那批失踪的素数账页，可越是风浪大，水底下的泥鳅才越好翻身。明天早上九点，老弗林特的门铃一响，伦敦城里就再也没有那个白教堂残手跑腿了。",
+      "next": "INT01_S05_N030",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT01_S05_N030",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "十一点半了……该睡个安稳觉了。明早九点，去苏豪区取回人生中第一顶黑丝绸高礼帽，彻底告别白教堂阴沟。至于这件沾满煤泥与旧血气的破斗篷，就让老弗林特替我烧进炉膛吧。",
+      "next": "INT01_S05_N031",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT01_S05_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我俯下身，对着瓷碟里摇摇欲坠的牛油残烛轻轻吹出一口气，一缕细长青烟在漆黑潮湿的阁楼空气里迅速散开。",
+      "next": "INT01_S05_N032",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT01_S05_N032",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十一月二十日深夜十一点半，黑暗中我听着窗外伦敦城低沉的夜风，静静等待天亮后戴上第一顶黑礼帽、以“体面助手”的面具踏入西区暗流。",
+      "next": "",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦东区白教堂・破旧出租屋楼梯口 → 潮湿阁楼租屋",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

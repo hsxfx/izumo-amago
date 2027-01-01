@@ -1,0 +1,2347 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT04_L37_S03",
+  "volume_id": "ACT04_LOOP37",
+  "title": "地铁维修暗道：十四分钟错位与帝国合围",
+  "source_file": "loop_37_v2_fixed.json",
+  "source_drive_id": "1qYi6-G3lU4E15wVFR78qX5C2l2ziDNMQ",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L37_S03_N001",
+  "default_background": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+  "prev_scene": "ACT04_L37_S02",
+  "next_scene": "ACT04_L37_S04",
+  "historical_date": "1881年12月15日（星期四）22:30–23:45",
+  "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+  "bgm_id": "bgm_fog_underground_ambush",
+  "tooltips": [
+    {
+      "term": "14 分钟时间偏移",
+      "category": "数学投毒",
+      "protagonist_note": "我在 Loop 34–35 精准喂入莫里亚蒂三阶概率模型的误差，令今夜河口接应船与信号错位整整 14 分钟。"
+    },
+    {
+      "term": "白厅叛徒 W-409",
+      "category": "布鲁斯-帕廷顿计划",
+      "protagonist_note": "携三页海军部潜艇核心图纸借 23:10 煤渣专列大雾降速过弯交接，被白厅与苏格兰场人赃并获。"
+    },
+    {
+      "term": "女心腹亲笔密令残页",
+      "category": "泰晤士河暗仓",
+      "protagonist_note": "混战中我借左手黑皮手套虚护胸前，单用裸露右手从坠地暗袋私扣，印有泰晤士河四号仓库明夜验货暗码。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L37_S03_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十二月十五日星期四晚间十点三十分，阿尔德盖特至威斯敏斯特间的地下铁道维修暗道里，湿冷的煤雾正顺着砖砌拱顶缓缓下沉。",
+      "next": "L37_S03_SFX01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "顶棚凝结的冰水一滴一滴砸在生锈铁轨上，空旷的砖道里回荡着沉闷的滴答声。",
+      "next": "L37_S03_N002",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我站在半开放通风口下的阴影里，裸露的右手轻轻压住黑色丝绸高礼帽的帽檐，戴着磨损黑皮手套的左手僵硬地贴在大衣前襟。",
+      "next": "L37_S03_N003",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S03_N003",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "凌晨在贝克街二二一B递给夏洛蒂的那份剪裁线索，再加上中午十二点半第欧根尼俱乐部里迈克罗夫特签下的清剿密令，终于把所有棋子按进这条泥泞的砖沟。",
+      "next": "L37_S03_N004",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雷斯垂德警长压低帽檐从潮湿的砖柱后迈出半步，袖口沾满煤灰，手里攥着一盏蒙了黑布的提灯。",
+      "next": "L37_S03_N005",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L37_S03_N005",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "克劳先生，您站得离铁梯太近了。白厅那位大人物签发了密令，可没说让线人留在火线正面挡子弹。",
+      "next": "L37_S03_N006",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L37_S03_N006",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长放心，我只是想在煤渣专列进弯前，替您确认一下东侧铁梯的锈蚀情况。毕竟真要动起手来，摔断腿的可不止贼人。",
+      "next": "L37_S03_N007",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_N007",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "您倒是个会替苏格兰场操心的明白人。刚才我派去北口的两名暗哨回报，说大雾把煤气信号灯罩得连三步外都看不清人影。",
+      "next": "L37_S03_N008",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L37_S03_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "雾越厚越好，警长。要是能一眼看清整条暗道，那位白厅叛徒早就在上一站跳车溜了，哪还会老老实实抱着海军部的图纸往铁梯下钻。",
+      "next": "L37_S03_N008A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S03_N008A",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "我进暗道前还去东口看过一圈，那里停着两辆没有车徽的黑马车，车夫连烟斗都不抽，只盯着怀表等十一点十分。",
+      "next": "L37_S03_N008B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L37_S03_N008B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "没有车徽的黑马车，在伦敦只有两种人敢坐：一种是帕尔默街的大人物，另一种是今晚准备收尸的清道夫。",
+      "next": "L37_S03_N008C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_N008C",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "依我看，今晚这两种人凑到一辆车里去了。我干了十几年警察，头一回觉得自己倒像是人家棋盘上被顺手推出来的卒子。",
+      "next": "L37_S03_N008D",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L37_S03_N008D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "当卒子没什么不好，警长。只要走对了格，最后领功章、登早报的总是站在最前面的那个人。",
+      "next": "L37_S03_N008E",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S03_N008E",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "借你吉言吧。不过真要登早报，白厅怕是连阿尔德盖特支线这几个字都不准报馆排印。",
+      "next": "L37_S03_N008F",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L37_S03_N008F",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不排印更好。名声是给活在灯下的人享用的，而我们这些在雾里走路的人，只要账本算清就够了。",
+      "next": "L37_S03_N009",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_N009",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "白厅那些老爷平日里连条线索都捂得严严实实，今晚却突然让我带着重案组精锐封死整条支线。克劳先生，这事背后到底是谁在递刀？",
+      "next": "L37_S03_N010",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L37_S03_N010",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长，在伦敦干这一行，最要紧的是看清刀刃落向哪边，而不是追问铁匠的姓氏。您只要记住，福尔摩斯小姐今晚也会从另一端切入。",
+      "next": "L37_S03_N011",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_N011",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "她当然会来，只要有这种足以惊动海军部的大案子，那位小姐的猎鹿帽永远比苏格兰场的警笛先一步到场。",
+      "next": "L37_S03_N011A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L37_S03_N011A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "她提前到了，未必是坏事。您看西侧那道检修铁廊，只要她在上方封住退路，底下的人连往通风井爬的机会都没有。",
+      "next": "L37_S03_N011B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_N011B",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "可我总觉得心里不踏实。苏格兰场办案向来靠人证物证，白厅今晚连案由都只给了半行字，就说今晚十一点十分务必守死这个弯道。",
+      "next": "L37_S03_N011C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L37_S03_N011C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "半行字已经够重了，警长。海军部的潜艇核心图纸总共只有十页，今夜出现在这条砖沟里的，是最要命的三页。",
+      "next": "L37_S03_N011D",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_N011D",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "该死的叛徒！端着帝国的饭碗，却在这种鬼天气里把国防机密往暗道里运，抓住了非得送进新门监狱绞死不可！",
+      "next": "L37_S03_N011E",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L37_S03_N011E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "绞死他太便宜了，警长。白厅的暗卫今晚要的不是一具吊死的文书，而是顺着他这根藤，把东区那几间藏污纳垢的据点连根拔起来。",
+      "next": "L37_S03_N011F",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S03_N011F",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "对了，白厅派来的那位黑衣领队还特意叮嘱过，今晚动手之后不准任何人碰倒在砖柱边的深色皮包，说是怕里头夹着火药引信。",
+      "next": "L37_S03_N011G",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L37_S03_N011G",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小心些总是没错的，警长。梅菲尔手底下那群人向来狠辣，宁可把证据炸成碎灰，也绝不会留给苏格兰场当呈堂证供。",
+      "next": "L37_S03_N011H",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_N011H",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "哼，他们炸得了暗道，难道还能炸得了第欧根尼俱乐部？您瞧瞧东口那边，白厅连消防水龙带都提前拖到巷子里备着了。",
+      "next": "L37_S03_N011I",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L37_S03_N011I",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "迈克罗夫特先生做事一向周全，连灰烬都算计好了该往哪条下水道里冲。",
+      "next": "L37_S03_N011J",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S03_N011J",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "听您这口气，倒像是常跟帕尔默街那边打交道似的。我可提醒您一句，那种地方的水深得很，小人物淹进去连个泡都冒不起来。",
+      "next": "L37_S03_N011K",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L37_S03_N011K",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我哪敢往深水里跳呢，警长。我不过是贴着岸边石头缝爬活的小角色，偶尔捡两块别人漏掉的铜板罢了。",
+      "next": "L37_S03_N012",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_N012",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "雷斯垂德还没意识到，夏洛蒂今晚根本不是主角。真正让整条暗道变成屠宰场的，是我前两夜喂进梅菲尔三阶概率模型的那整整 14 分钟偏移。",
+      "next": "L37_S03_N013",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S03_N013",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "对了，白厅派来的联络官刚才还嘀咕，说按线报时间，接应的小艇早该在河口闪起双红灯了，可这会儿河面静得像口死井。",
+      "next": "L37_S03_N014",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L37_S03_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露的右手慢条斯理地敲了敲乌木手杖的银头，没有低头看表，只是把目光投向黑漆漆的隧道弯道。",
+      "next": "L37_S03_C1",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雷斯垂德警长对河口接应船迟迟未发信号心生疑虑，隐隐试探我是否掌握了白厅之外的暗线。我该如何稳住他：",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "指出今夜泰晤士河逆风大雾会拖慢驳船航速，借机提醒他把所有暗哨的眼睛死死钉在铁梯交接点。",
+          "next": "L37_S03_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "露出底层线人特有的谨慎与惶恐，把一切推给街边茶馆听来的巧合与第欧根尼俱乐部文书的算计。",
+          "next": "L37_S03_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷淡地提醒他白厅签发密令不是来审问线人的，若错过煤渣专列减速的窗口，这口黑锅谁也背不起。",
+          "next": "L37_S03_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长，今夜河面大雾锁航，逆风又重，驳船就算早半个钟头起锚也未必摸得到河口标记。您与其替贼人的船夫操心，不如盯紧铁梯下面。",
+      "next": "L37_S03_C1_A2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "哼，说得也在理。河雾一厚，连水警巡逻艇都得摸黑敲钟，那些耗子总不能长出翅膀飞出通风井。",
+      "next": "L37_S03_C1_A3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L37_S03_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "正是这个道理。只要他们以为河口的灯还没灭，待会儿下铁梯时就不会急着销毁图纸。",
+      "next": "L37_S03_C1_A4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S03_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "好，我这就传话下去，谁敢提前亮灯惊了鱼，明天一早就滚回白教堂街口站岗。",
+      "next": "L37_S03_M2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L37_S03_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长您可太抬举我了。我哪懂什么河口信号？不过是把茶馆里听来的半截话送进白厅，至于老爷们怎么算时辰，我连边儿都摸不着。",
+      "next": "L37_S03_C1_B2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L37_S03_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "倒也像你的做派，克劳先生。闻着铜板味就往阴沟里钻，真碰上大场面又缩着脖子怕溅一身血。",
+      "next": "L37_S03_C1_B3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L37_S03_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "怕死总不犯法，警长。只要今晚能把那三页纸原封不动抢回来，您领头功，我顺便讨口安生饭吃。",
+      "next": "L37_S03_C1_B4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "算你识相。躲到砖柱后面去，没听见哨音别乱探头。",
+      "next": "L37_S03_M2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L37_S03_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长，白厅签发今晚的清剿令，要的是人赃并获，不是让您在这儿追问线人的家谱。煤渣专列还有几分钟就到弯道了。",
+      "next": "L37_S03_C1_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S03_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "克劳，别以为沾了点第欧根尼俱乐部的光，就能在我面前摆官架子！在苏格兰场的地界上，我才是带队的人！",
+      "next": "L37_S03_C1_C3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L37_S03_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我不敢越俎代庖。我只是提醒您，要是真让那三页潜艇图纸漏出伦敦，明天上午帕尔默街的大人物会先找谁问责。",
+      "next": "L37_S03_C1_C4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S03_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "闭嘴！所有人各就各位，盯死东侧铁梯，谁也不准发出半点响动！",
+      "next": "L37_S03_M2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L37_S03_M2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "隧道尽头忽然涌起一阵低沉的轰鸣，混着焦煤硫磺味的冷风顺着拱道扑面而来，两侧壁灯的昏黄火苗猛地摇晃了几下。",
+      "next": "L37_S03_SFX02",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "沉重的铁轮摩擦钢轨，刺耳的刹车尖啸穿透浓雾，紧接着是一阵急促的蒸汽喷吐声。",
+      "next": "L37_S03_M2_N01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M2_N01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我迅速退进湿漉漉的砖砌凹槽，裸露的右手按在腰侧的黄铜怀表盖上，借着暗道顶部漏下的微弱街灯余光凝视着铁梯下方。",
+      "next": "L37_S03_M2_N02",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S03_M2_N02",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "十一点十分。一分不差。那列挂着煤渣货厢的专列借着大雾降速过弯，正巧停在最容易借阴影跳车的维修平台前。",
+      "next": "L37_S03_M2_N03",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_M2_N03",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一名裹着深灰呢子大衣、戴着低檐软帽的男人从货厢暗影里敏捷翻落，怀里死死抱住一只涂了厚油蜡的黑布公文筒。",
+      "next": "L37_S03_M2_N04",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M2_N04",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "莫里亚蒂死士头目",
+      "text": "慢了两步，先生。站台西侧巡逻的雾灯刚挪开，东西带全了吗？",
+      "next": "L37_S03_M2_N05",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M2_N05",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "白厅叛徒 W-409",
+      "text": "海军部潜艇核心图纸，整整三页，连装订的暗孔都没动过。河口接应的船呢？怎么没看见说好的双红灯？",
+      "next": "L37_S03_M2_N06",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M2_N06",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "莫里亚蒂死士头目",
+      "text": "奇怪，按沙龙里算好的表，十点五十六分河口就该亮灯放信号。怎么这会儿过去整整 14 分钟了，下面还是死黑一片？",
+      "next": "L37_S03_M2_N06A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M2_N06A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "白厅叛徒 W-409",
+      "text": "你说什么？沙龙里的表从来不会错！昨晚帕尔默街那边还特意核对过潮汐时刻表，怎么会凭空多出 14 分钟？",
+      "next": "L37_S03_M2_N06B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M2_N06B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "莫里亚蒂死士头目",
+      "text": "闭嘴，把声音压低！东边站台可能刚换了检修信号，接应船或许只是绕了半圈水路。",
+      "next": "L37_S03_M2_N06C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M2_N06C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "白厅叛徒 W-409",
+      "text": "绕半圈？我从白厅档案室把东西偷出来的时候，掌心全是冷汗！要是错过了今夜的驳船，天一亮海军部清点铜柜我就死定了！",
+      "next": "L37_S03_M2_N06D",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M2_N06D",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "莫里亚蒂死士头目",
+      "text": "怕什么，我们在东区有三处中转据点，今晚就算没有河船，也能连夜拆开分送到泰晤士河仓库。",
+      "next": "L37_S03_M2_N07",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M2_N07",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "整整 14 分钟。朱迪丝·莫里亚蒂大概做梦也想不到，她引以为傲的三阶概率模型里，被我亲手掺进了一粒微不足道却足够致命的沙子。",
+      "next": "L37_S03_M2_N08",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L37_S03_M2_N08",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "只要那艘接应船和信号灯错位整整 14 分钟，白厅的铁网就刚好在他们伸手交接的瞬间合拢，连一只苍蝇都别想飞回梅菲尔。",
+      "next": "L37_S03_M2_N09",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S03_M2_N09",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "白厅叛徒 W-409",
+      "text": "14 分钟？你们到底算没算准潮水？要是再不撤，等这列煤渣车重新拉响汽笛，巡路工就要顺着轨灯查过来了！",
+      "next": "L37_S03_M2_N10",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M2_N10",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "莫里亚蒂死士头目",
+      "text": "少废话，把筒子给我！先交货验页，我的人自带备用退路往东区中转据点走，船的事回头再算！",
+      "next": "L37_S03_M2_N10A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M2_N10A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "白厅叛徒 W-409",
+      "text": "不行，尾款的一半必须当面点清。上次维也纳的汇票差点让我暴露，今晚没有见着实货，我不会松手。",
+      "next": "L37_S03_M2_N10B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M2_N10B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "莫里亚蒂死士头目",
+      "text": "你现在还有讨价还价的余地吗？摸摸你后腰，你以为出了这条砖沟，白厅的绞刑架会放过你？",
+      "next": "L37_S03_M2_N10C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M2_N10C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "白厅叛徒 W-409",
+      "text": "等等！你们那位女掌柜昨晚不是答应过，只要图纸过了铁梯，就会给我一张去鹿特丹的头等舱船票吗？",
+      "next": "L37_S03_M2_N10D",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M2_N10D",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "莫里亚蒂死士头目",
+      "text": "船票就在泰晤士河四号仓库的账房里，明夜验货的人会亲自交到你手里。现在别磨蹭了，赶紧把公文筒塞进我包里！",
+      "next": "L37_S03_M2_N10E",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M2_N10E",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "白厅叛徒 W-409",
+      "text": "泰晤士河四号仓库……可我听说苏格兰场最近正在查东区那一排旧仓房的盐税账目！",
+      "next": "L37_S03_M2_N10F",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M2_N10F",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "莫里亚蒂死士头目",
+      "text": "蠢货，苏格兰场查的是明面上的货单，我们那位总管手里捏着双层封条，雷斯垂德就算带十个人翻遍屋顶也摸不着暗门！",
+      "next": "L37_S03_M2_N11",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M2_N11",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "那叛徒咬了咬牙，双手攥住油蜡布筒往前一递，指尖已经碰到了死士头目裹着粗麻布的掌心。",
+      "next": "L37_S03_M2_N12",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M2_N12",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "就是现在。再早两秒，死士会疑心缩回列车；再晚两秒，那三页纸就会被塞进暗道尽头的排水沟。",
+      "next": "L37_S03_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S03_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "叛徒 W-409 与莫里亚蒂外围死士已在铁梯下完成接触，三页潜艇图纸正处于半悬空状态。我该如何发出生死合围的信号：",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "单用裸露右手握紧手杖银头轻叩潮湿砖柱两声，用事先约定的节奏直接引爆白厅暗哨与苏格兰场的合围。",
+          "next": "L37_S03_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "用裸露右手抓起脚边一块碎煤渣掷向远端铁轨，逼得死士本能抬头将图纸举进煤气灯的死角。",
+          "next": "L37_S03_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "多忍三秒钟，听着另一端拱桥上传来的极轻靴底擦地声，等夏洛蒂亲手切入死士背后再同步合围。",
+          "next": "L37_S03_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我稳住呼吸，戴着黑皮手套的左手依然垂在胸前不动，单用裸露的右手举起乌木手杖，在潮湿的砖柱上清脆地叩了两下。",
+      "next": "L37_S03_C2_A2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S03_C2_A2",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "两声短促的笃笃声穿透浓雾，紧接着铁梯两侧骤然亮起六盏强光暗灯，把交接现场照得惨白。",
+      "next": "L37_S03_C2_A3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "苏格兰场！不许动！放下手里的公文筒，谁敢往前迈一步立刻开枪！",
+      "next": "L37_S03_C2_A4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L37_S03_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "白厅叛徒 W-409",
+      "text": "该死！信号真的错了 14 分钟——有内鬼！",
+      "next": "L37_S03_M3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我俯身用裸露的右手摸起一块湿滑的碎煤渣，手腕一抖，精准地将它弹进死士身后十步外的铁轨缝里。",
+      "next": "L37_S03_C2_B2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S03_C2_B2",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "清脆的敲击声在空洞暗道里炸开，两名死士猛地回头，手里的油蜡布筒顿时高高暴露在晕黄的灯影下。",
+      "next": "L37_S03_C2_B3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "莫里亚蒂死士头目",
+      "text": "什么人？西侧不是我们的人吗——快把图纸塞进怀里！",
+      "next": "L37_S03_C2_B4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "就是现在！两侧暗哨一起压上，别让他们把纸扔进水沟！",
+      "next": "L37_S03_M3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L37_S03_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我没有急着出声，而是静静屏息数到第三秒。对面悬空的铁廊上方，果然落下一声几乎听不见的猎鹿靴轻响。",
+      "next": "L37_S03_C2_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "晚上好，各位先生。14 分钟的误差在雾夜里确实讨人厌，不过既然图纸已经离了手，不如先借我过目？",
+      "next": "L37_S03_C2_C3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L37_S03_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "莫里亚蒂死士头目",
+      "text": "福尔摩斯？！她怎么会从检修廊后面冒出来！",
+      "next": "L37_S03_C2_C4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "好极了！全体合围，把这些鼠辈堵死在铁梯底下！",
+      "next": "L37_S03_M3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L37_S03_M3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "铁梯下的暗道瞬间炸开了锅，十余名白厅暗哨与苏格兰场警员从四面砖柱后同时扑出，手电灯影与煤雾搅成一团混乱的雪白。",
+      "next": "L37_S03_SFX03",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一声闷响的冷枪擦过生锈铁栏溅出火星，紧接着一枚发烟筒被人踢翻在湿砖上，刺鼻的灰白浓烟立刻翻滚弥漫。",
+      "next": "L37_S03_M3_N01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M3_N01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂压紧深灰猎鹿帽，身影利落地自另一端铁梯掠下，黑呢大衣的摆尾在烟雾里划出凌厉的弧线，直扑叛徒手中的公文筒。",
+      "next": "L37_S03_M3_N02",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L37_S03_M3_N02",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "雷斯垂德，左侧两个交给你！别让那个穿灰呢大衣的家伙碰到他领口里的火柴盒！",
+      "next": "L37_S03_M3_N03",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L37_S03_M3_N03",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "知道！两个人去按住铁梯口，别叫他们往排水暗沟里跳！",
+      "next": "L37_S03_M3_N03A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L37_S03_M3_N03A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "白厅叛徒 W-409",
+      "text": "放开我！你们怎么会知道今晚的煤渣专列？明明连发车时刻都是临时改的！",
+      "next": "L37_S03_M3_N03B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M3_N03B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "临时改的时刻表，可瞒不住一份早就在白厅桌上晾干墨迹的密报，先生。至于你的火柴盒，还是交给我保管吧。",
+      "next": "L37_S03_M3_N04",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L37_S03_M3_N04",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "见退路被封死，那名死士头目狠狠撞向身旁的警员，腰间一只浸油的深褐暗袋被铁梯棱角划破，啪嗒一声坠落在湿冷的煤渣堆里。",
+      "next": "L37_S03_M3_N05",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M3_N05",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "滚烫的硝烟迎面扑来，我立刻借着烟幕掩护退后半步，将戴着黑皮手套的残废左手虚虚护在胸前，装出一副被人群冲撞后狼狈喘息的模样。",
+      "next": "L37_S03_M3_N06",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S03_M3_N06",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "就是那个暗袋！上面绣着极浅的暗紫双线纹——不是梅菲尔男人的风格，那是泰晤士河仓库里那位总管常用的封袋针脚。",
+      "next": "L37_S03_M3_N07",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L37_S03_M3_N07",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "趁两名警员正扑向铁梯扭打，我俯下腰装作捡拾被烟熏落的手杖，单用裸露的右手飞快探入暗袋裂口，两指精准夹出里面那张折成方块的硬纸残页。",
+      "next": "L37_S03_M3_N08",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S03_M3_N08",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "纸面带着潮气，右上角印着一枚暗紫船锚火漆印。果然是朱迪丝唯一信任的女心腹亲笔写下的密令残页，连纸角都透着她惯用的苦橙干花香气。",
+      "next": "L37_S03_M3_N09",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_M3_N09",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "残废的左手绝不敢使半分力气，只隔着黑皮手套稳稳抵住大衣内襟；裸露的右手五指一缩，便将那张足以致命的残页悄无声息滑进右侧袖袋深处。",
+      "next": "L37_S03_M3_N10",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S03_M3_N10",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一名年轻警曹挥着警棍冲过砖柱，皮靴恰好踩在那个空了大半的深褐暗袋边缘，警觉地回头朝烟雾里张望。",
+      "next": "L37_S03_M3_N11",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M3_N11",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "苏格兰场警曹",
+      "text": "长官！这柱子底下好像掉了贼人的皮袋，里面湿漉漉的，是不是还有别的密信？",
+      "next": "L37_S03_M3_N12",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M3_N12",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "莫里亚蒂死士头目",
+      "text": "别让他们拿走！往东口撤——通知东区三个中转据点立刻烧账！",
+      "next": "L37_S03_M3_N13",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M3_N13",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "想烧账？太晚了。迈克罗夫特签下的清剿令可不只是为了这条地铁暗道，东区那三处中转据点此刻恐怕已被白厅的暗卫围得水泄不通。",
+      "next": "L37_S03_C3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S03_C3",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "年轻警曹注意到了我脚边的空暗袋，而莫里亚蒂的残存死士正试图朝东口脱逃。我该如何化解眼前的查验并扩大战果：",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "借皮鞋轻踢一只空黄铜火柴盒滑入阴影，不动声色引开警曹的目光，同时将密令残页按紧在右袖内袋。",
+          "next": "L37_S03_C3_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "假装被煤烟呛得剧烈咳嗽，残废左手僵硬抵住胸口，用裸露右手急切指向东口，催他们去追真正的活口。",
+          "next": "L37_S03_C3_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷声提醒雷斯垂德东区三个中转据点此刻刚断了信号联系，催促他立刻拉响增援哨子封死所有东口。",
+          "next": "L37_S03_C3_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_C3_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我脚尖轻挑，将地上那只撞扁的空黄铜火柴盒踢向铁轨阴影，发出一声清脆的刮擦声。",
+      "next": "L37_S03_C3_A2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_C3_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警曹，那袋子刚才滚出来时只掉了些湿煤灰和空盒，真正揣着东西的人正往东口暗门钻呢。",
+      "next": "L37_S03_C3_A3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_C3_A3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "苏格兰场警曹",
+      "text": "是！我这就带两个人去堵东口！",
+      "next": "L37_S03_C3_A4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_C3_A4",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "蠢货总是只看得见跑动的人影，却永远看不见站在灯影里最安静的那只手。",
+      "next": "L37_S03_M4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S03_C3_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我弯下腰爆发出一阵刺耳的干咳，黑皮手套僵硬地虚捂着前襟，裸露的右手颤抖着直指浓烟深处的东侧拱门。",
+      "next": "L37_S03_C3_B2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L37_S03_C3_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "咳咳……别管地上的破布袋了！刚才那家伙临跑前摸了东口铁门上的铜锁，快追，晚了就让他烧掉据点暗账！",
+      "next": "L37_S03_C3_B3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L37_S03_C3_B3",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "听见没有？别在这儿磨蹭！两人留下押解叛徒，其余人跟我冲进东口！",
+      "next": "L37_S03_C3_B4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L37_S03_C3_B4",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "装成弱不禁风的病人比亮出匕首管用得多。只要没人怀疑我这只残废的左手，就没人会查我的右袖。",
+      "next": "L37_S03_M4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_C3_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长，地上的袋子跑不了，但东区那三处中转据点此刻刚刚失去了地铁里的接应信号。现在拉响长哨，还能再捞起一条大鱼。",
+      "next": "L37_S03_C3_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S03_C3_C2",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "有道理！白厅那边本来就发了三道同步抄家的密令，现在正是断他们退路的时候！",
+      "next": "L37_S03_C3_C3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L37_S03_C3_C3",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "三声尖锐的铜哨撕裂了阴湿的地下长廊，通道尽头立刻响起一连串急促沉重的军靴奔跑声。",
+      "next": "L37_S03_C3_C4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_C3_C4",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "借大英帝国的铁腕去拆朱迪丝·莫里亚蒂的外围骨头，连我自己都忍不住要为这份冷酷拍手叫好。",
+      "next": "L37_S03_M4",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L37_S03_M4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十一点三十五分，暗道里的硝烟渐渐被穿堂冷风吹散，几名白厅暗卫与苏格兰场警员正用麻绳捆紧叛徒 W-409 和那两名负伤的死士。",
+      "next": "L37_S03_M4_N01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M4_N01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂站在煤气壁灯下，戴着猎鹿帽的侧脸冷峻如雕像，她缓缓拧开黑布公文筒的锡盖，抽出了那三页完好无损的潜艇核心图纸。",
+      "next": "L37_S03_M4_N02",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L37_S03_M4_N02",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "一页未少，墨线清晰，连装订的暗记都没有被火燎到。雷斯垂德，你可以向白厅复命了。",
+      "next": "L37_S03_M4_N02A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L37_S03_M4_N02A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "雷斯垂德，检查一下那个死士头目的右靴跟。刚才他试图踹翻发烟筒时，鞋跟磕到了铁轨边缘，里面多半藏着半张电报底稿。",
+      "next": "L37_S03_M4_N02B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L37_S03_M4_N02B",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "哎呀，还是福尔摩斯小姐眼尖！警曹，立刻把那家伙的靴子扒下来搜一遍！",
+      "next": "L37_S03_M4_N02C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L37_S03_M4_N02C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "搜出来的电报原样封存，别让白厅的人在半路上顺手烧了。我想知道，究竟是谁把他们的交接时间表推迟了整整 14 分钟。",
+      "next": "L37_S03_M4_N02D",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L37_S03_M4_N02D",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "明白，我这就亲自盯着封袋，连一只苍蝇也别想碰着！",
+      "next": "L37_S03_M4_N03",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L37_S03_M4_N03",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "多谢您了，福尔摩斯小姐！刚刚东口传回电报哨音，白厅另外两队人马已经彻底端掉了莫里亚蒂在东区的三处中转据点！",
+      "next": "L37_S03_M4_N04",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L37_S03_M4_N04",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "哼，听说连他们的备用船坞和暗码账房都被一锅端了，够那群藏头露尾的鼠辈喝一壶的！",
+      "next": "L37_S03_M4_N04A",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L37_S03_M4_N04A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "东区的三处据点全端掉了？警长，那今晚白厅怕是连一个活口也没打算放过。",
+      "next": "L37_S03_M4_N04B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_M4_N04B",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "那还用说！听说其中一间码头的铁皮房刚点燃账本就被水警破门扑灭，抄出来整整两箱暗账。",
+      "next": "L37_S03_M4_N04C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L37_S03_M4_N04C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "帝国一旦真的动了怒，拆起房子来确实比任何黑帮都干脆利落。",
+      "next": "L37_S03_M4_N04D",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S03_M4_N04D",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "活该！敢打海军部潜艇图纸的主意，这回够他们十年抬不起头来！",
+      "next": "L37_S03_M4_N04E",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L37_S03_M4_N04E",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "克劳先生，您今晚立了头功，明天一早记得去第欧根尼俱乐部外厅领那份酬金。白厅那位大人物向来赏罚分明。",
+      "next": "L37_S03_M4_N04F",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L37_S03_M4_N04F",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "多谢警长吉言。不过与其谈酬金，我倒更担心那位叛徒 W-409 的嘴——他在白厅还有没有别的同党？",
+      "next": "L37_S03_M4_N04G",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_M4_N04G",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "这就不劳您操心了。白厅的审讯室比苏格兰场冷得多，不出天亮，他连自己三岁偷过几块糖都会吐得干干净净。",
+      "next": "L37_S03_M4_N04H",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L37_S03_M4_N04H",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那我今晚就可以安心睡个好觉了。",
+      "next": "L37_S03_M4_N05",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L37_S03_M4_N05",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我依然站在昏暗的砖柱影子里，戴正了黑色丝绸高礼帽，只露出下半张脸在煤雾里若隐若现。",
+      "next": "L37_S03_M4_N06",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L37_S03_M4_N06",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "三处中转据点灰飞烟灭。莫里亚蒂苦心编织了数年的伦敦东区外围羽翼，就在这一夜被帝国的铁靴碾成了碎泥。",
+      "next": "L37_S03_M4_N07",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L37_S03_M4_N07",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂将图纸重新封进锡筒递给雷斯垂德，却没有立刻跟着警队撤离。她的目光穿过残烟，极快地在我站立的阴影处停了一瞬。",
+      "next": "L37_S03_M4_N08",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L37_S03_M4_N08",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "雷斯垂德，你先押着人走地面干道回苏格兰场。我还要沿着铁梯核对一下刚才死士留下的脚印泥土。",
+      "next": "L37_S03_M4_N09",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L37_S03_M4_N09",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "成，那我派两名警员在出口外面候着您，雾大，千万别单独往河边走。",
+      "next": "L37_S03_M4_N10",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L37_S03_M4_N10",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长放心，出口离主街不远，我稍后也会独自走侧梯回贝克街的方向。",
+      "next": "L37_S03_M4_N11",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L37_S03_M4_N11",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "急促的军靴声很快消失在砖砌阶梯上方，暗道里重新只剩下铁轨滴水声，以及两盏昏暗煤气灯拉长的影子。",
+      "next": "L37_S03_M4_N12",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L37_S03_M4_N12",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "她留下不是为了看什么脚印泥土。她是在等我——等我这个替她把棋盘擦得太干净的共犯，自己露出一点破绽。",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "阿尔德盖特—威斯敏斯特伦敦地铁维修暗道（半开放地下铁道寒雾环境，全程室外戴帽：我gentleman_tophat，雷斯垂德inspector_hat，夏洛蒂detective_hat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    }
+  ]
+}

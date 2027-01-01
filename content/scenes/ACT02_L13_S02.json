@@ -1,0 +1,1372 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT02_L13_S02",
+  "volume_id": "ACT02_LOOP13",
+  "title": "中场幕间暗廊：初遇艾琳·艾德勒",
+  "source_file": "loop_13.json",
+  "source_drive_id": "1lshAfWb5MiYdqqOUW4XzVOXi8fTGBX3p",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L13_S02_N001",
+  "default_background": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+  "prev_scene": "ACT02_L13_S01",
+  "next_scene": "ACT02_L13_S03",
+  "historical_date": "1881年11月23日 20:35–20:55",
+  "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+  "bgm_id": "bgm_irene_velvet_blade",
+  "tooltips": [
+    {
+      "term": "艾琳·艾德勒（Irene Adler）",
+      "category": "核心人物",
+      "protagonist_note": "红透欧陆的美国女低音名伶。眼光毒辣如手术刀，三言两语便撕碎了我的伪装，连【裂隙低语】在她清醒致密的心防前都彻底碰壁——她是真正能与我刀尖舔血博弈的危险棋手。"
+    },
+    {
+      "term": "黑玫瑰卡片素数铅印（P-163）",
+      "category": "关键证物",
+      "protagonist_note": "压印在花篮卡片背面的极细微铅字暗记，与我从雷斯垂德书房密档偷出的七号包厢回执（P-157 / P-163）完全同源，证明苏格兰场暗线、神秘掮客与波西米亚丑闻背后缠着同一张网。"
+    },
+    {
+      "term": "后台卸妆状态（摘帽礼仪）",
+      "category": "帽子语言",
+      "protagonist_note": "她在后台卸下了公开场合的黑羽酒红宽檐礼帽，却并非出于软弱卸防，而是身处自己绝对掌控的主场。真正被迫暴露残缺、连手套都不敢摘的，反而是闯进她领地的我。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L13_S02_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "晚上八点三十五分，第一幕沉重的暗红绒幕轰然落下。雷鸣般的掌声震得包厢栏杆微微发颤，衣香鬓影的贵族男女纷纷涌向二楼香槟厅。",
+      "next": "L13_S02_SFX01",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S02_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "剧场内外瞬间沸腾，香槟杯碰撞声与高谈阔论远远涌来。",
+      "next": "L13_S02_N002",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S02_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我趁人群拥堵溜出七号包厢，贴着东侧墙根拐进那扇暗红色的维修小门。",
+      "next": "L13_S02_N003",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S02_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "穿过道具间，后台廊道陡然安静。煤气壁灯烘烤着油彩、松香与冷玫瑰的气息，尽头门牌刻着“艾琳·艾德勒小姐”。",
+      "next": "L13_S02_N004",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S02_N004",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "后台杂役",
+      "text": "借过，借过！这位先生，后台重地闲人免进——您手里拿的不是第二幕的戏服单子吧？香槟厅在二楼前厅，您走反了！",
+      "next": "L13_S02_N005",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S02_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别挡道，伙计。楼上七号包厢的贵客让我来核对一下送到艾德勒小姐门外的黑玫瑰花篮，要是卡片写错了落款，你赔得起这位主顾的脾气吗？",
+      "next": "L13_S02_N006",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L13_S02_N006",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "后台杂役",
+      "text": "七号包厢的贵客？哎哟，那您快去核对吧！那束黑玫瑰刚摆到红木花几上，连花匠都叮嘱过谁也不能乱动。我还要去给男高音送靴子，失陪了！",
+      "next": "L13_S02_N007",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S02_N007",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "狐假虎威在伦敦永远好使。打发走杂役，后台暗廊彻底空了下来，我最多只有两三分钟。",
+      "next": "L13_S02_N008",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S02_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我快步走到化妆间门外，单用右手从黑丝带束紧的黑玫瑰花篮里轻轻捏起象牙白厚卡片。",
+      "next": "L13_S02_N009",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S02_N009",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "翻到卡片背面，右下角赫然压着一行几乎与纸纹融为一体的细微素数铅印——P-163！与昨夜从雷斯垂德书房密档夹带出的七号包厢回执同源！",
+      "next": "L13_S02_N011",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L13_S02_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我想凑近壁灯看清墨迹，下意识抬起僵硬无力的左手去扶花几，残废左掌却骤然失衡，隔着黑羊皮手套重重碰响了花篮旁的细颈白瓷花瓶！",
+      "next": "L13_S02_SFX02",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L13_S02_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "叮当——！清脆刺耳的瓷器磕碰声在死寂暗廊里炸开，花瓶晃了两圈被我右手按住。",
+      "next": "L13_S02_N012",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S02_N012",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "该死！这只废手偏偏在这时掉链子！我刚想把卡片塞回花篮抽身，背后半步处骤然飘来一阵冷冽的晚香玉香气。",
+      "next": "L13_S02_N013",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L13_S02_N013",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "动作再轻一点，先生。那只威尼斯吹制花瓶可比你身上整套行头加起来还要贵上三倍——要是摔碎了，就算把你那顶寄存在衣帽间的二手丝绸礼帽拿去当铺，恐怕也赔不起一个瓶口。",
+      "next": "L13_S02_N014",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L13_S02_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我脊背瞬间僵直，缓缓转身，右手却死死将印着 P-163 的卡片攥在掌心没有松开。",
+      "next": "L13_S02_N015",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L13_S02_N015",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "化妆间半掩的丝绒门框旁，艾琳·艾德勒懒洋洋地倚着门边。她已卸下头饰，身着酒红丝绒与黑蕾丝滚边的维多利亚名伶晚装，双臂裹着黑色丝绸长手套，目光如冷刃般居高临下。",
+      "next": "L13_S02_N017",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S02_N017",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "真有意思。我原以为会等到那两个满嘴酸菜味、踩着马靴的波西米亚傻大个，没想到钻进我后台暗廊的，竟是一位连领口都透着河岸街樟脑丸味儿的“西区绅士”。",
+      "next": "L13_S02_N018",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L13_S02_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "艾德勒小姐的眼光和您的女低音一样锋利。请允许我致歉，我只是受托来确认花篮是否安然送达，无意冒犯您的中场休息。",
+      "next": "L13_S02_N019",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S02_N019",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "别费劲捏着嗓子学帕尔马尔街的贵族腔了，先生。你每说完两个重音，舌根底下就忍不住滑出一丝白教堂码头的湿冷卷舌——装腔作势是很累人的活计，何必在我面前演得这么辛苦？",
+      "next": "L13_S02_N020",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L13_S02_N020",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "大衣翻领内侧有一道二次翻面熨烫留下的旧亮印，那是苏豪区二手裁缝铺最常用的手艺。更妙的是你的左肩——硬塞了双层马尾毛垫衬，却依然压不住左臂不自然的微僵下垂。",
+      "next": "L13_S02_N021",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L13_S02_N021",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "后台暖气烘得连我都要解开披肩，你却死活不肯摘下左手那只发硬的黑羊皮手套，连扶一只空花瓶都能重心失衡。筋脉旧伤，对不对？一个靠单手讨生活、眼神里却烧着饿狼般贪欲的小人物，跑来翻我的黑玫瑰卡片……",
+      "next": "L13_S02_N021A",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L13_S02_N021A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "艾德勒小姐既然连我大衣领口里的樟脑味都能闻出来，想必也看得出——一个敢在皇家歌剧院后台站着不跑的“小人物”，手里绝不会只攥着几枚先令的胆子。",
+      "next": "L13_S02_N021B",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L13_S02_N021B",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "胆子大的人我在维也纳和米兰见过一打，最后多半不是躺进了多瑙河，就是在伦敦的雾夜里丢了舌头。不过，能被我拆穿衣领还不急着辩解的穷鬼，倒确实少见。",
+      "next": "L13_S02_N022",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L13_S02_N022",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "说吧，体面先生。在你把那张印着素数的小纸片塞进自己口袋之前，打算给我编一个多动听的谎话？",
+      "next": "L13_S02_N023",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_seductive"
+    },
+    {
+      "id": "L13_S02_N023",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "短短三十秒，她就像剥橘子皮一样把我的二手礼服、东区口音、左肩垫衬和残废左手剥了个精光。这女人的毒辣眼力，简直和贝克街那位怪胎不相上下。",
+      "next": "L13_S02_C1",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L13_S02_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳·艾德勒三言两语便彻底撕碎了你的西区绅士伪装，正像猫审视猎物般盯着你掌心的 P-163 卡片。此刻绝不能露怯，你决定如何接招？",
+      "next": "",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "干脆扯掉拙劣的西区假面，露出泥沼里磨出的冷笑，反咬她花篮背面那枚素数铅印绝非普通仰慕者所赠。",
+          "next": "L13_S02_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "维持滴水不漏的冷淡微笑，半真半假自称替“不便露面的匿名收藏家”来核验 P-163 回执，故意把水搅浑。",
+          "next": "L13_S02_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "索性亮出底层恶棍的贪婪底色，直言波西米亚随从正盯着这张卡片，问她愿不愿意出更高的价买自己闭嘴。",
+          "next": "L13_S02_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S02_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我松开紧绷的肩膀，褪去蹩脚的西区腔，单用右手把印着 P-163 的卡片背面正对着她的眼睛扬了扬。",
+      "next": "L13_S02_C1_A2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S02_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "好眼力，艾德勒小姐。既然外衣都被您看穿了，我也就不费劲端着那套酸腐架子了。我确实是从东区泥巴里爬出来的，左手也确实废了一半，可我至少知道一件事——",
+      "next": "L13_S02_C1_A3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S02_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "正常的剧院仰慕者送黑玫瑰，不会在卡片背面压上和苏格兰场暗档、七号私密包厢同源的素数铅印。您要是真把我当成偷花瓶的小贼，刚才就该直接叫保安了，何必站在门框边跟我聊裁缝手艺？",
+      "next": "L13_S02_C1_A4",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L13_S02_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "哦？撕掉戏服之后，倒比刚才顺眼多了。至少你没有像那些被拆穿的蠢货一样磕磕巴巴地编造自己有个伯爵表兄。",
+      "next": "L13_S02_C1_A5",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L13_S02_C1_A5",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "而且你嘴里吐出了两个很有意思的词：七号包厢，还有苏格兰场暗档。看来钻进我后台的不是一只瞎撞的老鼠，而是闻着血腥味找上门的鬣狗。",
+      "next": "L13_S02_M1",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L13_S02_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "艾德勒小姐，伦敦城里干脏活跑腿的信使，从来不会穿萨维尔街定制礼服出门——穿得太体面，反而容易在暗巷里挨闷棍。我的大衣值几个先令不重要，重要的是谁派我来核验这枚 P-163 印记。",
+      "next": "L13_S02_C1_B2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S02_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我的雇主是个对欧洲王室收藏品极感兴趣的隐秘买家。他托我先来看看，皇家歌剧院今晚送出的黑玫瑰，究竟还是不是原来的规矩。您如果觉得我逾矩，大可以现在喊保安，只是明早的伦敦街头，怕是会多出不少关于合影底片的流言。",
+      "next": "L13_S02_C1_B3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S02_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "呵，嘴皮子倒是很利索。拿虚无缥缈的“匿名收藏家”当挡箭牌，再顺手塞一句不轻不重的威胁——你在哪家三流律所学来的谈判把戏？",
+      "next": "L13_S02_C1_B4",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L13_S02_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "不过，能准确叫出 P-163 和合影底片这两个词，证明你确实摸到了门缝边。只可惜，真有大买家撑腰的信使，眼神里可不会藏着你这种随时准备自己吞掉筹码的野心。",
+      "next": "L13_S02_M1",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L13_S02_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "没错，我是个贪婪的底层混蛋，艾德勒小姐。正因为穷怕了，我才比那些脑满肠肥的贵族更懂得算账。楼上八号包厢里那两个戴双尾狮袖扣的波西米亚蠢货，刚才正发誓中场一落幕就来摸走您这张卡片。",
+      "next": "L13_S02_C1_C2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L13_S02_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "卡片现在在我手里，七号包厢那位神秘掮客的素数暗码我也能对得上号。您说，我是转身把这张卡片连同您的后台动向卖给波西米亚大公的随从好呢，还是听听艾德勒小姐能开出什么价码？",
+      "next": "L13_S02_C1_C3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S02_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "噗……真是好久没见过这么直白又这么不怕死的小无赖了。你站在我的化妆间门口，攥着一张你自己都没完全搞懂来路的卡片，就敢开口向我敲竹杠？",
+      "next": "L13_S02_C1_C4",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L13_S02_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "我倒要提醒你一句，先生。把东西卖给波西米亚人，他们付给你的大概率不是金索维林，而是一颗塞进泰晤士河底的铅弹。至于我……我从不向手里没有真筹码的流浪狗付钱。",
+      "next": "L13_S02_M1",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L13_S02_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳款步走出门框，停在离我两步远的安全距离，煤气壁灯将她冷艳的侧脸镀上一层暗金边。",
+      "next": "L13_S02_N024",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L13_S02_N024",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我暗暗催动【裂隙低语】去嗅探她的情绪破绽——却撞上一块冷硬无瑕的黑曜石！既没有夏洛蒂的失温裂痕，也没有克拉拉的恐惧渴求，她的心防清醒致密得令人发寒！",
+      "next": "L13_S02_N026",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L13_S02_N026",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "你盯着我眼睛的眼神真让人不舒服，先生。就像那种在街头算命摊上想靠察言观色骗走主妇零钱的江湖术士——省省吧，在我身上，你可找不到什么脆弱的眼泪或者愧疚感。",
+      "next": "L13_S02_N027",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L13_S02_N027",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我从不指望在一位能让伯爵身败名裂的名伶身上看到眼泪。只是好奇，艾德勒小姐既然早就知道波西米亚人在楼上虎视眈眈，又为什么任由这束带着素数印记的黑玫瑰摆在门外？",
+      "next": "L13_S02_N028",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S02_N028",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "因为猎人布网的时候，总得先把诱饵摆在显眼的地方，才能看清今晚到底钻进来了几条狗。波西米亚大公派来的蠢狗我认得，七号包厢那位藏头露尾的掮客我也摸清了半截尾巴——",
+      "next": "L13_S02_N029",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L13_S02_N029",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "唯独你，这位穿着二手翻新礼服、藏着一只废手的小先生，不在我今晚的宾客名单上。这让我稍微有点好奇了。",
+      "next": "L13_S02_N030",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L13_S02_N030",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不在名单上的不速之客，往往才是最容易掀翻赌桌的那个人。波西米亚人花大价钱想买回那张致命合影底片，七号包厢的掮客借着您的名头两头抬价——可我刚才在楼上听得很清楚，他们压根没拿到真货。",
+      "next": "L13_S02_N031",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S02_N031",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "哦？那依你这位聪明绝顶的偷听者来看，真底片现在在哪儿？又为什么会在伦敦搅出这么大的动静？",
+      "next": "L13_S02_N032",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_seductive"
+    },
+    {
+      "id": "L13_S02_N032",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "真底片肯定还在您自己手里捏得死死的。否则您今晚不会稳如泰山地在台上唱完《茶花女》，更不会在这条没锁门的暗廊里悠闲地看我出丑。",
+      "next": "L13_S02_N032A",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L13_S02_N032A",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "《茶花女》里的薇奥列塔最后死在了病床上，可现实里的艾琳·艾德勒从不替任何男人流血。大公阁下想体面地迎娶北欧公主，又舍不得放下王室的傲慢来跟我平等谈条件，结果招来一群苍蝇围着腐肉乱转。",
+      "next": "L13_S02_N032B",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L13_S02_N032B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "话虽如此，艾德勒小姐，苍蝇多了也能遮住眼睛。七号包厢里那个玩弄素数编号的神秘掮客，显然不满足于只赚波西米亚人的汇票——他把这束印着 P-163 的黑玫瑰摆到您门外，本身就是在告诉您，他摸得到您的化妆间。",
+      "next": "L13_S02_N032C",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S02_N032C",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "所以你是在好心提醒我小心背后？别演得像个绅士护花使者了，先生。你这种从伦敦阴沟里爬出来的人，每多说一句好话，心里都在盘算着从我口袋里撬走多少好处。",
+      "next": "L13_S02_N032D",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L13_S02_N032D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "当然是为了好处。正因为我们都不信什么王室荣誉和廉价情爱，只信手里实打实的筹码，所以您才没有在第一秒钟喊剧院保安把我拖出去，不是吗？",
+      "next": "L13_S02_N032E",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S02_N032E",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "你知道我为什么最讨厌伦敦的贵族绅士吗，先生？他们一边在包厢里装模作样地鼓掌，一边在暗地里雇人撬我的首饰盒、偷我的信件，偏偏嘴上还非要挂着什么“绅士荣誉”和“女士体面”。",
+      "next": "L13_S02_N032F",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L13_S02_N032F",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "所以艾德勒小姐才宁愿在后台暗廊里跟我这种连大衣都是二手翻新的无赖浪费口舌？因为我眼底的贪婪摆在明面上，反倒比那些戴着白手套的伯爵诚实得多。",
+      "next": "L13_S02_N032G",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S02_N032G",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "诚实的饿狼依然是狼，随时可能反咬一口。我留在门外跟你说了这么多废话，只因为我想确认一件事——你究竟是来替人传话的棋子，还是想自己坐上牌桌的野赌徒？",
+      "next": "L13_S02_N032H",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L13_S02_N032H",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "替人传话只能赚几个先令的跑腿费，连河岸街一顶新礼帽都买不起。既然今晚皇家歌剧院的牌桌上摆着波西米亚王室的命门，我为什么不能替自己分一杯羹？",
+      "next": "L13_S02_N032I",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L13_S02_N032I",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "好大的胃口，小先生。只可惜，在科文特花园这张牌桌上，光凭一副不怕死的穷光蛋胃口，可是连底注都押不起的。",
+      "next": "L13_S02_N033",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_seductive"
+    },
+    {
+      "id": "L13_S02_N033",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "算你还有点脑子，没白长那双贼溜溜的眼睛。可惜，光凭猜中人尽皆知的皮毛，还不够换取你在我门外站满五分钟的资格。",
+      "next": "L13_S02_N034",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L13_S02_N034",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "实话告诉我吧，先生。你手里的卡片和你的胆量，到底是谁给的？如果你背后既没有苏格兰场的大人物，也没有贝克街那位最近名声大噪的女侦探……那你现在最好自己滚出后台，免得待会儿被波西米亚人当成替罪羊拧断脖子。",
+      "next": "L13_S02_N035",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L13_S02_N035",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她直接点出了苏格兰场和贝克街的女侦探！她在逼我亮出真正够分量的底牌，决定是把我当成一枚可用的脏棋子，还是立刻扫地出门。",
+      "next": "L13_S02_C2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L13_S02_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳·艾德勒已经把话挑明，正在权衡你的利用价值。想要在这位危险棋手的牌桌上拿到入场券，你决定亮出哪张底牌？",
+      "next": "",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "亮出怀里那张带有 P-157 / P-163 编号的七号包厢素数回执，点破苏格兰场内部有人正和神秘掮客暗中勾连。",
+          "next": "L13_S02_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "顺水推舟狐假虎威，隐晦点破贝克街那位侦探的脾性弱点，暗示自己掌握着能替她截断追查的暗门。",
+          "next": "L13_S02_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S02_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手抽出七号包厢素数回执，将背面并排的 P-157 与 P-163 编号贴在花篮卡片旁亮到她眼前。",
+      "next": "L13_S02_C2_A2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S02_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "艾德勒小姐，您以为七号包厢的掮客只是个贪财的江湖骗子？那您大概还不知道，这张连号回执，是昨夜从苏格兰场重案组警长的私密书房密档里流出来的。",
+      "next": "L13_S02_C2_A3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L13_S02_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "换句话说，有人正借着警界暗网和波西米亚使团做双面买卖。您手里握着底片固然高明，可如果连伦敦警方的搜查令都被人暗中标了价，您这出戏还能唱得这么安稳吗？",
+      "next": "L13_S02_C2_A4",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S02_C2_A4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳琥珀色的瞳孔极轻微地收缩了一瞬，目光在两张同源的素数铅印之间停留了足足两秒。",
+      "next": "L13_S02_C2_A5",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "L13_S02_C2_A5",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "……雷斯垂德那个蠢警长的密档里，竟然藏着 P-157 的连号回执？有意思。你这只不起眼的伦敦耗子，手脚倒是伸得比我想象的还要长、还要脏。",
+      "next": "L13_S02_M2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L13_S02_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "艾德勒小姐既然已经打听过贝克街那位小姐的名号，就该知道——波西米亚大公的蠢随从办不成的事，早晚会花重金请那位怪胎侦探出山。",
+      "next": "L13_S02_C2_B2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S02_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "而全伦敦没有几个人比我更清楚，贝克街二二一B的烟雾里藏着什么脾性、什么时候会犯错。波西米亚人只会挥舞支票和手杖，我却能帮您在她出牌前，先看一眼她的底牌。",
+      "next": "L13_S02_C2_B3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L13_S02_C2_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳轻挑起一道精致的眉峰，审视我的目光里多了几分冷冽而危险的兴味。",
+      "next": "L13_S02_C2_B4",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "L13_S02_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "哈，敢把主意打到贝克街那位头上的小人物，我来伦敦两个月还头一回见。吹牛也好，真有门路也罢，你身上这股为了往上爬什么都敢卖的臭味，倒确实不像个正经侦探的跟班。",
+      "next": "L13_S02_M2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "L13_S02_M2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我不需要您现在就信任我，艾德勒小姐。在伦敦讨生活，大家只认筹码和利害——而且听外头的动静，留给您考虑的时间似乎不多了。",
+      "next": "L13_S02_N036",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S02_N036",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "晚上八点五十五分，后台走廊尽头骤然响起急促沉重的硬底皮靴脚步声，夹杂着压低嗓音的德语斥责。",
+      "next": "L13_S02_SFX03",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S02_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "哒、哒、哒——两双马靴大步逼近拐角，伴随着杂役慌乱的拦阻声。",
+      "next": "L13_S02_N037",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S02_N037",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "波西米亚随从甲",
+      "text": "（走廊拐角外逼近的德语口音）滚开！告诉你们经理，我们要立刻核对送到艾德勒小姐门外那束黑玫瑰的卡片！刚才那个右手拿回执的英国小杂种是不是溜进这里了？",
+      "next": "L13_S02_N038",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S02_N038",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "波西米亚随从乙",
+      "text": "（越来越近的脚步声）就在前面那间挂铜牌的化妆间！快，别让他把带编号的卡片带走！",
+      "next": "L13_S02_N039",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S02_N039",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "走廊另一端是死胡同，我这只残废左手绝无可能硬拼两个壮汉。我稳住呼吸，目光死死锁住眼前这位歌剧名伶。",
+      "next": "L13_S02_N040",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L13_S02_N040",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "叫保安把我交出去，还是把我拉进暗局？这是艾琳·艾德勒亮出真正棋手面目的瞬间。",
+      "next": "L13_S02_N041",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S02_N041",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳·艾德勒眼波微转，非但没有叫来保安把我轰出去，反而用戴着丝绸长手套的指尖，从我右手轻轻挑起那张带素数印记的花篮卡片，侧身让开化妆间半掩的丝绒门帘。",
+      "next": "L13_S02_N043",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_seductive"
+    },
+    {
+      "id": "L13_S02_N043",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "既然这位连手套都不敢摘的‘体面先生’对我的花篮这么感兴趣——不如进屋坐五分钟，告诉我，你是波西米亚大公派来的蠢狗，还是贝克街那位怪胎小姐派来的新尾巴？",
+      "next": "",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院后台暗红廊道及艾琳化妆间门外",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_seductive"
+    }
+  ]
+}

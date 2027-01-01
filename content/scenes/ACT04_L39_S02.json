@@ -1,0 +1,1751 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT04_L39_S02",
+  "volume_id": "ACT04_LOOP39",
+  "title": "静默铁锁：第欧根尼俱乐部的冻结令",
+  "source_file": "loop_39_v2_fixed.json",
+  "source_drive_id": "1rhsB0q1kjhOmQDb6X6C_ABdi8kTaSjoZ",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L39_S02_N001",
+  "default_background": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+  "prev_scene": "ACT04_L39_S01",
+  "next_scene": "ACT04_L39_S03",
+  "historical_date": "1881年12月17日（星期六）13:30–15:10",
+  "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+  "bgm_id": "bgm_mycroft_diogenes_silence",
+  "tooltips": [
+    {
+      "term": "第欧根尼俱乐部",
+      "category": "权谋禁地",
+      "protagonist_note": "位于帕尔迈尔大街，大厅严禁交谈，仅二楼宾客室允许说话。迈克罗夫特·福尔摩斯常年坐镇于此，暗中调度白厅与帝国耳目。"
+    },
+    {
+      "term": "紧急冻结令",
+      "category": "政界铁锁",
+      "protagonist_note": "由白厅与财政部于12月17日15:00前签发，直接查封法兰克福票号在伦敦的全部代理账户及两位议会委员名下的离岸托管金库。"
+    },
+    {
+      "term": "纸角焦油泥渍",
+      "category": "危险破绽",
+      "protagonist_note": "总账边缘沾上的微弱河雾泥点，来自12月16日夜泰晤士河四号仓库枪战现场，被迈克罗夫特敏锐识破。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L39_S02_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十二月十七日星期六下午一点半，帕尔迈尔大街笼罩在铅灰色的煤雾中，街角报童正嘶哑地甩卖刚出炉的《泰晤士报》午间特刊。",
+      "next": "L39_S02_SFX01",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S02_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "号外！报业董事非法贴现丑闻！两家关联票号当场停兑！刺耳的叫卖声撞在俱乐部高耸的石柱上。",
+      "next": "L39_S02_N002",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S02_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我在第欧根尼俱乐部沉重的黄铜大门前停步，裸露的右手顺势扶正黑色丝绸高礼帽，嘴角极轻地牵动了一下。",
+      "next": "L39_S02_N003",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L39_S02_N003",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "艾琳的手腕比我想的更毒。十一点不到，挤兑潮就已经堵死了交易所街口；十二点半特刊落地，金融城彻底炸开了锅。",
+      "next": "L39_S02_N004",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L39_S02_N004",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "但闹剧只能让票号停兑三天，想彻底掐死朱迪丝·莫里亚蒂的伦敦血脉，必须逼白厅和财政部亲自落下铁锁。",
+      "next": "L39_S02_N005",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L39_S02_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "跨入肃静大厅门廊前，我严格守着规矩，单用裸露的右手摘下黑色丝绸高礼帽，稳稳交到门旁侍者手中寄存。",
+      "next": "L39_S02_N006",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S02_N006",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "俱乐部侍者",
+      "text": "先生，大厅内严禁交谈。请随我上二楼宾客室，主人已在等候您。",
+      "next": "L39_S02_SFX02",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S02_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "厚重的深红地毯吞没了所有脚步声，壁炉里的焦炭偶尔爆出一星微弱的脆响。",
+      "next": "L39_S02_N007",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S02_N007",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "二楼宾客室是这座孤僻俱乐部里唯一允许开口的地方。窗外浓雾压得极低，壁灯在胡桃木护墙板上投下沉静的暖影。",
+      "next": "L39_S02_N008",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S02_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特·福尔摩斯早已安坐在宽大的皮扶手椅里，灰色马甲浆得一丝不苟，怀表金链垂在胸前，正用指尖轻叠着一份《泰晤士报》午间特刊。",
+      "next": "L39_S02_N009",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L39_S02_N009",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "一点三十四分。克劳先生，您不仅带来了很吵闹的午间新闻，还打扰了我本来可以安静读完财政季报的星期六下午。",
+      "next": "L39_S02_N010",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L39_S02_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我在他对面的矮扶手椅前站定，等他微微抬手示意，才规矩地坐下，把戴着磨损黑皮手套的废手静静贴在膝头。",
+      "next": "L39_S02_N011",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S02_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯先生，正因为怕打扰您的清静，我才特意赶在伦敦金融城那把火烧到白厅窗台前，先把灭火的钥匙送来。",
+      "next": "L39_S02_N012",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S02_N012",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "灭火？外头那三家报社的董事此刻恐怕正忙着互咬，交易所两家关联票号已经拉下了铁闸。您管这叫灭火？",
+      "next": "L39_S02_N012B",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L39_S02_N012B",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "短短三个小时里，伦敦城最体面的贵妇沙龙、最权威的报社排字房、还有最胆小的票据经纪人，竟然全都跳起了同一支舞。",
+      "next": "L39_S02_N013",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L39_S02_N013",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "票号停兑只是皮肉伤。如果下周一开市前，议会下院财政委员会里那两位大人还坐在椅子上，火就会烧到内阁的账本上。",
+      "next": "L39_S02_N013B",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S02_N013B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "法兰克福的代理电报只要赶在周一早上九点前发出，那笔贴息黑钱就会悄无声息地化整为零，白厅连渣子都抓不着。",
+      "next": "L39_S02_N014",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S02_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特搭在扶手上的手指没有动，眼皮却缓缓抬起，那双与夏洛蒂如出一辙的灰眸里骤然渗出一层深不见底的寒意。",
+      "next": "L39_S02_N015",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_N015",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "克劳先生，议会委员会不是你用来兜售街头小道消息的菜市场。没有实据的指控，会让你在天黑之前就住进老贝利街的地下室。",
+      "next": "L39_S02_N016",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_N016",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "来了。他果然不是那种听见风声就会慌张的政客，他先要用帝国的威严把我的胆子称一称。",
+      "next": "L39_S02_C1",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S02_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特冷冷盯着我，像在审视一只擅自闯入书房的灰鼠。我该如何切入并呈上那份完整清算链条：",
+      "next": "",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "低眉顺眼地赔笑，单用裸露右手呈上清算链条，称自己只是个怕金融崩盘丢掉饭碗的小人物。",
+          "next": "L39_S02_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "不卑不亢地直视他，直言英格兰银行清算司最多三天就会查到这里，不如由他亲手收网保住帝国体面。",
+          "next": "L39_S02_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "压低声音点破这两位委员经手的正是海外铁路债券暗账，一旦大陆报社抢先曝光，首相也保不住脸面。",
+          "next": "L39_S02_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S02_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我微缩肩膀，单用裸露的右手从内袋抽出第三只火漆信封，恭敬地放在矮几边缘。",
+      "next": "L39_S02_C1_A2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L39_S02_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我哪敢跟大人物讨价还价。我只是碰巧捡到了账页，怕下周一全城挤兑连我那点微薄积蓄也赔进去，才求您出手镇住局面。",
+      "next": "L39_S02_C1_A3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S02_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "一个担心微薄积蓄的绅士，居然先给《泰晤士报》递了刀？你的谦虚倒是越来越敷衍了。",
+      "next": "L39_S02_C1_A4",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L39_S02_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小人物总得先闹出点动静，才能确定这封信送到您桌上时不会被秘书当成疯子的涂鸦。",
+      "next": "L39_S02_C1_A5",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L39_S02_C1_A5",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "算你识相。把信推过来吧，若是假货，你应该知道怎么走出这扇门。",
+      "next": "L39_S02_M1",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我稳稳抬眼迎上他灰冷的目光，单用裸露的右手将火漆信封推过桌面正中。",
+      "next": "L39_S02_C1_B2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S02_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "英格兰银行清算司的匿名信已在路上了。与其三天后让下院在全世界面前丢尽体面，不如今天下午三点前，由您亲自落锁。",
+      "next": "L39_S02_C1_B3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S02_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "你竟然敢给我定下时间表？克劳先生，你的胆量确实比去年冬天肥了不少。",
+      "next": "L39_S02_C1_B4",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "定下时间表的不是我，是交易所的收盘钟和大陆的电报线。我只是个顺路报时的人。",
+      "next": "L39_S02_C1_B5",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S02_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "好一个顺路报时的人。希望里面的数字，配得上你这份傲慢。",
+      "next": "L39_S02_M1",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L39_S02_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我身子微向前倾，声音压到刚好只够两人听清，裸露右手将那份清算链条稳稳搁在《泰晤士报》折角旁。",
+      "next": "L39_S02_C1_C2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S02_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这两位委员经手的离岸暗账，挂着海外铁路债券的名目。若是让巴黎和柏林的报纸先捅出来，丢脸的可不止金融城。",
+      "next": "L39_S02_C1_C3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S02_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "闭嘴。你还不够资格在这里替首相衡量体面。",
+      "next": "L39_S02_C1_C4",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_angry"
+    },
+    {
+      "id": "L39_S02_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我当然不够资格。所以我才把这份脏东西原封不动地交给唯一够资格处理它的人。",
+      "next": "L39_S02_C1_C5",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S02_C1_C5",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "东西放在这里，我看完自然有定夺。",
+      "next": "L39_S02_M1",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特缓缓拆开火漆，抽出那几页密密麻麻写满编号与转汇路径的纸张，灰眸在纸行间飞快扫动，连呼吸都轻得几乎听不见。",
+      "next": "L39_S02_N017",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L39_S02_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "壁炉炭火微响。不过四十秒，他已经将两页涉及法兰克福票号、离岸暗桩与两位议会委员的清算链条彻底读完。",
+      "next": "L39_S02_N018",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S02_N018",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "六组交叉汇兑码，三条经由鹿特丹转手的空壳提单，还有财政部去年秋天批出的铁路担保贴息编号……确实严丝合缝。",
+      "next": "L39_S02_N018B",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L39_S02_N018B",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "难怪莫里亚蒂在伦敦的每一次暗手都比苏格兰场快上半步。原来这两位坐在委员会里的先生，一直都在用国库的信用替她洗钱。",
+      "next": "L39_S02_N018C",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_N018C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这两位委员平时从不亲自经手现金，只靠担保贴息和远期汇票替法兰克福票号背书。哪怕东窗事发，他们原本也打算推给账房会计。",
+      "next": "L39_S02_N018D",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S02_N018D",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "所以你特意把鹿特丹那三条空壳提单的船名和签字日期也一并抄在背面，直接堵死了他们推卸责任的退路？",
+      "next": "L39_S02_N018E",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L39_S02_N018E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我只是个记性不错的穷书生。既然要请大人物出手，总不能递上一张连我自己都说不清的烂纸片。",
+      "next": "L39_S02_N018F",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S02_N018F",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "你对伦敦金融城的清算规则比财政部一半的年轻秘书都熟。说起来，今天上午伦敦西区那场贵妇茶会上的传言，也是出自你的手笔吧？",
+      "next": "L39_S02_N018G",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_N018G",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯先生，歌剧院里的茶水向来热得很，贵妇们爱聊什么，可不是我一个外人能插上嘴的。",
+      "next": "L39_S02_N019",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S02_N019",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "这些编号不是街边报贩能伪造出来的。我很好奇，克劳先生——纸角这抹带着煤焦味的河泥水渍，是从哪儿沾上的？",
+      "next": "L39_S02_N020",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_N020",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "糟了。伊芙琳死前那一阵河雾里的焦油泥点，终究还是没能逃过这双像显微镜一样的眼睛。",
+      "next": "L39_S02_N021",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S02_N021",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特指尖轻轻捻起纸张左下角，目光凉薄地钉回我的脸孔。",
+      "next": "L39_S02_N022",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L39_S02_N022",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "昨晚泰晤士河四号仓库刚发生过枪战，苏格兰场连尸体的来历都还在核对。而今天上午，这本总账里的核心编号就躺在了我的茶几上。",
+      "next": "L39_S02_N023",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L39_S02_N023",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "告诉我，你只是个运气好得离谱的拾荒者，还是昨晚那个把火柴扔进油桶里的人？",
+      "next": "L39_S02_C2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特一眼看穿纸角河泥的来历，空气冷得几乎结霜。我该如何既脱身嫌疑，又逼他立刻签发紧急冻结令：",
+      "next": "",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "顺势承认纸是从泰晤士河暗线买来的，却死死咬定自己绝未踏进四号仓库半步，反催他抓紧三点前的止损窗口。",
+          "next": "L39_S02_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 5
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷冷提醒他，莫里亚蒂的外围钱袋子若在今天下午漏网，追查昨晚是谁开的枪还有什么意义？",
+          "next": "L39_S02_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 7
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "坦率摊开裸露的右手，说我的左手是废的，连扣扳机的力气都没有，昨晚那位枪法如神的凶手可不姓克劳。",
+          "next": "L39_S02_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S02_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我的钱袋子不算干净，肯花大价钱向河边讨生活的人买东西。至于四号仓库死了谁，苏格兰场比我更清楚。",
+      "next": "L39_S02_C2_A2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S02_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "现在离银行收盘只剩一个半小时了。您要是想查那个卖纸给我的船夫，我随时可以写下他的绰号，但请先保住国库。",
+      "next": "L39_S02_C2_A3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S02_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "滑不留手的说辞。一个连船夫都找得准的人，偏偏不敢报出自己的真账本？",
+      "next": "L39_S02_C2_A4",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我从来没说自己干净，福尔摩斯先生。我只是站在帝国体面这一边的脏人罢了。",
+      "next": "L39_S02_C2_A5",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S02_C2_A5",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "也罢，眼下确实不是审讯中介的时候。",
+      "next": "L39_S02_M2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L39_S02_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯先生，昨晚开枪的是莫里亚蒂自己的猎犬。您要是想把力气花在追问纸角的水渍上，等下午三点钟一过，那笔暗账就会流回大陆。",
+      "next": "L39_S02_C2_B2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S02_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "你倒是懂得怎么拿捏轻重。换作别人，在我面前敢这么说话，这会儿已经被请出帕尔迈尔大街了。",
+      "next": "L39_S02_C2_B3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L39_S02_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "因为别人手里没有这六组交叉汇兑码，也没有办法让查尔斯街在今天下午彻底变成一座孤岛。",
+      "next": "L39_S02_C2_B4",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S02_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "可惜，这并不能抵消你身上越来越重的血腥味。",
+      "next": "L39_S02_M2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我坦然摊开裸露的右手掌心，目光极轻地扫过自己膝上那只黑皮手套包裹的残废左手。",
+      "next": "L39_S02_C2_C2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S02_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "昨晚四号仓库里有人一枪毙命。您看看我这副模样，像是能和那位上校在黑雾里拼枪法的人吗？我只负责捡他们漏出来的账本。",
+      "next": "L39_S02_C2_C3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S02_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "一八七九年冬天白教堂留下的旧伤，确实让你握不住长枪。可有些最致命的凶手，从来不需要自己扣动扳机。",
+      "next": "L39_S02_C2_C4",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "如果您把递刀和握枪算作同一桩罪，那今天下午签发冻结令的部门，恐怕也要一起领罪了。",
+      "next": "L39_S02_C2_C5",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S02_C2_C5",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "伶牙俐齿。你很清楚这一点，克劳先生。",
+      "next": "L39_S02_M2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_M2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "短暂的沉默压过宾客室。迈克罗夫特缓缓起身，走到靠墙的写字台前，提笔在一张厚重的奶油色公文纸上飞快写下几行密文。",
+      "next": "L39_S02_SFX03",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L39_S02_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "鹅毛笔尖在硬纸上发出利落而冰冷的刮擦声，紧接着是铜铃被轻摇一下的清脆余音。",
+      "next": "L39_S02_N024",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S02_N024",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门外静默走入一名身穿深蓝大衣的海军部信使，接过密封公文后躬身退下，脚步很快融进楼道地毯。",
+      "next": "L39_S02_N025",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S02_N025",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "白厅与财政部会在三点前签发紧急冻结令。法兰克福票号在伦敦的全部代理账户、以及那两位委员名下的托管金库，今晚之前都会被贴上封条。",
+      "next": "L39_S02_N025B",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L39_S02_N025B",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "至于鹿特丹那三条空壳提单，海关今晚会同步扣船查验。从现在起，她想再从泰晤士河调出一枚金币，都得先问过海军部的炮口。",
+      "next": "L39_S02_N026",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L39_S02_N026",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "成了。不用我自己沾一滴官署的脏水，大英帝国的铁拳已经替我把朱迪丝·莫里亚蒂的外围钱袋子捏得粉碎。",
+      "next": "L39_S02_N027",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S02_N027",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您的效率令人敬佩。从明天起，查尔斯街那位女士在伦敦城里，连一张干净的汇票都开不出来了。",
+      "next": "L39_S02_N028",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S02_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "墙上的座钟刚走过两点五十五分。门外再度响起极轻的叩门声，信使递入一只压着火漆小印的回执便笺。",
+      "next": "L39_S02_N029",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_N029",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "紧急冻结令与暗网资金查封令刚刚同时签发完毕，两分钟内就会送达英格兰银行和伦敦警察厅。",
+      "next": "L39_S02_N029B",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_N029B",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "财政大臣甚至连午茶都没喝完，就在红印旁签下了自己的名字。你可以放心了，这场伦敦金融城的围剿已经尘埃落定。",
+      "next": "L39_S02_N029C",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L39_S02_N029C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "两位议会委员今晚就会接到停职问询的密函吧？这样一来，下周一开市前也不会有人敢替法兰克福票号作保了。",
+      "next": "L39_S02_N029D",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S02_N029D",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "不止停职。周一上午，财政部会宣布重组铁路担保审核委员会，他们连走进下院议事厅的机会都不会再有。",
+      "next": "L39_S02_N029E",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_N029E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "干脆利落。帝国的机器一旦转起来，确实比暗巷里的短刀好用得多。",
+      "next": "L39_S02_N030",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S02_N030",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那么，伦敦城终于可以安稳度过这个周末了。我也该告辞，不耽误您继续看季报。",
+      "next": "L39_S02_N031",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L39_S02_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我刚要起身，迈克罗夫特却没有立刻道别。他缓步走到高耸的窗前，隔着泛黄的玻璃望向梅菲尔区方向被浓雾吞噬的屋脊。",
+      "next": "L39_S02_N032",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_N032",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "克劳先生，你刚才说，她是孤立无援了。但我必须提醒你一句——你把她的棋盘扫得太干净了。",
+      "next": "L39_S02_N033",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_N033",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我的脊背轻轻一僵，垂在膝边的右手缓缓收拢了一寸。",
+      "next": "L39_S02_N034",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S02_N034",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "报社没了，票号停了，连议会里替她遮雨的伞都被你借我的手撕烂了。一个再也没有退路的女人，你猜她接下来会做什么？",
+      "next": "L39_S02_N035",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_N035",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "困兽只会带着我妹妹一起跳进深渊。",
+      "next": "L39_S02_N035B",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_angry"
+    },
+    {
+      "id": "L39_S02_N035B",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "当朱迪丝·莫里亚蒂再也找不到可以收买的工具和可以牺牲的替罪羊时，她唯一剩下的对手，就只有贝克街221B里的夏洛蒂。",
+      "next": "L39_S02_N035C",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_N035C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯先生，您高估了那位女皇的疯狂，也低估了她对自己生命算式的执念。只要她还以为自己手里有筹码，就不会轻易掀桌子。",
+      "next": "L39_S02_N035D",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S02_N035D",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "那你最好祈祷她永远找不到你藏在桌底下的那只手。否则一旦她察觉有人一直在背后篡改她的棋局，整个伦敦都会跟着陪葬。",
+      "next": "L39_S02_N035E",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L39_S02_N035E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "如果她真要拉着整座伦敦陪葬，那白厅应该庆幸今天下午三点前是我来敲您的门，而不是莫兰上校拎着枪来敲下院的门。",
+      "next": "L39_S02_N035F",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S02_N035F",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "不要跟我讨价还价，克劳先生。今天这笔交易到此为止，至于你欠我的那份真相，我们迟早会在更安静的地方重新清算。",
+      "next": "L39_S02_N036",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L39_S02_N036",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "原来他真正介意的，从来不是什么金融城体面，也不是什么议会丑闻，而是贝克街221B里的夏洛蒂。",
+      "next": "L39_S02_N037",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L39_S02_N037",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯先生，令妹向来聪明绝顶。只要有人在深渊边缘多拉一把，她未必会跟着摔下去。",
+      "next": "L39_S02_N038",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S02_N038",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "但愿拉一把的那只手，不会先在背后推她一掌。我会一直看着你，克劳先生——比苏格兰场看得更近。",
+      "next": "L39_S02_N039",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L39_S02_N039",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "能被帝国的眼睛惦记，是我的荣幸。下午愉快，福尔摩斯先生。",
+      "next": "L39_S02_N040",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L39_S02_N040",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "走出二楼宾客室，俱乐部大厅依旧死寂如墓。三点十分，壁钟闷响了一声。",
+      "next": "L39_S02_N041",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S02_N041",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "穿过门廊前，我单用裸露的右手从侍者托盘中取回黑色丝绸高礼帽，在跨出铜门的一瞬重新稳稳戴在头上。",
+      "next": "L39_S02_SFX04",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L39_S02_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "帕尔迈尔大街的冷雾迎面扑来，街角卖报的喧嚣比上午更疯了几分。",
+      "next": "L39_S02_N042",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L39_S02_N042",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我站在台阶旁，单用裸露的右手掏出怀表看了一眼——三点十分，距离傍晚五点半，还剩两小时二十分钟。",
+      "next": "L39_S02_N043",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L39_S02_N043",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "外围党羽死光了，报社反目了，票号停兑了，连皇家的冻结令都盖上了火漆。朱迪丝·莫里亚蒂，你现在真成了座孤岛。",
+      "next": "L39_S02_N044",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L39_S02_N044",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "下午五点半，查尔斯街那座公馆见。我倒要亲眼看看，失去所有羽翼的女皇，还剩多少冷静。",
+      "next": "L39_S02_N045",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L39_S02_N045",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "冬日的暮色正提前吞没帕尔迈尔大街的灯影，伦敦金融城的钟声沉闷滚过雾海，一场彻底孤立女皇的围猎已经收紧了最后一寸绞索。",
+      "next": "",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "帕尔迈尔大街门外（室外戴帽：我gentleman_tophat）→第欧根尼俱乐部二楼宾客室（入廊前显式摘帽交侍者：我hatless_dark，迈克罗夫特club_gentleman）→俱乐部大门外（15:10离馆取回重戴gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

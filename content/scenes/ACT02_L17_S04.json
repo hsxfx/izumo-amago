@@ -1,0 +1,1399 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT02_L17_S04",
+  "volume_id": "ACT02_LOOP17",
+  "title": "贝克街街角与华生诊室：察觉异样的女医生",
+  "source_file": "loop_17_v2_fixed.json",
+  "source_drive_id": "1u6GwNa6TjQTsxovtCIpTpz-YZZwZkLgo",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L17_S04_N001",
+  "default_background": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+  "prev_scene": "ACT02_L17_S03",
+  "next_scene": "ACT02_L17_S05",
+  "historical_date": "1881年11月29日 14:15–15:40",
+  "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+  "bgm_id": "bgm_clinic_suspicion_rain",
+  "tooltips": [
+    {
+      "term": "溴化钾安神水",
+      "category": "道具伪装",
+      "protagonist_note": "明面上干干净净的合法镇静剂，专拿来堵华生医生的嘴；真正攥住夏洛蒂神经的，还是口袋里那把木匣钥匙。"
+    },
+    {
+      "term": "阿富汗退伍军医求助便签",
+      "category": "关键伏笔",
+      "protagonist_note": "落款爱德华·哈里森，老伦敦桥南岸黑锚巷九号诊所，涉及海运吗啡账目失窃。这位战壕救命恩人，就是将来撬开华生医德防线的绝佳死穴。"
+    },
+    {
+      "term": "被推回来的黄铜钥匙",
+      "category": "道德侵蚀",
+      "protagonist_note": "当正直的医者因为愧疚与分身乏术，把毒药钥匙重新推回我手里时，她就已经默许了自己成为共犯。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L17_S04_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十一月二十九日午后两点一刻，湿冷冬雾笼罩着贝克街转角。煤烟混着细雨落在石板路上。",
+      "next": "L17_S04_N002",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L17_S04_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我戴着黑色丝绸高礼帽，右手拎着药房刚配的安神合剂，残废左手插在大衣口袋里避寒。",
+      "next": "L17_S04_SFX01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L17_S04_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "急促靴跟声自221B楼梯间追出，踩碎门廊下的积水。",
+      "next": "L17_S04_N003",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L17_S04_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生戴着深绿圆帽，紧攥褐色出诊箱，快步在街角拐弯处截住了我的去路。",
+      "next": "L17_S04_N004",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L17_S04_N004",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生，请留步。我刚从医院轮班回来，顺路去前头那间临时诊室整理病历——正好有几句话，想单独问问你。",
+      "next": "L17_S04_N005",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L17_S04_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生？这雨越下越凉，您脸色发白得很。若是问福尔摩斯小姐的午饭，哈德森太太刚端上去半碗热燕麦粥。",
+      "next": "L17_S04_N006",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L17_S04_N006",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我刚才回221B换大衣时已经见过夏洛蒂了。正因为见过了，我才一定要跟你谈谈。大街上耳目杂，跟我进诊室说。",
+      "next": "L17_S04_N007",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L17_S04_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "既然华生医生开口，我自然奉陪。正好我也有些关于她昨晚睡眠状况的杂事，想请教专业大夫。",
+      "next": "L17_S04_N008",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L17_S04_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "穿过湿煤味弥漫的窄巷，我们推开挂着黄铜铭牌的临时诊室木门。屋内飘着石炭酸与干草药味。",
+      "next": "L17_S04_SFX02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L17_S04_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "木门咔哒合拢，将寒雨与街市喧嚣尽数隔绝在外。",
+      "next": "L17_S04_N009",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L17_S04_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "进屋一瞬，我右手摘下黑色高礼帽挂在门边衣帽架；华生也摘下深绿圆帽放在诊疗台角，转身反手插上门闩。",
+      "next": "L17_S04_N010",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S04_N010",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "好了，这里没有外人。克劳先生，请你老实告诉我——昨天傍晚我离开后，你究竟在221B对夏洛蒂说了什么，又给了她什么药？",
+      "next": "L17_S04_N011",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L17_S04_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生这话问得真像苏格兰场审犯人。我什么也没说，只是替她生了炉火，煮了一壶洋甘菊草茶，劝她睡了六个钟头。",
+      "next": "L17_S04_N012",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S04_N012",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "洋甘菊草茶？我当过军医，在阿富汗野战医院见过上百个深度依赖镇痛剂与烟土的伤兵！夏洛蒂今天的状态根本不对劲！",
+      "next": "L17_S04_N013",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L17_S04_N013",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "昨天上午她还因为托马斯·芬奇的死狂躁得差点砸碎壁炉，连我收走针筒她都要翻脸。可今天中午我进客厅，她竟然安静得瘆人。",
+      "next": "L17_S04_N014",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L17_S04_N014",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我伸手想搭她的脉搏，她头都没抬，只冷冰冰地告诉我——‘克劳昨晚已经把药量和作息分好了，琼，你不用操心’！",
+      "next": "L17_S04_N015",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L17_S04_N015",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "她连亲哥哥迈克罗夫特的话都从来当耳旁风，怎么会一夜之间变得如此诡异地顺从你？你是不是偷偷喂了她东区黑市的高浓度烟土？",
+      "next": "L17_S04_N016",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L17_S04_N016",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "女医生急得声音都发紧了。她表面在担心夏洛蒂的身体，骨子里更怕自己这个挚友正被我悄悄取代。",
+      "next": "L17_S04_N017",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L17_S04_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手从大衣口袋取出褐色小玻璃瓶，轻轻放在诊疗台中央。",
+      "next": "L17_S04_N018",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S04_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生是行家，大可拔塞闻闻。这是贝克街老药房开的普通溴化钾安神水，一滴鸦片酊都没掺。",
+      "next": "L17_S04_N019",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S04_N019",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "这瓶确实只是安神水……可你藏在袖子底下的东西呢？夏洛蒂瞳孔缩得比常人略紧，指尖微颤却神情麻木，她昨晚绝对碰过微量烟土！",
+      "next": "L17_S04_C1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L17_S04_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生凭军医本能一眼看穿夏洛蒂昨晚碰过微量烟土，正步步逼近真相。你决定如何反客为主，往她的愧疚感里扎进毒针：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "直接坦白并反将一军：没错，是我替她分了一撮底量，免得她昨晚发疯撞墙——毕竟是您把她独自丢在冷屋里的。",
+          "next": "L17_S04_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "直刺挚友盲区：她不是顺从我，她是怕见您——您越拿干净的道德去救她，她越觉得自己害死芬奇的手洗不白。",
+          "next": "L17_S04_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "以退为进亮出木匣钥匙试探：我只是替您兜住她失控的后果；若医生信不过我，钥匙归您，今晚请您自己去守着。",
+          "next": "L17_S04_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L17_S04_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您真是位好大夫，一眼就看出来了。没错，昨晚我从边桌那只胡桃木匣里，只分了指甲盖那么一点烟土给她。",
+      "next": "L17_S04_C1_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S04_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您知道我推门进去时她什么样吗？冷屋里她抖得连茶杯都端不住。华生医生，您昨早拎箱去医院值早班时，可曾想过我是在替您兜住她发疯的后果？",
+      "next": "L17_S04_C1_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S04_C1_A3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生脸色瞬间褪尽血色，握着玻璃药瓶的指节微微发白。",
+      "next": "L17_S04_C1_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L17_S04_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我……当时医院急诊还有两个产妇等着，我以为拿走注射盒她就能冷静下来……我不是故意把她一个人丢在冷屋里的！",
+      "next": "L17_S04_C1_A5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L17_S04_C1_A5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我知道您有苦衷。所以我才替您善后，没让事情闹到不可收拾。",
+      "next": "L17_S04_M10",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S04_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，您真以为区区一撮烟土就能让福尔摩斯小姐听话？她听我的，不是因为药，是因为她现在不敢看您的眼睛。",
+      "next": "L17_S04_C1_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S04_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您昨天拿芬奇的死质问她，又强收她的药，句句都是正义和医德。她现在满脑子都是愧疚，您越清白温柔，她越觉得自己脏得配不上您。",
+      "next": "L17_S04_C1_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S04_C1_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生踉跄退后半步，后腰撞在诊疗台边缘，眼里涌起剧烈的自责与刺痛。",
+      "next": "L17_S04_C1_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L17_S04_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "配不上……我从来没那么想过！我只是太害怕看着她毁掉自己……难道昨天我的话，真的把她逼到绝路上了吗？",
+      "next": "L17_S04_C1_B5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L17_S04_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "她心里苦，又拉不下脸向您求饶，只好先听我这个外人安排几日。",
+      "next": "L17_S04_M10",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S04_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手从马甲暗袋摸出黄铜小钥匙，在指尖轻轻亮出晃了晃。",
+      "next": "L17_S04_C1_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S04_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我只是个左手残废、靠跑腿混口饭吃的小人物。昨晚若不是看她险些失温晕厥，我绝不敢越俎代庖替她控制份量。",
+      "next": "L17_S04_C1_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S04_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您若觉得我居心叵测，这把木匣钥匙现在就物归原主。不过她昨晚刚把剩下半盒交给我保管，您若拿回去硬断药，今晚出事我可担待不起。",
+      "next": "L17_S04_C1_C4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S04_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "她……她自己把木匣交给你的？可如果我硬抢回来，她昨晚好不容易平复的神经恐怕又要崩断……",
+      "next": "L17_S04_C1_C5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L17_S04_C1_C5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "伸出一半的手僵在半空了吧？一旦医者开始默许权宜之计，她的道德堤坝就裂开第一道缝了。",
+      "next": "L17_S04_M10",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L17_S04_M10",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "诊室陷入令人窒息的沉默。雨点敲打磨砂高窗，白瓷药罐泛着灰冷微光。",
+      "next": "L17_S04_M11",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L17_S04_M11",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……就算昨晚真是为了防止急性戒断休克，克劳先生，用烟土安抚神经也无异于饮鸩止渴。我是医生，不能眼睁睁看着她滑进深渊。",
+      "next": "L17_S04_M11a",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L17_S04_M11a",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，您读过那么多医书，难道没读过一句话？快溺死的人，先得给她一口气喘，再去谈怎么教她游回岸边。",
+      "next": "L17_S04_M11b",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S04_M11b",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "可那不是空气，那是毒药！当年在坎大哈野战医院，我亲眼见过多少重伤的年轻士兵，为了止痛一口一口把自己抽成了行尸走肉。",
+      "next": "L17_S04_M11c",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L17_S04_M11c",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐不是寻常伤兵。伤兵痛的是皮肉，她痛的是自己信了一辈子的尺子断了。您硬把尺子和止痛药一块儿抢走，她只会彻底发疯。",
+      "next": "L17_S04_M11d",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S04_M11d",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……你倒像是比我这个同住了快一年的室友，还要摸得透她的脾气。克劳先生，你到底图什么？单凭那点跑腿费，值得你这么费尽心思？",
+      "next": "L17_S04_M11e",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L17_S04_M11e",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我图的东西简单得很，华生医生。我左手废了，在伦敦找不到体面营生，全靠福尔摩斯小姐赏饭吃。她若是垮了，我又得滚回东区讨饭。",
+      "next": "L17_S04_M11f",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S04_M11f",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……听起来倒很像个唯利是图的实诚理由。可我总觉得，你看着夏洛蒂的眼神，绝不只是伙计看东家那么简单。",
+      "next": "L17_S04_M11g",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L17_S04_M11g",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您多虑了。像我这种泥沟里讨生活的小人物，哪敢对贝克街的大侦探生出多余的念头，只盼她早日振作罢了。",
+      "next": "L17_S04_M12",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S04_M12",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我完全同意华生医生的专业判断，所以才只给底量配溴化钾安神水，准备七天减到零。这是那只木匣的黄铜钥匙，我先搁在您诊台上——您若不放心随时可以收回，每次减量我都记在本子上给您过目。",
+      "next": "L17_S04_M13",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S04_M13",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "前提是这七天里，您别再跟她正面顶撞。她现在像一把拉满弦的弓，您拉着东头，我若不顺着西头松一点力，弦就真的断了。",
+      "next": "L17_S04_M14",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S04_M14",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……好吧。可你必须向我保证，每次减量都要记在本子上给我过目。我去倒两杯热水，刚淋了雨，脑子乱得很。",
+      "next": "L17_S04_M15",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L17_S04_M15",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生揉着发胀的眉心转身走向煤油小炉拎水壶，背影单薄疲惫。",
+      "next": "L17_S04_M16",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L17_S04_M16",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "就在她背身的几秒间，我的目光扫过桌角藤编信筐——一封盖着阿富汗退伍军医互助会邮戳、沾着煤灰与碘酒渍的求助便签半露出来。",
+      "next": "L17_S04_M17",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L17_S04_M17",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "折角处露出仓促墨迹：‘坎大哈野战医院旧部……海运吗啡账目失窃……警方下周复核……求琼看在战壕救命之恩拉我一把……爱德华·哈里森’。好一份要命的死穴！",
+      "next": "L17_S04_SFX03",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L17_S04_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "热水注入瓷杯发出咕噜轻响，白雾在煤油炉上方缓缓散开。",
+      "next": "L17_S04_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L17_S04_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生正背身倒水，桌上战地旧友爱德华·哈里森的求助便签半露在信筐边缘。你决定如何不动声色地摸清这份死穴：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "绝不触碰信纸，趁她端水回来时随口闲聊码头药材行严查吗啡账目，试探她的神色反应。",
+          "next": "L17_S04_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "借右手扶正滑落处方簿之机，迅速扫清信脚落款地址（老伦敦桥南岸码头诊所），将其死死刻进脑中。",
+          "next": "L17_S04_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "装作关切问起她阴雨天旧伤是否发痛，顺势引她吐露阿富汗旧部近况，把同情心当作探针。",
+          "next": "L17_S04_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L17_S04_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "说来也巧，我刚才买安神水时听药房掌柜念叨，海关这阵子把泰晤士河南岸的药材仓库盯得极紧，专查海运吗啡的账目。",
+      "next": "L17_S04_C2_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S04_C2_A2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生端水杯的手指猛地一抖，滚烫茶水差点泼在袖口上，她连忙低头掩饰。",
+      "next": "L17_S04_C2_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L17_S04_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……是吗？海关查走私是常事，我这小诊所的药都是正规渠道批的，跟南岸那些码头仓库可扯不上干系。",
+      "next": "L17_S04_C2_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L17_S04_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那自然，您行医向来清白，只是南岸那些小诊所怕要跟着遭殃了。",
+      "next": "L17_S04_C2_A5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S04_C2_A5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "嘴上撇得飞快，可那一瞬的失态早已出卖一切。南岸码头、吗啡账目、战壕恩人——这把刀柄我已经摸清形状了。",
+      "next": "L17_S04_M25",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L17_S04_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "趁她倒水的两秒空当，我右手扶正桌角滑落的处方簿，指尖微拨便看清信纸底端：南岸老伦敦桥下，黑锚巷九号诊所。",
+      "next": "L17_S04_C2_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S04_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "喝口热水暖暖吧，克劳先生。方才我语气重了些，但你必须明白，夏洛蒂是我在这世上最看重的朋友。",
+      "next": "L17_S04_C2_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L17_S04_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我明白。华生医生重情重义，无论是对福尔摩斯小姐，还是对从前共过生死的旧识，想必都是如此。",
+      "next": "L17_S04_C2_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S04_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……旧识总归不能见死不救。行了，不说这些，你的安神水记得按顿让她服下。",
+      "next": "L17_S04_C2_B5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L17_S04_C2_B5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "黑锚巷九号、爱德华·哈里森。等手头风头稳住，我定要亲自去拜访这位火烧眉毛的战地军医。",
+      "next": "L17_S04_M25",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L17_S04_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您刚才抬水壶时左肩似乎不太利索。阴雨天最折磨旧伤，当年在阿富汗战场上一起扛过来的老军医们，如今在雾都讨生活怕都不容易吧？",
+      "next": "L17_S04_C2_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S04_C2_C2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生神色骤然一黯，下意识瞥了眼藤编信筐，伸手将那摞病历单往信封上轻轻压了压。",
+      "next": "L17_S04_C2_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L17_S04_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……是啊，都不容易。有人退伍后连体面的诊所都开不起，只能在码头边接些穷苦杂活，一不小心就会被黑市和债主缠上。",
+      "next": "L17_S04_C2_C4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L17_S04_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "军医救过那么多人，落难时却没人拉一把，这世道确实刻薄。",
+      "next": "L17_S04_C2_C5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S04_C2_C5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她把信封往病历下压的那一下，比亲口招供还要直白。等贝克街这阵风波稳住，我就去会会那位落魄旧友。",
+      "next": "L17_S04_M25",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L17_S04_M25",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "午后三点半，天色阴沉如暮。华生将黄铜小钥匙推回我面前，指尖在桌面留下一道微不可察的颤痕。",
+      "next": "L17_S04_M26",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L17_S04_M26",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "钥匙你先收着吧。这两天医院人手紧，我还有一桩私人急事要抽空去南岸处理，确实分身乏术。",
+      "next": "L17_S04_M27",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L17_S04_M27",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "但我警告你，克劳先生——若是让我发现你借着照顾她的名义，趁虚而入操控她的神智，我绝不会因为你帮过忙就手软。",
+      "next": "L17_S04_M28",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L17_S04_M28",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您言重了，华生医生。我不过是个想在贝克街多挣两份体面工钱的中间人，哪有本事操控福尔摩斯小姐那种天才？",
+      "next": "L17_S04_M29",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L17_S04_M29",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "倒是华生医生自己，若是南岸那头有什么不方便出面的杂事，或者需要打听黑市风声，随时可以吩咐我。",
+      "next": "L17_S04_M30",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L17_S04_M30",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "不必了，那是军医同袍之间的私事。你快回221B去吧，天黑前别忘了让哈德森太太把壁炉烧旺。",
+      "next": "L17_S04_M31",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L17_S04_M31",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我从衣帽架取下高礼帽托在右臂弯里，向疲惫的女医生欠身道别，步出诊室门槛。",
+      "next": "L17_S04_M32",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L17_S04_M32",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "踏入雨雾一刻，我右手将黑色高礼帽稳稳扣回额顶，帽檐压低遮住幽冷笑意。",
+      "next": "L17_S04_M33",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L17_S04_M33",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂的裂缝已渗进毒，华生的死穴也露出了线头。伦敦这盘棋，总算轮到阴沟里的老鼠落子了。",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦贝克街雨雾街角 → 华生临时诊室",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    }
+  ]
+}

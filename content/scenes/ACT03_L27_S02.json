@@ -1,0 +1,1633 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT03_L27_S02",
+  "volume_id": "ACT03_LOOP27",
+  "title": "格林盆西岔口钢丝暗陷：制造华生濒死假象",
+  "source_file": "loop_27_v2_fixed.json",
+  "source_drive_id": "1PF8llT5Tg5J_hoSV_p58igMlW9pkZAt0",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L27_S02_N001",
+  "default_background": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+  "prev_scene": "ACT03_L27_S01",
+  "next_scene": "ACT03_L27_S03",
+  "historical_date": "1881年12月7日 21:15–21:35",
+  "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+  "bgm_id": "bgm_grimpen_wire_trap_chloroform",
+  "tooltips": [
+    {
+      "term": "黑漆钢丝绊索",
+      "category": "暗陷反用",
+      "protagonist_note": "斯台普顿原本埋在西岔口泥洼边用来暗算我这只残手的灭口机关，却被我借拨偏的引路油灯阴影反手利用，精准绊倒了冲上前救人的华生。"
+    },
+    {
+      "term": "可控浅层氯仿昏迷",
+      "category": "精密伪装",
+      "protagonist_note": "我严格单用右手操作，先以八秒氯仿起手诱发浅层昏迷，再将半支低剂量水合氯醛镇静滴剂滴入舌下，既呈现呼吸微弱、脉搏迟缓的濒死表象，又保她平稳沉睡至凌晨两三点安全苏醒。"
+    },
+    {
+      "term": "泥洼边缘的藏蓝圆帽",
+      "category": "心理冲击",
+      "protagonist_note": "我将荆棘浅血借雨水蹭染在华生领口与颊侧，再把她象征秩序与体面的藏蓝圆帽拨落泥水边，只为在夏洛蒂回头的一刹那彻底击穿她的理性防线。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L27_S02_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "晚九点十五分，梅里皮特屋橡木大门敞开。亨利爵士提着防风马灯迈出石阶，身后的斯台普顿立在门廊里笑着挥手道别，待客人背影刚入白雾，厚重木门便咔哒合拢。",
+      "next": "L27_S02_N002",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L27_S02_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生压低藏蓝圆帽，紧贴西岔口矮墙缺口探出些许视线，盯着那团晃动的风灯光渐渐没入东侧碎石主路。",
+      "next": "L27_S02_N003",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L27_S02_N003",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "亨利爵士走上主路了，步子很快。夏洛蒂在东侧花岗岩坡一定已经看见他的灯光。门廊的灯熄了，斯台普顿没有留在屋里，他绕去屋后了！",
+      "next": "L27_S02_N004",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L27_S02_N004",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "屋后连着格林盆大泥潭的木棚。他算准了亨利爵士走过三百步石坎的脚程，现在去解开那条畜生的铁链了。",
+      "next": "L27_S02_N004A",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S02_N004A",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "三百步石坎正是主路最窄、雾气最浓的一段弯道！夏洛蒂从东坡往下俯射，要是风灯被浓雾遮住，她连畜生和亨利爵士的距离都分不清！",
+      "next": "L27_S02_N004B",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L27_S02_N004B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐听声辨位的本事您又不是头回见。再说，那头畜生浑身抹了白磷膏，越是黑雾沉沉，它在雾里越像一团扎眼的鬼火，反倒成了活靶子。",
+      "next": "L27_S02_N004C",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S02_N004C",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "可那是白磷啊，吉迪恩！亨利爵士本来就有心脏隐忧，万一他在雾里迎面撞见那样一头冒火的怪物，哪怕猎犬还没咬下去，他也会活活吓出急症！",
+      "next": "L27_S02_N004D",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L27_S02_N004D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "所以莫蒂默医生才让您带着急救皮包守在荒原上嘛。别慌，华生医生，您的吗啡、强心剂和氯仿都在皮包里好好躺着，今夜它们自有派上用场的时候。",
+      "next": "L27_S02_N004E",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L27_S02_N004E",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生，你刚才那句话听起来真让人不舒服。什么叫它们自有派上用场的时候？我带氯仿和吗啡，是为了给受惊或咬伤的人止痛救急。",
+      "next": "L27_S02_N004F",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L27_S02_N004F",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我也是这个意思，华生医生。达特穆尔这鬼地方荒无人烟，真要是有人受了重伤，普林斯敦的马车赶过来早就凉透了，全指望您这只药箱吊命呢。",
+      "next": "L27_S02_N004G",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S02_N004G",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "听，屋后花园的木门响了！踩在烂泥里的脚步声很急，是斯台普顿！他连外衣都没多穿，直接朝格林盆边上的旧锡矿棚去了。",
+      "next": "L27_S02_N004H",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L27_S02_N004H",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "他比原定钟点还沉不住气。亨利爵士的马灯光已经彻底沉进雾墙里了，再过十分钟，主路东侧那段下坡就是修罗场。",
+      "next": "L27_S02_N004I",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S02_N004I",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "楼上的贝丽尔夫人一点动静都没有，他肯定把她的嘴也堵上了。巴里摩尔夫妇昨晚还在替亨利爵士提心吊胆，今晚我们绝不能让那头畜生近他的身。",
+      "next": "L27_S02_N004J",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L27_S02_N004J",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您的慈悲心肠真是难得，华生医生。连一个素昧平生的乡绅夫人和古堡管家都记挂在心上，难怪福尔摩斯小姐离了您就像丢了半条命。",
+      "next": "L27_S02_N005",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S02_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "话音未落，东侧格林盆大泥潭深处荡出一声沉闷低沉的兽吼，闷雷般贴着湿冷地面滚过荒原。浓白雾幕尽头，一缕诡异幽蓝的磷光一闪即逝。",
+      "next": "L27_S02_N006",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L27_S02_N006",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "天哪，那是磷光！它被放出来了！夏洛蒂一个人守在东坡，万一雾太厚一枪打偏，亨利爵士和她都会有危险！我不能再干等在这里，我必须立刻往东边主路靠拢！",
+      "next": "L27_S02_N006A",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L27_S02_N006A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，您现在横穿石墙东端，正好撞进那畜生的下风口！福尔摩斯小姐让您听见枪响再动——",
+      "next": "L27_S02_N006B",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S02_N006B",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "等枪响就太晚了！我沿着墙根绕去东坡脚下接应，克劳先生，你自己留在矮墙后面小心点！",
+      "next": "L27_S02_N007",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L27_S02_N007",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生攥紧左轮枪柄，拎起沉重的黑色急救皮包，转身就要沿着石墙东端冲入浓雾。",
+      "next": "L27_S02_N008",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L27_S02_N008",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "就是此刻。九点二十一分，离那头畜生追上亨利爵士还有十几分钟，足够我把西岔口这场戏演完。被我拨偏十几度的引路油灯刚好把钢丝绊索藏在暗影里。",
+      "next": "L27_S02_N009",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L27_S02_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我故意朝西岔口泥洼方向踉跄半步，右脚踩在湿苔石棱上顺势一滑，半跪在石坎内侧，残废左手重重磕在墙角，喉间挤出一声压抑却清晰的闷哼。",
+      "next": "L27_S02_N010",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L27_S02_N010",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "唔——！该死，湿石头，脚下打滑了！",
+      "next": "L27_S02_N011",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L27_S02_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生刚迈出两步便硬生生刹住脚跟，回头看见我半跪在西岔口石坎阴影里、黑手套左手无力垂在泥地上，脚步顿时钉在原地。",
+      "next": "L27_S02_N012",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L27_S02_N012",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生！你怎么摔在西岔口那边了？伤到哪儿了？左臂旧伤又磕着了还是扭了脚踝？",
+      "next": "L27_S02_C1",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L27_S02_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生提着急救皮包僵在三步之外，东边有夏洛蒂，西边是跌倒在地的我。我必须精准拨动她的医者本能，让她毫不犹豫踏进西岔口阴影：",
+      "next": "",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "咬牙装作强撑体面，低声催她别管我、快去东边救夏洛蒂，反激起她绝不抛下伤者的医者本能。",
+          "next": "L27_S02_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "压低痛呼指着脚边黑泥，含糊喊出泥里似乎藏着割人的铁刺，诱她提着药箱冲过来验伤。",
+          "next": "L27_S02_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "单用右手死死撑住湿滑石坎，喘息着说左手旧伤磕麻、鞋跟卡进泥缝拔不出来，逼她上前搀扶。",
+          "next": "L27_S02_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L27_S02_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别管我，您快去东边接应福尔摩斯小姐！我只是左臂撞在石角上，缓口气自己能爬起来，嘶，别回头，您快走！",
+      "next": "L27_S02_C1_A2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L27_S02_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你那只手根本撑不住地面，旁边半步就是泥炭洼！我怎么可能把你一个人丢在这儿！坚持住，我这就拉你起来！",
+      "next": "L27_S02_N013",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L27_S02_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，脚边泥里好像有带锈的铁片，划破袖口了，一直在渗血！您先别走，我单手按不住！",
+      "next": "L27_S02_C1_B2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L27_S02_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "泥炭里的锈铁会引发破伤风！别乱动，我带着止血绷带和消毒药水，这就过来帮你按住伤口！",
+      "next": "L27_S02_N013",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L27_S02_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，拉我一把，我右靴卡进石缝了，左手使不上劲，再往后滑半步就要掉进泥洼里了！",
+      "next": "L27_S02_C1_C2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L27_S02_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "把右手伸过来，别往后仰！我拉你上实土，千万抓稳了！",
+      "next": "L27_S02_N013",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L27_S02_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生提着黑色急救皮包，顾不得细看脚下阴影，快步朝西岔口矮石坎冲来。刚迈过第二块湿滑青石，她的右脚踝便结结实实挂中了绷在草茎间的黑漆钢丝绊索。",
+      "next": "L27_S02_N014",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L27_S02_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "钢丝绷直发出一声尖锐的金属颤音。华生整个人失重前扑，急救皮包脱手滚落湿泥，她重重滑倒在泥炭洼边缘，额角擦过低矮荆棘划出一道细长血口。",
+      "next": "L27_S02_N015",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L27_S02_N015",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "啊——！我的脚踝！什么东西绊住我了！",
+      "next": "L27_S02_N016",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L27_S02_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她的肩背重重撞在湿苔软泥上，藏蓝圆帽被震得歪向一侧，左手里的左轮手枪甩飞进半尺外的泥草丛。她闷哼着撑起半边身子，眼前一阵发黑，呼吸急促紊乱。",
+      "next": "L27_S02_N017",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L27_S02_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我立刻收起方才的狼狈姿态，稳稳站直身子，单用右手扶正黑色丝绸高礼帽，垂着无力的黑手套左手，一步跨到她身前蹲下。",
+      "next": "L27_S02_N018",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S02_N018",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你没受伤？你刚才腿根本没滑，这里怎么会有钢丝绊索？吉迪恩，你早知道这里有陷阱？！",
+      "next": "L27_S02_N019",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L27_S02_N019",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那是斯台普顿替我这只残手准备的迎客礼，绷在草棵里离地刚好半尺。我只不过提前把引路油灯拨偏了十几度，借它的阴影请您先替我验验成色。",
+      "next": "L27_S02_N019A",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S02_N019A",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "怪不得你把油灯拨向西边……怪不得你死活要把夏洛蒂支去东侧花岗岩坡！吉迪恩，你连我都算计进去了，你要干什么？你打算在这里杀了我灭口吗？！",
+      "next": "L27_S02_N019B",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L27_S02_N019B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "杀您？华生医生，您太小看自己的价值了。一具冷冰冰的尸体只会把福尔摩斯小姐逼成彻底发狂的野兽，那样我可收不了场。我要的，是您活生生、却又像随时要断气一样躺在这里。",
+      "next": "L27_S02_N019C",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L27_S02_N019C",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "这根钢丝抹了黑油和煤灰，在夜雾里根本看不见，你是怎么连它绷在哪两块石头之间都算得一清二楚的？！",
+      "next": "L27_S02_N019D",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L27_S02_N019D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "因为下午我在梅里皮特屋墙外偷听时，亲眼瞧见那位自然学家蹲在泥洼边拉紧钢丝。他原本打算等九点半枪声一响，把我这条不听话的残手共犯一并留在西岔口灭口。",
+      "next": "L27_S02_N019E",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S02_N019E",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "共犯？你果然一直和荒原暗桩有来往！你骗了夏洛蒂，把半真半假的情报喂给她，现在还要拿我当人质去要挟她？！",
+      "next": "L27_S02_N019F",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L27_S02_N019F",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "要挟？那词太粗俗了，华生医生。我只是帮福尔摩斯小姐做一次彻底的体温测试。她总觉得自己是一架没有感情、只讲演绎法的精密钟表，可您猜，当她听见您快死在泥潭边时，她会先救亨利爵士，还是先扑回西岔口？",
+      "next": "L27_S02_N019G",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L27_S02_N019G",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生咬牙忍住额角刺痛，右手拼命朝半尺外草丛里的左轮手枪探去，指尖却被我一脚踩住泥草，将手枪踢进了更深的泥洼。",
+      "next": "L27_S02_N019H",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L27_S02_N019H",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别费力气找枪了，枪管早就灌满泥水了。而且就算您拿到枪，您也绝不会朝我开火。您在战场上救惯了人，刚才听见我装摔一跤，连东边的磷犬都顾不上就冲了回来。",
+      "next": "L27_S02_N019I",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S02_N019I",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我回头扶你，是因为我以为你真的摔断了骨头！吉迪恩，你明知道夏洛蒂今夜已经在极限边缘了，要是她听见我出事分了神，亨利爵士会死在磷犬嘴下的！",
+      "next": "L27_S02_N019J",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_guilty"
+    },
+    {
+      "id": "L27_S02_N019J",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "巴斯克维尔爵士的命值多少钱，我一点也不关心。可福尔摩斯小姐那双居高临下俯视众生的灰眼睛，什么时候肯真正落回泥地里，这笔买卖我惦记了整整三个月。",
+      "next": "L27_S02_N020",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S02_N020",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你疯了！夏洛蒂还在东边盯着亨利爵士，你竟然想拿我的命去扰乱她！别碰我的药箱，滚开！",
+      "next": "L27_S02_N021",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L27_S02_N021",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手迅速拨开滚落在泥地上的黑色急救皮包搭扣，避开脆弱的吗啡安瓿，精准摸出棕色氯仿小瓶与外侧一支低剂量水合氯醛镇静滴剂。",
+      "next": "L27_S02_N022",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S02_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您下午在古堡药房亲手把这瓶氯仿垫进棉絮格里的时候，一定没料到今晚第一个用上它的人会是您自己。放心，我查过药典，也记着您平时给病人上麻药的分寸。",
+      "next": "L27_S02_N023",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S02_N023",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我将氯仿瓶夹在右膝与大衣折痕之间稳住，单用右手拇指顶开磨砂玻璃塞，顺手从内袋扯出折好的洁白亚麻手帕，将清冽发甜的液体稳稳倒湿半角。",
+      "next": "L27_S02_N024",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S02_N024",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "氯仿！吉迪恩，住手！我刚摔得脑震荡发晕，冷雨里体温又低，你要是用量多了一秒，我的呼吸会停的，夏洛蒂——救——",
+      "next": "L27_S02_N025",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L27_S02_N025",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单膝跪压住她湿透的呢子大衣下摆，挡住她微弱的挣扎。她刚摔得脑中发昏，连抬手推开我的力气都聚不起来。",
+      "next": "L27_S02_C2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L27_S02_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "亚麻手帕在雨雾中散发着微甜刺鼻的氯仿气味，华生睁大惊恐的双眼盯着我。在单用右手将手帕捂上她口鼻前的最后两秒，我贴近她耳畔低声说道：",
+      "next": "",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "冷声向她保证绝不会要她的命，只是借她这场可逆的浅层昏迷，去敲碎夏洛蒂那座高不可攀的理性神坛。",
+          "next": "L27_S02_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "用近乎温柔的语调安抚她安心睡上一觉，谎称醒来时斯台普顿已经伏法，她不必再沾染半点血腥。",
+          "next": "L27_S02_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "低笑点破她刚才肯为我回头，证明她心底早已把我当成离不开的共犯，今晚不过是帮我演完最精彩的一场戏。",
+          "next": "L27_S02_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L27_S02_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "放心，华生医生，我比谁都在意您的脉搏。我只要您安稳沉睡几个钟头直到天亮前，绝不伤您一分肺腑。不把您弄成这副随时要断气的模样，那位高高在上的福尔摩斯小姐，怎么肯走下她的理性神坛呢？",
+      "next": "L27_S02_C2_A2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S02_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你这个……魔鬼……别拿我……去逼夏洛蒂……她会毁了的……",
+      "next": "L27_S02_N026",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L27_S02_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "嘘，别挣扎，剂量我按您的药典算得一丝不差。安心睡一会儿吧，华生医生。今晚泥潭里的血腥太脏，不适合您这样心软的好人看。等您再睁眼，一切都结束了。",
+      "next": "L27_S02_C2_B2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S02_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "不……不要……你嘴里的结束……只会让所有人都坠进深渊……",
+      "next": "L27_S02_N026",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L27_S02_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "刚才明明听见了磷犬的吼声，您还是为了我一个残废回头了。华生医生，您心里早就把我当成逃不掉的共犯了。既然如此，就乖乖帮我演完今晚最精彩的一幕吧。",
+      "next": "L27_S02_C2_C2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L27_S02_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我不是……共犯……你放开……唔……",
+      "next": "L27_S02_N026",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_broken"
+    },
+    {
+      "id": "L27_S02_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手将浸湿氯仿的亚麻手帕严密按在华生口鼻上，左臂垂在身侧一动不动，唇边低声默数着秒数。",
+      "next": "L27_S02_N026A",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S02_N026A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一、二、三、四……别屏气，华生医生，越屏气醒得越慢。五、六、七……好，够了。",
+      "next": "L27_S02_N027",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S02_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生攥住我右腕的手指剧烈抽动了两下，随即力道骤泄，无力滑落进湿冷的泥草里。她的眼皮沉沉合上，胸口起伏放缓，面色在冷雨中迅速褪成惊人的死白。",
+      "next": "L27_S02_N028",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L27_S02_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "数到第八秒，我果断撤开手帕，趁她浅层昏迷卸去防备，单用右手取半支安全低剂量水合氯醛长效镇静滴剂滴入她舌下，随即二指轻搭颈侧动脉并凑近试了试鼻息。",
+      "next": "L27_S02_N029",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S02_N029",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "脉搏迟缓而有力，每分钟五十多下，气道通畅，呼吸浅得贴着皮肤才觉察得出。氯仿起手加上半支水合氯醛镇静滴剂，足够她安安稳稳沉睡到凌晨两三点乃至天亮前，绝不会伤及呼吸。",
+      "next": "L27_S02_N030",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S02_N030",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手按紧氯仿余瓶与滴剂瓶塞藏入大衣暗袋，随即从急救皮包外层摸出一支备用小号氯仿安瓿，故意用靴跟在石棱泥水旁碾碎，再将皮包铜扣松开半边伪装滚落。",
+      "next": "L27_S02_N031",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S02_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "接着我把沾满氯仿的亚麻手帕揉成一团，单用右手使劲按进身旁散发着浓烈硫磺腥气的黑泥炭深处，再踢过一把湿烂苔藓盖严实。",
+      "next": "L27_S02_N032",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S02_N032",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐的鼻子比猎犬还灵。幸好今晚的冷雨越下越急，格林盆大泥潭吹来的硫磺腥气又够呛人，不出三分钟，您唇边那丁点甜味就会被彻底洗净。",
+      "next": "L27_S02_N033",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L27_S02_N033",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我俯下身，单用右手食指与中指轻轻抹过华生额角被荆棘划破的浅血口，借着雨水将鲜红血珠故意晕开，蹭染在她雪白的衬衫领口与苍白颊侧。",
+      "next": "L27_S02_N034",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L27_S02_N034",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "皮外擦伤本流不了多少血，可混进雨水顺着雪白领口淌下来，在昏暗雾光里就触目惊心。等会儿她冲过来，眼睛会比脑子先一步失控。",
+      "next": "L27_S02_N035",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L27_S02_N035",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "最后，我单用右手轻轻拨开她头顶本已歪斜的藏蓝圆帽，将帽子推落到泥洼边缘最显眼的水洼旁，让湿透的帽檐正好浸在浑浊泥水里。",
+      "next": "L27_S02_N036",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S02_N036",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您瞧，这顶藏蓝圆帽平常戴得多端正。现在它孤零零滚在泥水洼边，而它的主人浑身是泥、衣领带血地瘫在黑漆钢丝旁。没有哪位理智至上的侦探扛得住这第一眼。",
+      "next": "L27_S02_N036A",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L27_S02_N036A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "皮包敞着口，绷带散落一角，左轮滚在泥草里，黑漆钢丝还绕在您右靴踝上。每一个细节都严丝合缝，哪怕福尔摩斯小姐事后拿着放大镜把泥洼翻个底朝天，也只能得出「华生医生冲去救人却误触斯台普顿暗陷、重伤昏迷」的结论。",
+      "next": "L27_S02_N036B",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S02_N036B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "再替您把风衣领口往上拉紧些，省得冷雨全灌进胸口染上肺炎。等明天太阳升起来，您还得健健康康地坐回书桌前，替咱们这位大侦探写一篇滴水不漏的达特穆尔历险记呢。",
+      "next": "L27_S02_N036C",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S02_N036C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "东边的风向变了，硫磺混着生铁锈的味道正顺着主路飘过来。那头畜生离亨利爵士，恐怕连一百步都不到。",
+      "next": "L27_S02_N037",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S02_N037",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "九点三十二分。东侧白雾深处忽然传来急促沉重的奔跑声，紧接着是重物碾过石楠草丛的闷响，那头从泥潭木棚里放出的巨兽已经追上了主路。",
+      "next": "L27_S02_N038",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L27_S02_N038",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "九点三十二分，比钟点提前了三分钟。斯台普顿倒是迫不及待。好了，西岔口的舞台已经搭完，该轮到我做最后的收尾了。",
+      "next": "L27_S02_C3",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S02_C3",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "东侧主路的奔跑声与低吼越来越近，距离磷犬扑向亨利爵士只剩最后几十秒。在吹哨呼救前，我决定再做最后一步微调：",
+      "next": "",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "单用右手抓起湿泥抹脏自己的大衣袖口与靴帮，再把黑色丝绸高礼帽压歪些许，伪造出刚拼命抢救过华生的狼狈相。",
+          "next": "L27_S02_C3_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "俯身单用右手最后确认一次华生的颈脉与呼吸，确保她绝无性命之虞，只是表象极度骇人。",
+          "next": "L27_S02_C3_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "右手探入大衣内袋摸了摸那枚167素数暗网的黄铜犬哨，冷眼盘算待会儿如何借夏洛蒂失控的瞬间反咬荒原暗桩与伦敦算主。",
+          "next": "L27_S02_C3_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L27_S02_C3_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手掬起一把泥水狠狠蹭在自己的大衣右袖、前襟与膝盖上，又将黑色丝绸高礼帽故意压歪些许，连帽檐都沾上几点泥浆。",
+      "next": "L27_S02_C3_A2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L27_S02_C3_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "要是福尔摩斯小姐跑回来，看见您倒在泥里而我却衣冠整洁、一丝不苟，她哪怕再慌也会起疑。现在这副泥猴模样，才配得上拼死把您从泥洼拖出来的苦情戏码。",
+      "next": "L27_S02_N039",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L27_S02_C3_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我再次俯身，单用右手二指稳稳贴在华生颈侧。跳动偏慢却很扎实，嘴唇虽因寒冷发青，气道却完全通畅。",
+      "next": "L27_S02_C3_B2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L27_S02_C3_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "很好，绝不会弄假成真。我要的是活着的华生医生醒来后继续替我执笔遮掩，也是要夏洛蒂亲手抱着这具冰冷微弱的身躯，品尝理性崩盘的滋味。",
+      "next": "L27_S02_N039",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S02_C3_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手探入大衣内袋，指腹摩挲着那枚冰凉的黄铜犬哨。哨身刻着的细小素数暗纹在雨夜里硌得指尖发麻。",
+      "next": "L27_S02_C3_C2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L27_S02_C3_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "伦敦算主算尽了夏洛蒂的理性，算尽了斯台普顿的贪婪，却唯独算漏了我这颗本该被灭口的废棋会反手拿您作局。今晚过后，那张精密算网就要裂开第一道口子。",
+      "next": "L27_S02_N039",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L27_S02_N039",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单膝跪在华生身侧，右手托住她冰冷的肩背，摆出一副拼力护住伤者的姿势，目光冷冷刺向东侧浓雾。",
+      "next": "L27_S02_N040",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L27_S02_N040",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "晚九点三十五分。东侧主路猛然炸响亨利爵士撕心裂肺的惨叫，紧接着浓白雾墙被一团灼眼幽蓝的巨犬磷火撕开，震耳欲聋的咆哮撼动整片荒原。",
+      "next": "L27_S02_N041",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L27_S02_N041",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "来了。东边是性命垂危的委托人与狂奔的磷火巨犬，西边是气息微弱、满领鲜血的华生医生。福尔摩斯小姐，让我看看您这台冰冷的理性机器，此刻究竟会往哪边扑吧。",
+      "next": "L27_S02_N042",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L27_S02_N042",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手迅速扯出腰间备用的铁皮报警哨送入唇间，鼓足肺活量吹出一记撕裂雨夜的尖锐长哨，随即松开哨子，朝东侧浓雾嘶声狂吼。",
+      "next": "L27_S02_N043",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L27_S02_N043",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐——华生医生出事了！她踩中暗陷流了好多血，快没气了！快回来！",
+      "next": "",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "格林盆西岔口泥炭洼与荆棘暗陷（全程室外显式戴帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    }
+  ]
+}

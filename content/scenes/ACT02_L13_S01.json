@@ -1,0 +1,1591 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT02_L13_S01",
+  "volume_id": "ACT02_LOOP13",
+  "title": "金碧辉煌下的格格不入与7号包厢暗流",
+  "source_file": "loop_13.json",
+  "source_drive_id": "1lshAfWb5MiYdqqOUW4XzVOXi8fTGBX3p",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L13_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+  "prev_scene": "ACT02_L12_S05",
+  "next_scene": "ACT02_L13_S02",
+  "historical_date": "1881年11月23日 19:00–20:25",
+  "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+  "bgm_id": "bgm_royal_opera_gilded_shadow",
+  "tooltips": [
+    {
+      "term": "7号包厢素数回执（P-157 / P-163）",
+      "category": "关键证物",
+      "protagonist_note": "昨夜借克拉拉之手从雷斯垂德书房密档夹带出的硬卡凭证。这串素数暗码同时连着苏格兰场暗档、七号包厢的神秘掮客与波西米亚王室丑闻。"
+    },
+    {
+      "term": "维多利亚歌剧院交帽礼仪",
+      "category": "阶层伪装",
+      "protagonist_note": "在伦敦西区正式室内必须寄存高礼帽与手杖。摘帽等于卸下第一层体面伪装，偏偏我左手黑羊皮手套绝不能摘，反而成了最显眼的破绽。"
+    },
+    {
+      "term": "波西米亚双尾狮纹章袖扣",
+      "category": "人物线索",
+      "protagonist_note": "德语口音随从袖口上的银质王室暗徽。他们既傲慢又焦躁，证明那张合影底片确实掐住了波西米亚大公的死穴。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L13_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十一月二十三日，周三，傍晚七点整。科文特花园灯火辉煌，马车如织，皇家歌剧院的石柱廊前涌动着香水、雪茄与绸缎的热浪。",
+      "next": "L13_S01_SFX01",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "马蹄敲击湿石板的脆响与前厅水晶吊灯下的低语嗡鸣扑面而来。",
+      "next": "L13_S01_N002",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手握稳乌木手杖，黑丝绸礼帽压住眉眼，左手藏在黑羊皮手套里贴紧肋侧跨入大门。",
+      "next": "L13_S01_N003",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L13_S01_N003",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "水晶吊灯的白光刺得我眼眶发酸，浓香水混着雪茄味熏得胃里直翻腾。马甲内袋里，昨夜从雷斯垂德书房密档夹带出的七号包厢素数回执 P-157 / P-163 正硌着胸口。",
+      "next": "L13_S01_N003A",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L13_S01_N003A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "西区贵族绅士",
+      "text": "亲爱的，快别往七号包厢那边打听了。听说那位来自美国的女低音艾琳·艾德勒小姐，上个月在维也纳差点让一位王室大公当众失态，今晚帕尔马尔街半个俱乐部都挤来瞧热闹了。",
+      "next": "L13_S01_N003B",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N003B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "盛装贵妇",
+      "text": "嘘，小声些！谁不知道她嗓子像暗红天鹅绒一样勾人，心肠却比英格兰银行的保险柜还冷？倒是瞧瞧刚进门那位矮个子先生——那件黑大衣的翻领怎么透着一股二手铺的樟脑味？",
+      "next": "L13_S01_N003C",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N003C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "西区贵族绅士",
+      "text": "大概是哪位暴发户雇来的穷酸账房吧，连走路都缩着左肩。走吧，别在这种角色身上浪费香槟时间，第一幕的序曲快开了。",
+      "next": "L13_S01_N003D",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N003D",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "听听这帮披着狐皮和丝绸的蠢猪，连背后嚼舌根都带着一股令人作呕的香水甜腥。可越是这种眼高于顶的名利场，越容易被暗地里递出的脏刀捅个对穿。",
+      "next": "L13_S01_N004",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L13_S01_N004",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "前厅检票员",
+      "text": "晚上好，先生。请出示入场券——今晚是《茶花女》特别场，正厅池座已经全满，没有包厢凭证可不能往大理石主梯这边走。",
+      "next": "L13_S01_N005",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "二层夹层，七号私密包厢。不必大声唱报，替我指一下衣帽间和包厢侧梯就行。",
+      "next": "L13_S01_N006",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L13_S01_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手把乌木手杖挽在臂弯，两指捏出七号包厢的烫金硬卡回执亮到他眼前。",
+      "next": "L13_S01_N007",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L13_S01_N007",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "前厅检票员",
+      "text": "哦，居然是七号包厢的特许回执？失敬了，先生！这间包厢这半个月一直由那位神秘主顾长包着，我还头一回见有人凭回执从正门进来。",
+      "next": "L13_S01_N008",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "东家临时抽不开身，派我先来占座核对账目。怎么，皇家歌剧院现在连包厢主顾的私事也要盘问三遍？",
+      "next": "L13_S01_N009",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L13_S01_N009",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "前厅检票员",
+      "text": "不敢，不敢！先生请别动气！红绒帘后头就是贵宾衣帽间，按剧院规矩，上二层包厢区前烦请将礼帽与手杖寄存，免得妨碍其他贵宾观演。",
+      "next": "L13_S01_SFX02",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "红绒帘后暖炉烘得空气燥热，黄铜衣帽牌相互碰撞发出细碎脆响。",
+      "next": "L13_S01_N010",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N010",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "衣帽间侍者",
+      "text": "晚上好，先生。请把您的礼帽、大衣与手杖交给我保管。场内煤气灯烧得旺，穿着厚外衣进包厢会闷出汗的。",
+      "next": "L13_S01_N011",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我依着维多利亚室内礼仪，单用右手稳稳摘下黑丝绸礼帽，连同乌木手杖递过柜台，身上那件翻新外衣却纹丝未脱。",
+      "next": "L13_S01_N012",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S01_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "只存礼帽和手杖。我畏寒，外衣留着穿在身上。",
+      "next": "L13_S01_N013",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S01_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "侍者接过礼帽，指腹刻意蹭过帽檐内侧翻新过的旧折痕，又瞥了眼我死死戴着黑羊皮手套的左手，嘴角浮起一丝轻哂。",
+      "next": "L13_S01_N014",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N014",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "衣帽间侍者",
+      "text": "哎呀，真是顶很有年头的法兰西丝绸帽呢，先生。内衬汗带擦得比新货还亮，就是边缘有点苏豪区熨斗的樟脑味。您确定左手这只厚羊皮手套也不存？待会儿鼓掌可拍不响呢。",
+      "next": "L13_S01_N015",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N015",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "衣帽间侍者",
+      "text": "顺便提醒您一句，今晚二层包厢坐的都是伯爵、议员和外国使节，穿着外衣戴着皮手套走过去，可别让人误会是哪家马车夫走错了门。",
+      "next": "L13_S01_N016",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N016",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一条狗眼看人低的哈巴狗，一眼就摸出了我的二手礼帽和摘不掉的残废左手。此时若是露怯辩解，我连二楼门槛都迈不进去。",
+      "next": "L13_S01_C1",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L13_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "衣帽间侍者当面拿二手礼帽和左手黑手套暗讽你。面对这个势利眼的西区伙计，你打算怎么立住架子？",
+      "next": "",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "咽下东区口音，模仿西区律所执事的傲慢腔调反手挑剔他指甲缝里的鞋蜡，以势压人。",
+          "next": "L13_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "不动声色将一枚半克朗银币推过柜台，压低声音买他闭嘴，顺便套问七号包厢今晚的动静。",
+          "next": "L13_S01_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先父留下的旧礼帽轮不到一个收号牌的伙计品头论足。倒是你的左手虎口沾着黑鞋蜡——要是把我帽檐蹭出半分污渍，明天我就让剧院管事把你的工钱扣到圣诞节。",
+      "next": "L13_S01_C1_A2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L13_S01_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "至于我这只戴着手套的左手，那是阿富汗前线留下的旧寒伤。怎么，皇家歌剧院如今连七号包厢贵客的医嘱都要由衣帽间来审批了？",
+      "next": "L13_S01_C1_A3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S01_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "衣帽间侍者",
+      "text": "啊……万分抱歉，先生！是我狗眼不识泰山，胡言乱语！您千万别往心里去！我这就拿全新白绒布给您的礼帽垫在最顶格，绝不沾半星灰尘！",
+      "next": "L13_S01_C1_A4",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "衣帽间侍者",
+      "text": "这是您的四十七号黄铜衣帽牌，请您拿好！二层东侧楼梯就在右转第二根石柱后头，祝您观演愉快！",
+      "next": "L13_S01_C1_A5",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_C1_A5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "看着他瞬间低到尘埃里的脊背，我心底升起一股冰冷的快意。西区所谓体面，说穿了就是谁嗓门更冷、架子端得更足。",
+      "next": "L13_S01_M1",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S01_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手捻出一枚亮闪闪的半克朗银币，指尖一压，滑到侍者眼皮底下。",
+      "next": "L13_S01_C1_B2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S01_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "眼力挺毒啊，伙计。替雇主跑急差的人哪有工夫天天去萨维尔街量新衣？这半克朗买你只认号牌、不认衣领。顺便问一句，今晚七号包厢那位主顾到了没有？",
+      "next": "L13_S01_C1_B3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S01_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "衣帽间侍者",
+      "text": "哎哟，瞧我这张笨嘴！原来您是替那位神秘老爷办事的！银币我收下了，先生。七号包厢的主顾这半个月从没在前厅露过面，都是走东侧暗梯上下。",
+      "next": "L13_S01_C1_B4",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "衣帽间侍者",
+      "text": "不过一刻钟前，倒是有两位说德语的外国老爷大摇大摆进了二层廊道，满脸凶相地打听七号包厢。这是您的四十七号牌，您上去可留点神。",
+      "next": "L13_S01_C1_B5",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "说德语的外国老爷？谢了，管好你的舌头，散场时还有两先令赏钱。",
+      "next": "L13_S01_M1",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S01_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手将四十七号黄铜衣帽牌揣进右裤袋，顺着厚重暗红地毯登上二层夹层包厢廊道。",
+      "next": "L13_S01_N017",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S01_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "二层廊道幽暗静谧，磨砂煤气壁灯将暗红丝绒壁纸映得宛如凝固的血色。尽头拐角的石柱阴影里，两名身穿笔挺礼服的高大男子正压低嗓音交头接耳。",
+      "next": "L13_S01_N018",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我立刻放轻脚步贴住丝绒垂帘，隐约看见高瘦男子正将一只红丝绒火漆信封递给魁梧同伴。",
+      "next": "L13_S01_N019",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L13_S01_N019",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "波西米亚随从甲",
+      "text": "压低声音，海因里希。大公阁下从维也纳发来的密电写得明明白白，明晚之前必须把那张见鬼的合影底片收回来。这只伦敦耗子胃口越来越大，居然敢在歌剧院里临时加价。",
+      "next": "L13_S01_N020",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N020",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "波西米亚随从乙",
+      "text": "刚才我拧开七号包厢看了，里面根本没人！茶几上只留着一张写着素数暗码的破纸条。那掮客在耍我们，或者说艾德勒小姐本人根本没打算交货。这只火漆信封里的首期汇票还要不要留？",
+      "next": "L13_S01_N021",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N021",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "波西米亚随从甲",
+      "text": "收回去！没有见到原版底片之前，一分钱都不能给那个英国骗子。刚才花匠已经把带暗记的黑玫瑰花篮送去后台化妆间门外了，等第一幕散场，我们直接去后台盯着她的动静。",
+      "next": "L13_S01_N022",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N022",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "生硬的德语口音，雪白衬衣袖口上闪着银质双尾雄狮纹章——波西米亚王室的近臣随从。合影底片、神秘掮客、带暗记的黑玫瑰花篮，全串起来了。",
+      "next": "L13_S01_N023",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L13_S01_N023",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "波西米亚随从乙",
+      "text": "等等——柱子后面有人！是谁躲在帘子后头偷听？给我滚出来！",
+      "next": "L13_S01_SFX03",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "两双硬底马靴同时在厚地毯上拧转，高瘦随从闪电般把红丝绒火漆信封塞回燕尾服内袋。",
+      "next": "L13_S01_N024",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N024",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "躲不掉了。我挺直脊背，单用右手理了理领结，从石柱暗影里不紧不慢地踱了出来。",
+      "next": "L13_S01_N025",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S01_N025",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "失礼了，二位先生。廊道灯光昏暗，我正核对七号包厢的门牌，无意打扰你们的私谈。",
+      "next": "L13_S01_N026",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S01_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "高瘦随从灰蓝色的眼珠像冰锥一样上下刮过我全身，定格在我大衣袖口的廉价翻毛与垂在身侧僵硬发沉的左臂上。",
+      "next": "L13_S01_N027",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N027",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "波西米亚随从甲",
+      "text": "七号包厢？呵，伦敦的名利场如今真是堕落透顶了。连穿着典当行翻新大衣、袖口磨出毛边、连左手都抬不自然的残废耗子，都敢晃到二层贵宾廊道里来冒充绅士？",
+      "next": "L13_S01_N028",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N028",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "波西米亚随从乙",
+      "text": "把你的贼眼从我们的纹章袖扣上挪开！这里是波西米亚使团包下的区域，趁我还没叫剧院保安把你从楼梯上踹下去，立刻滚回你的三等阁楼！",
+      "next": "L13_S01_N029",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N029",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "两位先生的眼睛确实毒辣，只可惜脾气比脑子走得快。我衣服旧不旧不要紧，要紧的是——七号私密包厢的素数回执，现在正捏在我右手里。",
+      "next": "L13_S01_N030",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S01_N030",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手从马甲内袋抽出硬卡回执，指尖刻意遮住编号，只露出皇家歌剧院七号包厢的烫金暗戳。",
+      "next": "L13_S01_N031",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S01_N031",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "如果二位想叫保安过来，好让全剧院的伦敦绅士都瞧瞧波西米亚大公的随从在廊道里大呼小叫、争抢一只红丝绒火漆信封，我倒不介意陪你们站到开场。",
+      "next": "L13_S01_N032",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L13_S01_N032",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "波西米亚随从甲",
+      "text": "……住手，海因里希。原来你是那个伦敦掮客派来传话的新跑腿？哼，你们这帮阴沟里的老鼠真是越来越不讲究体面，居然找个左手残废的货色来当信使。",
+      "next": "L13_S01_N033",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N033",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "波西米亚随从甲",
+      "text": "回去转告你的主子，大公阁下的忍耐已经到了极限。今晚散场之前如果见不到那张合影底片的真货，明早苏格兰场和维也纳密探会一起把他的窝掀个底朝天。",
+      "next": "L13_S01_N033A",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N033A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "大公阁下在维也纳威风八面，可在伦敦雾里，吓唬掮客可换不来底片。你们把首期汇票捂在红丝绒信封里舍不得撒手，又怎么指望卖家把真货平白摆上桌？",
+      "next": "L13_S01_N033B",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S01_N033B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "波西米亚随从乙",
+      "text": "放肆！一条替骗子传话的英国野狗，也敢对大公阁下的章程指手画脚？那张素数纸条上连交货地点都没写全，分明是想空手套白狼！",
+      "next": "L13_S01_N033C",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N033C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "既然二位信不过七号包厢的规矩，大可以空着手回维也纳复命。只是听说斯堪的纳维亚的王室最讲究名声，不知明早《泰晤士报》头版印出点什么，大公阁下会不会夸你们省下了一笔汇票。",
+      "next": "L13_S01_N034",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S01_N034",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "波西米亚随从甲",
+      "text": "你敢威胁王室使团！少在这儿狐假虎威，英国小杂种！记住，散场前不见底片，你就和你的主子一起沉进泰晤士河！海因里希，我们进八号包厢盯着舞台！",
+      "next": "L13_S01_SFX04",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "隔壁八号包厢的厚重橡木门被重重甩上，锁舌咔哒落定。",
+      "next": "L13_S01_N036",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N036",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "藏在黑羊皮手套里的左手微微发抖。好险，他们把我误当成了那个神秘掮客的跑腿，才没敢当场撕破脸。可那句“残废耗子”还是扎得我牙根发痒——迟早要让这帮洋蠢货连本带利吐出来。",
+      "next": "L13_S01_SFX05",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L13_S01_SFX05",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "叮铃铃——开场前十分钟的黄铜预备铃骤然响起，廊道另一端传来酒瓶碰响的轻声。",
+      "next": "L13_S01_N037",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N037",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我顺着侧廊走去，正撞见一个穿镶金边旧制服、躲在备餐柜后偷灌扁酒壶的红鼻头老头。",
+      "next": "L13_S01_N038",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S01_N038",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "躲在备餐柜后头喝三分钱一盎司的劣质白兰地，领位主管先生，要是让剧院经理闻见这股酸酒气，你胸前这块铜牌怕是保不住吧？",
+      "next": "L13_S01_N039",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S01_N039",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老领位员巴纳比",
+      "text": "哎哟喂！这位老爷可别吓唬我老巴纳比！今晚雾气重，我老寒腿疼得直抽筋，就抿了半口暖暖胃！您是哪间包厢的贵客？要香槟还是节目单，我这就亲自替您捧过去！",
+      "next": "L13_S01_N040",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N040",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手从内袋摸出一支上好雪茄和半枚金索维林，稳稳亮在他油光发亮的酒糟鼻前。",
+      "next": "L13_S01_N041",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S01_N041",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "香槟免了。我刚替七号包厢的东家接手差事，头一回摸进科文特花园，有些门道还不熟。巴纳比先生在这儿熬了二十多年了吧？陪我聊五分钟，雪茄和这半枚金币归你。",
+      "next": "L13_S01_N042",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S01_N042",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老领位员巴纳比",
+      "text": "半个索维林！哎呀，您真是位懂规矩的豪爽老爷！我老巴纳比在皇家歌剧院干了整整二十三年，从池座乐手到三楼暗包厢，就没有我不知道的底细。您问，问什么我答什么！",
+      "next": "L13_S01_N043",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N043",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先说说今晚压轴登台的那位女歌唱家。外头海报印得铺天盖地，她到底是什么来头，能叫欧洲大陆的王室随从巴巴赶来伦敦？",
+      "next": "L13_S01_N044",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L13_S01_N044",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老领位员巴纳比",
+      "text": "您问的是艾琳·艾德勒小姐吧！老爷，她可是如今红透欧陆的美国女低音名伶！前两年在华沙帝国歌剧院和米兰斯卡拉场场爆满，今年秋天才被重金请来伦敦皇家歌剧院客串压轴。",
+      "next": "L13_S01_N045",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N045",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老领位员巴纳比",
+      "text": "可别把她当成那些只知道收钻石项链、哭着求贵族包养的蠢戏子。上个月有个伯爵想靠强塞红宝石摸进她化妆间，第二天那伯爵在俱乐部欠高利贷的账本就摆在了他岳父桌上！这女人聪明得吓人，满身都是刺儿。",
+      "next": "L13_S01_N045A",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N045A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "连帕尔马尔街的伯爵都敢反咬一口？那剧院经理平时见着她，岂不是也得毕恭毕敬地绕着走？",
+      "next": "L13_S01_N045B",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S01_N045B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老领位员巴纳比",
+      "text": "可不是嘛！经理见了她比见了亲妈还客气！人家不仅嗓子绝、容貌绝，手底下还握着半个欧洲贵族圈的风流把柄，连后台送花篮的规矩都得按她的意思来——普通仰慕者的花全扔给门童，唯独暗红丝带捆着的黑玫瑰才准摆到她化妆间门口。",
+      "next": "L13_S01_N046",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N046",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "有点意思。那我手里这间七号私密包厢呢？最近半个月到底是谁在出暗资买断，又跟隔壁八号包厢那两个波西米亚人有什么瓜葛？",
+      "next": "L13_S01_N047",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L13_S01_N047",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老领位员巴纳比",
+      "text": "嘘——老爷，这可是掉脑袋的悄悄话！七号包厢半个月前被人用双倍现金整月包下，登记的是假名，从来不走银行账目，只认印着古怪数字编号的硬卡回执。",
+      "next": "L13_S01_N048",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N048",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老领位员巴纳比",
+      "text": "前天夜里我送冰桶走错门，亲耳听见八号包厢那两个波西米亚特使拍桌子骂娘——原来七号包厢背后的暗资买家，是个近半月频频向波西米亚王室兜售一张致命合影底片情报的神秘掮客！",
+      "next": "L13_S01_N049",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N049",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "致命合影底片？波西米亚大公和艾琳·艾德勒的合影？",
+      "next": "L13_S01_N050",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L13_S01_N050",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老领位员巴纳比",
+      "text": "小声点，我的好老爷！听说波西米亚大公年底就要和北欧王室公主定亲了，要是他和一位美国女歌唱家的亲密合影落进伦敦报社手里，这桩王室联姻就得当场砸锅！",
+      "next": "L13_S01_N051",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N051",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老领位员巴纳比",
+      "text": "偏偏那神秘掮客滑得像泥鳅，每次都只留素数编号的暗条，吊着波西米亚人加码。更邪门的是，每逢艾德勒小姐登台，后台化妆间门外都会准时送去一束昂贵的黑玫瑰花篮，连经理都不敢碰里头的卡片。",
+      "next": "L13_S01_N052",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N052",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雷斯垂德书房密档里的七号包厢素数回执，波西米亚王室的致命合影底片，还有后台化妆间门外的黑玫瑰花篮……这潭水比我想象的还要肥厚。",
+      "next": "L13_S01_N052A",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S01_N052A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那神秘掮客连脸都不露，波西米亚人怎么确定他手里真握着关于合影底片的门路，而不是拿几张素数编号的废纸糊弄人？",
+      "next": "L13_S01_N052B",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S01_N052B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老领位员巴纳比",
+      "text": "老爷，这您就有所不知了！听说头一回接头时，那掮客往波西米亚使团下榻的旅馆信箱里塞了半角底片洗印的边料——上头正好印着大公阁下那枚镶红宝石的私印戒指！这才把两个洋特使吓得连夜赶来包下八号包厢！",
+      "next": "L13_S01_N053",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N053",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老领位员巴纳比",
+      "text": "嘿嘿，老爷，我把压箱底的内幕全倒给您了。您拿着七号包厢的回执，又不急着进包厢听歌，莫非也在打后台那束花篮或者那张底片的主意？要不再赏几个先令，我指条避开保安摸进后台的路？",
+      "next": "L13_S01_C2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "醉醺醺的老巴纳比看出了你醉翁之意不在酒，趁机伸手敲竹杠。为了在中场休息时神不知鬼不觉潜入后台廊道，你打算怎么处置他？",
+      "next": "",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "顺手多抛一枚两先令银币，谎称自己是《泰晤士报》匿名剧评撰稿人，哄出后台侧门路线并洗清嫌疑。",
+          "next": "L13_S01_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷笑着点破他私吞包厢香槟回扣的烂账，直接勒索他交出通往后台维修廊道的黄铜备用钥匙。",
+          "next": "L13_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别胡乱猜忌了，巴纳比。我不过是替《泰晤士报》专栏写匿名剧评的穷酸文人，七号包厢的凭证是报社老板从黑市收来的。我对王室丑闻没兴趣，只想中场休息时去后台瞄一眼艾德勒小姐收的名贵花篮，凑个专栏花边。",
+      "next": "L13_S01_C2_A2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S01_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老领位员巴纳比",
+      "text": "哎呀，原来是报社的大记者！难怪您打听得这么细！这两先令我收下了！您听好了，顺着东侧消防水桶旁边那扇暗红维修小门下去，穿过乐池后头的道具间，就是主演化妆间暗廊。",
+      "next": "L13_S01_C2_A3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老领位员巴纳比",
+      "text": "那扇维修小门的暗栓前天坏了，我特意没报修，方便自己溜下去抽烟。等第一幕大幕落下、贵族们全挤去香槟厅的时候您溜进去，保准连保安的影子都撞不见！",
+      "next": "L13_S01_C2_A4",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "谢了，巴纳比。喝完这口酒就回西头当差去，免得经理找你麻烦。",
+      "next": "L13_S01_C2_A5",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S01_C2_A5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "两先令买了个干净的掩护身份和一条现成暗门。就算事后有人盘问这老酒鬼，他也只会把火引到报社记者头上。",
+      "next": "L13_S01_M2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S01_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "巴纳比，半枚金币已经够买你这身旧制服了。你每天往包厢冰桶里掺廉价气泡酒、把剩下的半瓶好香槟私吞进备餐柜，当真以为剧院账房查不到你头上？",
+      "next": "L13_S01_C2_B2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L13_S01_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "把通往后台道具间的黄铜备用钥匙交出来，然后滚去二楼西头喝你的劣质白兰地。今晚你没见过我，我也没闻见你满嘴酒臭——听懂了没有？",
+      "next": "L13_S01_C2_B3",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L13_S01_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老领位员巴纳比",
+      "text": "别、别告诉管事啊老爷！我还有一家老小指着这份工钱吃饭呢！钥匙在这儿，东侧消防桶旁暗红小门的备用铜钥匙，全给您！我老巴纳比今晚绝对是个瞎子、是个哑巴！",
+      "next": "L13_S01_C2_B4",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "识趣就好。滚吧，别让我再闻见你身上的酸酒味。",
+      "next": "L13_S01_C2_B5",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S01_C2_B5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "右手攥紧那枚带着他掌心冷汗的黄铜钥匙，心底泛起一阵熟悉的冷笑。对付贪财的老鼠，给甜头不如捏七寸。",
+      "next": "L13_S01_M2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L13_S01_SFX06",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "辉煌而沉郁的管弦乐序曲骤然炸响，前厅喧嚣瞬间退潮，整座皇家歌剧院沉入暗金色乐海。",
+      "next": "L13_S01_M2",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_M2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我回到廊道尽头，单用右手拧开七号私密包厢门把，闪身钻进暗红丝绒帷幕后的窄小阴影。",
+      "next": "L13_S01_N054",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S01_N054",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "七号包厢内空无一人，丝绒茶几上孤零零放着一张折起的便条。台下数千名盛装贵族隐在暗处，唯独聚光灯下的舞台亮如白昼。",
+      "next": "L13_S01_N055",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N055",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手捏开茶几上的便条——只有一行拉丁文格言，末尾压着细微的铅字素数印记：P-157。果然和我从雷斯垂德书房夹带出来的回执同源。",
+      "next": "L13_S01_SFX07",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L13_S01_SFX07",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "就在此时，舞台中央响起一道低沉、醇厚、宛如暗红天鹅绒裹着冷刃的女低音咏叹调，瞬间压过整支弦乐队。",
+      "next": "L13_S01_N056",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N056",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我透过厚绒帘缝隙俯瞰舞台，煤气追光下身着酒红丝绒晚装的艾琳·艾德勒正从容吟唱，举手投足满是俯视众生的傲岸。",
+      "next": "L13_S01_N057",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L13_S01_N057",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "波西米亚随从甲",
+      "text": "（隔着八号包厢木隔板的低语）唱得倒是一副好嗓子，心肠却比维也纳的寒冬还硬。海因里希，盯紧怀表，第一幕一落幕立刻去后台，把黑玫瑰花篮里那张带编号的回信卡片摸回来！",
+      "next": "L13_S01_N058",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N058",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "波西米亚随从乙",
+      "text": "（隔板后压低的回应）明白。要是她化妆间门口有闲杂人等，直接打发走，绝不能让第三个人看见卡片背面的印记。",
+      "next": "L13_S01_N059",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L13_S01_N059",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "连波西米亚王室随从都要趁中场休息去抢花篮里的卡片？看来那张卡片背面的秘密，比七号包厢还要烫手。距离第一幕落幕还剩十分钟，我得抢在他们前头摸进后台。",
+      "next": "",
+      "background": "BG_royal_opera_backstage",
+      "background_path": "res://assets/backgrounds/BG_royal_opera_backstage.jpg",
+      "location": "伦敦科文特花园・皇家歌剧院大理石前厅及二层夹层包厢廊道",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    }
+  ]
+}

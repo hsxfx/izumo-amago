@@ -1,0 +1,2082 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT05_L45_S03",
+  "volume_id": "ACT05_LOOP45",
+  "title": "莱辛巴赫瀑布北侧石栈道：正午双王巅峰智斗与巴顿术交锋",
+  "source_file": "loop_45_v2_fixed.json",
+  "source_drive_id": "1Z_nXOyaUZVZTeQfxCjVWHpWG41XC5MMd",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L45_S03_N001",
+  "default_background": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+  "prev_scene": "ACT05_L45_S02",
+  "next_scene": "ACT05_L45_S04",
+  "historical_date": "1881年12月25日（星期日）11:55–12:08",
+  "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+  "bgm_id": "bgm_reichenbach_duel_storm",
+  "tooltips": [
+    {
+      "term": "巴顿术（Baritsu）",
+      "category": "原著格斗考据",
+      "protagonist_note": "夏洛蒂与朱迪丝在湿滑石栈道上采用的近身借力搏击术，强调压低重心抵消湿苔打滑。幸好我没上去凑热闹，不然这副矮胖身板连带残废左手早飞下去了。"
+    },
+    {
+      "term": "冷淬火毛刺与半毫米死槽",
+      "category": "核心破绽",
+      "protagonist_note": "我在十二月十九号夜里调包瑞士金库密钥时留在伦敦东区作坊里的伪造痕迹。没想到夏洛蒂在暴雨错身的十四英寸距离里，一眼就剥出了这枚假钥匙的底细。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L45_S03_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十二点前的最后五分钟，暴雨砸在北侧石灰岩栈道上，水雾从百丈深渊逆卷上来，吞没了半山腰的冷杉与钟声。",
+      "next": "L45_S03_SFX01",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L45_S03_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈林根教堂的正午钟声穿过雨幕滚过峡谷，十二记闷响很快被瀑布的轰鸣撕得支离破碎。",
+      "next": "L45_S03_N002",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L45_S03_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我缩在十步外的岩壁阴影里，右手隔着湿透的呢绒摸向怀中铜哨，残废的左手裹在黑皮手套里垂在身侧一动不动。",
+      "next": "L45_S03_N003",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L45_S03_N003",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "琼·华生已经被那封假急病信调往半山腰，莫兰上校此刻还被我的十二分钟观测表误导着，北侧栈道只剩这两位女王。",
+      "next": "L45_S03_N004",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L45_S03_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝迎风站在断崖内侧，缀暗紫黑纱的黑色教授宽檐帽压得极低，右手拇指与食指稳稳捏着那枚黄铜瑞士金库密钥。",
+      "next": "L45_S03_N005",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N005",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "正午已到，福尔摩斯小姐。你在银烟盒下留给华生的遗书墨迹未干，正好省去我替伦敦报纸拟标题的工夫。",
+      "next": "L45_S03_N006",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N006",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "那封信不是遗书，只是给华生留一条不必随我下地狱的退路。至于标题，泰晤士报明日该印谁的死讯，还言之过早。",
+      "next": "L45_S03_N007",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N007",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "你以为凭几句漂亮的修辞就能抵消伦敦金融街的崩盘？十二点一过，苏黎世电报局就会发出兑付指令。",
+      "next": "L45_S03_N008",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_calm"
+    },
+    {
+      "id": "L45_S03_N008",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "大英银行储备库里的金条会变成一堆废纸，迈克罗夫特的第欧根尼俱乐部也会在午后被迫承认帝国中枢失血。",
+      "next": "L45_S03_N009",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N009",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "教授，你算准了伦敦的潮汐与汇票交割日，却偏偏忘了算一样东西——你离开伦敦的时候，身后已经起火了。",
+      "next": "L45_S03_N010",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L45_S03_N010",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "虚张声势。我在伦敦留了三层防火墙，每处暗桩彼此隔绝，苏格兰场连我核心账房的门牌都摸不到。",
+      "next": "L45_S03_N011",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N011",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "三层防火墙？你指的可是贝斯沃特地下印刷厂、南华克旧货栈，还有你在利物浦街车站暗设的电报转接室？",
+      "next": "L45_S03_N012",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N012",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝肩线骤然绷直，暗紫黑纱下的目光第一次锐利地刺向夏洛蒂，握着铜钥匙的指节微微泛白。",
+      "next": "L45_S03_N013",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L45_S03_N013",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "雷斯垂德警长在昨天凌晨四点就带人封锁了这三处据点。你的账房先生连炉灰都没来得及倒进泰晤士河。",
+      "next": "L45_S03_N013A",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L45_S03_N013A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "贝斯沃特地下印刷厂的铁门还没撬开，里面的铜版就已经被煤气烟雾熏黑。你的学徒当场吐出了南华克货栈的暗口。",
+      "next": "L45_S03_N013B",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N013B",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "不可能。贝斯沃特的学徒只知道每周三送油墨的马车车牌，他根本不可能知道南华克的仓库编号！",
+      "next": "L45_S03_N013C",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N013C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "他确实不知道编号，但他靴跟里卡着半片湿漉漉的南华克红砖碎屑，指甲缝里还留着印制假汇票专用的靛蓝油墨。",
+      "next": "L45_S03_N013D",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L45_S03_N013D",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "南华克货栈距离泰晤士河只有六十步，一旦警哨吹响，守夜人只需三分钟就能把所有账本沉进河底。",
+      "next": "L45_S03_N013E",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N013E",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "前提是河面上没有三艘提前熄灯埋伏的巡河艇。可惜昨夜大雾，你的守夜人直到被铐住手腕，还没听见桨声。",
+      "next": "L45_S03_N014",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N014",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "不可能。苏格兰场的巡逻布防表向来提前三天定死，雷斯垂德那个蠢货根本没有跨区突袭的调令。",
+      "next": "L45_S03_N015",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N015",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "如果那份调令绕开了内政部的常规邮件，直接由第欧根尼俱乐部盖下火漆，再由某位警长千金亲手送进重案组呢？",
+      "next": "L45_S03_N016",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N016",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "迈克罗夫特的手伸得够长，连苏格兰场的家眷都能利用。可你真以为摧毁伦敦的壳，就能伤到莫里亚蒂的骨髓？",
+      "next": "L45_S03_N017",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N017",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不止如此。利物浦街的暗线里搜出了十四份未烧尽的加密汇票存根，上面的收款印记全部指向同一座城市。",
+      "next": "L45_S03_N018",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N018",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你急着在圣诞日把我约到迈林根，不是因为这里瀑布壮观，而是你需要一个体面的坟墓，遮盖你仓皇逃向苏黎世的背影。",
+      "next": "L45_S03_N018A",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L45_S03_N018A",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "逃向苏黎世？福尔摩斯小姐，你的修辞总是带着廉价戏剧的夸张。战略转移与仓皇逃亡，在数学上有着完全不同的期望值。",
+      "next": "L45_S03_N018B",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N018B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "期望值救不了贝斯沃特的铅字板。我在突袭报告里看到，你连给巴黎分部准备的第二套电报密码本都没来得及搬走。",
+      "next": "L45_S03_N018C",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L45_S03_N018C",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "那套密码本早在周二就已作废。真正启用的是维也纳航运公司的提单暗码，苏格兰场再查三个月也看不懂半行字。",
+      "next": "L45_S03_N018D",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N018D",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你是说编号四十七到六十二的远洋丝绸提单？抱歉，那批提单前天夜里就躺在迈克罗夫特的红木书桌上了。",
+      "next": "L45_S03_N018E",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N018E",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "第欧根尼俱乐部绝无可能突破多佛尔海峡的私营海关！除非你手里有内阁签发的特许搜查令——而内阁不会为死人签字。",
+      "next": "L45_S03_N018F",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L45_S03_N018F",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "内阁当然不会替我签字。但如果你养在海军部里的那位副秘书，正好急着用一箱烧焦的回执换取自己的体面退休呢？",
+      "next": "L45_S03_N018G",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L45_S03_N018G",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "教授，你把帝国的每一个官员都算作只认金币的砝码，却忘了砝码在秤盘倾斜的时候，最先想保住的永远是自己的脖子。",
+      "next": "L45_S03_N018H",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N018H",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "背叛也是模型里的已知项。我替每个副手都准备了双倍的把柄，他交出提单，明年春天就会死于一场非常体面的马车失控。",
+      "next": "L45_S03_N018I",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N018I",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "听上去冷酷又周密。只可惜，明年春天之前，伦敦的清算庭根本不会给莫里亚蒂这个姓氏留下执行暗杀的预算。",
+      "next": "L45_S03_N018J",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N018J",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "清算庭？那些穿假发的老爷们连我名下七家空壳银行的注册地都拼不全。等他们查完海峡群岛，我的金条早就换了面孔。",
+      "next": "L45_S03_N018K",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_calm"
+    },
+    {
+      "id": "L45_S03_N018K",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "那七家空壳银行里有五家在今早八点前被冻结了伦敦清算席位。剩下的两家，连给迈林根旅馆结清房账的现金都取不出来。",
+      "next": "L45_S03_N019",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L45_S03_N019",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "听着夏洛蒂把伦敦清洗的每颗钉子逐一敲进岩缝，我隔着雨幕都想替她鼓掌。克拉拉偷出来的那叠布防卷宗，总算没白费。",
+      "next": "L45_S03_N020",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L45_S03_N020",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "推理精彩极了，福尔摩斯小姐。难怪伦敦那些蠢货总爱把你奉为神明。只可惜你把战术胜利误当成了战略终局。",
+      "next": "L45_S03_N021",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_calm"
+    },
+    {
+      "id": "L45_S03_N021",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "伦敦的据点不过是蜥蜴断下的尾巴。真正撑起整个帝国的血液，从来不在泰晤士河的淤泥里，而在阿尔卑斯山脚下。",
+      "next": "L45_S03_N022",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N022",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你是说瑞士联邦银行地下三层的匿名金库，以及你在苏黎世寄存的那批不记名国债与黄金凭单？",
+      "next": "L45_S03_N023",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N023",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "聪明人之间说话确实省力。只要这枚金库主密钥还在我手里，明天天亮前，我就能在巴黎与维也纳重建十个伦敦中枢。",
+      "next": "L45_S03_N023A",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N023A",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "而且不需要海军部的蠢货，不需要伦敦的破船坞，更不需要看迈克罗夫特那张臃肿的冷脸。只要黄金还在流动，秩序就归我。",
+      "next": "L45_S03_N023B",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_calm"
+    },
+    {
+      "id": "L45_S03_N023B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你真觉得苏黎世的银行家会在伦敦警徽与通缉令贴满欧洲车站之后，还笑眯眯地替一位失势的教授打开地下三层的铁门？",
+      "next": "L45_S03_N023C",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N023C",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "瑞士人从不看通缉令，他们只看主密钥与无记名凭单上的双鹰钢印。那是他们用百年中立换来的信用底线。",
+      "next": "L45_S03_N023D",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N023D",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "那么他们一定会很敬业地按照规矩，把每一位持钥人的指纹与钥匙齿槽放进高倍放大镜下，逐毫米核对三遍。",
+      "next": "L45_S03_N024",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L45_S03_N024",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "那就要看你从大衣口袋里摸出来的，究竟是一把打开金库的钥匙，还是某位好心人替你准备的棺材钉。",
+      "next": "L45_S03_C1",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L45_S03_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我隐在岩壁阴影里，看着夏洛蒂一步步逼近朱迪丝的防线，该如何评估眼前这场正面对撞：",
+      "next": "",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "留意夏洛蒂眼神里的寒意，她已打算先用伦敦溃败动摇女皇。",
+          "next": "L45_S03_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "盯紧朱迪丝的持钥右手，她虽嘴硬却已下意识护住了退路。",
+          "next": "L45_S03_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "暗自计算莫兰的观测误差，只等双王交锋进入最凶险的僵局。",
+          "next": "L45_S03_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L45_S03_C1_A1",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "夏洛蒂最可怕的地方就在于，她从不在怒火中挥拳，而是先用冰冷的事实把对手脚下的地面一点点抽空。",
+      "next": "L45_S03_C1_A2",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L45_S03_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你听，瀑布底下的风声正在改向。就像你引以为傲的数学模型，只要输入端混进一粒沙子，整条方程就会跑偏。",
+      "next": "L45_S03_C1_A3",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "一粒沙子撼动不了花岗岩。伦敦的损失我早在十一月就算进了冗余区间，真正的胜负只取决于接下来这十分钟。",
+      "next": "L45_S03_C1_A4",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_C1_A4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把湿透的衣领往颈后拢紧，右手拇指缓缓摩挲着怀中铜哨的冰凉棱角，静待她们的下一轮撕咬。",
+      "next": "L45_S03_M1",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L45_S03_C1_B1",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "女皇刚才把钥匙往掌心收了半寸。嘴上说得越是滴水不漏，说明她心里越怕伦敦那场大火真烧到了苏黎世门口。",
+      "next": "L45_S03_C1_B2",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L45_S03_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "福尔摩斯小姐，你的眼神总爱停在别人的袖口和指节上。难道你以为看穿我的姿势，就能看穿这枚金库主密钥？",
+      "next": "L45_S03_C1_B3",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "看穿一个人需要逻辑，而看穿一件铁器，只需要知道它该在哪个温度下淬火。可惜教授似乎不太懂冶金。",
+      "next": "L45_S03_C1_B4",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L45_S03_C1_B4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "阴影里雨水顺着帽檐滴进衣领，我却觉得浑身发热，左手的黑皮手套死死垂在身侧，绝不泄露半点存在感。",
+      "next": "L45_S03_M1",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L45_S03_C1_C1",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "十二点零三分，山谷里的回音差正在缩短。莫兰上校那个老猎手很快就会发现自己的怀表和风速表对不上号。",
+      "next": "L45_S03_C1_C2",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L45_S03_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "既然伦敦的账已经算完，福尔摩斯小姐，我们也该把私人恩怨摊在雨幕里了。栈道太窄，容不下两个聪明人。",
+      "next": "L45_S03_C1_C3",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_calm"
+    },
+    {
+      "id": "L45_S03_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "正合我意。我早想亲自量一量，莫里亚蒂教授除了躲在黑板后面算计死人，近身搏击究竟有几分火候。",
+      "next": "L45_S03_C1_C4",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_C1_C4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我贴紧粗糙的石灰岩缝，屏住呼吸，盯着栈道中央骤然绷紧的两道黑色剪影。",
+      "next": "L45_S03_M1",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L45_S03_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "暴雨斜劈在狭窄的石栈道上，脚下青苔湿滑如油。两名黑衣女性的距离骤然缩至五步，彼此的呼吸被瀑布轰鸣淹没。",
+      "next": "L45_S03_N025",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L45_S03_N025",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "你以为我是靠雇佣打手和黑板推演才坐稳犯罪帝国宝座的？可惜，数学教给我的第一课，永远是力学与重心。",
+      "next": "L45_S03_N026",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝话音未落，足尖踩实石沿骤然抢步切入，左掌化作利刃斜切夏洛蒂咽喉，右手依旧紧护金库密钥不曾松脱。",
+      "next": "L45_S03_N027",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L45_S03_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂不退反进，深灰猎鹿帽檐在雨雾里一沉，右肩顺势卸开掌风，反手一记巴顿术肘击直取朱迪丝肋下重心。",
+      "next": "L45_S03_SFX02",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "湿透的呢大衣猛烈碰撞，靴跟刮过石灰岩面溅起一蓬浊水，两人错身间发丝与帽带在狂风里骤然甩开。",
+      "next": "L45_S03_CG01",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L45_S03_CG01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "惨白瀑布在百丈深渊上方炸开漫天雨雾。夏洛蒂戴着猎鹿帽沉腰锁步，朱迪丝压着缀暗紫黑纱的黑色教授宽檐帽反扣手腕，两位绝世智者在湿滑断崖栈道上以巴顿术正面交锋，黑衣翻飞如两羽死斗的渡鸦。",
+      "next": "L45_S03_N028",
+      "background": "CG_05_01_reichenbach_duel",
+      "background_path": "res://assets/cgs/CG_05_01_reichenbach_duel.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L45_S03_N028",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "漂亮的巴顿术起手！借前脚掌外旋抵消石面打滑，右膝下沉锁住重心——教授，你果然也向日本教习买过课。",
+      "next": "L45_S03_N029",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L45_S03_N029",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "彼此彼此，福尔摩斯小姐。你刚才顺着我的发力方向卸掉三分劲，想逼我右脚踩进那道积水石缝，算盘打得太响了。",
+      "next": "L45_S03_N029A",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N029A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "那道石缝下面已经空了半尺。真要踏上去，恐怕不等你的瑞士电报发出去，你那双精贵的巴黎牛皮靴就先陪瀑布说话了。",
+      "next": "L45_S03_N029B",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N029B",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "你一向擅长挑拣最刁钻的角度攻击对手。就像在达特穆尔荒原里，你以为自己烧掉了所有线索，就能保住体面？",
+      "next": "L45_S03_N029C",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N029C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "达特穆尔的灰烬早就随风散了，教授。你拿几句陈年臆测来刺激我，说明你的心率正在突破每分钟一百一十次。",
+      "next": "L45_S03_N029D",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L45_S03_N029D",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "我心率稳得很。倒是你，福尔摩斯小姐，握拳时指节发白、左肩微微内扣——你最近是不是很久没睡过安稳觉了？",
+      "next": "L45_S03_N029E",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_calm"
+    },
+    {
+      "id": "L45_S03_N029E",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "能亲手把大英帝国最大的毒瘤逼到阿尔卑斯断崖边上，失眠算得了什么？今晚在迈林根，我会睡得比谁都沉。",
+      "next": "L45_S03_N030",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L45_S03_N030",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂借反震力滑开两步，左脚稳稳卡住内侧凸岩，抬手按住被风掀歪半分的猎鹿帽，呼吸沉稳却带着炙热战意。",
+      "next": "L45_S03_N031",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L45_S03_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝同样后撤半步稳住身形，暗紫黑纱贴在冷白颊边，右手下意识举高那枚黄铜密钥，目光冷冽如剖尸刀。",
+      "next": "L45_S03_N032",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_calm"
+    },
+    {
+      "id": "L45_S03_N032",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "天哪……幸亏我没蠢到自己站上这道栈道。随便她们哪一个的肘尖擦到我这副矮胖身板，我连同残废左手都会直接飞进瀑布。",
+      "next": "L45_S03_N033",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L45_S03_N033",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "身手不相上下，但你漏算了一件最残酷的事实——我不需要在这里亲手推你下去，我只需要证明你徒劳无功。",
+      "next": "L45_S03_N034",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_calm"
+    },
+    {
+      "id": "L45_S03_N034",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "哦？刚才交手那一瞬，你的右手掌心死死扣着那枚钥匙，连格挡都不肯松开半分。它在你眼里确实重过性命。",
+      "next": "L45_S03_N035",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N035",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "因为它是秩序的锚点。大英帝国可以用警棍毁掉我的印刷厂，却毁不掉瑞士联邦银行用三重花岗岩保护的黄金契约。",
+      "next": "L45_S03_N036",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N036",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "只要十二点十五分前我走出这座峡谷，迈林根邮局就会替我拍出电报。届时所有指控都会在金镑雪崩面前化为乌有。",
+      "next": "L45_S03_N037",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L45_S03_N037",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "所以你才会把这枚钥匙擦得这么亮？还是说，你刚才在距离我两尺的地方举起它时，根本没察觉雨雾打湿了它的齿槽？",
+      "next": "L45_S03_N038",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N038",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "雨雾打湿黄铜，这算什么破绽？福尔摩斯小姐，你终于词穷到要靠这种街头算命先生的把戏来拖延时间了吗？",
+      "next": "L45_S03_N039",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N039",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "拖延时间的是你，教授。我在刚才错身的那一秒，距离你的右手只有十四英寸，足够我看清齿槽边缘每一道反光。",
+      "next": "L45_S03_N040",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L45_S03_N040",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "苏黎世银行总部金库原坯采用低温锻打的青铜镍合金，齿面经瑞士钟表匠人手工抛光，倒角平滑如镜，遇水成珠。",
+      "next": "L45_S03_N041",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N041",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "而你指间那枚钥匙，第三与第四齿槽内侧竟然挂着一层肉眼极难分辨的冷淬火毛刺，雨水落在上面直接聚成死水膜。",
+      "next": "L45_S03_N041A",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L45_S03_N041A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不仅如此。苏黎世原坯的合金比例是七比二点八比零点二，在阴雨天里泛着微弱的冷灰银光，而不是这种偏暖的黄铜色。",
+      "next": "L45_S03_N041B",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N041B",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "阴雨天的光线本来就会扭曲色温！你一个拉小提琴的侦探，什么时候也学会拿光学折射当定罪的铁证了？",
+      "next": "L45_S03_N041C",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N041C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "我从不单凭颜色定罪。我写过一本论各国金属钥匙锻造工艺的小册子，教授，只是你大概从来没翻过第一页。",
+      "next": "L45_S03_N041D",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L45_S03_N041D",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "瑞士工匠在切割防盗双槽时，用的是浸了松香油的精钢薄锉，每一道收尾都会做一次热回火消除内应力。",
+      "next": "L45_S03_N041E",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N041E",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "而你手里这一枚，明显是先用蜡模翻铸出粗坯，再草草投进冷水桶里淬硬——槽底还留着一圈发暗的氧化皮！",
+      "next": "L45_S03_N042",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L45_S03_N042",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝的眉峰猛然一跳，像是听见了什么荒谬至极的方程式解，举着钥匙的手臂僵在胸前半寸未动。",
+      "next": "L45_S03_N043",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N043",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "一派胡言。这枚密钥一直锁在我贴身的丝绒暗袋里，从伦敦出发至今从未离身。谁有本事在暴雨里看清冷淬火毛刺？",
+      "next": "L45_S03_N044",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N044",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "毛刺不只在齿槽内侧。键柄颈部还残留着伦敦东区作坊惯用的车床振纹，比苏黎世原坯轻了至少三点二格令。",
+      "next": "L45_S03_N045",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L45_S03_N045",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "最致命的是，第三道齿槽的切入斜角比真品钝了整整半毫米。一旦插进苏黎世的梅森锁芯，它只会卡死所有弹簧销。",
+      "next": "L45_S03_N045A",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N045A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "哪怕苏黎世的银行行长亲自站在一旁给你点灯，梅森锁芯也会在你拧动半圈的瞬间彻底锁死，并拉响地下三层的铜铃。",
+      "next": "L45_S03_N045B",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N045B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "换句话说，教授，这把钥匙连当成逃跑工具都不合格——它唯一的作用，就是替你敲响瑞士监狱的铁门。",
+      "next": "L45_S03_N046",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L45_S03_N046",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你怀里揣着的根本不是打开帝国金库的权杖，教授。它是一件只配在伦敦黑市里换半便士废铁的假货。",
+      "next": "L45_S03_N047",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L45_S03_N047",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "半毫米死槽倒角。冷淬火毛刺。连我那晚在伦敦暗渠里赶工时没打磨干净的车床振纹，都被夏洛蒂在暴雨里一眼剥光了。",
+      "next": "L45_S03_SFX03",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L45_S03_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "峡谷狂风骤然拔高，卷着冰冷的雨滴狠狠抽打在断崖石壁上，仿佛整座山峰都在替这句判决发出冷硬的回音。",
+      "next": "L45_S03_N048",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L45_S03_N048",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "闭嘴！那枚钥匙是我亲眼看着钟表匠封进铅盒的！你以为编造几个冶金术语，就能动摇莫里亚蒂的计算？",
+      "next": "L45_S03_N049",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L45_S03_N049",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你不必信我，教授。把你那只戴惯了算盘粉笔的手套摘下来，用指腹贴着第三道齿槽往回抹一下，答案就在你皮肤上。",
+      "next": "L45_S03_C2",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂竟然隔着雨雾报出了我调包赝品的全部工艺破绽，我躲在岩壁后该如何压住心头翻涌：",
+      "next": "",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "暗自庆幸没露面，夏洛蒂这双眼睛连黑市作坊的毛刺都不放过。",
+          "next": "L45_S03_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷眼欣赏朱迪丝的僵硬，越傲慢的女皇摔下来才越清脆动听。",
+          "next": "L45_S03_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "警惕她顺着毛刺追查铸模来源，右手悄然按紧怀里剩下的暗牌。",
+          "next": "L45_S03_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L45_S03_C2_A1",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "还好我当初没把真正的铸模留在伦敦东区，否则夏洛蒂回城顺藤摸瓜，第一个剥皮的就是我这副左手残废的皮囊。",
+      "next": "L45_S03_C2_A2",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L45_S03_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "怎么，大英帝国最傲慢的数学家，连亲手验证一枚钥匙真伪的勇气都拿不出来吗？",
+      "next": "L45_S03_C2_A3",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "我从不拒绝验证任何变量。哪怕它听起来荒谬到令人发笑。",
+      "next": "L45_S03_C2_A4",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_C2_A4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我盯着朱迪丝缓缓抬起的手指，呼吸稳得像块浸在冰水里的石头，静等那声清脆的裂响。",
+      "next": "L45_S03_M2",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L45_S03_C2_B1",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "抹吧，尊贵的教授，快用你纤细的手指抹一下那道死槽。等你摸到伦敦下水道的铁锈味，你那堵理性铁壁就要崩开了。",
+      "next": "L45_S03_C2_B2",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L45_S03_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "记住，越是精密的谎言，只要露出一根线头，整张蛛网都会在你掌心里哗啦啦散架。",
+      "next": "L45_S03_C2_B3",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L45_S03_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "我的蛛网从不依赖侥幸，福尔摩斯小姐。倒是你，待会儿最好别后悔揭开这层窗纸。",
+      "next": "L45_S03_C2_B4",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_angry"
+    },
+    {
+      "id": "L45_S03_C2_B4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我几乎能听见她胸腔里理性齿轮突然卡顿的金属摩擦声，甜得让我指尖发麻。",
+      "next": "L45_S03_M2",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L45_S03_C2_C1",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "伦敦东区的车床振纹……夏洛蒂此刻只顾着击垮朱迪丝，可等她回过神，迟早会想起我这双会打磨铅字与铜坯的手。",
+      "next": "L45_S03_C2_C2",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L45_S03_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "这枚假货的锻造手法粗劣却极有耐心，做它的人显然比你更懂得怎么在关键时刻卡死一扇门。",
+      "next": "L45_S03_C2_C3",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L45_S03_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "你的意思是，有人在我眼皮底下调包了瑞士主密钥，而我竟然毫无察觉？",
+      "next": "L45_S03_C2_C4",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_C2_C4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把右手往怀里又压深半分，确认那最后一张底牌被油纸裹得严严实实，不渗进半滴冰雨。",
+      "next": "L45_S03_M2",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L45_S03_M2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "瀑布轰鸣依旧震耳欲聋，可栈道上两人的沉默却压得风雨都仿佛滞涩下来。",
+      "next": "L45_S03_N050",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L45_S03_N050",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝缓缓低下头，湿透的暗紫黑纱贴住睫毛，裸露的拇指指腹死死抵住了黄铜密钥的第三道齿槽。",
+      "next": "L45_S03_N051",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N051",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "摸到了吗，教授？那道毛刺刮破指腹的触感，是不是比伦敦泰晤士报的头条还要真实？",
+      "next": "L45_S03_N052",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N052",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "……这是……冷淬火留下的逆向毛刺。不可能……这不可能……",
+      "next": "L45_S03_N052A",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_shattered"
+    },
+    {
+      "id": "L45_S03_N052A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "声音听上去不像你了，教授。你刚才举着它宣告帝国终局的时候，嗓音可比此刻稳得多。",
+      "next": "L45_S03_N052B",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N052B",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "别急着宣判我的死刑，福尔摩斯小姐。就算这枚铜坯有毛刺，也只能证明苏黎世的工匠某天喝醉了酒！",
+      "next": "L45_S03_N052C",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "L45_S03_N052C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "苏黎世银行的金库工匠如果敢在主密钥上留半毫米钝角，第二天就会连同整个家庭一起被逐出瑞士联邦。",
+      "next": "L45_S03_N052D",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L45_S03_N052D",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你心里比谁都清楚，这件粗劣却致命的假货只可能产自一个地方——雾都泰晤士河沿岸的地下黑作坊。",
+      "next": "L45_S03_N052E",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L45_S03_N052E",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "伦敦的地下作坊……可谁敢偷走莫里亚蒂教授的退路……谁有那个胆子……",
+      "next": "L45_S03_N053",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_shattered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_shattered"
+    },
+    {
+      "id": "L45_S03_N053",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "阴影里的我悄然吐出一口白雾。十二点零八分，数学女皇引以为傲的绝对理性，终于被我用一把半便士的假钥匙撬开了第一道口子。",
+      "next": "",
+      "background": "BG_reichenbach_falls_storm",
+      "background_path": "res://assets/backgrounds/BG_reichenbach_falls_storm.jpg",
+      "location": "莱辛巴赫瀑布北侧石栈道（室外暴雨断崖，全员戴帽：夏洛蒂detective_hat、朱迪丝professor_hat、我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    }
+  ]
+}

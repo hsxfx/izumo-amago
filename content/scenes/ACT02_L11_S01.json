@@ -1,0 +1,1347 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT02_L11_S01",
+  "volume_id": "ACT02_LOOP11",
+  "title": "二手男装铺的蜕皮",
+  "source_file": "loop_11_v2_fixed.json",
+  "source_drive_id": "1ucm55ILPR-ZDZsLGP0NrQGO_La_YjW9x",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L11_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+  "prev_scene": "ACT01_INT01_S05",
+  "next_scene": "ACT02_L11_S02",
+  "historical_date": "1881年11月21日 09:00–10:15",
+  "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+  "bgm_id": "bgm_strand_morning_fog",
+  "tooltips": [
+    {
+      "term": "法国黑丝绸高礼帽",
+      "category": "阶层伪装",
+      "protagonist_note": "从河岸街老弗林特铺子里淘来的二手翻新货。虽然汗带里藏着前任破产者的发油印，但只要扣在头顶，西区巡警看我的眼神立刻就从盘查变成了避让。"
+    },
+    {
+      "term": "双层马尾毛垫肩",
+      "category": "身体秘密",
+      "protagonist_note": "我特意嘱咐老裁缝加在左肩内衬里的硬垫。左手筋脉残废后左臂总是不自觉发沉下垂，没有这层硬衬和紧绷的黑羊皮手套撑着，体面面具一秒就会露馅。"
+    },
+    {
+      "term": "药水与铅墨味线人",
+      "category": "西区暗流",
+      "protagonist_note": "河岸街门廊外蹲守的陌生信使。石炭酸定影药水混着廉价印刷厂油墨，绝不是正经律所的人——西区贵族丑闻和苏格兰场的脏账，看来已经开始在暗地里流转了。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L11_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十一月二十一日，周一，上午九点整。浓稠寒雾压在河岸街边缘的石板路上，苏豪区南缘一排砖木铺面在湿冷空气里泛着铁灰微光。",
+      "next": "L11_S01_SFX01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "叮铃——挂在橡木门顶的黄铜小铃清脆作响，樟脑、熨斗蒸汽与羊毛呢的气味顿时扑面而来。",
+      "next": "L11_S01_N002",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手推开铺门，残废左手插在破灰斗篷内袋里，发霉软呢帽压低眉眼。",
+      "next": "L11_S01_N003",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L11_S01_N003",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老弗林特",
+      "text": "哎呀，又是您哪，克劳先生？大清早的，门外冷雾还没散，您倒掐着圣保罗的九点钟声准时上门了。定金收据和尾款带齐了没有？我这儿可不兴赊账，哪怕您真是贝克街那位大人物手底下的跑腿。",
+      "next": "L11_S01_N004",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手摸出硬纸板定金收据与一镑五先令尾款，一起按在胡桃木柜台上。",
+      "next": "L11_S01_N005",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L11_S01_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "希金斯太太那四个先令欠租我昨晚都结清了，还会差你这一镑五先令尾款？弗林特先生，收据和尾款分毫不差。昨天下午量尺寸时我说过，要是左肩垫衬没改平，或者丝绸礼帽蹭花了油光，这钱我就揣回兜里。",
+      "next": "L11_S01_N006",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L11_S01_N006",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老弗林特",
+      "text": "瞧您这话说的，克劳先生！在河岸街和苏豪区交界干了三十二年二手男装翻新，我老弗林特最讲究的就是童叟无欺。您的衣裳和礼帽，昨夜我亲自守着炭火熨斗又压了一遍，里衬连一根浮毛都没留！",
+      "next": "L11_S01_N007",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N007",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老弗林特",
+      "text": "快请进试衣帘后头吧。外头湿气重，您先把身上这件破灰斗篷和软呢帽脱下来——说句不中听的，这顶帽子淋了太多白教堂煤灰，再戴下去，连河岸街巡逻的巡警都要多盯您两眼。",
+      "next": "L11_S01_N008",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我走进暗绿绒布帘后，单用右手摘下发霉软呢帽，直接丢进墙角碎布筐。",
+      "next": "L11_S01_N009",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L11_S01_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "连同这件破灰斗篷一起，等会儿扔进你后院的煤炉里烧成灰。别想着缝补转卖给码头苦力，这上面沾的霉味儿和阴沟冷气，连泰晤士河水都洗不掉。",
+      "next": "L11_S01_N010",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L11_S01_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "解铜扣时我下意识抬左手，筋脉受损的五指却一阵发僵打颤，根本勾不住衣襟。我咬牙单靠右手把斗篷扯落肩头。",
+      "next": "L11_S01_N011",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L11_S01_N011",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老弗林特",
+      "text": "别自己硬拗，克劳先生，我替您托着左袖笼。您瞧，照您的吩咐，左肩内衬我塞了双层苏格兰马尾毛硬衬，袖管也略收了四分之一英寸，穿上去绝不会显出左臂发沉垂肩。",
+      "next": "L11_S01_N012",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "算你还有点眼色。这件深炭灰修身长大衣的料子比我想象的厚实，原本的主人是什么来头？不会是刚从绞刑架上扒下来的吧？",
+      "next": "L11_S01_N013",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L11_S01_N013",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老弗林特",
+      "text": "呸呸呸，克劳先生可别说晦气话！原主是埃普索姆赛马场输光田产的萨里郡破落爵士，前几天半夜蒙着脸典当给我的。正宗约克郡精纺炭灰呢，改小两寸贴在您身上，腰线和肩架立刻就拔起来了！",
+      "next": "L11_S01_N014",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我站在半身水银镜前，单用右手去系暗灰丝绸领结。丝绸滑溜，没有左手按住领脚，连试两次都歪斜松脱，额角渗出细汗。",
+      "next": "L11_S01_N015",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L11_S01_N015",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老弗林特",
+      "text": "克劳先生，您这左手既然使不上巧劲，还是让老汉帮您把领结打好、再扣上右袖扣吧？免得把刚浆洗过的硬领口揉出折痕。",
+      "next": "L11_S01_N016",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N016",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "手拿开，别碰我。既然以后天天要穿这身皮囊出门，我要是不学会用一只右手把领结打得像模像样、把袖扣扣利索，难道每天早上都得请个裁缝跟在屁股后头伺候？",
+      "next": "L11_S01_N017",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L11_S01_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用下巴死死抵住领结左端，右手拇指与食指咬住丝绸活扣，硬生生绕圈拉紧推平，又别扭地用右手逐颗扣紧袖扣。",
+      "next": "L11_S01_N018",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L11_S01_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你看，不也端端正正卡在喉结底下了？残废的是手，不是脑子。把新羊皮手套拿来吧，我要遮得连半寸旧疤和绷带边都露不出来。",
+      "next": "L11_S01_N019",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L11_S01_N019",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老弗林特",
+      "text": "克劳先生这股狠劲儿，倒真不像寻常文书！给您，上等软黑羊皮手套，内衬薄法兰绒。左手这只我特意挑了皮质挺括些的，套上去五指自然微曲，在煤气灯底下外人绝看不出里头使不上劲。",
+      "next": "L11_S01_N020",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N020",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用牙齿咬住手套腕口，右手把软绵绵的残废左手一点点塞进五指套筒，再逐根捋平冷黑皮面。",
+      "next": "L11_S01_N021",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L11_S01_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "紧了点，正好能帮发僵的指节借力。旧手套磨得掌心发白，连端个茶杯都像在提醒别人我这只手废了。换上这双新黑羊皮，谁还有胆子多看我左手两眼？",
+      "next": "L11_S01_N022",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L11_S01_N022",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老弗林特转身从顶层红木帽盒捧出一顶漆黑发亮的丝绸高礼帽，用绒刷轻拂一圈递到我右手边。",
+      "next": "L11_S01_N023",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N023",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老弗林特",
+      "text": "压轴的物件来了，克劳先生！正宗法国黑丝绸硬壳高礼帽，帽筒高六英寸半，戴在头上足足替您拔高半个头。原主是舰队街一位体面老绅士，只在去剧院和俱乐部时戴过几回，您瞧这缎面光泽，简直能照出人影！",
+      "next": "L11_S01_N024",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N024",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手接过礼帽，指腹滑过冰冷的皮质汗带，在左前角摸到一道几乎被热蒸汽熨平的硬折痕。",
+      "next": "L11_S01_N025",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L11_S01_N025",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "汗带里留着被肥皂水反复刷洗过的淡黄发油印，帽檐左前角还有一道习惯性猛扯留下的暗折痕——老东西果然拿破产者的旧货糊弄人。",
+      "next": "L11_S01_N026",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L11_S01_N026",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老弗林特",
+      "text": "克劳先生，您这眼神怎么直勾勾盯着帽檐里头瞧？莫非您还懂海狸绒和法国丝绸的门道？实话跟您说，这顶礼帽放在西区帕尔默街的铺子里，没五个金镑您连摸都摸不着呢。",
+      "next": "L11_S01_C1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老弗林特正借着推销这顶二手黑礼帽试探你的底细与眼力。面对这个精明市侩的二手裁缝，你决定如何立住第一层体面架子？",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "刻意压低嗓音、咽下东区卷舌音，模仿西区律所书记员的冷淡腔调，随手多抛两枚银先令封口。",
+          "next": "L11_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷笑点破汗带里的发油印与帽檐旧折痕，敲打他拿破产者的旧货充门面，顺便警告他管好嘴巴。",
+          "next": "L11_S01_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我挺直脊背，将东区急促含混的尾音彻底咬断，右手从容地将两枚锃亮银先令推到柜台边。",
+      "next": "L11_S01_C1_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L11_S01_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "帕尔默街的行情我心里有数，弗林特先生。这顶帽子的丝绸品相配得上你的熨烫手艺，多出这两枚先令，算是赏你替我保密和烧掉旧斗篷的辛苦费。",
+      "next": "L11_S01_C1_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L11_S01_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "记住一点：从今早九点半起，来你铺子里取货的只是一位住在玛丽勒本附近的年轻事务员。至于昨天下午那个穿着破灰斗篷的客人，你这辈子从没见过，明白吗？",
+      "next": "L11_S01_C1_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L11_S01_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老弗林特",
+      "text": "明白，太明白了！克劳先生这口腔调一换，连我都差点以为站在面前的是林肯律师学院的体面书记官！您放一百个心，我老弗林特在这条街混饭吃，靠的就是两只眼睛只认金镑、一张嘴比坟墓还严实！",
+      "next": "L11_S01_CONV1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我唇角勾起讥诮，右手食指精准点在汗带内圈那道旧折痕上，将礼帽重重扣回柜台。",
+      "next": "L11_S01_C1_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L11_S01_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "只戴过几回？弗林特先生，汗带里刷了三遍肥皂水还去不掉的发油味儿，加上帽檐左前角这道硬折痕，原主至少戴着它跑了两年法院和酒馆，最后大概是进了债务人监狱才被扒下来的吧。",
+      "next": "L11_S01_C1_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L11_S01_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我不在乎戴死人还是破产者的旧帽子，只要它能替我挡住西区那些势利眼的目光。可你要是敢对外嚼舌根说这身行头是谁来取的，我就请苏格兰场的熟人来查查你后院那些没登记来路的典当货。",
+      "next": "L11_S01_C1_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L11_S01_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老弗林特",
+      "text": "嘶……克劳先生，您可真是个毒眼珠子！是我老糊涂了，嘴上没把门！这双新羊皮手套就算老汉免费奉送给您的赔礼，您过去那件破斗篷我保证今早烧成灰，半个字都不会往外漏！",
+      "next": "L11_S01_CONV1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_CONV1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手稳稳托起黑丝绸高礼帽，对准水银穿衣镜，慢慢扣在了微凉的发顶上。",
+      "next": "L11_S01_SFX02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S01_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "细密干燥的丝绒与硬挺羊呢轻轻摩擦，镜子里瞬间多出一个截然不同的高挑剪影。",
+      "next": "L11_S01_N027",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N027",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……呵。瞧瞧镜子里这个装腔作势的廉价绅士。身高没长半寸，脸还是那张平庸阴沉的脸，可六英寸半的黑丝绸一压，连我自己都快认不出白教堂那只阴沟老鼠了。",
+      "next": "L11_S01_N028",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L11_S01_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我刻意昂起下巴，右手两指轻触帽檐，压低嗓音，反复吞咽掉东区土腔里漏气的吞音。",
+      "next": "L11_S01_N029",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L11_S01_N029",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "“早安，先生。今天的浓雾真是令人扫兴，希望没有耽误您前往俱乐部的雅兴。”——弗林特，我把尾音咬实了，这口腔调听着还像东区码头来的吗？",
+      "next": "L11_S01_N030",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S01_N030",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老弗林特",
+      "text": "乖乖……您这么一昂下巴，再配上这双冷飕飕的眼睛，简直活脱脱像那些在白厅替大人物处理脏官司的冷血小律师！不过老汉多句嘴，您待会儿出门走路时，步子得迈得再慢半拍，东区人习惯抢道，西区老爷们走路都像整条街是他家后院。",
+      "next": "L11_S01_N031",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N031",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "受教了。步子放慢、下巴微抬、绝不先替迎面走来的穷鬼让道——还有，进门摘帽一定要用右手捏住帽檐前缘顺势托进臂弯，对吧？",
+      "next": "L11_S01_N032",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S01_N032",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老弗林特",
+      "text": "一点就透！您这副现学现卖的架势，别说河岸街的巡警，就是帕尔默街俱乐部的门房见了，也得先欠身问一句您贵姓。",
+      "next": "L11_S01_N033",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N033",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "伦敦这座吃人的大城真有意思。昨天我穿着破斗篷走过河岸街，连卖烤栗子的小贩都要捂紧钱袋；今天戴上这顶二手黑礼帽，连你都要低半个头叫我先生了。",
+      "next": "L11_S01_N034",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L11_S01_N034",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老弗林特",
+      "text": "克劳先生这话可说到伦敦的骨头缝里去了。在泰晤士河西边，没人有空掀开您的衬里看针脚，大伙儿只认三样东西：挺括的黑礼帽、干净的皮手套，还有掏钱时不眨眼的派头。",
+      "next": "L11_S01_N034A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N034A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "既然你在这条街翻新了三十二年体面人的衣裳，弗林特先生，想必常有西区大宅的男仆或落魄书记员，背着主人把带夹层的旧大衣和礼帽拿来换酒钱吧？",
+      "next": "L11_S01_N034B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S01_N034B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老弗林特",
+      "text": "嘿嘿，克劳先生您可真是行家里的行家！有些贵人老爷的旧礼帽衬里、或者马甲内兜缝线里，偶尔确实会漏下点忘了掏干净的戏票根、当票、甚至带火漆印的小纸条——不过规矩我懂，全烧进炭炉，绝不留祸根。",
+      "next": "L11_S01_N034C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N034C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "以后若是碰到带苏格兰场印记、或者西区大人物府上流出来的旧衣夹层货，先别急着烧。替我留着，按件算钱，比你卖二手羊呢划算得多。",
+      "next": "L11_S01_N034D",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L11_S01_N034D",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老弗林特",
+      "text": "哟，您这是要做大买卖的架势啊！没问题，克劳先生，只要金镑响亮，老汉我耳朵灵着呢，往后河岸街和苏豪区这一带有什么体面人流出来的旧货风声，头一个留给您！",
+      "next": "L11_S01_N034E",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N034E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "记住你今天说的话。西区的体面人最怕旧衣裳里抖落出陈年脏灰，而我偏偏最喜欢替他们收这些不值钱的灰尘。",
+      "next": "L11_S01_N035",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L11_S01_N035",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一股畸形而滚烫的虚荣顺着脊梁直冲头顶。这顶黑礼帽不只是遮风挡雨的戏服，它是踩在东区烂泥上、把整个西区体面人踩进眼底的第一块垫脚石。",
+      "next": "L11_S01_N036",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L11_S01_N036",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我将油纸包好的素数残账、P-137筹码与克拉拉的折角书签转移进新大衣内侧暗袋，单用右手扣紧胸前铜扣。",
+      "next": "L11_S01_N037",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S01_N037",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "行了，旧衣服记得烧干净。以后我要是还需要改袖口或者配一双换洗的羊皮手套，会再来找你。",
+      "next": "L11_S01_SFX03",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S01_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "叮铃——我用右手推开男装铺橡木门，步入河岸街边缘湿冷刺骨的寒雾之中。",
+      "next": "L11_S01_N038",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N038",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "上午九点四十分，河岸街往西区延伸的石砌门廊在乳白浓雾里若隐若现。马车铁轮碾过湿滑鹅卵石，发出沉闷轰鸣。",
+      "next": "L11_S01_N039",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N039",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把僵硬左手自然插进大衣左袋，右手扶着帽檐走过两名巡警身旁。两人扫了我一眼，竟下意识侧身让出半步人行道。",
+      "next": "L11_S01_N040",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S01_N040",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（压低声音自语）三天前见着巡警还得绕巷子走，如今只凭六英寸黑丝绸，他们连多盯我一秒的念头都没有。难怪西区那群老爷死也要抱着礼帽进棺材。",
+      "next": "L11_S01_N041",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L11_S01_N041",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "刚转过一座雕花石柱门廊，我余光忽然瞥见阴影里一道极不协调的瘦长人影，脚步微不可察地一顿。",
+      "next": "L11_S01_N042",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L11_S01_N042",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "那人穿着半旧深棕斜纹呢短大衣，鸭舌帽压低，假装翻看《每日电讯报》，眼睛却死死钉在斜对面西区律师事务所侧门上。",
+      "next": "L11_S01_N043",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N043",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "重心压在前脚掌、脚尖朝向巷口退路——标准的盯梢站姿。擦肩而过时，他袖口还飘出一股极淡却刺鼻的石炭酸药水混着印刷铅墨的味道。",
+      "next": "L11_S01_N044",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L11_S01_N044",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "门廊陌生线人",
+      "text": "……失礼了，先生。这雾太大，没留神挡了您的道。您也是从威斯敏斯特律所刚办完事出来的？还是在等什么熟人？",
+      "next": "L11_S01_N045",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N045",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "威斯敏斯特的律所九点半才开门，先生。倒是你站在这块冷石板上看这份昨天的旧报纸，看了至少有二十分钟了吧？河岸街的风这么硬，等的人若是还没露面，小心冻僵了手指。",
+      "next": "L11_S01_N046",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S01_N046",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "陌生线人眼皮一跳，抓着报纸的右手往袖口缩了半寸，将指缝间露出一角的淡蓝三角便笺藏进掌心。",
+      "next": "L11_S01_N047",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N047",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "门廊陌生线人",
+      "text": "先生好敏锐的眼力，看着面生得很，倒不像这一带常走的律所老爷。怎么，您是替哪家私家侦探社跑腿的，还是苏格兰场新调来西区便衣巡街的？",
+      "next": "L11_S01_N048",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N048",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你倒挺会往人头上扣帽子。我只是恰好路过，闻见了一股在西区门廊里不太体面的气味——既像药房和照相暗房里常用的石炭酸定影药水，又像舰队街后巷黑印坊的铅字油墨。",
+      "next": "L11_S01_N049",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S01_N049",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "门廊陌生线人",
+      "text": "……先生的鼻子比猎犬还灵。河岸街每天路过几千号人，有几个冲印学徒和排字工顺路避避雾，难道也犯了大英帝国的律法？",
+      "next": "L11_S01_N050",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N050",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "冲印学徒可不会站在西区律所后门盯梢，更不会在听见“定影药水”四个字时，连下巴的肌肉都跟着绷紧。听说最近白厅附近有人在暗中收旧照片和旧案风声，你等的那位主顾，价钱开得够高吗？",
+      "next": "L11_S01_N051",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L11_S01_N051",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "门廊陌生线人",
+      "text": "阁下到底是谁？西区门廊里的风向每天都在变，有些买卖沾上了，可不是戴一顶黑丝绸礼帽就能全身而退的！",
+      "next": "L11_S01_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "这名袖口带着药水与油墨味的陌生线人已经对你生出强烈警觉。借着身上这顶刚换上的黑礼帽，你打算怎么试探这条西区暗流？",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "端起西区体面人的傲慢架子，冷淡颔首，随口点出“白厅与旧报馆的风声”，套问他背后的门路。",
+          "next": "L11_S01_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "假意躲避飞溅的泥水顺势轻撞他手肘，借俯身用右手帮他拾起滑落烟盒的工夫，暗记便笺暗记。",
+          "next": "L11_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我微微抬起下巴，右手漫不经心弹了弹大衣袖口，发出一声极轻的冷笑。",
+      "next": "L11_S01_C2_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S01_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "正经排字工可不会大清早攥着淡蓝三角信笺，蹲在律所侧门盯梢。朋友，最近白厅和苏格兰场那边风声紧得很，听说有几份不该流出来的旧纸页正在西区暗市里转手。",
+      "next": "L11_S01_C2_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S01_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我无意挡你的财路。你要是只替主顾送信，就离贝克街的眼睛远一点；要是想多挣一份茶钱，以后西区门廊里咱们有的是机会打交道。",
+      "next": "L11_S01_C2_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L11_S01_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "门廊陌生线人",
+      "text": "……阁下知道得未免太多了。这碗饭我只认主顾的印信，不认生面孔的黑礼帽。既然您提了贝克街，那咱们井水不犯河水，告辞！",
+      "next": "L11_S01_CONV2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "街心一辆四轮马车溅起泥点，我顺势闪身轻磕他手肘，他怀里一只扁铜烟盒立刻滑落石板。",
+      "next": "L11_S01_C2_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L11_S01_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "实在抱歉，马车夫太鲁莽了。请容我替您拾起来——您瞧，烟盒盖都摔松了，连里头夹着的淡蓝折纸都差点沾上泥水，上面这枚紫色羽毛印泥要是化了，主顾恐怕要怪罪。",
+      "next": "L11_S01_C2_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L11_S01_C2_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手抢先拾起烟盒递还，指尖已将那枚淡蓝便笺上的紫色皇冠羽毛残印记得一清二楚。",
+      "next": "L11_S01_C2_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L11_S01_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "门廊陌生线人",
+      "text": "拿来！别碰我的东西！……哼，戴顶黑礼帽就以为自己是什么体面人物，手脚倒比东区扒手还快。我劝你少管西区门廊里的闲事，免得这身新衣裳沾上洗不掉的血！",
+      "next": "L11_S01_CONV2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_CONV2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "陌生线人压低帽檐狠狠剜了我一眼，快步钻进河岸街侧面的煤烟窄巷，转眼被浓雾吞没。",
+      "next": "L11_S01_N052",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L11_S01_N052",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（望着空荡窄巷低笑）石炭酸药水、铅字油墨、匿名信使……西区这些光鲜石柱背后，腐烂得比白教堂阴沟还要彻底，只不过他们懂得用香水和黑礼帽把臭味盖住罢了。",
+      "next": "L11_S01_N053",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L11_S01_N053",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "水越浑，才越轮得到我这只刚换了羽毛的乌鸦下去摸鱼。先去贝克街 221B 露个脸吧，让我那位高傲的雇主也瞧瞧，她花几个金镑养出来的跑腿，如今穿上人皮是什么模样。",
+      "next": "L11_S01_SFX04",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L11_S01_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我抬起右手挥停一辆双轮马车，报出贝克街门牌。马蹄敲击湿石板，车厢摇晃着驶入伦敦西区渐浓的晨雾。",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦苏豪区南缘・河岸街边缘・老弗林特二手男装铺及西区门廊",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

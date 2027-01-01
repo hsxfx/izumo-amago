@@ -1,0 +1,1737 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT03_I03_S01",
+  "volume_id": "ACT03_INTERLUDE03",
+  "title": "浓雾车厢：灰烬残页与伦敦急警",
+  "source_file": "interlude_03_v2_fixed.json",
+  "source_drive_id": "1z2YrsCM2lmYUyCB3UGmDR9VaiTr69Xhd",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "I03_S01_SFX01",
+  "default_background": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+  "prev_scene": "ACT03_L32_S04",
+  "next_scene": "ACT03_I03_S02",
+  "historical_date": "1881年12月9日 11:55–15:20",
+  "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+  "bgm_id": "bgm_train_fog_silent_pact",
+  "tooltips": [
+    {
+      "term": "华生的沉默共谋",
+      "category": "人物关系",
+      "protagonist_note": "在埃克塞特把焦黑手记残边塞进我右手后，华生彻底退出了道德审判者的位置。她在包厢里照料夏洛蒂却避开我的眼神，只因为她清楚现在需要我来稳住这层摇摇欲坠的平衡。"
+    },
+    {
+      "term": "白教堂旧档案室失窃与167暗记",
+      "category": "暗线预警",
+      "protagonist_note": "昨晚十点半普林斯敦暗桩见荒原警员封路急报失手，白教堂旧档库凌晨一点便遭翻窃，今早八点周五平安码断线后暗网全面收网。伦敦算主正试图从白教堂旧账里倒查我与夏洛蒂的软肋。"
+    },
+    {
+      "term": "七分溶液的筹码",
+      "category": "核心交易",
+      "protagonist_note": "离京四天里仅靠前夜石屋火塘边那点应急剂量硬撑，断药整整一昼夜后，夏洛蒂的戒断反应在返程车厢彻底反扑。半剂溴化钾压不住她的寒颤，今晚七分溶液的钥匙仍握在我这只脏手里。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "I03_S01_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "铁轮碾过接缝，发出单调沉重的哐当声，车窗外只剩德文郡灰白翻涌的浓雾。",
+      "next": "I03_S01_N001",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I03_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "驶出埃克塞特站十五分钟后，头等包厢底下的暖气管才终于散出一点热气。三顶帽子早已挂在头顶的黄铜衣帽钩上：我的黑色丝绸高礼帽、夏洛蒂的深灰猎鹿帽，还有华生那顶藏蓝圆帽。",
+      "next": "I03_S01_N002",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I03_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂散着长黑发靠在靠窗的墨绿绒布长椅上，肩膀缩在粗呢大衣里，偶尔轻颤一下，右手指尖抵着冰凉的窗框。",
+      "next": "I03_S01_N003",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "I03_S01_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生解开餐篮搭扣，倒出一杯温红茶递到夏洛蒂手边，又把折好的格纹羊毛毯抖开，轻手轻脚盖在她膝上。",
+      "next": "I03_S01_N004",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I03_S01_N004",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（声音放得很轻，视线只落在茶杯沿上）趁热喝两口吧。半剂溴化钾只能压住手抖，车厢透风，你大衣袖口还沾着荒原的湿气，别再着凉了。",
+      "next": "I03_S01_N005",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "I03_S01_N005",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（接过瓷杯贴在掌心暖着，眼皮半垂）你倒越发像个称职的战地军医了，华生。刚才在埃克塞特站台，我以为你会趁我去电报房的工夫直接买张去朴茨茅斯的车票。",
+      "next": "I03_S01_N006",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "I03_S01_N006",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（替她拢紧毯角，指尖停顿半拍）我连行医执照都能拿来替格林盆大泥潭的尸检附注画押，去朴茨茅斯又能躲到哪儿去。",
+      "next": "I03_S01_N007",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I03_S01_N007",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（抿了一口热茶，嘴角扯出一点干涩的弧度）说得倒透彻。既然都上了这趟车，就别再端着那副刚从圣保罗大教堂忏悔室出来的脸色，看着怪渗人的。",
+      "next": "I03_S01_N007A",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "I03_S01_N007A",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（收起茶壶盖，指节在餐篮藤条上按了按）亨利爵士和莫蒂默医生已经把结案口供送去郡警局了。等伦敦的晚报一登出来，全城都会赞颂你又破了一桩百年诅咒，没人会提泥洼里烧焦的铁盒。",
+      "next": "I03_S01_N007B",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "I03_S01_N007B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（冷冷扫了窗外掠过的光秃桦树一眼）大众向来爱听这种体面的童话。连梅里皮特屋里的贝丽尔夫人也只记得自己捡回了一条命，至于斯台普顿沉下去前吼了些什么，风一吹就散了。",
+      "next": "I03_S01_N008",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "I03_S01_N008",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "我坐在门侧的单人座椅上，戴着破旧黑皮手套的左手平放在膝头，裸露的右手轻轻按着大衣内袋。那里贴着几片焦黑发脆的纸边，是华生在埃克塞特站台亲手塞给我的。",
+      "next": "I03_S01_N009",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I03_S01_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，茶壶里要是还有剩的，麻烦也分我半杯。从巴斯克维尔古堡折腾到车站，嗓子眼干得冒烟。",
+      "next": "I03_S01_N010",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I03_S01_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生脊背僵了一下，没有抬头看我，只闷声提起铜壶往另一只空杯里斟满红茶，推到小桌靠近我这一侧的边沿。",
+      "next": "I03_S01_N011",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I03_S01_N011",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（声音平板，目光始终绕开我的脸）方糖和糖夹在左边锡罐里，克劳先生请自便。",
+      "next": "I03_S01_N012",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "I03_S01_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（单用裸露右手端起茶杯，吹散热气）多谢。医生这手泡茶的功夫，比古堡里巴里摩尔夫妇的手艺还要稳当些。",
+      "next": "I03_S01_N012A",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I03_S01_N012A",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（垂眼拨弄着茶巾边角，语气平得没有起伏）巴里摩尔夫妇什么都不知道，他们往后还能安安稳稳给巴斯克维尔爵士当管家。我们三个可没那种福气。",
+      "next": "I03_S01_N013",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I03_S01_N013",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（把羊毛毯的流苏抚平，声音低得几乎被车轮盖过）只要你能记住你在埃克塞特站台答应过什么，往后在贝克街，茶水总少不了你的。",
+      "next": "I03_S01_N014",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I03_S01_N014",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（忽然抬眼，冷淡的目光在我和华生之间扫过）你们俩在柱子后面到底签了什么私下卖身契？华生连正眼瞧你都不敢，说话却比在古堡书房时客气了三分。",
+      "next": "I03_S01_N015",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "I03_S01_N015",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐多心了。医生不过是怕你回伦敦后没人盯着，万一又熬到半夜不肯合眼，托我多替她照看几分。",
+      "next": "I03_S01_N016",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I03_S01_N016",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（终于飞快瞥了我一眼，眼神里掺着压抑的恼意与无奈）夏洛蒂，别听他胡扯。我只是累了，不想再为了荒原上烧掉的东西吵架。",
+      "next": "I03_S01_N016A",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "I03_S01_N016A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（端着茶杯冷笑）累了？那倒省心。要是你早两天想通这个道理，咱们在古堡书房里也不必大眼瞪小眼熬到天亮。",
+      "next": "I03_S01_N017",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "I03_S01_N017",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "真是稀奇。换作四天前刚离京那会儿，华生早该拍着桌子把我赶下车了。如今她自己把证词和手记都烧进了灰里，反倒只能指望我这只脏手去替她兜住夏洛蒂。",
+      "next": "I03_S01_C1",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I03_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "包厢里气氛僵得发紧，华生低头避开我的视线，夏洛蒂却冷眼等着看戏。我该怎么拿捏这层刚成型的三方默契：",
+      "next": "",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "顺着华生的话头收手，只管低头喝茶，留给她一点体面和喘息余地。",
+          "next": "I03_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "单用右手从内袋摸出那片焦黑手记残边按在桌角，轻声提醒她我们已绑在同一条绳上。",
+          "next": "I03_S01_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 4
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "顺势把话题引回夏洛蒂的戒断寒颤，请华生再替她搭一次脉，逼华生留在我们眼皮底下。",
+          "next": "I03_S01_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "I03_S01_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（放下茶杯，语气温和得像个老实账房）医生说得对，荒原上的事已经留在德文郡了。回伦敦还有的是硬仗，咱们自己人没必要在车厢里互相扎刺。",
+      "next": "I03_S01_C1_A2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I03_S01_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（紧绷的肩膀松下一截，低声道）谢谢你能懂分寸，克劳先生。至少在回贝克街之前，别再逼夏洛蒂多想。",
+      "next": "I03_S01_C1_A3",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I03_S01_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（冷哼一声，指尖敲了敲瓷杯）装模作样。克劳什么时候成了劝和的老好人？你兜里那张报纸再捂下去，油墨味都要渗进大衣衬里了。",
+      "next": "I03_S01_N034_SFX",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "I03_S01_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露右手从大衣内袋拈出那片焦黑的纸边，轻轻压在小桌木纹上，推到离华生手背半尺的地方。",
+      "next": "I03_S01_C1_B2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I03_S01_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "医生放心，你的手记烧得干净，莫蒂默医生那份联署附注也归了档。咱们仨现在坐同一趟车，谁把船弄翻了，大伙儿一块喂泰晤士河的泥。",
+      "next": "I03_S01_C1_B3",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I03_S01_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（脸色发白，迅速把脸转向窗外浓雾，声音哑了下去）收起来吧，别在夏洛蒂面前晃悠。我既然递给了你，就没打算反悔。",
+      "next": "I03_S01_N034_SFX",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "I03_S01_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（目光转向夏洛蒂发白的唇色）先别顾着猜哑谜了。华生医生，福尔摩斯小姐刚才连端茶杯的手都在抖，溴化钾的药效是不是已经退了？",
+      "next": "I03_S01_C1_C2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I03_S01_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（立刻倾身凑过去，两指搭上夏洛蒂腕间）脉搏还是偏快，指尖凉得厉害。夏洛蒂，把大衣领口扣严实些，别再碰冰窗框了。",
+      "next": "I03_S01_C1_C3",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "I03_S01_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（任由华生握着自己的手腕，眼睛却盯着我）少拿我的脉象支开话题，克劳。站台报童塞给你的那份《泰晤士报》，该摊到桌上了。",
+      "next": "I03_S01_N034_SFX",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "I03_S01_N034_SFX",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "粗硬的新闻纸在窄小木桌上哗啦摊开，夹层里滑出一张带淡淡铃兰香气的象牙色短笺。",
+      "next": "I03_S01_N034",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I03_S01_N034",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露右手按平《泰晤士报》折痕，把那枚带着细密针孔的边栏转向夏洛蒂，再将艾琳·艾德勒的短笺压在茶碟旁。",
+      "next": "I03_S01_N035",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I03_S01_N035",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "埃克塞特站台上的报童，是黑面纱女人花钱打发过来的。先看报纸第三版左下角，白教堂旧档案室昨夜遭窃，底册移位，边栏被人用针扎出了「167」三个数。",
+      "next": "I03_S01_N035A",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I03_S01_N035A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（凑近煤气灯的微光，用指腹摩挲过纸背凸起的针眼）针脚极细，间距均匀，扎穿油墨却没划破纤维。是惯用发簪或细钢针的人在行车前匆忙标上的暗号。",
+      "next": "I03_S01_N035B",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "I03_S01_N035B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "而且这份早报是伦敦今早五点印出的第一版，能赶在十一点半前递到埃克塞特月台，那个黑面纱线人必定搭了帕丁顿发出的头班邮车，一刻没敢耽搁。",
+      "next": "I03_S01_N035C",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I03_S01_N035C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（指尖移到报纸左下角那段不过六行的简讯）这就说明，艾琳·艾德勒是在午夜过后亲眼确认了歌剧院后门换锁，天一亮就买通头班邮车的信使往西赶。",
+      "next": "I03_S01_N035D",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "I03_S01_N035D",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（探身看了一眼报纸边栏）光凭「167」这三个针孔数字，就能断定是同一伙人干的吗？说不定只是报社排版留下的记号。",
+      "next": "I03_S01_N035E",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "I03_S01_N035E",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（指尖敲了敲针孔）报社铅字版绝不会在三版边栏扎透纸背。离京前我们在歌剧院与码头碰到的暗码还是「163」，如今跳到了下一个素数「167」，说明对面已经翻篇换了新密匙。",
+      "next": "I03_S01_N035F",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "I03_S01_N035F",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "素数每往后跳一格，就代表伦敦那位算主清掉了一批旧线人、换上了新棋子。斯台普顿在泥潭里咽了气，「167」便立刻顶了上来。",
+      "next": "I03_S01_N036",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I03_S01_N036",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（扫过那几行铅字，眼底的倦意退得干干净净）白教堂分区旧档案室平时连巡警都懒得推门，里头堆的全是前年冬天到今年夏初的治安杂卷和过期巡逻底册。毛贼撬那里图什么？偷发霉的废纸生火吗？",
+      "next": "I03_S01_N037",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "I03_S01_N037",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "毛贼当然不偷废纸。可要是有人想把前年冬天的东区旧巡逻底册，跟半年前白教堂那桩死巷杀警旧案串起来倒查咱俩的根脚，那间库房就比英格兰银行的金库还值钱。",
+      "next": "I03_S01_N038",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I03_S01_N038",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（指尖收紧在羊毛毯上，忍不住抬头）前年冬天的旧底册，还有半年前白教堂死巷那件案子？可格林盆大泥潭里的铁证已经在煤油火里烧成灰了！",
+      "next": "I03_S01_N039",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "I03_S01_N039",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（抓起桌边那张带铃兰香气的短笺，在指间翻过）灰是烧干净了，华生，但账本还在伦敦。你看艾琳·艾德勒留下的字：歌剧院后门已换锁，白教堂旧档被翻，小心回城第一脚。",
+      "next": "I03_S01_N040",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "I03_S01_N040",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "时间卡得太准了。昨晚十点半梅里皮特屋灯火大乱、警员封路，普林斯敦的荒原暗桩定是连夜抢发密电急报荒原失手，伦敦那边凌晨一点就摸进了白教堂档案库，今早周五清晨八点平安码一断，连歌剧院后门都换了锁。",
+      "next": "I03_S01_N041",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I03_S01_N041",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（指节轻轻叩在「167」的针孔上）德文郡那条暗桩一断，伦敦那位算主立刻就察觉荒原失手了。那张素数暗网没派枪手来德文郡堵截，反倒先扑向白教堂旧档库，说明对手还没摸清克劳的真实来路。",
+      "next": "I03_S01_N042",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "I03_S01_N042",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（低笑一声，声音里透着冷意）多半是算盘珠子拨乱了。荒原上没能按预想把你我一锅端，对面急着补算误差，就得回头翻旧账，查查到底是谁在梅里皮特屋和白教堂之间搅了局。",
+      "next": "I03_S01_N042A",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I03_S01_N042A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（眯起眼盯着报纸边栏的日期）斯台普顿在达特穆尔只是枚外围暗子。能在一夜之间同时调动白教堂撬锁贼和考文特花园眼线的，整个伦敦城里只有「167」背后那个算主。",
+      "next": "I03_S01_N043",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "I03_S01_N043",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（声音发紧）如果白教堂旧底册真的落到他们手里，里面会不会有半年前死巷那名巡警的值勤记录，或者克劳你前年冬天左手受伤那晚的卷宗？",
+      "next": "I03_S01_N044",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I03_S01_N044",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "华生这一句倒问到点子上了。前年冬天在白教堂暗巷里，我的左手手筋就是那时候被挑断的。底册里未必写着我的名字，可要是把伤势、半年前的死巷旧案和今年夏天的劳里斯顿花园案串起来，那位伦敦算主迟早能顺藤摸瓜。",
+      "next": "I03_S01_N045",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I03_S01_N045",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（右手抚过左手破旧的黑皮手套背面，神色不动）旧巡警的排班表和几页失踪案备忘录多半还在。不过底册只是被翻动，报纸上登的是「失窃与移位」，说明来人走得仓促，没来得及把整柜卷宗搬空。",
+      "next": "I03_S01_N045A",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I03_S01_N045A",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（眉头拧紧，声音压得更低）那我在诊所替人签过的旧验尸附注呢？苏格兰场要是借着盘点库房把今年的旧案卷全翻出来重审……",
+      "next": "I03_S01_N045B",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "I03_S01_N045B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "放心，华生医生。你的验尸单归在苏格兰场重案科铁柜里，跟白教堂那堆发霉的巡逻杂卷隔着两道锁。只要没人把线头扯到重案科去，你那份字迹稳妥得很。",
+      "next": "I03_S01_N046",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I03_S01_N046",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（把艾琳的短笺折好推回给我）真正麻烦的是苏格兰场的官僚脾气。白教堂旧库房一丢东西，雷斯垂德那边瞒不住上面，白厅里那位大人物也会立刻嗅到味儿。我们回贝克街的第一夜，至少得同时应付两拨人。",
+      "next": "I03_S01_N047",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "I03_S01_N047",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "算上艾琳·艾德勒，是三拨。歌剧院后门换锁，说明「167」的人连她那头也盯上了。她肯花大价钱雇黑面纱线人把信递到埃克塞特站台，摆明了是要咱们回伦敦后尽快跟她碰个头。",
+      "next": "I03_S01_N047A",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I03_S01_N047A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（指尖轻点着短笺边缘的「I.A.」花体署名）她这封信只写了三行字，偏偏洒了浓得盖过煤烟的铃兰香。她在提醒你，歌剧院后台平时那条通道已经废了，今晚见面得换地方。",
+      "next": "I03_S01_N047B",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "I03_S01_N047B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "歌剧院后门那把黄铜锁是她花了三年买通门房才配出的退路。如今连那道门都换了锁芯，说明对方已经把手伸进了考文特花园的后台名册，她现在比咱们更坐不住。",
+      "next": "I03_S01_N047C",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I03_S01_N047C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（抬眸审视了我一眼）你倒是把歌剧院的门道摸得一清二楚。上回波西米亚风波之后，你跟艾琳·艾德勒私底下到底还留了多少旧账？",
+      "next": "I03_S01_N047D",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "I03_S01_N047D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "没什么见不得人的旧账，无非是帮她遮过几回行踪，彼此手里各捏着对方几根短肋。眼下她主动摇铃，正合咱们顺水摸鱼。",
+      "next": "I03_S01_N048",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I03_S01_N048",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（看向夏洛蒂，语气仍带着本能的防备）艾德勒小姐从来不做赔本买卖。她这时候递警告过来，究竟是替我们通风报信，还是想拉我们下水替她挡枪？",
+      "next": "I03_S01_N049",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "I03_S01_N049",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "两者都有。聪明女人自保的法子，向来是把最危险的火药桶推到前排。不过她有一点没说错，回城第一脚踩歪了，咱们连贝克街的壁炉都烤不上。",
+      "next": "I03_S01_N049A",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "I03_S01_N049A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（单用右手把短笺塞回马甲内袋）互相利用罢了。她怕被167暗网抄了后路，咱们想知道白教堂旧档库到底少了哪几页。各取所需，比空口讲交情牢靠得多。",
+      "next": "I03_S01_N050",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I03_S01_N050",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "列车穿过一道漫长的砖石隧道，煤烟气顺着窗缝钻进包厢，头顶煤气灯昏黄的火苗晃了晃。等天光重新透进窗玻璃，外头的荒原已换成低矮潮湿的牧场与灰色农舍。",
+      "next": "I03_S01_N051",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I03_S01_N051",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "隧道的震动刚过去，夏洛蒂呼吸急促了一拍，她把瓷茶杯磕在木桌上，右手紧紧攥住大衣前襟，苍白的额角渗出一层细汗。",
+      "next": "I03_S01_N051A",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "I03_S01_N051A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（牙关轻颤，指背抵住跳动的太阳穴）车轮声太吵了，脑子里的血管全在跟着铁轨一起跳。",
+      "next": "I03_S01_N052",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "I03_S01_N052",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（立刻俯身去摸急救包）溴化钾压不住了？夏洛蒂，再忍两小时就到帕丁顿，我给你兑点热糖水，先把胃暖过来。",
+      "next": "I03_S01_N053",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I03_S01_N053",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（一把挥开华生伸来的手，嗓音沙哑发紧）别拿那种哄病人的东西敷衍我。你明知道离京这四天里，除了前夜在石屋火塘边那点应急剂量，我早断了整整一昼夜，脑子里的神经现在全浸在冰水里拉锯。",
+      "next": "I03_S01_N054",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "I03_S01_N054",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（手停在半空，缓慢收回到膝上，声音低了下去）可那是毒药，夏洛蒂。前天夜里在黑岩坡石屋里你发冷发到几乎失控，回来古堡后又硬扛了一整夜，现在再碰七分溶液，只会越陷越深。",
+      "next": "I03_S01_N054A",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "I03_S01_N054A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（呼吸粗重，语气里满是冷峭的讥讽）熬过去？今晚要是靠着这副连钢笔都握不稳的躯壳去应付苏格兰场和白厅，不等毒药发作，明天清晨咱们三个就得在泰晤士河底团聚。",
+      "next": "I03_S01_N054B",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "I03_S01_N054B",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（嘴唇动了动，终究没能把劝阻的话说出口，只低头盯住自己发凉的掌心）……在伦敦街头，你连去药房买一支干净注射针都会被警探盯上。",
+      "next": "I03_S01_N054C",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I03_S01_N054C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（发出一声短促的冷笑，下巴朝我对面轻轻一点）所以我才不需要自己去药房。这节车厢里，不是正坐着全伦敦最熟黑市门路的那位吗？",
+      "next": "I03_S01_N055",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "I03_S01_N055",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（转过头，布满血丝的灰眸直直钉在我脸上）克劳。别装哑巴。白教堂那条老渠道，回伦敦今晚还能不能拿到货？",
+      "next": "I03_S01_N056",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "I03_S01_N056",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "来了。荒原上没药可买，她靠着一股追查魔犬的狠劲硬扛到现在。如今一脚踏回伦敦地界，戒断的反扑加上167暗网的压力，那把锁住大侦探理智的钥匙，又稳稳落回我这只脏手里了。",
+      "next": "I03_S01_N057",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I03_S01_N057",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（不急不缓地叠起《泰晤士报》，单用右手放回大衣口袋）白教堂的老药房昨天才遭了风声，今晚未必太平。不过只要福尔摩斯小姐开口，我总能找到干净的七分溶液。",
+      "next": "I03_S01_N058",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I03_S01_N058",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（呼吸仍有些不稳，眼神却锐利如刀）说条件吧，克劳。你这人什么时候白白替人跑过腿？你捏着药瓶，是打算让我今晚在贝克街老实待着，把考文特花园那摊浑水全让给你一个人去搅？",
+      "next": "I03_S01_C2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "I03_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂一针见血点破了我的盘算，华生在旁边咬紧下唇却一句话也没敢拦。我该怎么回应这笔交易：",
+      "next": "",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "干脆承认钥匙就在我手里，答应今晚把七分溶液和艾琳的情报一并带回221B，只要她别带病冲去苏格兰场。",
+          "next": "I03_S01_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "摆出体贴共犯的架势，说药量得由我盯着分次给，免得她在大战前夕先垮在客厅地毯上。",
+          "next": "I03_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "把皮球踢给沉默的华生，笑问华生医生今晚想要一个浑身发抖的侦探，还是一个能撑住场面的福尔摩斯。",
+          "next": "I03_S01_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "I03_S01_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "跟聪明人打交道就是省事。今晚考文特花园那边水太深，你这副身子去了反倒容易露破绽。你留守221B稳住雷斯垂德，午夜前我把艾琳的话和七分溶液一块放到你壁炉台上。",
+      "next": "I03_S01_C2_A2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I03_S01_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（盯着我看了足足三秒，指尖慢慢松开衣襟）你胆子比在白教堂送烟那会儿肥多了，克劳。成交。但你要是敢少报艾琳半句真话，我照样拆了你的骨头。",
+      "next": "I03_S01_C2_A3",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "I03_S01_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（闭上眼睛靠回椅背，轻声叹了口气）剂量别超过常规的一半。剩下的，我不管了。",
+      "next": "I03_S01_N062",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "I03_S01_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "谈不上什么条件。你现在连握茶杯都打颤，真要一头撞进白教堂或者苏格兰场，不出半个钟头就得被人看出虚实。药我替你弄，但每次给多少，得容我替你把把关。",
+      "next": "I03_S01_C2_B2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I03_S01_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（发出一声极轻的嗤笑）听听，连黑市跑腿都学会替我开药方了。也好，反正现在除了你，这节车厢里也没第二个人肯替我去黑巷里捞那口毒药。",
+      "next": "I03_S01_C2_B3",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "I03_S01_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "能替福尔摩斯小姐分忧，是我的本分。今晚你只管在壁炉前歇着，外头的脏活交给我。",
+      "next": "I03_S01_N062",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I03_S01_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这事我可不敢独断。华生医生，你是221B的贴身大夫，你给个准话：今晚伦敦城里群狼环伺，你是想守着一个冷得发抖的病人，还是想要那个脑子转得飞快的福尔摩斯？",
+      "next": "I03_S01_C2_C2",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I03_S01_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（指尖深深掐进掌心，良久才挤出一句沙哑的话）让她撑过今晚。别用劣质货，克劳，拿最纯的那批。",
+      "next": "I03_S01_C2_C3",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "I03_S01_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（偏头看了华生一眼，眼神复杂却很快冷下来）你听见了，克劳。连华生都签了处方，今晚这趟腿你是跑定了。",
+      "next": "I03_S01_N062",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "I03_S01_N062",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "下午三点二十分，车窗外的灰白雾气渐渐染上伦敦特有的煤烟黄。远处低矮的砖砌排屋、冒着黑烟的工厂烟囱与交错的铁道信号灯接连掠过，蒸汽机车拉响了进郊的长笛。",
+      "next": "I03_S01_SFX02",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I03_S01_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "低沉沙哑的蒸汽汽笛划破西郊煤雾，车速开始明显放缓。",
+      "next": "I03_S01_N063",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I03_S01_N063",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生把茶具一件件收进藤编餐篮，扣紧皮带，又把那本少了数页的棕色皮面手记塞回医药包最底层。",
+      "next": "I03_S01_N064",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "I03_S01_N064",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "快到雷丁外围的换轨区了，再过五十分钟就能进帕丁顿车站。夏洛蒂，把毯子收起来吧，进站前理一理头发。",
+      "next": "I03_S01_N065",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "I03_S01_N065",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（将羊毛毯折好放在一旁，仰头望向头顶黄铜衣帽钩上的深灰猎鹿帽）帕丁顿月台人多眼杂。下车以后，把我们在荒原上那股土腥味和狼狈相全收起来。",
+      "next": "I03_S01_N065A",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "I03_S01_N065A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（单用裸露右手检查了一遍马甲口袋里的零钱与马车票）除了「167」的人，白厅那边也可能在帕丁顿各条西线月台留了抄录名单的眼线。下车时咱们别分头走，直接抢头一辆四轮马车。",
+      "next": "I03_S01_N065B",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I03_S01_N065B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（把大衣翻领竖起遮住苍白的脖颈）我哥哥的人只会远远记下车次和车牌，不会在月台上动手。真要贴脸试探的，只有急着补账的伦敦算主。",
+      "next": "I03_S01_N065C",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "I03_S01_N065C",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（把医药包带子绕在腕上）可你哥哥一旦知道我们今天回伦敦，明天一早就会派人来贝克街打听达特穆尔的细节。我们该怎么应付白厅那边？",
+      "next": "I03_S01_N065D",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "I03_S01_N065D",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（声音平淡）把莫蒂默医生和郡警局联署的那份结案报告原样递过去就行。我哥哥忙着盯海峡对岸的军情，没闲工夫去翻德文郡的泥巴坑。",
+      "next": "I03_S01_N065E",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "I03_S01_N065E",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "前提是白教堂旧档库那股火别烧到他眼皮底下。所以今晚咱们得抢在他派人来敲门之前，先把白教堂失窃的底细摸透。",
+      "next": "I03_S01_N066",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I03_S01_N066",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（单用右手理了理大衣领口，目光投向窗外渐浓的暮色）放心，我最擅长扮体面人。倒是你俩别忘了，艾琳信里写的「小心回城第一脚」，十有八九就等在帕丁顿出站口。",
+      "next": "I03_S01_N067",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I03_S01_N067",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（指尖轻抚窗玻璃上的水汽，声音冷冽）等就等着吧。我倒要看看，伦敦那位算主敢不敢把眼睛直接插到帕丁顿月台上。",
+      "next": "I03_S01_N067A",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "I03_S01_N067A",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "（伸手取下衣帽钩上的藏蓝圆帽抱在膝头，低声道）不管月台上站着谁，先回221B。只要关上门，外头的雾就吹不进来。",
+      "next": "I03_S01_N068",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "I03_S01_N068",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "车厢玻璃映出我们三个脱了帽的影子：发抖的侦探、沉默的医者，还有个左手残废的黑市小人。过不了半个钟头，三顶体面的维多利亚帽子就会重新扣上头顶，把这趟荒原带回来的脏东西严严实实捂进暗处。",
+      "next": "",
+      "background": "BG_dartmoor_bog_fog",
+      "background_path": "res://assets/backgrounds/BG_dartmoor_bog_fog.jpg",
+      "location": "埃克塞特开往帕丁顿的东行返程一等蒸汽列车包厢（室内严格脱帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    }
+  ]
+}

@@ -1,0 +1,1536 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_INT01_S01",
+  "volume_id": "ACT01_INTERLUDE01",
+  "title": "贝克街的烟雾与药瓶残渣",
+  "source_file": "interlude_01.json",
+  "source_drive_id": "151FmQJfsNEubh1-eYmm1r11FnmLMBPl4",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "INT01_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+  "prev_scene": "ACT01_L10_S05",
+  "next_scene": "ACT01_INT01_S02",
+  "historical_date": "1881年11月20日 09:30–12:30",
+  "location": "伦敦西区・贝克街221B二楼客厅",
+  "bgm_id": "bgm_221b_fireplace_quiet",
+  "tooltips": [
+    {
+      "term": "七分溶液空药瓶",
+      "category": "关键伏笔",
+      "protagonist_note": "华生慌忙推进抽屉的细颈玻璃瓶。她宁可替夏洛蒂瞒着哈德森太太并在手稿中抹平阴暗面，也不愿让世人看见侦探失温的真相。"
+    },
+    {
+      "term": "《血字的研究》手稿",
+      "category": "表里双层",
+      "protagonist_note": "华生连夜执笔的纪实手稿。明面歌颂无私英雄，暗地里却将七分溶液、暗巷杀机与我这只东区老鼠尽数抹去。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "INT01_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十一月二十日，周日上午九点半。贝克街晨雾未散，报童吆喝声隔着窗玻璃，被炭火与陈旧纸张的气味滤得闷沉而遥远。",
+      "next": "INT01_S01_N002",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手拎着半桶干煤、腋下夹着早报轻叩门框。裹着黑皮手套的残废左手，连同昨晚新缠的绷带一并垂在旧斗篷下摆。",
+      "next": "INT01_S01_SFX01",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "INT01_S01_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "笃、笃。客厅里只传来炭火细微的噼啪声与鹅毛笔尖划过稿纸的沙沙声。",
+      "next": "INT01_S01_N003",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S01_N003",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "请进，门没锁。哈德森太太，若是早茶放门边小几就好，夏洛蒂刚睡下不久，别吵醒她……嗯？",
+      "next": "INT01_S01_N004",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "INT01_S01_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼·华生从壁炉旁的旧书桌后抬头，看清门口是我，目光立刻落在我缠着绷带的左臂衣袖上。",
+      "next": "INT01_S01_N005",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "INT01_S01_N005",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "克劳先生？你不是两个钟头前才离开吗？天哪，你怎么单手提着这么沉的煤桶爬十七级楼梯？昨晚缝合加压的创口要是裂开渗血，石炭酸可救不了发炎！",
+      "next": "INT01_S01_N006",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "INT01_S01_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我先把煤桶轻放门廊毡垫，再抬起完好的右手摘下磨毛的破软呢帽，规规矩矩挂上玄关木钩。",
+      "next": "INT01_S01_N007",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "早安，华生小姐。您别动气，这桶煤也就十来磅，我全用右手提的，左胳膊连碰都没碰一下。楼下哈德森太太正忙着收拾灶台，托我顺脚把炭火和今早加印的早报捎上来。",
+      "next": "INT01_S01_N008",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "再说，您清晨给我缠的绷带结实得很，连巷口穿堂风都灌不进去。我这等跑腿的人皮糙肉厚，哪敢真劳烦大夫记挂。",
+      "next": "INT01_S01_N009",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT01_S01_N009",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "兜里五枚索维林金币贴着马甲发沉。借送炭送报重回贝克街，既能摸清夏洛蒂结案后的虚实，也能瞧瞧这位执笔医生的深浅。",
+      "next": "INT01_S01_N011",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT01_S01_N011",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "既提上来了，就放壁炉边吧。动作轻些，夏洛蒂在布里克斯顿和这里连轴转了快四十个小时，方才刚靠进扶手椅闭眼，我好不容易才劝她回里屋躺下。",
+      "next": "INT01_S01_N011B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "INT01_S01_N011B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "四十个钟头不合眼，换作码头上最壮实的搬运工也早趴下了。刚才在楼下听哈德森太太念叨，说福尔摩斯小姐这回连烤吐司和牛肉汤都没动几口？",
+      "next": "INT01_S01_N011C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_N011C",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "何止没动几口，这两天她几乎只靠浓黑咖啡和一斗接一斗的劣质烟丝吊着精神。哈德森太太急得直抹眼泪，端上来的早饭热了三遍又原封不动端下去，真是拿她半点法子也没有。",
+      "next": "INT01_S01_N012",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "INT01_S01_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "您也别太忧心，睡上一整天醒来自然会找吃的。对了，今早报摊可热闹坏了，《泰晤士报》《每日电讯报》连着《回声报》加印了两轮，全在登布里克斯顿血字案结案的头条。",
+      "next": "INT01_S01_N013",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_N013",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "别提那些报纸了，我清晨翻了两页就气得胃疼。雷斯垂德和格雷格森抢着在记者面前摆姿势，把整桩案子说成他们俩的英明功劳，夏洛蒂的名字却被挤在角落里，连两行字都没占满！",
+      "next": "INT01_S01_N014",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "INT01_S01_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单膝跪在壁炉前，残废左手无力垂在膝侧，只靠右手笨拙地攥着铁钳，将干煤一块块轻放进余烬里。",
+      "next": "INT01_S01_N015",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_N015",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "官面上向来如此，华生小姐。苏格兰场领着王室俸禄，出了大案总得往自己脸上贴金，不然议会老爷们怎么批明年的警费？福尔摩斯小姐大概早就看透了，才懒得跟他们争这口闲气。",
+      "next": "INT01_S01_N016",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_N016",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "她确实不在乎虚名，可我在乎。我亲眼看着她从一截雪茄灰、一道马车辙印里把真凶揪出来，怎么能任由那些官僚把她的心血踩进泥里？所以我从天亮起就在整理笔记，打算写成纪实投给刊物。",
+      "next": "INT01_S01_N017",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "INT01_S01_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "那伦敦的读者可算有眼福了。外头茶馆都在瞎传什么幽灵复仇、东区帮派火并，越说越玄乎，确实该由您这样亲历现场的大夫落笔，替福尔摩斯小姐正一正名。",
+      "next": "INT01_S01_N017B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT01_S01_N017B",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "我给这篇稿子起了个名字，叫《血字的研究》。只是写到后半段总觉得力不从心——夏洛蒂的推理像手术刀一样冷冽精准，我的笔却笨重得很，生怕糟蹋了她的才华。",
+      "next": "INT01_S01_N017C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "INT01_S01_N017C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "您太谦虚了。街上买报的平常百姓哪看得懂化学试剂与泥土化验？正因为有您把来龙去脉讲得热乎明白，大家才晓得贝克街里住着一位了不得的侦探。",
+      "next": "INT01_S01_N018",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "炉火重新窜起橘红火舌。我拍去袖口煤灰，见案头瓷杯早已凉透，便拎起炉边温着的小铜壶，单用右手替她重沏了一杯热红茶。",
+      "next": "INT01_S01_N019",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_N019",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "哎呀，怎么能让你来倒茶！你的左臂还缠着纱布，万一右手拿不稳烫着了……快放下，我自己来就行。",
+      "next": "INT01_S01_N020",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_blush"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_blush"
+    },
+    {
+      "id": "INT01_S01_N020",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "一只手端一只茶杯，总不至于泼洒。前年冬天左手挑断手筋废了以后，我端盘子、擦皮鞋、搬货箱全是靠这一只右手熬过来的，早练熟了。您瞧，茶面连波纹都没晃出半点。",
+      "next": "INT01_S01_N022",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_N022",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "清晨给你清创时我便摸出来了，你左手腕内侧的屈肌腱当年断得太彻底，又没及时缝合，已经彻底粘连萎缩了。伦敦一到这种湿冷的阴雾天，指节一定胀痛得厉害吧？",
+      "next": "INT01_S01_N023",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "INT01_S01_N023",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "习惯了也就那样，顶多起大雾时像塞了半把生锈的碎铁钉。比起东区那些连顿热汤都喝不上的苦力，我还能靠一张嘴和一只右手挣几枚先令，已经算老天爷开恩了。",
+      "next": "INT01_S01_N024",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_N024",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "装阔气惹她厌烦，卖惨惹她起疑；唯独这种认命、体面又透出艰辛的底层分寸，最能卸下军医的防备。",
+      "next": "INT01_S01_N025",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT01_S01_N025",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "你倒是个豁达的性子。我在阿富汗坎大哈战场上见过太多伤兵，保住了命，却从此一蹶不振。你左臂昨晚又添了新伤，待会儿走之前，我给你拿两片樟脑油膏带回去抹抹。",
+      "next": "INT01_S01_N026",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "INT01_S01_N026",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "那我就厚着脸皮谢过华生小姐了。对了，刚才进门见您眼底青黑得厉害，手稿写了一宿没合眼吧？再急着替福尔摩斯小姐抱不平，也得顾着您自己的身子。",
+      "next": "INT01_S01_N025B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_N025B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "说起来，方才进门时屋里静得吓人，倒不像往常那样听得见琴声。我前阵子路过贝克街楼下，好几回听见二楼半夜拉小提琴，那曲调又冷又急，听得人后脊发凉。",
+      "next": "INT01_S01_N025C",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_N025C",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "那是她在逼自己把多余的精力熬干。有案子的时候她像一把出鞘的利刃，可案子一结束，整间客厅就会沉进一种让人透不过气的死寂里——比起琴声，我反倒更怕她一声不吭地盯着天花板发呆。",
+      "next": "INT01_S01_N025D",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "INT01_S01_N025D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "像您这样在战场上听惯炮火的人，居然会怕一间暖和客厅里的安静？",
+      "next": "INT01_S01_N025E",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_N025E",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "战场上的伤口看得见、摸得着，缝上纱布就能盼着结痂。可夏洛蒂心里那股冷意，我这个大夫连听诊器都听不出源头，只能眼睁睁陪她熬着。",
+      "next": "INT01_S01_N026B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "INT01_S01_N026B",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "我没事，战场上连熬三昼夜替伤员取子弹的日子都熬过来了，不过是一宿没睡……只是这屋子里烟味太重，烤得眼睛发涩罢了。",
+      "next": "INT01_S01_N027",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "INT01_S01_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一阵穿堂风吹落桌边一页稿纸。我俯身用右手拾起，起身瞬间，余光恰好扫进书桌右侧半开的抽屉缝。",
+      "next": "INT01_S01_N028",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "INT01_S01_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "壁炉火光斜打进抽屉深处，照亮两支贴着药房手写标签的细颈空药瓶，瓶底沾着一圈白色结晶残渣，旁压着擦过针头的染血棉纱。",
+      "next": "INT01_S01_N029",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S01_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生顺着我的视线猛地一僵，呼吸骤停半拍，几乎是本能地伸手将抽屉狠狠推了回去！",
+      "next": "INT01_S01_SFX02",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "INT01_S01_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "咔嗒！木抽屉撞进轨道发出突兀闷响，桌上的墨水瓶微微一晃。",
+      "next": "INT01_S01_N030",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S01_N030",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "咳……抱歉，抽屉轨道松了，总自己往外滑。里头只是些、些我从诊所带回来的旧化学试剂空瓶，没来得及收拾，免得哈德森太太打扫时割着手。",
+      "next": "INT01_S01_N032",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "INT01_S01_N032",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "七分溶液空药瓶外加染血棉纱。她慌慌张张藏在自己抽屉里，分明是怕哈德森太太撞破夏洛蒂的瘾头。",
+      "next": "INT01_S01_C1",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT01_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生慌忙推上抽屉，欲盖弥彰地暴露了七分溶液空药瓶。此刻她既戒备又窘迫，你决定如何回应：",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "装作全然没看见空药瓶，只把拾起的稿纸稳稳压在铜镇纸下，顺口聊起战地军医用镇痛剂的辛苦，替她自然递上一块遮羞布。",
+          "next": "INT01_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "压低声音，用底层跑腿人见惯冷暖的平实口吻提醒她：玻璃瓶离壁炉太近容易受热炸裂，且哈德森太太午后擦桌时总会拉抽屉。",
+          "next": "INT01_S01_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "从旧马甲兜里摸出一小纸包廉价洋甘菊干花放在桌角，温和地说熬夜写稿容易心悸，顺势把话头引向里屋那位失温透支的侦探。",
+          "next": "INT01_S01_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S01_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "（我把稿纸稳稳压回铜镇纸下，目光丝毫未在抽屉上停留）大夫的桌边有些瓶瓶罐罐再寻常不过。我在东区码头干活那阵子，见过好几位退下来的军医，抽屉里不是绷带就是止痛药瓶，房东太太们向来大惊小怪，省得她们多嘴。",
+      "next": "INT01_S01_C1_A2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_C1_A2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生紧按拉手的指节缓缓松开，眼底的戒备褪去一半，喉间逸出一声轻叹。",
+      "next": "INT01_S01_C1_A3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "INT01_S01_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "……谢谢你的体谅，克劳先生。哈德森太太是个极善良的房东，但她年纪大了，若瞧见客厅里摆着注射器和空药瓶，准会吓得整宿念祷告词，甚至误会夏洛蒂在做些见不得人的勾当。",
+      "next": "INT01_S01_C1_A4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "INT01_S01_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "您放心，我这张嘴在贝克街楼下向来严实得很。何况福尔摩斯小姐这回刚替伦敦除了大害，谁有资格对她屋里的东西说三道四？",
+      "next": "INT01_S01_CONV1",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "（我压低声音，将稿纸轻放回桌面）华生小姐，多句嘴您别见怪。这张书桌离壁炉太近，方才我又添了新煤，薄壁玻璃瓶闷在抽屉里烤久了容易裂口；再说哈德森太太每周日午后都习惯替这屋里掸灰，您不如早些锁进高处药箱。",
+      "next": "INT01_S01_C1_B2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_C1_B2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生猛地抬眼，瞳孔微缩；可我眼里既无鄙夷也无贪婪，只有底层人替主家收拾手尾般的平静。",
+      "next": "INT01_S01_C1_B3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "INT01_S01_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "你……你认得那种药瓶。也是，你在白教堂和东区药铺跑过腿，怎么可能看不出七分溶液的标签。我方才真蠢，还拿化学试剂这种蹩脚借口来糊弄你。",
+      "next": "INT01_S01_C1_B4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "INT01_S01_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "糊弄不糊弄的，本来也轮不到我过问。我只是明白，外头的人若抓着这两支空瓶大做文章，您笔下辛辛苦苦写就的清白名声，可就全白费功夫了。",
+      "next": "INT01_S01_CONV1",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "（我用右手从马甲兜里摸出一小包牛皮纸洋甘菊搁在茶杯旁）抽屉里的事我什么也没瞧见。这是路过干货铺带的两便士洋甘菊，熬夜写稿泡茶能压火气——里屋那位小姐若是醒来发冷，喝口热汤也比碰冷冰冰的玻璃瓶强。",
+      "next": "INT01_S01_C1_C2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT01_S01_C1_C2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生低头盯着那包寒酸却干净的小纸包，紧绷的五指慢慢松开，眼圈泛起一层疲惫酸涩。",
+      "next": "INT01_S01_C1_C3",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "INT01_S01_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "若是她肯乖乖喝热汤和洋甘菊茶，我这个同住一屋的大夫也不必整宿盯着天花板发愁了。……克劳先生，你比我想象的细心多了。",
+      "next": "INT01_S01_C1_C4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "INT01_S01_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "在底层讨生活，眼睛不尖一点、心思不细一点，连冬天都熬不过去。您坐下歇口气吧，手稿跑不掉的。",
+      "next": "INT01_S01_CONV1",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_CONV1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生端起热茶抿了一口，肩膀在暖意里微不可察地塌下来，目光穿过烟雾落向里屋紧闭的房门。",
+      "next": "INT01_S01_N033",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "INT01_S01_N033",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "克劳先生，既然你已经猜到了大半，我也没必要再硬撑着装糊涂。那两支空瓶确实是夏洛蒂的——这礼拜结案前，她几乎每晚都靠那种七分溶液撑着神经。",
+      "next": "INT01_S01_N034",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "INT01_S01_N034",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "我听街头药房的伙计提过一嘴，那玩意儿提神最烈，可过后抽干精气也最狠。普通人碰两回就得手抖心慌，福尔摩斯小姐却能一边挨着这股寒气，一边把整个伦敦的马车夫耍得团团转。",
+      "next": "INT01_S01_N035",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_N035",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "正因为如此，我才觉得无力……我是一名受过正规训练的医生！我每天都在劝她停手，跟她讲血管痉挛、讲神经枯竭、讲长期注射会毁掉她那颗全伦敦最璀璨的头脑。",
+      "next": "INT01_S01_N036",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "INT01_S01_N036",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "可你知道她是怎么回答我的吗？她连眼皮都不抬，只冷冰冰地告诉我，只要有案子可破，她一滴都不必碰；真正要她命的不是药水，是案件结束之后那种令人窒息的平庸与死寂。",
+      "next": "INT01_S01_N036B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "INT01_S01_N036B",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "今早她回里屋前，双手冷得像刚从泰晤士河里捞出来一样。我替她拉上羊毛毯，她却在半梦半醒间还在低声念叨着血字、毒药和什么看不见的黑手……我守在她身边，却连递进半分暖意都做不到。",
+      "next": "INT01_S01_N038",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "INT01_S01_N038",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "多清晰的裂痕——既把夏洛蒂奉若神明，又眼睁睁看着对方滑向冰窖而束手无策。",
+      "next": "INT01_S01_N039",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT01_S01_N039",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "华生小姐，恕我说句不中听的粗话。太聪明的人，往往最受不了旁人用看病人的眼神瞧着自己。您越是拿医学道理苦口婆心地劝，她心里越觉得您站在岸上，而她独自泡在冷水里。",
+      "next": "INT01_S01_N041",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_N041",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "站在岸上……原来在她眼里，我的担心反倒像是一种高高在上的指责吗？在阿富汗战场上，子弹打穿皮肉，我拿止血钳和手术线就能把人从死神手里拉回来；可在这里，我连她心里哪儿在流血都摸不着。",
+      "next": "INT01_S01_N042",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "INT01_S01_N042",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "您已经做得比这世上九成九的朋友都周全了。外头那些体面绅士，谁不是风光时凑上来敬酒，真见着半点阴暗癖好就避之唯恐不及？只有您肯替她守着这间屋子的炉火，还肯连夜替她写这份手稿。",
+      "next": "INT01_S01_N043B",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_N043B",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "可有时候我甚至分不清，我替她收拾空瓶、替她瞒着哈德森太太，究竟是在帮她，还是在纵容她一步步滑向更深的地方……",
+      "next": "INT01_S01_N044",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "INT01_S01_N044",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "就像我写到最后一章的时候，笔尖怎么也落不下去了。克劳先生，昨晚霍普死在看守所里的真相，你也听见了——夏洛蒂明知那是有人在暗中催命，却连半个字都没肯告诉苏格兰场。",
+      "next": "INT01_S01_N045",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "INT01_S01_N045",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "我在稿子里略去了抽屉里的七分溶液，略去了她昨晚面对死者时的冷酷，甚至略去了你浑身是血闯进门廊的那一幕……我把所有脏污和裂痕都抹平了，只留下一个完美无瑕的侦探英雄。",
+      "next": "INT01_S01_N046",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "INT01_S01_N046",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "你常在暗巷里打滚，比我更懂得人心。你告诉我……为了保护一个你敬重的人，把那些不堪的真相悄悄从纸面上删掉，这究竟算守护，还是算欺骗？",
+      "next": "INT01_S01_N047",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "INT01_S01_N047",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "来了。今天她肯为了夏洛蒂删掉几行真相，来日只要火候够了，她就会为了这份庇护替更脏的谎言签字。",
+      "next": "INT01_S01_C2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "INT01_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生攥紧鹅毛笔，在医者的诚实与对夏洛蒂的袒护之间动摇。你决定用怎样克制的分寸轻轻推她一把：",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "顺着她的医者仁心温和递上台阶：世人需要一盏照亮雾夜的灯，大夫替病人瞒下几句伤筋动骨的私隐，本就是行医的慈悲，算不得欺骗。",
+          "next": "INT01_S01_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "半真半假地拿伦敦世道作比：苏格兰场和报馆每天都在粉饰太平，您不过是把原本属于福尔摩斯小姐的光擦亮了些，不必拿圣人的尺子苛责自己。",
+          "next": "INT01_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "刻意退回底层跑腿人的位置，笑称自己识字不多、不敢妄评体面人的文章，只劝她与其在稿纸上自责，不如先把凉了的早餐垫垫肚子。",
+          "next": "INT01_S01_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S01_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "华生小姐，您是医生，比我更懂救人的规矩。倘若一个重伤的病人连夜烧得糊涂，大夫总不会当着满屋子外人的面，把他疼得说胡话的狼狈模样一五一十记进公开病历里吧？",
+      "next": "INT01_S01_C2_A2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "伦敦的雾太厚了，街上的人读报，不过是想看见一盏亮堂干净的灯。至于灯油里掺了多少苦药、点灯的人手有多冷，那是留给屋里自己人默默兜底的事。您把脏污挡在门外，这叫慈悲，不叫欺骗。",
+      "next": "INT01_S01_C2_A4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "（她怔怔望着炉火，攥紧鹅毛笔的指尖缓缓松了力道）……行医的慈悲。你倒真会替我找理由，克劳先生。也许你说得对，世人不需要知道夏洛蒂也有发抖失温的时候，他们只需要知道，贝克街的灯火一直亮着。",
+      "next": "INT01_S01_C2_A5",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "INT01_S01_C2_A5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "只要灯火亮着，暗处那些蠢蠢欲动的鼠辈心里就会发怵。您这份手稿，比苏格兰场十纸通缉令都管用。",
+      "next": "INT01_S01_CONV2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT01_S01_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "您太拿圣人的尺子量自己了，华生小姐。您瞧瞧茶几上那叠早报，雷斯垂德和格雷格森连案发现场的土都没摸明白，照样敢在头条上吹嘘自己运筹帷幄，他们可曾有一丝愧疚？",
+      "next": "INT01_S01_C2_B2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT01_S01_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "这世道本就是谁声音大、谁占着道理。您没捏造假案，没冤枉好人，不过是替福尔摩斯小姐遮住几分不合时宜的疲态，把本该属于她的光亮还给她罢了。若连这都要自责，体面人可真活得太苦了。",
+      "next": "INT01_S01_C2_B4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "（她苦笑着将笔尖重新蘸进墨水瓶）我总觉得，一旦为了好心而删掉第一句真话，往后就会越来越容易替自己开脱。……可看着那些胡说八道的头条，我实在咽不下这口气。罢了，这一章，我还是按原来的写法定稿吧。",
+      "next": "INT01_S01_C2_B5",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "INT01_S01_C2_B5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "这就对了。能保住眼下该保住的人，比纸面上那点冷冰冰的完整要紧得多。",
+      "next": "INT01_S01_CONV2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "华生小姐，您问错人了。我不过是个连拉丁文都认不全的跑腿汉子，哪懂什么文章里的真假是非。在东区巷子里，大家只认一条规矩：谁真救过自己的命，就替谁说好话。",
+      "next": "INT01_S01_C2_C2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "与其对着这几页稿纸自己跟自己较劲，不如趁热把茶喝完。里屋那位小姐醒来要是见您先熬垮了，怕是又要摆出那副冷脸教训人了。",
+      "next": "INT01_S01_C2_C4",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "INT01_S01_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "（她被我这番质朴的劝慰逗得轻笑一声）你倒是实在。是啊，我在这儿钻牛角尖，夏洛蒂醒来只会嘲笑我又在发毫无用处的道德感叹。先把稿子收尾，等她睡醒再说吧。",
+      "next": "INT01_S01_C2_C5",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "INT01_S01_C2_C5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "您能想开就好。天冷，炉火我已经添足了，撑到下午两三点不成问题。",
+      "next": "INT01_S01_CONV2",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_CONV2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "壁炉座钟敲响十二点半，楼下木梯传来哈德森太太端午饭上楼的脚步声。",
+      "next": "INT01_S01_N048",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S01_N048",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我识趣地起身退后半步，单用右手替她码齐早报，走向玄关取回磨毛的破软呢帽扣回头上。",
+      "next": "INT01_S01_N049",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "INT01_S01_N049",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "哈德森太太送午饭上来了，我就不在这儿讨嫌耽误您用膳了。福尔摩斯小姐醒了若有什么跑腿的差事，照旧托街角报童往老地方捎个信就行。",
+      "next": "INT01_S01_N051",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "INT01_S01_N051",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "",
+      "text": "（华生从药箱取出两片樟脑油膏塞进我右手）把这个带上。左臂上的绷带三天内千万别沾冷水，也别再拎煤桶这种重物了。……今天谢谢你的热茶，还有刚才那番话，克劳先生。",
+      "next": "INT01_S01_N052",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "INT01_S01_N052",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "",
+      "text": "您太客气了，华生小姐。对了，进屋记得把抽屉扣严实些，哈德森太太眼睛亮得很。午安。",
+      "next": "INT01_S01_SFX03",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "INT01_S01_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "咯吱、咯吱。破旧皮鞋踏下木梯，二楼温暖的炭火味很快被门廊寒雾取代。",
+      "next": "INT01_S01_N054",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "INT01_S01_N054",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "捏着掌心尚带余温的樟脑油膏，我无声冷笑。琼·华生最致命的软肋，恰是她想替夏洛蒂兜底却又无力挽救的医者愧疚——第一颗楔子已经稳稳敲进去了。",
+      "next": "INT01_S01_N056",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "INT01_S01_N056",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "午后冷风卷着煤灰掠过贝克街。我拉高旧斗篷衣领，将左手缩回兜里，顺着雾气弥漫的街道朝布卢姆斯伯里走去。",
+      "next": "",
+      "background": "BG_221b_study_dim",
+      "background_path": "res://assets/backgrounds/BG_221b_study_dim.jpg",
+      "location": "伦敦西区・贝克街221B二楼客厅",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

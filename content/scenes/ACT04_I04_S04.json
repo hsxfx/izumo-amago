@@ -1,0 +1,2057 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT04_I04_S04",
+  "volume_id": "ACT04_INTERLUDE04",
+  "title": "雾廊汽笛：白厅暗签与欧陆专列",
+  "source_file": "interlude_04_v3_fixed.json",
+  "source_drive_id": "1pSG8v-D2WFYX6yNT24UvC_27O0NQ_hT0",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "I04_S04_N001",
+  "default_background": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+  "prev_scene": "ACT04_I04_S03",
+  "next_scene": "ACT05_L44_S01",
+  "historical_date": "1881年12月22日（星期四）05:15–07:00",
+  "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+  "bgm_id": "bgm_victoria_steam_departure",
+  "tooltips": [
+    {
+      "term": "白厅静默放行暗签",
+      "category": "帝国暗线",
+      "protagonist_note": "迈克罗夫特派无名信差递交的默许放行信，放任双王赴欧陆对撞，多佛渡口海关已接获不予盘查口令。"
+    },
+    {
+      "term": "蒸汽与邮政货车隔断",
+      "category": "站台调度",
+      "protagonist_note": "两节深绿邮政货车与蒸汽卡在月台中线，确保南岸头等车厢夏洛蒂与北廊私包厢朱迪丝全程零照面。"
+    },
+    {
+      "term": "二等车厢与旧皮箱",
+      "category": "角色锚点",
+      "protagonist_note": "我单用裸露右手拎起旧皮箱、压低黑色丝绸高礼帽檐登上后段车厢，左手断筋残废始终藏于黑皮手套中。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "I04_S04_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十二月二十二日星期四凌晨五点十五分，伦敦维多利亚车站外围雾廊里弥漫着湿煤烟与滚烫蒸汽的辛辣味。",
+      "next": "I04_S04_SFX01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "漆黑车头在铁轨尽头吐出长长白雾，金属阀门嘶嘶低啸，震得玻璃拱顶微颤。",
+      "next": "I04_S04_N002",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我戴黑色丝绸高礼帽隐在出站口外侧暗柱后，右手握着二等车厢旧车票，脚边搁着磨白边角的旧皮箱。",
+      "next": "I04_S04_N003",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_N003",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "左手藏在黑皮手套和左袋里，今天不必动用它提箱子。克拉拉偷盖副章调走了三名便衣，过道口此刻空出了一整段盲区。",
+      "next": "I04_S04_N004",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "I04_S04_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一名穿灰呢短外套、压低帽檐的无名信差擦柱而过，指尖极快地将一只暗红火漆信封滑进我的呢大衣右袋。",
+      "next": "I04_S04_N005",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_N005",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "无名信差",
+      "text": "第欧根尼俱乐部问候您，先生。请等汽笛响后再拆落款。",
+      "next": "I04_S04_N006",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_N006",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "等等。你家主人给的口令，管不管后段二等车厢？",
+      "next": "I04_S04_N007",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_N007",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "无名信差",
+      "text": "老爷只吩咐一句话：帝国不需要两头困兽留在泰晤士河畔互相撕咬。至于搭哪节车厢的过客，海关不看脸，只看口令。",
+      "next": "I04_S04_N008",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "倒是一句再明白不过的废话。多佛那边接头的船夫穿什么颜色？",
+      "next": "I04_S04_N009",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S04_N009",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "无名信差",
+      "text": "三号栈桥，蓝领油布雨衣。过了六点五十他就不在岗了。先生，我的差事到此为止，祝您一路顺风。",
+      "next": "I04_S04_E01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_E01",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "等一下。蓝领油布雨衣的船夫，认的是哪一句口令？你家老爷向来不喜欢把话说死。",
+      "next": "I04_S04_E02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_E02",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "无名信差",
+      "text": "老爷说，您只需问他一句“泰晤士河的雾今天有没有吹到加来”，他听完便不会翻您的旧皮箱。",
+      "next": "I04_S04_E03",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_E03",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "果然是第欧根尼俱乐部的做派，连走私通关都要包装得像讨论天气一样体面。",
+      "next": "I04_S04_E04",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S04_E04",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "无名信差",
+      "text": "还有一句额外嘱咐，先生。若您到了伯尔尼高地之后改变主意想提前折返，三号栈桥不会再有蓝领雨衣等您了。",
+      "next": "I04_S04_E05",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_E05",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "告诉他，我从不走回头路。伦敦留下的账，我自然会等春天风停了再回来一笔笔算清。",
+      "next": "I04_S04_E06",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "I04_S04_E06",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "无名信差",
+      "text": "这话我会原封不动转呈。另外，北廊那边的人比原定早到了八分钟，请先生千万别跨过中线道轨。",
+      "next": "I04_S04_E07",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_E07",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我比你家老爷更怕她们早早撞面。你可以退下了。",
+      "next": "I04_S04_F01",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_F01",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "无名信差",
+      "text": "另外再补一句，先生。多佛海关那头认票不认人，您上船前记得把呢大衣最上面那颗扣子扣紧。",
+      "next": "I04_S04_F02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_F02",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "扣紧扣子是为了遮住领口，还是给哪位望远镜后面的先生做暗号？",
+      "next": "I04_S04_F03",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_F03",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "无名信差",
+      "text": "都有。海风硬，既能挡寒，也能省去不少不必要的盘问。老爷向来最讨厌码头上闹出无谓的动静。",
+      "next": "I04_S04_F04",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_F04",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "替我谢过他的周全。告诉他，这一趟过后，泰晤士河畔大概能清静很久。",
+      "next": "I04_S04_N010",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S04_N010",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "走吧。顺着挑夫那条道绕出去，别在月台边留湿脚印。",
+      "next": "I04_S04_N011",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "I04_S04_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "无名信差不发一言地微微颔首，转瞬隐入售票厅外的灰白浓雾之中。",
+      "next": "I04_S04_N012",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_N012",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手摸出信封挑开薄蜡，借着煤气灯昏光扫过迈克罗夫特·福尔摩斯那行冷峻工整的花体字——白厅静默放行，放任双王赴欧陆对撞。",
+      "next": "I04_S04_C1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "I04_S04_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "指尖捏着迈克罗夫特派人递来的白厅静默放行暗签，信差已隐入雾中。该如何处置这份冷酷默许：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "撕碎暗签塞入煤渣铁桶，绝不留任何与白厅有关的字迹。",
+          "next": "I04_S04_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": -3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "记住信封内衬编号暗记，锁死多佛三号栈桥换班时间。",
+          "next": "I04_S04_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "剥下半截俱乐部蜡印藏进怀表夹层，留作日后虚张声势。",
+          "next": "I04_S04_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手将薄纸撕成细条，趁蒸汽滚过暗柱时顺手塞进滚烫的铁皮煤渣桶里。",
+      "next": "I04_S04_C1_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "I04_S04_C1_A2",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "迈克罗夫特的恩情比毒药还难咽。白厅可以默许我坐上专列，但绝不能在我口袋里留下任何能拴住我的纸片。",
+      "next": "I04_S04_C1_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（低声自语）烧干净了，咱们两不相欠。",
+      "next": "I04_S04_C1_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S04_C1_A4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "铁桶里冒起一缕淡青焦烟，转瞬被水汽冲散。",
+      "next": "I04_S04_M1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我扫过信封内衬左下角的铅笔数字——三号栈桥六点五十换班，记死后才把纸团丢进排水槽。",
+      "next": "I04_S04_C1_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_C1_B2",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "胖绅士以为只递了一张通行证，却顺手把海关暗线的换班口令露了出来。朱迪丝又多一道算漏的变量。",
+      "next": "I04_S04_C1_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S04_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（低声自语）六点五十，够我混上甲板了。",
+      "next": "I04_S04_C1_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_C1_B4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "冰水泡透纸团，墨迹化作灰线沉进铁栅之下。",
+      "next": "I04_S04_M1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手食指剥下半枚暗红俱乐部蜡印，贴身塞进黄铜怀表夹层，余纸丢进风口煤灰筐。",
+      "next": "I04_S04_C1_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S04_C1_C2",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "在伦敦这枚蜡印连看门人都骗不过；到了瑞士陌生山谷里，掀开半寸表盖足够让多疑的旅馆老板闭嘴。",
+      "next": "I04_S04_C1_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "I04_S04_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（低声自语）借来的虎皮，用完再扔。",
+      "next": "I04_S04_C1_C4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S04_C1_C4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "黄铜怀表咔嗒一声合拢，锁住了那半枚威严。",
+      "next": "I04_S04_M1",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "清晨六点十分，两节装满麻布邮袋的深绿货运车厢轰隆倒车卡进月台中线道轨。",
+      "next": "I04_S04_SFX02",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "铁链挂钩猛烈碰撞，把南岸头等车厢与北廊私包厢硬生生劈成互不相连的两半。",
+      "next": "I04_S04_N013",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我略偏半步，透过南岸头等车厢的蒸汽缝隙望去——老神父背影佝偻、黑呢软帽压低，不露半寸正脸，由提着行军医疗箱、戴深绿圆帽的琼·华生紧随登车。",
+      "next": "I04_S04_N014",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_N014",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "夏洛蒂的易容术依旧令人发冷。华生临上车还朝雾里仓皇回望了一眼——放心吧医生，我就在后面几节车厢里寸步不离。",
+      "next": "I04_S04_N015",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S04_N015",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "南岸窗帘刷地拉合。我借邮袋推车遮掩移向另一根暗柱，望向被蒸汽与邮政货车彻底隔断的北廊尽头。",
+      "next": "I04_S04_N016",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "I04_S04_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "塞巴斯蒂安·莫兰上校穿厚呢大衣在前开路，冷峻目光扫过北廊私包厢台阶，右手始终按在大衣左侧硬物轮廓上。",
+      "next": "I04_S04_N017",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_moran_colonel_coat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_moran_colonel_coat_cold"
+    },
+    {
+      "id": "I04_S04_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝·莫里亚蒂头戴高贵暗紫黑纱贵妇礼帽，隔着蒸汽与货车轮廓踏进北廊私包厢，全程与南岸零照面。",
+      "next": "I04_S04_N018",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_judith_professor_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_judith_professor_hat_cold"
+    },
+    {
+      "id": "I04_S04_N018",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "两位女王，同一趟专列，却被邮政货车、蒸汽与我寄出的两份坐标死死隔绝在两个世界里。",
+      "next": "I04_S04_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "I04_S04_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "南岸头等窗帘已落，北廊门廊外莫兰上校仍在巡视。该如何确保这道无形隔离彻底生效：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "丢给报童六便士银币，让他推报车卡死货车间唯一狭窄过道。",
+          "next": "I04_S04_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "压低礼帽躲回蒸汽阴影，静候莫兰视线移开后核验北廊落闩。",
+          "next": "I04_S04_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "紧盯朱迪丝登车时轻按内袋的手势，复核假钥斜十字无破绽。",
+          "next": "I04_S04_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手抛出一枚六便士银币给瘦小报童，朝两节邮袋货车之间的狭窄过道努了努嘴。",
+      "next": "I04_S04_C2_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小鬼，早报往那道岔口推。晨间发车前头等客和私包厢的先生们最爱买报纸。",
+      "next": "I04_S04_C2_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童",
+      "text": "谢谢绅士！今天的泰晤士报刚到，说海峡大雾还没散呢！",
+      "next": "I04_S04_C2_A4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "大雾最好。把车轮卡在道口正中吆喝，卖不完的报纸也归你，别让南北两头的人随便串道。",
+      "next": "I04_S04_C2_A5",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_C2_A5",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童",
+      "text": "放心吧先生，保证堵得连只野猫都钻不过去！",
+      "next": "I04_S04_E08",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_E08",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "对了小鬼，你刚才推车经过北廊口的时候，有没有听见里面那位军官跟谁说话？",
+      "next": "I04_S04_E09",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_E09",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童",
+      "text": "没听清全话，只听见他凶巴巴地叫挑夫把皮箱搁远点，说夫人最讨厌旁人身上带煤油味。",
+      "next": "I04_S04_E10",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_E10",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那位夫人倒是到哪儿都讲体面。南岸那边呢？",
+      "next": "I04_S04_E11",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S04_E11",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童",
+      "text": "南岸安静得很，那位驼背老神父上车前还扶着墙咳了两声呢，旁边女医生急得直替他拉高衣领。",
+      "next": "I04_S04_E12",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_E12",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "咳得好，咳得越像垂垂老矣的传教士，北廊的人就越不会起疑心。行了，快去岔口吆喝吧。",
+      "next": "I04_S04_E13",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_E13",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "报童",
+      "text": "得令，绅士！早上好，泰晤士报，海峡浓雾特刊——",
+      "next": "I04_S04_M2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我稳稳贴紧暗柱背阴面，帽檐压过眉骨，直到莫兰上校的视线越过蒸汽柱转身登车。",
+      "next": "I04_S04_C2_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "I04_S04_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（向路过挑夫低声）北廊那边要开锁了？",
+      "next": "I04_S04_C2_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "挑夫",
+      "text": "刚闩上呢，那位大个子军官脾气冲得很，连行李都不让外人搭手。",
+      "next": "I04_S04_C2_B4",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "脾气冲才好，越不会去敲南岸的车窗。",
+      "next": "I04_S04_E14",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S04_E14",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "兄弟，北廊那个大个子军官刚才赏了你多少小费？",
+      "next": "I04_S04_E15",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_E15",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "挑夫",
+      "text": "连个铜板都没多给，只丢下一张旧车票根让我滚远点。倒是南岸那位女医生还算客气，赏了我三便士。",
+      "next": "I04_S04_E16",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_E16",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "越是吝啬的护卫，越容易把全部心思盯在自己门廊底下。你帮我把那两只空麻袋堆在道口边上，也算我赏你一杯热麦酒。",
+      "next": "I04_S04_E17",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S04_E17",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "挑夫",
+      "text": "那感情好，谢谢老板！两袋麻布挡在中间，刚好能挡住风口。",
+      "next": "I04_S04_M2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "在蒸汽翻卷的瞬间，我清楚看见朱迪丝踏上踏板前，右手轻按了一下右侧暗袋。",
+      "next": "I04_S04_C2_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "I04_S04_C2_C2",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "八十三克。齿槽内侧多出不到半毫米的斜十字暗记。女皇陛下正亲手把锁死瑞士退路的铁枷揣向阿尔卑斯山谷。",
+      "next": "I04_S04_C2_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S04_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（极轻低语）真钥匙还在伦敦旧暗渠里呢，您慢慢享用这趟旅程吧。",
+      "next": "I04_S04_E18",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "I04_S04_E18",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（对身旁低头搬炭的站台杂工）老兄，这两节邮政货车挂的是昨晚白厅下来的急件吧？",
+      "next": "I04_S04_E19",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_E19",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "站台杂工",
+      "text": "可不是嘛，凌晨三点半才拉进来，说是封了死铅，发车前谁也不准挪动半步。",
+      "next": "I04_S04_E20",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_E20",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那就太好了。沉一点，稳一点，才能把两边的麻烦都压在各自的铁壳子里。",
+      "next": "I04_S04_E21",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S04_E21",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "站台杂工",
+      "text": "先生真爱说笑，邮袋子还能压住什么麻烦呢？您快往前走，前头要喷蒸汽啦。",
+      "next": "I04_S04_M2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_M2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "六点四十分，前后车厢的煤油灯依次亮起暗黄微光。检票员举着黄铜油灯沿月台走近。",
+      "next": "I04_S04_N019",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_N019",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "检票员",
+      "text": "先生，后段二等车厢在这边，还有二十分钟发车，请出示车票。",
+      "next": "I04_S04_N020",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_N020",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手递出皱巴巴的二等硬座票，听着铁钳咔嚓剪出一个缺口。",
+      "next": "I04_S04_N021",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "辛苦了。中线那两节深绿邮袋货车，发车前不会提前挪开吧？",
+      "next": "I04_S04_N022",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_N022",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "检票员",
+      "text": "不会的，先生。那是挂往多佛渡口的加急信囊车，要等前头南岸和北廊的贵客都落座封门，车头才会一块儿拉走。",
+      "next": "I04_S04_N023",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_N023",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "原来如此。这一趟赶得紧，前头车厢都是些什么大人物，包得这么严实？",
+      "next": "I04_S04_N024",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S04_N024",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "检票员",
+      "text": "我可不敢多嘴打听。南岸一位老神父带着女医生，北廊那边像是退役军官护着贵妇人，两头互不认识，各付各的高价。",
+      "next": "I04_S04_N025",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_N025",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "互不认识最好。旅途上人太熟了反而吵得慌，我只图清静睡觉。",
+      "next": "I04_S04_N026",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_N026",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "检票员",
+      "text": "您说得对。不过十二月底的英吉利海峡风浪硬，上了渡船可不好睡。过了海峡换欧陆车往伯尔尼高地走，山谷里冷得像冰窖呢。",
+      "next": "I04_S04_N027",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_N027",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我喜欢刺骨的天气。雨下得越急，泥地上越留不住多余的脚印。",
+      "next": "I04_S04_N028",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S04_N028",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "检票员",
+      "text": "嘿，先生这话听着倒像侦探小说里的句子。您快上车暖和着吧，发车警铃马上要响了。",
+      "next": "I04_S04_E22",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_E22",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "对了，后段二等车厢靠近车尾那一排，今天满员了吗？",
+      "next": "I04_S04_E23",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_E23",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "检票员",
+      "text": "空得很呢！十二月二十二号大冷天，谁没事往欧陆跑呀？除了一两个赶去巴黎结账的羊毛商人，就只有您一个人。",
+      "next": "I04_S04_E24",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_E24",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "人少才好。我这人毛病多，最怕陌生人在耳边唠叨生意经。靠窗有暖气管子吗？",
+      "next": "I04_S04_E25",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S04_E25",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "检票员",
+      "text": "最靠里那两个位子贴着铸铁暖管，虽然比不上头等包厢铺着厚绒毯，但熬到多佛渡口绝对冻不着脚。",
+      "next": "I04_S04_E26",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_E26",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "暖管靠左还是靠右？",
+      "next": "I04_S04_E27",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_E27",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "检票员",
+      "text": "顺着车头方向靠左手边。怎么，您还挑座位方向？",
+      "next": "I04_S04_E28",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_E28",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "左手边旧伤怕潮，靠着热管能舒坦些。等过了海峡，我就不用一直缩在大衣口袋里了。",
+      "next": "I04_S04_E29",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S04_E29",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "检票员",
+      "text": "原是这样，难怪您一直戴着那只黑皮手套。您快挑左手边靠窗的位子坐定吧，车马上就要动身了！",
+      "next": "I04_S04_E30",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_E30",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "承您吉言。这趟专列，一定会准时抵达它该去的地方。",
+      "next": "I04_S04_F05",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_F05",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "还有，多佛渡口接驳的欧陆快车，中途会在加来港停留多久？",
+      "next": "I04_S04_F06",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_F06",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "检票员",
+      "text": "潮汐顺的话顶多停四十分钟，够旅客下船喝碗热牛肉汤、换一趟卧铺车皮。要是雾重延误，船长会提前摇铃通知。",
+      "next": "I04_S04_F07",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_F07",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "四十分钟足够我买两份巴黎早报、再把鞋底上的伦敦煤灰踩干净了。",
+      "next": "I04_S04_F08",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S04_F08",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "检票员",
+      "text": "您倒是个讲究人。不过到了伯尔尼高地，那儿的雨雪和山路可不认您的黑丝绸礼帽呢，先生。",
+      "next": "I04_S04_F09",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_F09",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "礼帽湿了可以晾干，可要是丢了这顶帽子，我就连走进体面人圈子的门票都没了。",
+      "next": "I04_S04_F10",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "I04_S04_F10",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "检票员",
+      "text": "哈哈，说得在理！上车吧先生，警铃就要响了！",
+      "next": "I04_S04_N029",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_N029",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "多谢提醒。祝您今日当班顺遂。",
+      "next": "I04_S04_N030",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_N030",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "艾琳守伦敦东区与金库真钥上联，克拉拉捂死苏格兰场，华生提着医疗箱随行，迈克罗夫特冷眼放行，朱迪丝怀揣假钥登车。棋盘落子无悔。",
+      "next": "I04_S04_SFX03",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "黄铜警铃骤然急促摇响，车轮下方喷出大片滚烫白雾，几乎吞没半截站台。",
+      "next": "I04_S04_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_C3",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "发车前黄铜警铃已响，雾都即将甩在身后。在踏上二等车厢的最后瞬间，心底算计落向何处：",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "压低礼帽檐冷笑，把双王远行视作亲手摆上的葬礼餐桌。",
+          "next": "I04_S04_C3_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "回头望伦敦浓雾，最后默念与艾琳和克拉拉的死契。",
+          "next": "I04_S04_C3_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "按住左袖里僵冷的左手，提醒自己绝不在山谷露破绽。",
+          "next": "I04_S04_C3_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_C3_A1",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "去吧，两位高高在上的女王。等你们在阿尔卑斯山谷撞得头破血流时，会发现摆下餐桌的是我这个矮个子小人。",
+      "next": "I04_S04_C3_A2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "I04_S04_C3_A2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手把黑色丝绸高礼帽帽檐又往下压了半分，眼神冷得像结冰的煤灰。",
+      "next": "I04_S04_C3_A3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S04_C3_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（低声自语）请入座吧，女士们。",
+      "next": "I04_S04_SFX04",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "I04_S04_C3_B1",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "艾琳守东区暗网和真钥上联，克拉拉守苏格兰场铁柜。我在伦敦的根基早已被我绑得像铁桶一样牢。",
+      "next": "I04_S04_C3_B2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_C3_B2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我最后望了一眼被浓雾淹没的伦敦轮廓，只有精密落子的冷酷笃定。",
+      "next": "I04_S04_C3_B3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_C3_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（低声自语）替我看好这片雾，春天再见。",
+      "next": "I04_S04_SFX04",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_C3_C1",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "一八七九年冬天白教堂留下的旧伤教会我一件事：越是残缺的人，越不能在猎物面前露出一丝慌乱。",
+      "next": "I04_S04_C3_C2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "I04_S04_C3_C2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我隔着磨损黑皮手套感知了一下僵冷的左手，将全身重量交给稳稳攥住皮箱把手的右手。",
+      "next": "I04_S04_C3_C3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "I04_S04_C3_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "（低声自语）只要右手还稳，就没人能掀翻这盘棋。",
+      "next": "I04_S04_SFX04",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "I04_S04_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十二月二十二日清晨六点五十八分，发车汽笛发出一声撕裂雾都的长鸣。",
+      "next": "I04_S04_N031",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用裸露的右手稳稳拎起磨白边角的旧皮箱、压低黑色丝绸高礼帽檐，迈步踏上后段二等车厢铁踏板。",
+      "next": "I04_S04_N032",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "I04_S04_N032",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我侧身进门，用右手反手拉合厚重的车厢铁门，将外头那片潮湿肮脏的伦敦雾气严严实实关在门外。",
+      "next": "I04_S04_N033",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_N033",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "铁轮撞击道轨接缝，轰鸣从迟缓转为急促。煤灰与白雾飞速倒退，维多利亚车站拱顶缩成一道灰影。",
+      "next": "I04_S04_N034",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S04_N034",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我在靠窗硬木座椅坐定，旧皮箱搁在脚边，残废左手垂在左褶里，裸露右手轻轻扶正黑色丝绸高礼帽。",
+      "next": "I04_S04_N035",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S04_N035",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "第四幕在伦敦的所有棋子都已落定，双王被隔绝在专列前后两端，毫不知情地驶向同一座冬雨笼罩的瑞士阿尔卑斯山谷。",
+      "next": "I04_S04_N036",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S04_N036",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "接下来就是多佛渡口，海峡冷风，还有伯尔尼高地的暴雨。体面人的游戏该落幕了——轮到暗巷蝼蚁收割神坛皇冠了。",
+      "next": "I04_S04_N037",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "I04_S04_N037",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十二月二十二日星期四清晨七点整，欧陆专列冲破雾都围墙，驶向多佛渡口与瑞士阿尔卑斯山谷。第四幕全线收官。",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦维多利亚车站外围雾廊与欧陆专列站台（公共车站全程戴帽：我gentleman_tophat，朱迪丝远景professor_hat；夏洛蒂远景乔装老神父且严禁双王照面）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

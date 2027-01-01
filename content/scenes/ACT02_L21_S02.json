@@ -1,0 +1,1525 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT02_L21_S02",
+  "volume_id": "ACT02_LOOP21",
+  "title": "雾巷封蜡与残手反咬：通往圣约翰伍德的死期",
+  "source_file": "loop_21_v2_fixed.json",
+  "source_drive_id": "1qXbGy15WGt_dz6J1IdLcjcPDIedPIgoY",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L21_S02_N001",
+  "default_background": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+  "prev_scene": "ACT02_L21_S01",
+  "next_scene": "ACT02_L21_S03",
+  "historical_date": "1881年12月4日 00:40–01:35",
+  "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+  "bgm_id": "bgm_fog_alley_ambush_scheme",
+  "tooltips": [
+    {
+      "term": "冯·斯特恩男爵与双狮纹马车",
+      "category": "敌方密使",
+      "protagonist_note": "波西米亚外务厅派驻伦敦的男性密使，表面借外交豁免船舱替伦敦素数暗网夹带批号 IN-81-B04 的黑货，实则借暗网之手设下黎明清场杀局，企图彻底抹除艾琳手里的王室血亲旧账。"
+    },
+    {
+      "term": "残废左手的误导戏法",
+      "category": "暗巷诡计",
+      "protagonist_note": "我的左手筋脉旧伤无法发力，常年戴磨损黑羊皮手套遮掩。对付自以为精明的码头老油条，刻意暴露僵硬无力的左手作诱饵，反而能诱使其重心偏向左翼，给我的右手创造一击夺袋的绝佳空档。"
+    },
+    {
+      "term": "布莱奥尼庄园煤气停供回执",
+      "category": "核心反转",
+      "protagonist_note": "夹藏在封蜡通行凭证内的伦敦煤气照明公司粉红回执，注明十二月四日凌晨五点十五分切断圣约翰伍德布莱奥尼庄园主气阀，背面德文暗注更点破了五点三十分破门清场的真正杀局。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L21_S02_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十二月四日，凌晨零点四十分。考文特花园散场后的冷雾压低在石板巷口，歌剧院西侧运煤暗门在阴影里无声推开。",
+      "next": "L21_S02_SFX01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "生锈铁栓轻响，远处河岸街传来马蹄踏过湿滑鹅卵石的空洞回音与雾笛低鸣。",
+      "next": "L21_S02_N002",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "跨出避风门廊，我单用右手拎起黑色丝绸高礼帽端正扣上发顶，压低帽檐挡住寒雾；残废的左手插在大衣外袋口稳住衣摆。",
+      "next": "L21_S02_N003",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L21_S02_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳紧随我步入窄巷，利落地将那顶黑羽酒红宽檐礼帽戴上发顶，长羽在煤气灯影里微颤，瞬间恢复了贵妇的从容轮廓。",
+      "next": "L21_S02_N004",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_calm"
+    },
+    {
+      "id": "L21_S02_N004",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "运煤通道出口正对着蔬菜货棚的阴影，歌剧院正门外的假车夫看不见这里。不过克劳先生，河岸街通往阿德尔菲拱洞的石阶有三条岔口，你凭什么断定波西米亚男爵走的是旧码头？",
+      "next": "L21_S02_N005",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_calm"
+    },
+    {
+      "id": "L21_S02_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "因为伦敦的马车夫比苏格兰场的探员更认马蹄铁。刚才我路过考文特花园东角时，听见老瘸子敲了三声烟斗——那是东区旧车行给我的暗号，说明双狮纹四轮马车往南拐进了河岸街拱洞。",
+      "next": "L21_S02_N006",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L21_S02_N006",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "顶着一顶金融城体面绅士才戴的黑丝绸高礼帽，却能用一声烟斗响调动东区车棚的野狗。克劳先生，你这副半吊子绅士的皮囊底下，藏着的烂泥可比我想的深多了。",
+      "next": "L21_S02_N007",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_mock"
+    },
+    {
+      "id": "L21_S02_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "承蒙艾琳小姐夸奖。体面礼帽是给白厅和巡警看的，车棚暗桩才是替咱们保命的。走吧，贴着砖墙阴影往河岸街下坡走，鞋跟踩在湿苔藓上别出脆响。",
+      "next": "L21_S02_N008",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L21_S02_N008",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "两个月前我还在白教堂阴沟里戴破软呢帽缩头缩脑，如今戴着丝绸高礼帽调动东区旧帮、领着歌剧院名伶夜探雾巷——这步阶层跃迁的滋味，比白兰地还上头。",
+      "next": "L21_S02_N009",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L21_S02_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "凌晨一点零五分，潮湿腥冷的河风扑面而来，泰晤士河阿德尔菲旧码头外围的砖石拱廊在惨白浓雾中现出轮廓。",
+      "next": "L21_S02_N010",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳轻按住我的右臂外侧停在石柱暗影后，微微抬起下巴，指向三十步外一盏昏黄的铁壳煤气灯。",
+      "next": "L21_S02_N011",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_calm"
+    },
+    {
+      "id": "L21_S02_N011",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "看石柱下那辆黑色轿式马车——车灯蒙了半层黑纱，马嚼子缠着浸油麻布防响。站在栓船铁桩旁那个披黑貂领斗篷的高瘦男人，就是波西米亚外务厅的冯·斯特恩男爵。",
+      "next": "L21_S02_N012",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_calm"
+    },
+    {
+      "id": "L21_S02_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "跟他面对面低声说话、手里夹着油布公文袋的矮胖家伙，我认得——阿德尔菲码头货栈的暗账经纪克劳奇，专门替泰晤士河黑货线跑腿清关。",
+      "next": "L21_S02_N012B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L21_S02_N012B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "冯·斯特恩男爵",
+      "text": "克劳奇，一六三号包厢的赏钱已经按约定付清了。多佛尔三班渡轮的扣留令、切尔西公寓的封条，还有白厅港务司的封蜡通行凭证，全都办妥没有？",
+      "next": "L21_S02_N012C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_N012C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "码头经纪克劳奇",
+      "text": "男爵大人放心，全装在这个油布袋里！上面那位算账的主子做事向来严丝合缝，只要您这趟外交驳船把 IN-81-B04 这批货顺顺当当送出泰晤士河口，天亮前那个女人绝飞不出伦敦。",
+      "next": "L21_S02_N013",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_N013",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "听见了吗？外交驳船夹带 IN-81-B04 黑货，换取素数暗网替他们锁死我的退路。不过车夫手里攥着短柄猎枪，男爵身侧还有一名贴身护卫，硬抢等于送死，咱们得把克劳奇和男爵拆开。",
+      "next": "L21_S02_N014",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_calm"
+    },
+    {
+      "id": "L21_S02_N014",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "正巧，我对付码头经纪人向来不用蛮力。艾琳小姐，您那副在歌剧院征服过整个伦敦的嗓子，今晚能不能借我演三秒钟海关夜巡的戏？",
+      "next": "L21_S02_N015",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L21_S02_N015",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "你想让我用声东击西把护卫引向拱洞东侧？行，不过克劳先生，你一只手不方便，等护卫被我引开，你真能独自从那个油滑的码头经纪手里把东西完整抠出来？",
+      "next": "L21_S02_N016",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_smile"
+    },
+    {
+      "id": "L21_S02_N016",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "恰恰因为我这只残废左手，他才会上当。越是混码头、懂行规的老油条，越会盯着对手的弱点扑上来——只要他低头瞧不起我的左手，我的右手就能敲断他的腕骨。",
+      "next": "L21_S02_N017",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L21_S02_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳眸光一亮，从手包里摸出一枚银先令轻弹帽檐，身形如猫般滑入右侧砖拱的浓雾深处。",
+      "next": "L21_S02_SFX02",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_seductive"
+    },
+    {
+      "id": "L21_S02_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "清脆的银币弹跳声在东侧石板上炸响，紧接着一声极似海关巡逻铜哨的尖锐短啸撕裂雾夜。",
+      "next": "L21_S02_N018",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_N018",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "冯·斯特恩男爵",
+      "text": "什么人？！听这哨声像是泰晤士水警的海关夜巡！海因里希，立刻带枪去东侧拱洞口截住，别让他们撞见箱号和封蜡！",
+      "next": "L21_S02_N019",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "护卫拔出短铳快步冲向东侧雾障，男爵警觉地退回马车踏板阴影里，只剩克劳奇抱着油布公文袋缩在栓船铁桩旁。",
+      "next": "L21_S02_N020",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_N020",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "码头经纪克劳奇",
+      "text": "男爵大人，封蜡通行凭证和 IN-81-B04 装船清单我都盖好私章了，要不您先上车，我把袋子直接塞进车窗……",
+      "next": "L21_S02_N021",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_N021",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我故意放重皮鞋声响，单用右手拄着乌木手杖摇摇晃晃走出西侧雾墙，活像个喝醉迷路的金融城海运核保师。",
+      "next": "L21_S02_N022",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L21_S02_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "劳驾……请问这儿是阿德尔菲三号货栈吗？我受劳合社海运保单科委托，来核对明早零点涨潮前离港的波西米亚特许箱单，怎么连盏亮堂点的煤气灯都没有？",
+      "next": "L21_S02_N023",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L21_S02_N023",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "码头经纪克劳奇",
+      "text": "滚远点，醉鬼！半夜三更哪来的劳合社核保师？这儿是私人包租泊位，再往前走一步，我叫人把你丢进泰晤士河醒醒酒！",
+      "next": "L21_S02_N024",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_N024",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我装出受惊后退的笨拙模样，让戴黑羊皮手套的残废左手僵硬垂在胸前翻领边微微发颤；右手顺势一松，腋下一叠空白单据哗啦散落脚边。",
+      "next": "L21_S02_N025",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L21_S02_N025",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别、别动粗！我的保单底稿……哎哟，我这左手早年落了残废使不上劲，劳驾帮我挡一下风，别吹进河里……",
+      "next": "L21_S02_N026",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_sweat"
+    },
+    {
+      "id": "L21_S02_N026",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "上钩了。这蠢货盯着我毫无力道的左手黑手套和满地纸片，既疑心我揣枪又笃定我残手拔不出来，防备全歪向了我的左半身。",
+      "next": "L21_S02_N027",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L21_S02_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克劳奇嗤笑一声，把油布公文袋搁在栓船铁桩上，右手摸出短铁撬棍，大步跨前弯腰来按我的左肩并顺手捞地上的单据。",
+      "next": "L21_S02_SFX03",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "乌木手杖破雾闷响，纯银杖头精准抽在克劳奇右腕骨节上，铁撬棍当啷落地！",
+      "next": "L21_S02_N028",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "残废左手顺势垂落避开，我右臂借腰身拧转猛然横扫！银杖头砸麻他右腕，顺势反手一挑，将铁桩上的油布公文袋稳稳勾进右手！",
+      "next": "L21_S02_N029",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L21_S02_N029",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "码头经纪克劳奇",
+      "text": "呃啊——我的手腕！你根本没醉！男爵大人，有埋伏——这混蛋抢走了通行凭证！",
+      "next": "L21_S02_N030",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_N030",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右脚顺势绊倒克劳奇。东侧拱洞已传来护卫折返的怒喝与枪栓脆响，留给我的时间只剩十五秒。",
+      "next": "L21_S02_N031",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L21_S02_N031",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "光抢凭证太便宜他们了。既然货单连着 IN-81-B04 与一六三素数暗网，我得顺手往幕后算盘精的推演模型里掺一把毒沙，再挑唆两家狗咬狗！",
+      "next": "L21_S02_C1",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L21_S02_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "护卫十五秒后就会折返，油布公文袋已在我右手。我该在克劳奇身边留下哪一种脏手反咬局，既制造错乱线索，又精准污染素数暗网的推演模型？",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "将伪造的篡改箱重 IN-81-B04 核验存根与一张旧贝克街马车票根故意遗落石阶，把暗网的数学推演引向错误的货重与坐标。",
+          "next": "L21_S02_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "顺手扯走克劳奇腰间的黄铜货牌，用粉笔在铁桩上歪斜划下素数“一六七”与半枚双狮残痕，让男爵和暗网互相猜忌内鬼黑吃黑。",
+          "next": "L21_S02_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "趁克劳奇蜷缩呻吟，将一枚伪造的切尔西房东钥匙牌与凌晨四点多佛尔假船期单塞进他大衣口袋，调虎离山骗走暗网半数清道夫。",
+          "next": "L21_S02_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手抖出篡改箱重的 IN-81-B04 假存根与一张旧贝克街马车票，精准甩在克劳奇脚边的水洼里。",
+      "next": "L21_S02_C1_A2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L21_S02_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "替我向你背后那位算账的主子带句话，克劳奇——多佛尔码头的潮水表印错了两格，这笔货重对不上账。",
+      "next": "L21_S02_C1_A3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L21_S02_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "码头经纪克劳奇",
+      "text": "货重对不上账？你……你到底是贝克街派来的，还是海关暗线？！",
+      "next": "L21_S02_SFX04",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我残废左手垂在膝侧，单用右手扯断克劳奇腰间的黄铜货牌，摸出半截白粉笔在铁桩侧面飞快划出一个刺眼的“167”。",
+      "next": "L21_S02_C1_B2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L21_S02_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "冯·斯特恩男爵，你们波西米亚的赏钱只付到一六三，可码头上有人嫌价低，已经换了新东家。这笔账你们两家自己慢慢算吧！",
+      "next": "L21_S02_C1_B3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L21_S02_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "冯·斯特恩男爵",
+      "text": "一六七？！克劳奇，你这卑鄙的伦敦蠢猪竟敢背着我另找买家吞货！海因里希，先别管雾里的人，给我押住这个内鬼！",
+      "next": "L21_S02_SFX04",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手将刻好假编号的切尔西铜钥匙牌连同凌晨四点的多佛尔假渡船便条，轻巧塞进克劳奇敞开的大衣外兜。",
+      "next": "L21_S02_C1_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L21_S02_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别急着喊人，克劳奇。你兜里那张四点整的多佛尔船票单，可是波西米亚男爵最想要的东西——赶紧交上去领赏吧。",
+      "next": "L21_S02_C1_C3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L21_S02_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "码头经纪克劳奇",
+      "text": "四点整的多佛尔渡船……你刚才故意撞我是为了把条子塞给我？男爵大人，那女人四点要从多佛尔溜走！",
+      "next": "L21_S02_SFX04",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "东侧拱洞口炸响一声短铳火药爆鸣，铅弹擦过湿砖溅起火星，浓雾瞬间吞没了追兵的身影。",
+      "next": "L21_S02_M01",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_M01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳在西侧阶梯暗影里接应，见我冲进雾障立刻反手扣死铁栅栏门闩，领着我沿河岸街货运石梯飞快折返。",
+      "next": "L21_S02_M02",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_calm"
+    },
+    {
+      "id": "L21_S02_M02",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "凌晨一点二十分，追兵怒骂被甩在拱洞深处。我们钻进河岸街西侧废弃邮局的深凹砖廊，借街角昏黄煤气灯喘息。",
+      "next": "L21_S02_M03",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_M03",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "刚才那一记拐杖反抽真漂亮，克劳先生。连我都差点以为你真要靠那只残废左手去挡他的铁撬棍——你连自己的伤残都能当诱饵卖个好价钱。",
+      "next": "L21_S02_M04",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_smile"
+    },
+    {
+      "id": "L21_S02_M04",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "身上没块好肉，总得让残废的地方替我赚回本钱。别夸我了，艾琳小姐，咱们只有不到十分钟歇脚，先看看这位波西米亚男爵拼了命要护住的油布袋里到底装了什么。",
+      "next": "L21_S02_M05",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L21_S02_M05",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我将油布袋摊在石阶窗台上，残废左手隔着黑手套极轻地压住纸页左下角，单用右手挑断暗红火漆封蜡抽出文件。",
+      "next": "L21_S02_M06",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L21_S02_M06",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "第一份是海关特许封蜡通行凭证，签发人栏盖着白厅贸易部下属港务司的暗印；第二份是泰晤士河货驳装船清单——您瞧最底下那行油墨钢印。",
+      "next": "L21_S02_M08",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L21_S02_M08",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "批号 IN-81-B04，收货清算暗码一六三，附带波西米亚王室双狮封蜡……克劳先生，这批所谓的外交货箱根本不是戏服，而是借着外交豁免转运出境的高纯度暗网黑货。",
+      "next": "L21_S02_M09",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_cornered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_cornered"
+    },
+    {
+      "id": "L21_S02_M09",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "怪不得伦敦素数暗网肯亲自替波西米亚政敌封锁多佛尔渡口。波西米亚密使用外交豁免船舱替素数暗网运 IN-81-B04 黑货，作为回报，素数暗网替他们把您的退路锁成铁桶。",
+      "next": "L21_S02_M10",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L21_S02_M10",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "等一下——封蜡通行凭证的夹层里，还粘着一张折成四折的薄粉红纸片！不像海关文书，像是伦敦市政公用公司的回执单。",
+      "next": "L21_S02_M11",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_calm"
+    },
+    {
+      "id": "L21_S02_M11",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手揭出薄粉红回执迎着灯光展平，看清紫色橡皮戳印的那一刹那，背脊骤然泛起一股冷意。",
+      "next": "L21_S02_M12",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L21_S02_M12",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "粉红纸片上印着伦敦煤气照明公司的正式抬头——“紧急停供施工回执”，紫色地址戳印却根本不是切尔西公寓。",
+      "next": "L21_S02_M13",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_M13",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "圣约翰伍德，塞尔彭丁大道……布莱奥尼庄园。施工停供时间：十二月四日凌晨五点十五分切断主气阀。",
+      "next": "L21_S02_M14",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L21_S02_M14",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳的呼吸骤然一滞，指尖猛地扣住石台边缘，目光死死钉在回执背面那行铅笔德文缩略暗注上。",
+      "next": "L21_S02_M15",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_cornered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_cornered"
+    },
+    {
+      "id": "L21_S02_M15",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "背面还有一行铅笔字——“五点十五断气清道，五点三十分破门清场，回收壁炉暗格夹层原件与活口”……他们根本不是为了在切尔西抓我！",
+      "next": "L21_S02_M16",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_cornered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_cornered"
+    },
+    {
+      "id": "L21_S02_M16",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "全串起来了，艾琳小姐。锁死多佛尔三班渡轮、冻结切尔西租约并剪断煤气铅封，全都是赶羊入圈的虚招！他们算准了您在伦敦绝境之下，最后一定会潜回那座看似人去楼空、实则藏着应急金镑和血亲原件的布莱奥尼庄园！",
+      "next": "L21_S02_M17",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L21_S02_M17",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "更糟的是——我上月二十五号撤离布莱奥尼庄园前，虽已早早打发老女仆玛莎回乡下避风头、把宅子退租腾空，可母亲留下的华沙旧信托原件、两本备用欧陆假护照、哈里奇港船票和安特卫普血亲信件全封在书房壁炉台的玫瑰浮雕暗格里……五点半他们破门清场，全都会落进他们手里！",
+      "next": "L21_S02_M17B",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_cornered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_cornered"
+    },
+    {
+      "id": "L21_S02_M17B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不仅如此，艾琳小姐。五点十五分切断主气阀，意味着他们连宅子里的煤气壁灯都会一并熄灭——他们要在伸手不见五指的黑屋里动刀子，绝不留任何能惊动邻居的枪声或火光。",
+      "next": "L21_S02_M17C",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L21_S02_M17C",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "好狠毒的算计。先断我出境的船，再废我切尔西的窝，最后趁着我连夜潜回圣约翰伍德取底牌时，关灯断气、一网打尽……我差点就成了他们盘子里的死肉。",
+      "next": "L21_S02_M19",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_calm"
+    },
+    {
+      "id": "L21_S02_M19",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "现在是凌晨一点二十八分，距离五点十五分断气、五点三十分破门，只剩不到四个钟头。从河岸街乘快马双轮马车赶去圣约翰伍德，穿雾需要四十分钟，咱们还来得及抢在清道夫前面进庄园。",
+      "next": "L21_S02_M20",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L21_S02_M20",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "不过两息之间，艾琳已强行压下慌乱，理了理黑羽宽檐礼帽的丝带，目光锐利而奇异地望向我。",
+      "next": "L21_S02_M21",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_calm"
+    },
+    {
+      "id": "L21_S02_M21",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "真令人惊叹，克劳先生。换作任何一位体面的伦敦绅士，看清这张五点半破门清场的死亡回执后，此刻早就找借口溜回温暖的被窝了。你却反而笑得像捡到了半袋金镑——你到底想在布莱奥尼庄园里干什么？",
+      "next": "L21_S02_M22",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_calm"
+    },
+    {
+      "id": "L21_S02_M22",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "想干什么？我要在布莱奥尼庄园里陪她亲手见血，彻底斩断她当优雅旁观者的最后念想，把这场黎明杀局变成我往上爬的新台阶。",
+      "next": "L21_S02_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L21_S02_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "凌晨一点半将至，距离布莱奥尼庄园五点半破门杀局仅剩四小时。面对艾琳犀利的试探，我该用怎样的姿态彻底稳住这位危险共谋，踏上赶往圣约翰伍德的马车？",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "冷静拆解四小时筹码：我们抢先入宅，反过来利用五点十五分断气窗口设伏，把波西米亚男爵的清场队一锅端进局里。",
+          "next": "L21_S02_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "低声轻嘲：歌剧院女王的高跟鞋已经踩进黑泥了，今晚只有我这只阴沟老鼠，能教您怎么在天亮前把猎人咬死在自家门口。",
+          "next": "L21_S02_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "指着回执上的一六三暗码冷笑：幕后那位算盘精以为我们全是任人摆布的变量，今晚咱们就在布莱奥尼庄园亲手砸烂他的公式。",
+          "next": "L21_S02_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "四小时足够办成一件大事。他们以为布莱奥尼庄园是一座任人宰割的空壳，却不知道那份五点十五分的断气回执已经落进咱们手里。",
+      "next": "L21_S02_C2_A2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L21_S02_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "咱们抢在两点半前赶到圣约翰伍德，先起出书房壁炉台玫瑰暗格里的原件与护照，再借着他们自己安排的断气黑灯窗口反客为主——天亮前，躺进庄园地窖的绝不会是你我。",
+      "next": "L21_S02_C2_A3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L21_S02_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "反客为主，把猎人的时间表变成他们的墓志铭……好，克劳先生，看来我今晚选对了一位足够冷血的搭档。",
+      "next": "L21_S02_M23",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_smile"
+    },
+    {
+      "id": "L21_S02_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "艾琳小姐，您向来习惯站在舞台追光里看别人狼狈收场。可今晚这双沾满河岸黑泥的皮靴，已经逼着您走下红毯了。",
+      "next": "L21_S02_C2_B2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L21_S02_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "体面绅士遇到五点半的破门杀局只会发抖报警，可我从小就在阴沟里跟疯狗抢食——想在黎明前把波西米亚男爵和暗网清道夫反咬断喉，您除了抓紧我的衣袖，别无他选。",
+      "next": "L21_S02_C2_B3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L21_S02_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "真是狂妄得叫人牙痒。不过你说得对，今夜确实不适合讲体面——既然裙摆已经脏了，那咱们就一块儿把这趟浑水搅到底。",
+      "next": "L21_S02_M23",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_mock"
+    },
+    {
+      "id": "L21_S02_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "您瞧瞧这张回执连着一六三与 IN-81-B04 的精准节奏——锁渡轮、封公寓、调走诺顿、五点十五断气、五点半破门。藏在幕后搭桥的那位算盘精，把您当成一道绝对不会偏离轨迹的算术题。",
+      "next": "L21_S02_C2_C2",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L21_S02_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "可他漏算了一件事：题纸里闯进了两个最不讲规矩的疯子。今晚咱们去布莱奥尼庄园，不光是为了保命，更是为了亲手把那位大人物的完美公式砸个稀巴烂。",
+      "next": "L21_S02_C2_C3",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L21_S02_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "砸烂幕后黑手的完美公式……这话可比任何情话都合我的胃口，克劳先生。走吧，让我见识见识你的手段。",
+      "next": "L21_S02_M23",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_seductive"
+    },
+    {
+      "id": "L21_S02_M23",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手将三份凭证折好塞进大衣暗袋，跨出砖廊阴影，朝河岸街浓雾中驶来的一盏马车孤灯挥起乌木手杖。",
+      "next": "L21_S02_SFX05",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L21_S02_SFX05",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "双轮轻便马车的铁箍车轮轧过湿冷石板发出刺耳刹停声，马匹喷出一团浓白热气。",
+      "next": "L21_S02_M24",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_M24",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "车夫！去西北边圣约翰伍德的塞尔彭丁大道，一路快鞭不要停——半个钟头内穿过浓雾赶到路口，赏你两枚实打实的金镑！",
+      "next": "L21_S02_M25",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L21_S02_M25",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "夜班马车夫",
+      "text": "两枚金镑？！您和这位夫人坐稳喽，哪怕今夜雾浓得伸手不见五指，老子闭着眼也能把你们送到圣约翰伍德！",
+      "next": "L21_S02_M26",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L21_S02_M26",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳提着深暗红滚边斗篷轻盈跃上马车，黑羽宽檐礼帽在车灯下划出凌厉弧影；我单用右手扶稳车框坐进车厢扣紧木门。",
+      "next": "L21_S02_M27",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_calm"
+    },
+    {
+      "id": "L21_S02_M27",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "一点三十五分了。克劳先生，车厢里暖和些，趁着赶路这四十分钟，咱们把布莱奥尼庄园的每一道门窗、地窖暗道和壁炉机关全盘拆一遍——五点半之前，我要让波西米亚男爵和暗网清道夫有来无回。",
+      "next": "L21_S02_M28",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_irene_opera_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_opera_hat_calm"
+    },
+    {
+      "id": "L21_S02_M28",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "求之不得，艾琳小姐。今夜这场戏，咱们可不是躲在幕布后的观众——咱们是亲自给他们拉响丧钟的人。",
+      "next": "L21_S02_M29",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "L21_S02_M29",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "马鞭破空炸响，车厢猛然前冲。暗袋里的封蜡凭证与停供回执紧贴胸口，身旁坐着彻底踏入泥潭的艾琳·艾德勒——圣约翰伍德的黎明杀局，才刚刚开始。",
+      "next": "L21_S02_M30",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    },
+    {
+      "id": "L21_S02_M30",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十二月四日凌晨一点三十五分，双轮马车碾碎河岸街的浓雾，载着我们向西北方向的圣约翰伍德布莱奥尼庄园疾驰而去。",
+      "next": "",
+      "background": "BG_rainy_alley_crime",
+      "background_path": "res://assets/backgrounds/BG_rainy_alley_crime.jpg",
+      "location": "考文特花园雾夜马车外巷 → 泰晤士河阿德尔菲旧码头外围",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

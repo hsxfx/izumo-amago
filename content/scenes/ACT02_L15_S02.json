@@ -1,0 +1,1849 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT02_L15_S02",
+  "volume_id": "ACT02_LOOP15",
+  "title": "伦巴第街凶案书房：二十秒的蓄意栽赃",
+  "source_file": "loop_15_v2_fixed.json",
+  "source_drive_id": "1M8b4DAze_ncQw6apFEUSkPsCu9mpqC9t",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L15_S02_N001",
+  "default_background": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+  "prev_scene": "ACT02_L15_S01",
+  "next_scene": "ACT02_L15_S03",
+  "historical_date": "1881年11月26日 12:15–13:30",
+  "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+  "bgm_id": "bgm_crime_scene_tension",
+  "tooltips": [
+    {
+      "term": "奇布保险柜（Chubb Safe）",
+      "category": "时代器物",
+      "protagonist_note": "维多利亚时代金融城最信赖的防撬铁柜。无撬痕洞开且只丢素数债券清单、不丢三百镑现钞，说明真凶绝非穷书记员，而是暗网专业清道夫。"
+    },
+    {
+      "term": "东区码头暗红铁锈砂与松脂蜡屑",
+      "category": "关键证物",
+      "protagonist_note": "泰晤士河东区走私私仓跳板特有的泥沙。这是真凶留在书房最致命的破绽，一旦被夏洛蒂拾起，火苗就会顺着码头烧到我头上，我必须亲手抹掉。"
+    },
+    {
+      "term": "二十秒的煤油灯逆光盲区",
+      "category": "犯罪手法",
+      "protagonist_note": "左手残废无法双手配合，只能全凭右手旋亮煤油灯造出逆光盲区，抹去码头泥屑并将半枚‘F’银袖扣压进窗台暗缝。不料夏洛蒂连浮灰下沉的速度都能捕捉。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L15_S02_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "正午十二点十五分，伦敦金融城伦巴第街。煤烟浓雾沉在花岗岩大楼之间，马蹄踏过湿冷石板，在考德威尔票据行外急刹停稳。",
+      "next": "L15_S02_SFX01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L15_S02_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "车轮摩擦湿石板发出刺耳声响，警戒线外挤满交头接耳的经纪行职员与巡警。",
+      "next": "L15_S02_N002",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L15_S02_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我先一步跳下马车，头戴笔挺的黑色丝绸高礼帽，单用右手撑着乌木手杖扶稳车门，黑手套左手垂在肋侧。",
+      "next": "L15_S02_N003",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L15_S02_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂戴着深灰猎鹿帽敏捷落地，甚至没理会敬礼的巡警，径直蹲在侧门通往后巷的石阶边细看泥水。",
+      "next": "L15_S02_N004",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L15_S02_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生扶正深绿圆帽，提着医药箱快步跟到后巷入口，低头打量湿漉漉的排水沟。",
+      "next": "L15_S02_N005",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L15_S02_N005",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "看这里，华生。后巷石板缝里全是金融城锅炉房倒出来的黑煤渣和潮湿黄黏土——也就是雷斯垂德电报里吹嘘的‘芬奇鞋底铁证’。",
+      "next": "L15_S02_N006",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L15_S02_N006",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "可这条巷子紧贴经纪行侧门，行里几十个职员和送信童每天抄近路，鞋底沾上煤渣黄泥根本证明不了昨晚行凶吧？",
+      "next": "L15_S02_N007",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L15_S02_N007",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "正是。所以等会儿进了二楼书房，我要亲眼看看地板上留着的到底是这种廉价黄泥，还是某种来自伦敦别处的特殊泥沙。",
+      "next": "L15_S02_N007A",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L15_S02_N007A",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你看二楼那扇对着后巷的窗户，外墙那根铸铁排水管离窗台至少有四英尺远，雨雾天又湿又滑，一个瘦弱书记员真的能徒手荡过去吗？",
+      "next": "L15_S02_N007B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L15_S02_N007B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "问得好，华生。排水管铁锈斑斑，连半道新鲜鞋底刮痕都没有——说明凶手根本不是从外面爬窗进去的，碎裂窗闩十有八九是事后伪造的障眼法。",
+      "next": "L15_S02_N008",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L15_S02_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐果然心细。门口那几位穿灰马甲的职员正偷偷往咱们这边瞄呢，要不要我顺口问问昨晚门房锁门的确切钟点？",
+      "next": "L15_S02_N009",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L15_S02_N009",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不必，先看死人和书房，活人的嘴永远不如现场的死物诚实。走，上二楼。",
+      "next": "L15_S02_N010",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L15_S02_N010",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "还没进门她就盯紧了泥土成分和窗外水管。等会儿进了书房，我必须抢在她把放大镜贴到地板之前，把任何可能指向东区旧码头的脏迹先摸清楚。",
+      "next": "L15_S02_SFX02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L15_S02_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "经纪行沉重的橡木大门被巡警推开，旧账簿霉味、冷炭灰与铁锈般的血腥气扑面而来。",
+      "next": "L15_S02_N011",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L15_S02_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "穿过寂静的一楼营业厅，我们沿着铺着暗红地毯的木梯登上二楼。走廊尽头那扇被撞开锁舌的凶案书房门半敞着，里面传出雷斯垂德焦躁的嗓门。",
+      "next": "L15_S02_N012",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L15_S02_N012",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "踏入二楼书房门槛的刹那，我严守室内礼仪，单用右手摘下黑色丝绸高礼帽，连同乌木手杖搁在门边衣帽架上，垂着黑手套左手进屋。",
+      "next": "L15_S02_N013",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L15_S02_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂进屋便利落摘下深灰猎鹿帽扣在门旁边桌上，长黑发微散，冰冷目光瞬间扫遍尸体、保险柜与临巷窗台。",
+      "next": "L15_S02_N014",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L15_S02_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生同样在门口摘下深绿圆帽挂上铜钩，深吸一口气，拎紧医药箱走向倒卧在办公桌旁的男性尸体。",
+      "next": "L15_S02_N015",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L15_S02_N015",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雷斯垂德警长早已按室内礼仪把警用圆顶帽摘下挂在门侧帽架上，此刻光着微秃的额头、满头大汗地捏着证物簿迎上来。",
+      "next": "L15_S02_N016",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L15_S02_N016",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "啊，福尔摩斯小姐，华生医生，你们可算来了！克劳先生也跟来了？麻烦站门口边上拿着证物袋，千万别乱踩地毯上的印子！",
+      "next": "L15_S02_N017",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L15_S02_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "雷斯垂德警长日安。我只管帮两位递证物袋和纸笔，绝不乱动书房里的一根草。",
+      "next": "L15_S02_N018",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L15_S02_N018",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "少教训别人，雷斯垂德。先把你自己的右脚从壁炉灰前挪开三寸——你刚才差点把昨晚被烧掉一半的账簿残灰全踢散了。",
+      "next": "L15_S02_N019",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L15_S02_N019",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "哎呀，那不过是废账纸！案情已经明明白白了：死者阿瑟·考德威尔，四十八岁，后脑被这块染血黄铜镇纸砸死，房门从里面反锁，临巷窗闩从内侧碎裂半开！",
+      "next": "L15_S02_N020",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L15_S02_N020",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "昨晚七点半，门房亲耳听见书记员托马斯·芬奇在书房里跟考德威尔拍桌大吵！今晨搜屋，芬奇皮鞋底满是后巷黄泥煤渣，袖口还有刚搓洗过的暗红渍，人赃并获！",
+      "next": "L15_S02_N020A",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L15_S02_N020A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "等等，雷斯垂德。芬奇昨晚为什么和考德威尔吵架？壁炉里那半页烧焦的账簿残灰，你查过原本记的是什么吗？",
+      "next": "L15_S02_N020B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L15_S02_N020B",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "问过另一位合伙人哈林顿先生了！芬奇上周把一笔四十镑的票据贴现账记错了栏，考德威尔扣了他整月薪水，还威胁今天早上开除他并送去警局，昨晚吵架时芬奇就把错账草稿摔在了壁炉边！",
+      "next": "L15_S02_N020C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L15_S02_N020C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长，恕我插一句嘴——这么说，昨晚七点半以后，书房壁炉边就一直散落着芬奇先生那份错账烧剩的黑灰了？",
+      "next": "L15_S02_N020D",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L15_S02_N020D",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "可不是嘛！今早撞开门时，冷风从半开的窗缝灌进来，把壁炉边的黑灰吹得连窗台底下都沾了一溜！",
+      "next": "L15_S02_N021",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L15_S02_N021",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "等等，雷斯垂德警长。我刚查过死者颈侧和四肢的尸僵——尸僵已完全扩散，死亡时间在昨晚十点到午夜之间，离他们争吵的七点半差了近三个小时。",
+      "next": "L15_S02_N022",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L15_S02_N022",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "更关键的是后脑钝伤的斜切角度：凶手是从右后方居高临下猛击的，一击致命、毫无犹豫。凶手身高至少五英尺十英寸，力量极大，不像个瘦弱书生慌乱所为。",
+      "next": "L15_S02_N023",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L15_S02_N023",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "华生医生，穷疯了的人哪分什么高矮力气！芬奇完全可以七点半吵完假装回家，十点半顺着后巷排水管爬上二楼窗台、砸碎窗闩钻进来行凶！",
+      "next": "L15_S02_N024",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L15_S02_N024",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "爬上两层楼、砸死雇主、无撬痕打开奇布保险柜，却把三百镑现钞留着不拿，只拿走一份素数编码欧陆债券清单？雷斯垂德，你这脑子是拿黄黏土捏的吗？",
+      "next": "L15_S02_N025",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L15_S02_N025",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "可、可金融城的大股东们刚才已经派律师来苏格兰场催了！他们说周一开市前必须抓到凶手稳住行情，除了那个满鞋黄泥又欠高利贷的芬奇，难道书房里还能凭空钻出个鬼来？",
+      "next": "L15_S02_N026",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_pain"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_pain"
+    },
+    {
+      "id": "L15_S02_N026",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不是鬼，是职业清道夫。华生，过来记一下——保险柜转盘锁孔没有丝毫金属刮痕，内部隔板留着极细小羊皮手套的擦痕，这绝不是一个寒酸书记员买得起的手套。",
+      "next": "L15_S02_N026A",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L15_S02_N026A",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "那房门怎么解释，福尔摩斯小姐？黄铜钥匙今早撞开门时就好好插在书房内侧的锁孔里！不是从碎裂的临巷窗户爬进爬出，凶手难道会穿墙术不成？",
+      "next": "L15_S02_N026B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L15_S02_N026B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "钥匙插在里面只能证明最后离开书房的人确实走了窗户，却证明不了他也是从外面爬进来的。考德威尔很可能是亲自开门放进了熟人，事后凶手反锁房门、崩碎窗闩制造外贼假象。",
+      "next": "L15_S02_N026C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L15_S02_N026C",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "如果是亲自放进来的熟人，确实能解释为什么死者后脑毫无防备地挨了致命一击，也能解释为什么保险柜没有暴力撬痕。",
+      "next": "L15_S02_N026D",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L15_S02_N026D",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "熟人？行里最熟的活人就是天天帮他送茶送账本的托马斯·芬奇！要我说，绕这么大圈子，最后还不是绕回那小子头上？",
+      "next": "L15_S02_N027",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L15_S02_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂蹲在墙角敞开的奇布保险柜前，举起黄铜柄放大镜高速勘察，华生紧随其后蹲下记录伤情与锁芯特征。",
+      "next": "L15_S02_N028",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L15_S02_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "窗外浓雾压得书房像阴暗墓室。办公桌靠窗一角点着一盏铜座煤油灯，因昨晚搏斗微微歪斜，橘黄光晕斜斜泼在临巷橡木窗台与碎裂窗闩上。",
+      "next": "L15_S02_N029",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L15_S02_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我提着苏格兰场牛皮证物袋立在靠窗一侧，佯装候命，眼角余光却死死钉在了窗台下两寸的地板暗角。",
+      "next": "L15_S02_N030",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L15_S02_N030",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "天杀的……找到了！紧挨着碎裂窗闩掉下的漆皮，地板边角粘着一小撮指甲盖大小的暗红铁锈砂砾，还混着两点发亮的松脂船蜡屑！",
+      "next": "L15_S02_N031",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L15_S02_N031",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "绝不是伦巴第街后巷的煤渣黄泥！那是泰晤士河东区旧码头走私私仓跳板上才有的红锈砂与船蜡——真凶是走水路过来的暗网清道夫！再晚半分钟，夏洛蒂就会蹲到这里发现它！",
+      "next": "L15_S02_N032",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L15_S02_N032",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "而就在地板上方两寸的橡木窗台漆面剥落处，有一道极隐蔽的干裂暗缝，紧挨着昨晚芬奇留下的账簿黑灰。只要给我二十秒死角，我就能抹掉码头红锈砂，把暗袋里那半枚‘F’银袖扣压进去！",
+      "next": "L15_S02_N033",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L15_S02_N033",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "夏洛蒂，还有一个细节！死者右手虎口有一道极浅的金属棱角压痕，像是倒下前曾狠狠抓扯过凶手的衣袖或者金属扣件。",
+      "next": "L15_S02_N034",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L15_S02_N034",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "好极了，华生！记下来——‘死者临死前抓扯过凶手袖口金属件’。如果真崩落了什么碎片，它一定还藏在尸体三步之内，或者窗台缝隙里！",
+      "next": "L15_S02_N035",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L15_S02_N035",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "喂，克劳！别傻站着发愣了，把你手里那个牛皮证物袋递过来，我得先把染血的黄铜镇纸装袋封口！",
+      "next": "L15_S02_N036",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L15_S02_N036",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "‘抓扯过凶手袖口金属件’——华生你这句话简直是老天爷亲手递来的梯子！夏洛蒂下一刻就会扑向窗台，我必须就在现在，撕开整整二十秒的视线死角！",
+      "next": "L15_S02_C1",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L15_S02_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂即将转头勘察窗台，你必须在雷斯垂德、华生与夏洛蒂三双眼睛下制造二十秒的视线盲区。你决定怎么出手？",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "右手递证物袋给雷斯垂德时，借臂弯轻碰桌沿滚落红墨水瓶引警长惊呼闪躲，挡住华生视线，顺势跨步去扶窗边倾斜的煤油灯。",
+          "next": "L15_S02_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "故意抛出一个关于保险柜转盘手汗磨损的外行蠢问，精准勾起夏洛蒂的傲慢纠正欲，趁她拉着华生近看锁芯时切入窗台扶灯。",
+          "next": "L15_S02_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "以窗缝穿堂风快吹散账簿残灰、倾斜煤油灯渗油要引燃地毯为由，主动用右手托灯挪向窗台遮风，借强光造出逆光盲区。",
+          "next": "L15_S02_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L15_S02_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我低眉迈前半步，单用右手把牛皮证物袋递向雷斯垂德，右肘极有分寸地蹭过桌角那只没盖严的红墨水瓶。",
+      "next": "L15_S02_SFX03A",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L15_S02_SFX03A",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "玻璃墨水瓶骨碌碌滚向桌沿，眼看就要砸向雷斯垂德锃亮的皮靴。",
+      "next": "L15_S02_C1_A2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L15_S02_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "哎哟！当心点！这可是我新擦的牛皮靴！克劳你这笨手笨脚的家伙，快把袋子拿稳，别往血迹上洒红墨水！",
+      "next": "L15_S02_C1_A3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_fear"
+    },
+    {
+      "id": "L15_S02_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "警长别往后退，你脚后跟离死者左袖只有两寸了！我来接住墨水瓶！",
+      "next": "L15_S02_C1_A4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L15_S02_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "实在对不住，警长！我左手残废使不上劲，右手又忙着护袋子……糟了，刚才震歪了桌角那盏煤油灯，灯油快洒到窗台上了，我赶紧去扶稳！",
+      "next": "L15_S02_C1_A5",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L15_S02_C1_A5",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "还不快去！要是烧了现场，金融城那帮大爷非扒了我的皮不可！",
+      "next": "L15_S02_M1",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L15_S02_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长，证物袋您拿好。福尔摩斯小姐，我看那保险柜铜圈发亮，是不是书记员天天帮东家开锁，手汗把铜漆磨薄了才这么好拧开？",
+      "next": "L15_S02_C1_B2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L15_S02_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "闭嘴，克劳，外行就别乱丢人现眼。那是半个月前锁匠刚涂的精炼鲸油润滑痕！华生，你凑近看这一圈折射纹，顺便记进档案！",
+      "next": "L15_S02_C1_B3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L15_S02_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "确实不是手汗，润滑油分布得非常均匀，连最内侧的齿轮槽里都有反光。",
+      "next": "L15_S02_C1_B4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L15_S02_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "哪儿呢哪儿呢？我也凑近瞧瞧，这鲸油还能查出是哪家锁匠铺抹的？",
+      "next": "L15_S02_C1_B5",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L15_S02_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "是我外行多嘴了。桌角那盏歪着的煤油灯直冒黑烟，我用右手帮警长把它扶正挪挪，免得熏黑了窗台证据。",
+      "next": "L15_S02_M1",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L15_S02_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长，快看窗边那盏煤油灯！窗闩碎了正灌穿堂风，铜灯座已经歪了一寸，滚烫的灯油顺着托盘往下渗，再不扶正，风一吹就得把地毯和账簿黑灰全烧光！",
+      "next": "L15_S02_C1_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L15_S02_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "什么？！可绝不能烧了书房！克劳，你离得最近，快用右手把灯扶稳挪正，千万别让火苗舔到窗帘！",
+      "next": "L15_S02_C1_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_fear"
+    },
+    {
+      "id": "L15_S02_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "轻点动，克劳，别把灯座拖过地板泥渍。华生，别管灯，先把死者虎口的金属压痕拓印下来。",
+      "next": "L15_S02_C1_C4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L15_S02_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "明白，我正在用白腊纸轻压取痕，雷斯垂德警长，请帮我把尸体手腕边那盏手提灯抬高一点。",
+      "next": "L15_S02_C1_C5",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L15_S02_C1_C5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "放心吧，福尔摩斯小姐，我只扶灯座，绝不碰地上的东西。",
+      "next": "L15_S02_M1",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L15_S02_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "就是现在。三道视线短暂错开，窗外灰黄浓雾映着昏暗铜灯，给了我整整二十秒的生死盲区。",
+      "next": "L15_S02_M1_N01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L15_S02_M1_N01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我侧身挡在橡木窗台前，戴磨损黑羊皮手套的残废左手无力虚按窗台外沿充当遮挡，全凭右手启动精密动作。",
+      "next": "L15_S02_M1_N02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L15_S02_M1_N02",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "前七秒，我右手稳稳捏住倾斜的黄铜煤油灯座，手腕微沉将它扶正，拇指顺势把铜旋钮拧亮半分。",
+      "next": "L15_S02_SFX04",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L15_S02_SFX04",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "灯芯发出轻嘶，一蓬骤然明亮的橘黄灯芒斜切过窗台，把外侧阴影拉得既深且沉。",
+      "next": "L15_S02_M1_N03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L15_S02_M1_N03",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "逆光一打，窗台暗缝与地板死角瞬间陷入盲区。接着，抹掉真凶的尾巴！",
+      "next": "L15_S02_M1_N04",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L15_S02_M1_N04",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "紧接着的几秒，我假装低头查看灯油，右手顺着落下的弧度贴近地板暗角，食指与掌缘借大衣袖口内褶轻巧一拢，把那撮暗红铁锈砂砾与松脂蜡屑悄无声息扫进袖口暗褶。",
+      "next": "L15_S02_M1_N05",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L15_S02_M1_N05",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "克劳，好了没有啊？扶盏煤油灯怎么磨磨蹭蹭的，别一直挡着窗外那点天光！",
+      "next": "L15_S02_M1_N06",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L15_S02_M1_N06",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "马上就好，警长！铜座底下沾了块冷蜡油，我用右手把底座压平，免得一松手它又歪回去。",
+      "next": "L15_S02_M1_N07",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L15_S02_M1_N07",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "夏洛蒂，虎口压痕拓好了，宽度大约三毫米，边缘带一点不规则的弧形金属棱角压痕，很像是抓扯衣袖时被硬质袖扣或金属扣件磕出的印子。",
+      "next": "L15_S02_M1_N08",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L15_S02_M1_N08",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "三毫米弧形金属压痕……太精确了。凶手一定是在窗台边最后挣扎时被扯断了袖扣！",
+      "next": "L15_S02_M1_N09",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L15_S02_M1_N09",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "最后五秒，右手闪电般从马甲暗袋滑出那半枚崩断的纯银袖扣，借煤油灯铜座边缘的微小杠杆，悄无声息压进碎裂窗闩下、紧挨着账簿残灰的窗台暗缝深处！",
+      "next": "L15_S02_SFX05",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L15_S02_SFX05",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "极微弱的一声木纤维受压轻响，瞬间被窗外金融城马车碾过石板的轰鸣吞没。",
+      "next": "L15_S02_M1_N10",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L15_S02_M1_N10",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "进去了！刻着金融城暗记与半个‘F’字的银面朝下嵌死在灰烬与木缝之间，只露半毫米冷银断口——天衣无缝！",
+      "next": "L15_S02_M1_N11",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L15_S02_M1_N11",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "就在我右手松开银袖扣、准备直起身子的最后三秒，身后墙角原本清脆的金属拨盘声与翻页声，骤然停住。",
+      "next": "L15_S02_SFX06",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L15_S02_SFX06",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "极轻的一声鞋跟落地声，从保险柜方向无声无息地滑过暗红地毯，直逼我右后方而来。",
+      "next": "L15_S02_M1_N12",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L15_S02_M1_N12",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "糟了——她动了！我刚压进袖扣的暗缝边沿还蹭起一丝极细的新鲜木屑，大衣袖口里还裹着刚扫进去的码头红锈砂！",
+      "next": "L15_S02_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L15_S02_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂的无声脚步已逼近身后，你只剩最后三秒完成收尾并直起身。你决定如何掩盖这最后一道破绽？",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "右手背顺势轻掸煤油灯铜罩上的陈年积灰，借自然飘落的灯灰盖住暗缝边的新木屑，随后坦然直身退后半步。",
+          "next": "L15_S02_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "借窗缝冷风吹痛残废左手的惯性，右手立刻按住黑手套左腕低声轻嘶，把刚才俯身停顿的几秒伪装成旧伤抽痛。",
+          "next": "L15_S02_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "强压狂跳的心脏，将袖口暗褶里的红锈砂悄然攥进右手掌心，面不改色地主动高声向雷斯垂德汇报灯已扶稳。",
+          "next": "L15_S02_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L15_S02_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我屏息用右手背沿灯罩边缘自然一拂，几粒陈年灯灰顺着橘黄光线悄然落下，恰好盖住木缝旁的新木屑，随即坦然退后半步。",
+      "next": "L15_S02_C2_A2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L15_S02_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "好了，警长。灯座底下的冷蜡油我压平了，火苗也稳稳当当，绝不会再往窗台上漏油。",
+      "next": "L15_S02_C2_A3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L15_S02_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "行了行了，赶紧往后退两步，别挡着福尔摩斯小姐看窗户！",
+      "next": "L15_S02_C2_A4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L15_S02_C2_A4",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "灯灰压住了新木屑，姿态毫无破绽。只要眼神不虚，这二十秒就是死无对证的完美脏局。",
+      "next": "L15_S02_M2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L15_S02_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我猛地直起身，肩头故意一颤，右手立刻抬起按住戴黑手套的左手手腕，从齿缝间挤出一声克制的低嘶。",
+      "next": "L15_S02_C2_B2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L15_S02_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "嘶……对不住，警长，窗缝冷风一灌，我这残废的左手旧筋突然抽了一下，才多停了两秒。灯已经扶稳了。",
+      "next": "L15_S02_C2_B3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L15_S02_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生，快退到暖炉边去吧，肌腱旧伤最忌穿堂风直吹。这里交给我们就好。",
+      "next": "L15_S02_C2_B4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L15_S02_C2_B4",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生的善良永远是最顺手的挡箭牌。可我知道，真正要命的那双眼睛从来不吃苦肉计。",
+      "next": "L15_S02_M2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L15_S02_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我强迫急促呼吸彻底沉静，右手手指悄然勾起，将袖口暗褶里的红锈砂攥进掌心，随即面不改色地直起腰身。",
+      "next": "L15_S02_C2_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L15_S02_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "雷斯垂德警长，煤油灯扶稳了，一滴油也没洒到证物上！您尽管继续登记卷宗！",
+      "next": "L15_S02_C2_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L15_S02_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "算你小子手脚还利索。行了，靠边站稳，让福尔摩斯小姐过去勘察窗台！",
+      "next": "L15_S02_C2_C4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L15_S02_C2_C4",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "掌心里的红锈砂砾硌得皮肉生疼，却让我无比清醒。既然已经落子，就绝不露出一毫慌乱。",
+      "next": "L15_S02_M2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L15_S02_M2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我刚刚直起身稳住呼吸，脸上重新挂起那副卑微体面的假笑。然而下一秒，书房里所有的嘈杂仿佛被一只无形冷手骤然掐断。",
+      "next": "L15_S02_M2_N01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L15_S02_M2_N01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一阵冷烟草与化学药剂气息掠过我肩侧。夏洛蒂·福尔摩斯无声无息站到我右后方半步外，缓缓俯身，将冰冷的黄铜柄放大镜越过我右臂阴影，死死定格在我刚刚动过手脚的窗台暗缝上！",
+      "next": "L15_S02_SFX07",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L15_S02_SFX07",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "凸透镜折射出一道刺眼橘黄灯芒，精准锁死暗缝深处那半毫米冷冽银光，空气骤然凝固。",
+      "next": "L15_S02_M2_N02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L15_S02_M2_N02",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "……呼吸瞬间卡死在喉管里！她怎么会来得这么快？！难道窗缝边缘的浮灰还没彻底落定，还是她听见了木缝受压的那一声轻响？！",
+      "next": "L15_S02_M2_N03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L15_S02_M2_N03",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "福、福尔摩斯小姐？您在那道破窗缝里瞧见什么了？怎么脸色突然冷得这么吓人？",
+      "next": "L15_S02_M2_N04",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_fear"
+    },
+    {
+      "id": "L15_S02_M2_N04",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "夏洛蒂？窗台缝里……是有反光的金属东西吗？",
+      "next": "L15_S02_M2_N05",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L15_S02_M2_N05",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂纹丝不动，长黑发垂在苍白颊侧，灰冷的眼瞳透过放大镜微微收缩，死死咬住缝里的银光与缝边一缕尚未停稳的微尘。",
+      "next": "L15_S02_M2_N06",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L15_S02_M2_N06",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "别动，克劳先生——右手别往衣袋里缩，脚也别往后退。这盏煤油灯，还有这道窗缝边缘正在下沉的浮灰，三秒钟前，刚刚有人碰过。",
+      "next": "L15_S02_M2_N07",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L15_S02_M2_N07",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "雷斯垂德，把长柄镊子递给我。看来这间反锁的书房里，除了昨晚的凶手，刚才还有一只极有耐心的手，替我们往窗缝里添了一点……极其精准的东西。",
+      "next": "L15_S02_M2_N08",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L15_S02_M2_N08",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐这话可折煞我了，我刚才只是帮警长扶稳这盏快倒的煤油灯，哪敢碰您要查的窗台暗缝？",
+      "next": "L15_S02_M2_N09",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L15_S02_M2_N09",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "是不是只是扶灯，等我把缝里这半枚发亮的银东西夹出来，再照照你右手掌心和袖口——答案自然会自己开口。",
+      "next": "L15_S02_M2_N10",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L15_S02_M2_N10",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "冷汗顺着脊梁直往下淌，藏在右手掌缘与袖口暗褶间的那点码头红锈砂仿佛烧红了一般烫手。她既看见了那半枚银袖扣，也盯上了我动过手脚的瞬间！",
+      "next": "L15_S02_M2_N11",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L15_S02_M2_N11",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "绝不能抖，绝不能先认输。下一秒就是真正的生死博弈——要么我借她的傲慢把这把手术刀顺势导进托马斯·芬奇的胸口，要么我今天就葬身在这间伦巴第街书房里。",
+      "next": "L15_S02_M2_N12",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L15_S02_M2_N12",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "昏黄灯火轻轻一跳。夏洛蒂冰冷的放大镜缓缓抬起半寸，镜片里映着暗缝的银光与我僵硬的倒影，窒息般的死寂笼罩了整间凶案书房。",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "伦敦金融城伦巴第街・考德威尔票据经纪行外街至二楼反锁书房",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    }
+  ]
+}

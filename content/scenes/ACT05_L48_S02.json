@@ -1,0 +1,1782 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT05_L48_S02",
+  "volume_id": "ACT05_LOOP48",
+  "title": "第欧根尼俱乐部静室",
+  "source_file": "loop_48_v2_fixed.json",
+  "source_drive_id": "1BgGKcHSX-WsOsgm6Q8wYGzviTLFBFBT0",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L48_S02_N001",
+  "default_background": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+  "prev_scene": "ACT05_L48_S01",
+  "next_scene": "ACT05_L48_S03",
+  "historical_date": "1881年12月28日（星期三）10:00–11:30",
+  "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+  "bgm_id": "bgm_diogenes_silent_gambit",
+  "tooltips": [
+    {
+      "term": "第欧根尼俱乐部静室",
+      "category": "原著地理",
+      "protagonist_note": "伦敦最沉默的绅士俱乐部，大厅严禁交谈，唯有最深处的陌生人静室允许低声密谈，迈克罗夫特·福尔摩斯常年在此遥控白厅情报网。"
+    },
+    {
+      "term": "坠亡结案封存令",
+      "category": "核心道具",
+      "protagonist_note": "迈克罗夫特亲手压下白厅火漆印章签署的官方封存令。一旦生效，夏洛蒂在法律与帝国情报档案上彻底死亡，彻底摆脱兄长控制。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L48_S02_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十二月二十八日上午十点整，波尔摩尔街第欧根尼俱乐部。厚重的胡桃木大门隔绝了伦敦的马车喧嚣，厅内静得连壁炉灰烬掉落都清晰可闻。",
+      "next": "L48_S02_SFX01",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L48_S02_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "壁炉里的无烟煤轻轻爆开一声脆响，远处皮椅扶手上泛黄的《晨报》翻过一页，发出干燥的沙沙声。",
+      "next": "L48_S02_N002",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L48_S02_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "踏进门厅门槛的刹那，我严格依照室内规矩，用裸露的右手摘下头顶那顶黑色丝绸高礼帽，轻放在侍者端来的银托盘上，残废的左手依然裹在黑皮手套里垂于身侧。",
+      "next": "L48_S02_N003",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L48_S02_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "侍者连一声咳嗽都没发出，只是沉默地鞠躬，引着我穿过那排严禁交谈的深红绒布长廊，推开了最尽头那间允许低声说话的陌生人静室。",
+      "next": "L48_S02_N004",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L48_S02_N004",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "摘掉帽子以后，头皮能清晰感觉到屋里冷冽而昂贵的檀木气味。接下来的每一句话，都在刀刃上跳舞——一旦露怯，我连这条命都别想走出波尔摩尔街。",
+      "next": "L48_S02_N005",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S02_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "宽大的深绿皮椅里坐着一个体形厚重、剪裁极其考究的男人。迈克罗夫特·福尔摩斯没有起身，只将两只白皙丰润的手指交叠在腹前，灰冷的目光像一把游标卡尺般锁住我。",
+      "next": "L48_S02_N006",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L48_S02_N006",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "克劳先生。一个在白教堂烟馆与贝克街缝隙里混饭吃的中间人，居然敢不经通报，拿着我妹妹的旧袖扣印记敲开第欧根尼俱乐部的大门。",
+      "next": "L48_S02_N007",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L48_S02_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生明鉴。小人哪敢高攀您这等大人物？只是手里攥着一份烫手的瑞士来件，若不亲手交到您眼前，怕是连今晚的雾都熬不过去。",
+      "next": "L48_S02_N008",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L48_S02_N008",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "你左手戴着磨损极重的黑皮手套，右手虎口却沾着一点苏格兰场封口用的红铅粉，靴底还踩着贝克街北口刚修完路才有的煤渣灰。",
+      "next": "L48_S02_N009",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L48_S02_N009",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "说吧，你凌晨一点半去过卡姆登空屋的巷口，为什么上午十点又偏偏来找我买平安？",
+      "next": "L48_S02_N010",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L48_S02_N010",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "好一条毒辣的老狐狸！他居然一眼就扫出我靴底的煤渣灰，连昨晚凌晨北口暗哨的巡逻盲区恐怕都在他脑子里过了一遍。幸好我事先留了半真半假的底牌。",
+      "next": "L48_S02_N011",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L48_S02_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生既然连我几点走过哪条巷子都知道，小人也不必藏着掖着。我昨晚确实绕道去贝克街碰运气，想看看221B还有没有肯出价收旧物的管家。",
+      "next": "L48_S02_N012",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S02_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "至于这袋东西——是一位刚从瑞士迈林根坐邮船逃回来的落魄水手，昨天半夜在白教堂典当铺塞给我的。他吓得连名字都不敢留，只说这是福尔摩斯小姐最后的遗物。",
+      "next": "L48_S02_N013",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S02_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我微微弓起背，仅用右手将那只油纸袋轻轻推过抛光红木茶几，滑到迈克罗夫特手边，全程没让残废的左手碰到桌面半分。",
+      "next": "L48_S02_E01",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S02_E01",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "你倒比我想的要镇定，克劳先生。大多数人第一次坐进这间屋子，光是听见壁炉裂响就会忍不住打翻红茶碟。",
+      "next": "L48_S02_E02",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L48_S02_E02",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生见笑了。在白教堂讨生活，比这屋子吓人的地方多了去了——至少第欧根尼俱乐部里不会有人为了半便士拿剃刀割破喉咙。",
+      "next": "L48_S02_E03",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S02_E03",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "白教堂用剃刀，波尔摩尔街用钢笔。有时候钢笔比剃刀锋利得多——轻轻划掉一个名字，就能让一个人连骨灰都找不到归处。",
+      "next": "L48_S02_E04",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L48_S02_E04",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "所以我今天才老老实实摘了帽子，按着规矩来拜会您。比起挨钢笔一刀，小人还是宁愿替先生把那张死掉的名字体体面面归档。",
+      "next": "L48_S02_E05",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L48_S02_E05",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "归档……我妹妹最讨厌这两个字。她总以为伦敦的一切谜题都该摊在阳光下面，偏偏不知道帝国的齿轮全靠阴暗里的沉默咬合。",
+      "next": "L48_S02_E06",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L48_S02_E06",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "天才总有点倔脾气。不过瀑布底下的冷水已经替先生替她做了选择——如今不管她愿不愿意，名字也只能躺进白厅的黑匣子里。",
+      "next": "L48_S02_N014",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S02_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特用两根手指捏开油纸袋，抽出那份折叠整齐的瑞士验尸摘要，又将那半枚边缘焦黑的深灰猎鹿帽呢片放在银盘里，借着绿罩台灯冷冷端详。",
+      "next": "L48_S02_N015",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L48_S02_N015",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "布料经纬是萨维尔街老裁缝铺三年前淘汰的防雨厚呢，边缘硫磺焦痕符合阿尔卑斯山谷里硫化物温泉水雾的特征……",
+      "next": "L48_S02_N016",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L48_S02_N016",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "不过，克劳先生，这份验尸摘要背后的英文附注却很有意思。拉丁文词尾习惯与伦敦某位退伍军医如出一辙，你敢当面发誓它真是瑞士州警的原件吗？",
+      "next": "L48_S02_N017",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L48_S02_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "话音未落，他右手缓缓搭上绿罩台灯的黄铜旋钮，昏黄的灯影顿时亮了半格，将他半张隐在阴影里的面孔切得冷峻如铁。",
+      "next": "L48_S02_N018",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_angry"
+    },
+    {
+      "id": "L48_S02_N018",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "绿罩台灯拧亮半格！夏洛蒂昨晚在雾夜暗巷里警告过的杀心暗号，此刻居然真的应验了。不能慌，越是这种死局，越要顺着他的逻辑把脏水往别处泼。",
+      "next": "L48_S02_C1",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L48_S02_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特已识破验尸摘要里藏着华生的笔迹痕迹，绿罩台灯冷光刺眼。我该如何稳住阵脚并反客为主：",
+      "next": "",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "坦然承认摘要经过华生润色，却一口咬定她只是悲痛之下不忍瑞士州警写得太难看。",
+          "next": "L48_S02_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "装出底层跑腿匠的惶恐，推说自己识字不多、只负责按银镑把纸袋转交，顺势把嫌疑引向黑市邮船。",
+          "next": "L48_S02_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷声反问他是否真想让议会和《泰晤士报》看见妹妹连一具全尸都拼不齐的丑闻细节。",
+          "next": "L48_S02_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L48_S02_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生果然明察秋毫。这纸袋在送进您手里之前，确实经过琼·华生医生过目——那位医生听说遗物到了伦敦，哭得连钢笔尖都劈了，硬要替州警改顺几句体面话。",
+      "next": "L48_S02_C1_A2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S02_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "哦？温柔善良的华生医生，居然会擅自修改瑞士警方的正式验尸文书？为了一个死人维持体面，这倒是像她干得出来的蠢事。",
+      "next": "L48_S02_C1_A3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L48_S02_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "活人总要留点念想。何况先生心里清楚，就算没有华生润色，迈林根那口冰潭也不会吐出比这半片猎鹿帽更完整的东西了。",
+      "next": "L48_S02_C1_A4",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S02_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "……你倒是替华生挡了一刀。好吧，这点笔迹瑕疵暂且算作妇人之仁。",
+      "next": "L48_S02_M1",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L48_S02_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生饶命！小人只在白教堂念过两年算盘，哪懂什么拉丁文词尾？那个水手塞给我十先令，说里面记着瑞士警局的死信，让我务必原封不动送来第欧根尼俱乐部。",
+      "next": "L48_S02_C1_B2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L48_S02_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "十先令就敢把来历不明的假文件拍在我的茶几上？克劳先生，你的演技不错，可惜你的右手拇指在撒谎时纹丝不动，只有真正的老油条才这么沉得住气。",
+      "next": "L48_S02_C1_B3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L48_S02_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生抬举了。小人只是怕丢了饭碗，更怕白厅以后拿这桩悬案找我这个跑腿匠问罪。",
+      "next": "L48_S02_C1_B4",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S02_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "贪生怕死的小人物往往最讲信用。行，算你没掺和造假。",
+      "next": "L48_S02_M1",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L48_S02_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生，真假其实一点都不重要。重要的是，如果明天议会和《泰晤士报》开始追问福尔摩斯小姐为什么连一具全尸都没能运回伦敦，白厅打算怎么收场？",
+      "next": "L48_S02_C1_C2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L48_S02_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "放肆！你一个无名鼠辈，也敢用议会和报纸来要挟大英帝国的机要部门？信不信我按一下桌边的铜铃，明天清晨你就躺在泰晤士河淤泥里了？",
+      "next": "L48_S02_C1_C3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_angry"
+    },
+    {
+      "id": "L48_S02_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生若真想杀我，刚才进门前茶杯里就该多出一点苦杏仁味了。您还愿意听我开口，说明您比谁都清楚，这份结案报告才是您最体面的台阶。",
+      "next": "L48_S02_C1_C4",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S02_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "牙尖嘴利的蛆虫……好，我暂且听听你到底还藏着哪半句没说完的话。",
+      "next": "L48_S02_M1",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L48_S02_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "绿罩台灯的旋钮被他缓缓拧暗了半格。静室里重归幽沉，他从马甲袋里摸出一只银质雪茄剪，慢条斯理地敲了敲那半枚焦黑的猎鹿帽残片。",
+      "next": "L48_S02_M1_N02",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L48_S02_M1_N02",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "即使夏洛蒂真的葬身在莱辛巴赫瀑布底下，白厅也无需急着封存她的死亡档案。贝克街221B里还有不少我需要亲自清点的旧笔记和外交密函。",
+      "next": "L48_S02_M1_N03",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L48_S02_M1_N03",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "原来如此。只要死讯一日不盖红章，先生就能永远派暗哨封死贝克街，把令妹所有未尽的旧账都攥在自己手心里。可先生有没有算漏一条疯狗？",
+      "next": "L48_S02_M1_N04",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S02_M1_N04",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "说下去。",
+      "next": "L48_S02_M1_N05",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L48_S02_M1_N05",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "塞巴斯蒂安·莫兰上校。他并没有死在瑞士，也没有逃去巴黎——昨天夜里，他带着改装气动猎枪悄悄潜回了伦敦西区。",
+      "next": "L48_S02_M1_N06",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L48_S02_M1_N06",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "莫兰？那个印度陆军退下来的神枪手？我的电报网昨天还显示他在加来港买过一张去马赛的假船票。",
+      "next": "L48_S02_M1_N07",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_fear"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_fear"
+    },
+    {
+      "id": "L48_S02_M1_N07",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "船票是丢给您眼线看的废纸，先生。莫兰真正在追踪的，不是已经冷透的福尔摩斯小姐——而是她生前顺手替白厅压在221B附近的旧密档。",
+      "next": "L48_S02_M1_N08",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S02_M1_N08",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "……荒谬。那些密档连内阁大臣都不知晓去向，他一个替莫里亚蒂卖命的屠夫怎么会嗅到风声？",
+      "next": "L48_S02_M1_N09",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_pain"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_pain"
+    },
+    {
+      "id": "L48_S02_M1_N09",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "因为您把整整十二名白厅暗哨死死钉在贝克街三条主街上！每天凌晨换岗的哨声和皮靴声，简直像用大喇叭替莫兰指路：此地无银三百两。",
+      "next": "L48_S02_M1_N10",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L48_S02_M1_N10",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "更何况，东侧与北侧每隔四十分钟就出现七分钟的换防盲区。莫兰只要抓准这个空隙，随时能从对面空屋开枪、或者直接摸进221B把白厅丑闻一把火烧个精光。",
+      "next": "L48_S02_M1_N11",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S02_M1_N11",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特交叠的手指微微一紧。整个第欧根尼俱乐部的静室仿佛沉入水底，唯有他沉重而克制的鼻息在空气中回荡。",
+      "next": "L48_S02_E07",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L48_S02_E07",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "还有一件事，克劳先生。我听说二十五号午后，迈林根下游的冰潭附近曾出现过一艘没有登记的杉木船，船夫当夜就失踪了。",
+      "next": "L48_S02_E08",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L48_S02_E08",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "瑞士山民冬天躲雪进山打猎，划条黑船不足为奇。何况阿尔卑斯的急流连木头都能冲散，谁又知道是不是莫里亚蒂教授的残党？",
+      "next": "L48_S02_E09",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L48_S02_E09",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "莫里亚蒂的瑞士账户已经被苏黎世电报局全部冻结，她在伦敦的几处沙龙和旧仓库也都被我的人连夜抄底。算起来，她确实死透了。",
+      "next": "L48_S02_E10",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L48_S02_E10",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那位大教授既然都已经死透了，先生更不必让大批暗哨顶着寒风守在贝克街。早点结案，白厅也能腾出手去盯住欧洲大陆的局势。",
+      "next": "L48_S02_E11",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S02_E11",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "你替大英帝国考虑得倒是周到。可惜，越是周到的老鼠，我越想知道他鞋底究竟还沾着多少别人家的泥巴。",
+      "next": "L48_S02_E12",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L48_S02_E12",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生只管派人盯着小人的破铺子就是。只要能把今晚卡姆登空屋的麻烦解决，我明天早上依然会在白教堂老实等您的差遣。",
+      "next": "L48_S02_E13",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S02_E13",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "别急着表忠心，克劳先生。我刚才一直没问——你那只裹在黑皮手套里的左手，是一八七九年冬天在白教堂被人打断筋脉留下的旧伤吧？",
+      "next": "L48_S02_E14",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L48_S02_E14",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生连这种底层街巷里的陈年烂账都翻得出来？确实是那年冬天替人催债挨了一记铁棍，从此抓不住重物，只靠一只右手勉强讨生活。",
+      "next": "L48_S02_E15",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "L48_S02_E15",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "一只废手，却能替白厅与贝克街之间来回递送最要命的死人信件。夏洛蒂生前总说，越是残缺的人，藏起秘密来就越像一口封死井盖的枯井。",
+      "next": "L48_S02_E16",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L48_S02_E16",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐说话向来刻薄。小人不敢自比枯井，只知道拿一只好手办好一件差事，总比两只手乱伸、惹来绞刑架强得多。",
+      "next": "L48_S02_E17",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S02_E17",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "既然你提起夏洛蒂生前——布鲁斯-帕廷顿计划的残余密档，她临行前确实没交回白厅。你在221B门口转悠的时候，真没听赫德森太太提过半个字？",
+      "next": "L48_S02_E18",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L48_S02_E18",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生说笑了。赫德森太太最近连给壁炉添煤都在掉眼泪，我哪敢去打听什么国家机密？不过，我倒听西区牌桌上的人嚼舌根，说莫兰上校手里有一份旧名单。",
+      "next": "L48_S02_E19",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L48_S02_E19",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "一份名单？那群在巴格特街输红了眼的军官，居然敢把白厅的秘闻当成赌桌上的谈资？",
+      "next": "L48_S02_E20",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_angry"
+    },
+    {
+      "id": "L48_S02_E20",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "赌徒只认英镑，不认女王的印玺。所以小人才敢冒着被先生按响铜铃的风险进来提醒一句——封存死讯、撤走一半暗哨，才是最稳妥的止血药。",
+      "next": "L48_S02_E21",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S02_E21",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "你还算聪明。若我派大批人马连夜搜查西区牌坊，不仅打草惊蛇，明天早上的《泰晤士报》就会开始猜测内阁到底丢了什么见不得光的宝贝。",
+      "next": "L48_S02_E22",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L48_S02_E22",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "正是这个理。把夏洛蒂·福尔摩斯的名字体面地锁进白厅死档，既保住了家族脸面，又让莫兰以为贝克街早已变成一座没人看守的空坟。",
+      "next": "L48_S02_E23",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S02_E23",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "你说得太顺滑了，克劳先生——顺滑得像是事先把我的每一次皱眉、每一次叹气都提前算计在了您开口之前的账本里。",
+      "next": "L48_S02_E24",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L48_S02_E24",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小人哪有那份通天的本事？我只是每天在伦敦的煤烟味里钻来钻去，早就学会了怎么看大人物的脸色保住自己的项上人头。",
+      "next": "L48_S02_E25",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S02_E25",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "还有，迈林根邮局的回执电报最快要到明天下午才能送达伦敦。在这二十四个小时的空窗期里，你最好祈祷那份华生润色过的摘要别露出新的破绽。",
+      "next": "L48_S02_E26",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L48_S02_E26",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "明天下午之前，莫兰上校就已经戴着手铐躺进苏格兰场的地下室了。到时候就算瑞士州警发来十封澄清电报，先生也早就大获全胜，何必在意一只死掉的猎鹿帽？",
+      "next": "L48_S02_E27",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L48_S02_E27",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "……大获全胜。好，我倒是想看看，今晚贝克街对面那座空屋究竟能替我钓上来多肥的一条鱼。",
+      "next": "L48_S02_E28",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L48_S02_E28",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那就要看先生什么时候肯把印章按在那张火漆封存令上了。天黑以后，卡姆登空屋的风可是不等人。",
+      "next": "L48_S02_E29",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S02_E29",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "还有最后一句提醒，克劳先生——第欧根尼俱乐部的大门永远只为两种人敞开：真正掌控局势的棋手，和即将被扫出棋盘的弃子。",
+      "next": "L48_S02_E30",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L48_S02_E30",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生放心，小人从不敢幻想坐上您的棋桌。我只挑那些别人看不上的碎子，把它们一颗颗捡回家，勉强填饱肚子而已。",
+      "next": "L48_S02_E31",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S02_E31",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "嘴上说着捡碎子，手里却把整个伦敦地下暗网的风向都捏在了指缝里。你这样的小人，往往比明面上的大盗更难防。",
+      "next": "L48_S02_E32",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L48_S02_E32",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "难防也罢，贪财也罢，今晚只要莫兰上校钻进笼子，先生的账簿就会干净整整一年。这笔买卖，怎么算都是白厅稳赚不赔。",
+      "next": "L48_S02_E33",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L48_S02_E33",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "但愿如此。如果明天早上我听见贝克街传来半声不合时宜的枪响，你就自己挑一条泰晤士河边的死巷吧。",
+      "next": "L48_S02_E34",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L48_S02_E34",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小人一定让先生在波尔摩尔街睡得安安稳稳，绝不会有半颗流弹惊扰您的早茶。",
+      "next": "L48_S02_M1_N12",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S02_M1_N12",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "连我的暗哨每隔四十分钟出现七分钟盲区都摸得一清二楚。克劳先生，你背后的消息渠道可不像一个白教堂跑腿匠——苏格兰场里有人在替你递纸条吧？",
+      "next": "L48_S02_N019",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L48_S02_N019",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "他开始嗅到克拉拉那条线了。绝不能让他顺藤摸瓜查到雷斯垂德宅邸的书房，必须立刻用更大的帝国恐慌把他的视线死死摁在莫兰和结案令上。",
+      "next": "L48_S02_M1_N13",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S02_M1_N13",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "在伦敦，只要出得起几枚金币，连马车夫都能数清您手下的换岗钟点。先生不必盯着小人，您该想想，若不立刻签发死亡封存令并撤走一半暗哨，明天早上谁来替白厅擦屁股？",
+      "next": "L48_S02_M1_N14",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S02_M1_N14",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "如果我当场签下夏洛蒂·福尔摩斯坠亡结案封存令，又撤回贝克街周边一半暗哨——你能保证那条名叫莫兰的疯狗自己露头？",
+      "next": "L48_S02_M1_N15",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L48_S02_M1_N15",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "只要封存令的消息一传进西区地下赌坊，莫兰肯定会笃定白厅已经放弃了221B。贪心的猎手闻见死肉味道，今晚就会自己钻进卡姆登空屋的笼子。",
+      "next": "L48_S02_C2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S02_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特的手已经按在了黄铜火漆印章边缘，却仍抛出最后一道试探。我该如何压上筹码迫使他立刻盖章撤哨：",
+      "next": "",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "当场承诺今晚莫兰落网后不惊动白厅半个字，全部功劳与秘密密档都只留给帝国私下处理。",
+          "next": "L48_S02_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": -4
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 5
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "以那半枚焦黑猎鹿帽片作抵押，请求他发给我一份盖印的封存令副联，证明我并非欺瞒白厅。",
+          "next": "L48_S02_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "故意暗示苏格兰场内部有人也在盯着贝克街的功劳，劝他趁早抽身把烂摊子甩给雷斯垂德。",
+          "next": "L48_S02_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "clara_obsession",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L48_S02_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生只管把人撤走一半、把死讯彻底封进档案柜。今晚莫兰只要现身，消息绝不会漏进任何一家报馆，白厅干干净净，令妹的英名也干干净净。",
+      "next": "L48_S02_C2_A2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S02_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "一个懂规矩的恶棍，有时比十个迂腐的骑士更省心。你开出的条件恰好踩在我能容忍的底线上。",
+      "next": "L48_S02_C2_A3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L48_S02_C2_A3",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "省心？等你发现自己亲手签发的封存令替夏洛蒂永远剪断了那条狗链，恐怕你就再也笑不出来了。",
+      "next": "L48_S02_M2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S02_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生若信我，就把那份封存令的副联交给我带走一份。这半枚帽片归您留存入库——往后谁敢再提令妹还活着，我也有白厅的红印能替您封嘴。",
+      "next": "L48_S02_C2_B2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L48_S02_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "好一手两头留证的算计。你要那张副联，究竟是为了替我封嘴，还是为了给某个藏在雾里不敢见光的人看？……算了，拿去也无妨。",
+      "next": "L48_S02_C2_B3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L48_S02_C2_B3",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "副联到手，夏洛蒂就会亲眼看见她最害怕的枷锁已经被我连根砸碎——到时候，她除了彻底靠向我这具病态的温床，再无任何去处。",
+      "next": "L48_S02_M2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L48_S02_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "苏格兰场那边最近也缺一桩大功劳填补脸面。先生何必亲自沾手抓一个亡命狙击手？撤走一半白厅暗哨，让雷斯垂德警长去领这份体面，岂不两全其美？",
+      "next": "L48_S02_C2_C2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S02_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "雷斯垂德是个好用的挡箭牌，就是脑袋笨了点。既然有人愿意把功劳端到他盘子里，我倒乐得躲在第欧根尼俱乐部喝完这杯红茶。",
+      "next": "L48_S02_C2_C3",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L48_S02_C2_C3",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "完美。迈克罗夫特抽身，雷斯垂德欠债，克拉拉彻底绑死在我这条船上，今晚空屋的舞台已经彻底清空。",
+      "next": "L48_S02_M2",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S02_M2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "沉默在壁炉灰烬落下的微响中拉长。终于，迈克罗夫特叹出一口极其轻浅、几乎难以察觉的气息，从抽屉里取出一张印着白厅暗纹的硬挺公文纸。",
+      "next": "L48_S02_M2_N02",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_calm"
+    },
+    {
+      "id": "L48_S02_M2_N02",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "钢笔尖在纸面快速滑过，滴落两团殷红的火漆。他右手握住沉重的黄铜帝国印章，狠狠压在火漆中心——夏洛蒂·福尔摩斯坠亡结案封存令就此落成。",
+      "next": "L48_S02_M2_N03",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L48_S02_M2_N03",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "东侧与北侧一半的白厅暗哨，正午十二点前就会撤回波尔摩尔街。只留下两名外围观察哨，不再惊动卡姆登空屋。",
+      "next": "L48_S02_M2_N04",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_cold"
+    },
+    {
+      "id": "L48_S02_M2_N04",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特",
+      "text": "不过，克劳先生——如果哪天我发现自己被一只白教堂的小老鼠耍了，不管你逃到伦敦哪个阴沟里，都会有人替我收回那顶黑礼帽和这只副联。",
+      "next": "L48_S02_M2_N05",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mycroft_club_gentleman_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mycroft_club_gentleman_mock"
+    },
+    {
+      "id": "L48_S02_M2_N05",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先生多虑了。小人只想安安稳稳活到明年春天。谢先生恩典，小人这就告退。",
+      "next": "L48_S02_M2_N06",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L48_S02_M2_N06",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手稳稳拈起那张仍带着火漆余温的封存令副联，小心折好收入大衣内袋，微微鞠躬后倒退两步，转身推开静室厚重的橡木门。",
+      "next": "L48_S02_M2_N07",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L48_S02_M2_N07",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "走回门厅时，侍者默默托着银盘迎上。我用右手接回那顶黑色丝绸高礼帽，重新扣回发顶，迈步走出了波尔摩尔街绝对静默的阴影。",
+      "next": "L48_S02_M2_N08",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L48_S02_M2_N08",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "上午十一点三十分。封存令到手，白厅暗哨已撤一半。迈克罗夫特自以为掌控全局，却亲手替夏洛蒂剪断了最后的枷锁——接下来，该轮到卡姆登空屋里的莫兰上校钻进我们的蜡像陷阱了。",
+      "next": "",
+      "background": "BG_diogenes_club_hall",
+      "background_path": "res://assets/backgrounds/BG_diogenes_club_hall.jpg",
+      "location": "波尔摩尔街第欧根尼俱乐部静室（室内摘帽：我hatless_dark；迈克罗夫特club_gentleman）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cruel"
+    }
+  ]
+}

@@ -1,0 +1,951 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L04_S03",
+  "volume_id": "ACT01_LOOP04",
+  "title": "煤渣槽惊魂与双警长闹剧",
+  "source_file": "loop_04_v2_fixed.json",
+  "source_drive_id": "18AuBfYDXnIu_tJjcX0WhtZ54wq7__CBp",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L04_S03_N001",
+  "default_background": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+  "prev_scene": "ACT01_L04_S02",
+  "next_scene": "ACT01_L04_S04",
+  "historical_date": "1881年11月15日 傍晚17:20",
+  "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+  "bgm_id": "bgm_rainy_alley_dread",
+  "tooltips": [
+    {
+      "term": "RACHE（血字误判）",
+      "category": "原著典故",
+      "protagonist_note": "德文里的「复仇」。雷斯垂德警长居然把它当成没写完的女人名字「Rachel」，真不知道苏格兰场每年拿纳税人的英镑都喂了些什么东西。"
+    },
+    {
+      "term": "托拜厄斯·格雷格森",
+      "category": "苏格兰场人物",
+      "protagonist_note": "苏格兰场另一位重案组警长，雷斯垂德的死对头。两人天天为抢头功互相绊腿，倒是帮了我这只藏在煤渣槽里的老鼠不少大忙。"
+    },
+    {
+      "term": "储煤暗格",
+      "category": "维多利亚建筑",
+      "protagonist_note": "老式伦敦排屋后厨灶台下的煤渣夹层，又黑又臭还沾满湿煤灰。体面人连看一眼都嫌脏，可对底层小人来说，越脏的地方越能保命。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L04_S03_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "火钳余音尚未散尽，前院门廊里已传来沉重急促的皮靴声与猛烈拍打前门铜锁的闷响，晃动的煤油提灯光晕瞬间穿透了积灰的破窗。",
+      "next": "L04_S03_N002",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手死死按住刚塞进暗袋的油布账本存根，左手旧伤在黑皮手套里猛地抽痛。",
+      "next": "L04_S03_N003",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S03_N003",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "见鬼！正门被提灯光柱彻底堵死了，硬冲出去只会一头撞进苏格兰场怀里！",
+      "next": "L04_S03_N004",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S03_N004",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "格雷格森警长",
+      "text": "前头门廊里刚才是不是有铁器掉地的声音？巴顿，把提灯挑高点！雷斯垂德，你别挡在门口磨蹭，万一里面还藏着闲杂人等怎么办！",
+      "next": "L04_S03_N005",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_N005",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "少大惊小怪了，格雷格森！这栋空屋子荒废了大半个秋天，除了野猫和老鼠还能有什么？把手从门锁上挪开，让我先瞧瞧你嘴里那桩了不得的大案子！",
+      "next": "L04_S03_N006",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L04_S03_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "大门铜锁咔哒一响。我弓背一头扎进前厅后侧的旧厨房，右手掀开灶台下堆满碎煤灰的储煤暗格木板，右脚在湿煤泥上狠狠一蹬缩了进去。",
+      "next": "L04_S03_N007",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S03_N007",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "残废左手根本撑不住发沉的门框，袖口擦过锈钉刺啦勾落一缕白纱布。我咬牙用右臂拉严木板，只留出一道头发丝宽的缝隙。",
+      "next": "L04_S03_N008",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L04_S03_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "凶宅正门轰然推开，湿冷晚雾与廉价烟草味灌满前厅，几道晃动的煤油灯光柱顺着腐朽地板一直扫到了厨房门口。",
+      "next": "L04_S03_N009",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_N009",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "格雷格森警长",
+      "text": "诸位都把步子放轻点，别把地毯上的泥脚印踩乱了。雷斯垂德，你瞧瞧壁炉前头那具尸体——美国人伊诺克·德雷伯，克利夫兰来的体面绅士，身上连一道伤口都没有。",
+      "next": "L04_S03_N010",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_N010",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "哼，没伤口不代表是自己吓死的。格雷格森，你把尸体翻来覆去看了半天，除了知道他穿着俄亥俄州裁缝做的羊绒大衣、兜里揣着两枚金币，还看出什么门道了？",
+      "next": "L04_S03_N011",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L04_S03_N011",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "格雷格森警长",
+      "text": "至少我比你懂得尊重现场！我一接到夜班巡警约翰·兰斯发现尸体的报告，就封锁了前后院，还核对了死者的怀表、名片夹和查令十字车站的寄存票！",
+      "next": "L04_S03_N012",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_N012",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "格雷格森警长",
+      "text": "不仅如此，我还顺手给贝克街那位福尔摩斯小姐发了便条，请她过来长长见识——虽然她那套书斋理论多半派不上大用场，但总比某些人连旅馆账单都懒得核对强。",
+      "next": "L04_S03_N012A",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_N012A",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "查令十字车站的寄存票？克利夫兰的名片？格雷格森，你把死者裤兜翻得比当铺伙计还干净，结果连墙上血迹是不是死者的血都没搞明白！",
+      "next": "L04_S03_N012B",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L04_S03_N012B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "格雷格森警长",
+      "text": "谁说我没搞明白！死者身上没有半点伤口，墙上和地板上的血自然是凶手自己流出来的——兴许是两人在屋里搏斗时，凶手被磕破了鼻子或手指！",
+      "next": "L04_S03_N012C",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_N012C",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "搏斗？你瞧瞧他那件昂贵的俄亥俄羊绒大衣，连一颗扣子都没扯掉，领结端端正正打在脖子上，这像是跟人打得头破血流的模样吗？还是听听我的发现吧！",
+      "next": "L04_S03_N013",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L04_S03_N013",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "哈哈哈哈！托拜厄斯·格雷格森，你居然又去请那个把实验室当神坛的怪丫头？看来你真是黔驴技穷了。把灯举高些，让你开开眼，看看苏格兰场真正的高手是怎么抓关键线索的！",
+      "next": "L04_S03_N014",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L04_S03_N014",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "格雷格森警长",
+      "text": "哦？那我倒要洗耳恭听，雷斯垂德警长。你瞪着那面发霉的墙皮看了足足一分钟，莫非看出凶手长了几根胡子，还是住在哪条街上？",
+      "next": "L04_S03_N015",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_N015",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "瞧见壁炉上方那五个血红大字了吗？R—A—C—H—E！你大概以为这是什么胡言乱语的暗语吧？格雷格森，你就是书读得太少，脑子转不过弯！",
+      "next": "L04_S03_N016",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L04_S03_N016",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "这明摆着是凶手——或者临死前的死者——想要在墙上写下一个女人的名字「Rachel」！瑞秋！只不过写到一半被人打断了，最后一个字母L没来得及写上去！",
+      "next": "L04_S03_N017",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L04_S03_N017",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "再加上尸体脚边滚落的那枚女式金婚戒！铁证如山，这是一桩再明白不过的情杀案！你们等着瞧，只要在伦敦顺着「瑞秋」这个名字查下去，这案子明天就能登上《泰晤士报》头版！",
+      "next": "L04_S03_N018",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L04_S03_N018",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "「瑞秋」？我差点在煤灰堆里笑出声。连白教堂码头跟德国水手倒腾烟土的混混都知道「Rache」是德文的「复仇」。苏格兰场重案组的金字招牌，真是一群草包。",
+      "next": "L04_S03_N019",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L04_S03_N019",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "格雷格森警长",
+      "text": "别高兴得太早，雷斯垂德。那枚婚戒上刻着字吗？没有。死者裤袋里那两张旅馆账单上提过叫瑞秋的女人吗？也没有。你那套想当然的猜谜游戏，等福尔摩斯小姐到了可别让人笑掉大牙。",
+      "next": "L04_S03_N020",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_N020",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "哼，一个只会摆弄化学试管和放大镜的女人懂什么刑侦实务？她要真那么神通广大，昨晚克勒肯维尔那桩——咳，少扯远了，你还是先管好你手下这几个巡警吧！",
+      "next": "L04_S03_N021",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L04_S03_N021",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻警员兰斯",
+      "text": "报告两位警长！壁炉旁边的火钳倒在地上，边上还有一块地砖像是被人刚撬松过。对了，雷斯垂德警长，您刚才提到克勒肯维尔那位遇害的哈格里夫斯巡警……",
+      "next": "L04_S03_N022",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_N022",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻警员兰斯",
+      "text": "前天夜里布里克斯顿片区换班的时候，有个巡逻的老伙计好像瞧见哈格里夫斯鬼鬼祟祟在劳里斯顿花园街口转悠，还跟一个赶黑篷马车的陌生人递过纸条。这桩案子会不会和昨晚白教堂死警案有关？",
+      "next": "L04_S03_N023",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_N023",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "格雷格森警长",
+      "text": "嗯？哈格里夫斯？昨晚死在克勒肯维尔那个白教堂巡警，前天夜里跑来我的布里克斯顿辖区干什么？雷斯垂德，你手下的人是不是——",
+      "next": "L04_S03_N024",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_N024",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "胡说八道什么！那老伙计准是喝多了劣质啤酒看花了眼！格雷格森，你先去前廊盯着马车动静，我跟这毛手毛脚的新兵说两句纪律！",
+      "next": "L04_S03_N025",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L04_S03_N025",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "格雷格森冷哼一声退回前廊，雷斯垂德一把将巴顿扯到离后厨门框不到三步远的阴影里，嗓音骤然压得又低又狠。",
+      "next": "L04_S03_N026",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_N026",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "你脑子里装的是泰晤士河的淤泥吗，巴顿？给我把嘴闭严实了！千万别把白教堂那桩死警案和布里克斯顿扯到一起，一个字都不许往格雷格森和报馆记者耳朵里漏！",
+      "next": "L04_S03_N027",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L04_S03_N027",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻警员兰斯",
+      "text": "可、可是警长，哈格里夫斯明明是白教堂片区的巡警，怎么会大半夜跑来布里克斯顿？万一他真收了什么黑钱，私下跨区盯梢还把咱们南岸的换防空档漏给了外人——",
+      "next": "L04_S03_N028",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_N028",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "闭嘴！就是因为怕扯出白教堂黑警跨区收脏钱、泄露南岸换防空档的丑闻，才绝不能并案！上头内政部正盯着苏格兰场的风纪整顿，年底晋升名单就压在局长桌上，你要害我连警帽一起丢了吗？",
+      "next": "L04_S03_N028A",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L04_S03_N028A",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻警员兰斯",
+      "text": "警、警长，可要是格雷格森警长事后去查布里克斯顿片区的换岗记录，发现前天和昨晚有人私下打听过南岸暗桩换防空档、连执勤簿都有蹊跷，那该怎么交代？",
+      "next": "L04_S03_N028B",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_N028B",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "换防记录今早我就让文书重新誊清封存了！记住，巴顿，在苏格兰场想往上爬，眼睛要盯着破案功劳，别去刨自家警队的烂树根！",
+      "next": "L04_S03_N028C",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L04_S03_N028C",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "谁敢把白教堂那桩死警案和布里克斯顿扯到一起，不等内政部追责，我就先扒了谁的制服扔去泰晤士河巡逻船吹冷风！",
+      "next": "L04_S03_N029",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L04_S03_N029",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "哈格里夫斯那桩案子，按东区流窜劫匪谋财害命办就行！回头我自会派人去白教堂烟馆和码头区抓两个手脚不干净的替死鬼结案。至于布里克斯顿这边，就是一桩干干净净的情杀案，听明白没有？",
+      "next": "L04_S03_N030",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L04_S03_N030",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻警员兰斯",
+      "text": "明、明白了，警长……我绝不乱说。不过壁炉那边火钳刚倒了，我还是提着灯去后厨照一眼吧，免得真有小贼躲在里头听见了咱们的话。",
+      "next": "L04_S03_N031",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_N031",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "去吧，快去快回。要真撞见什么流浪汉或报童，直接拎着领子扔到街上去，别让格雷格森挑刺。",
+      "next": "L04_S03_N032",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_calm"
+    },
+    {
+      "id": "L04_S03_N032",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "糟了！提灯的橘黄光斑已经顺着暗格木缝照在我膝盖上了，煤灰钻进嗓子眼痒得要命！",
+      "next": "L04_S03_CHOICE",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S03_CHOICE",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "年轻警员巴顿提着煤油灯踏进后厨，靴声离储煤暗格只剩五步之遥。煤灰呛得你喉头发紧，左手旧伤也在阴冷中剧烈抽搐，你打算如何熬过这几秒的生死关口？",
+      "next": "",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "用右手死死捂住口鼻，把脊背彻底压进暗格最深处的煤渣阴影里纹丝不动，赌前厅双警长的争吵能立刻把巴顿叫回去。",
+          "next": "L04_S03_B1_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "右手摸起一块蚕豆大的碎煤渣，趁巴顿推开后厨半扇木门的瞬间，借缝隙轻轻弹向破窗木条，制造野猫窜逃的声响引开视线。",
+          "next": "L04_S03_B2_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "咬破舌尖用血腥味强压呛咳，把耳朵继续死贴木缝，赌命多听两句雷斯垂德打算派人查封白教堂烟馆的具体风声。",
+          "next": "L04_S03_B3_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_B1_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手死死捂住口鼻，将破软呢帽檐压到眉骨下，整个人缩成一团发冷的煤炭。",
+      "next": "L04_S03_B1_2",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S03_B1_2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻警员兰斯",
+      "text": "喂？里面有人吗？……嘶，这后厨一股子发霉的煤灰味，连张桌子都没剩，看来真是刚才风吹倒了火钳。",
+      "next": "L04_S03_B1_3",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_B1_3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "格雷格森警长",
+      "text": "巴顿！别在后厨磨洋工了，快出来把前门石阶上的灯挑亮！有辆双轮马车在花园街口停下了，八成是贝克街那位到了！",
+      "next": "L04_S03_B1_4",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_B1_4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻警员兰斯",
+      "text": "来了，长官！这就出来！",
+      "next": "L04_S03_CONV",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_B2_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手扣紧一块碎煤渣，趁巴顿踏进门框的刹那顺着缝隙轻轻一弹，煤渣磕在破窗框上发出哒哒轻响。",
+      "next": "L04_S03_B2_2",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L04_S03_B2_2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻警员兰斯",
+      "text": "谁在那儿？！……呸，原来是窗台缝里窜过去的野耗子！吓老子一跳，差点把提灯摔了！",
+      "next": "L04_S03_B2_3",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_B2_3",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "巴顿，你跟一只老鼠较什么劲？外头有双轮马车停在铁门外了，赶紧滚出来迎客，别叫福尔摩斯小姐看咱们的笑话！",
+      "next": "L04_S03_B2_4",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_mock"
+    },
+    {
+      "id": "L04_S03_B2_4",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻警员兰斯",
+      "text": "是、是！我这就把后厨门带上，马上出去！",
+      "next": "L04_S03_CONV",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_B3_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我狠狠咬破舌尖，咸腥味压住呛咳，耳朵死死贴紧木缝捕捉门外低语。",
+      "next": "L04_S03_B3_2",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L04_S03_B3_2",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "巴顿，后厨没人就别耗着了！听着，明晚之前你带两个嘴严实的便衣去白教堂灰雀烟馆和码头区摸一圈，把哈格里夫斯平时常敲诈的那几个跑腿和账房先控制起来！",
+      "next": "L04_S03_B3_3",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_cold"
+    },
+    {
+      "id": "L04_S03_B3_3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "年轻警员兰斯",
+      "text": "灰雀烟馆……明白，警长！不过外头马车铃响了，格雷格森警长已经迎到铁门口去了。",
+      "next": "L04_S03_B3_4",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_B3_4",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "该死的格雷格森，抢风头倒是比谁都快！快出来！",
+      "next": "L04_S03_CONV",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_lestrade_inspector_hat_angry"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_lestrade_inspector_hat_angry"
+    },
+    {
+      "id": "L04_S03_CONV",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "后厨沉重的皮靴声退回前厅，储煤暗格重归死寂。胸口暗袋里油布账本的硬棱隔着衬衣硌在肋骨上，紧接着院外传来清脆的马车铃声。",
+      "next": "L04_S03_N033",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_N033",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "贝克街的福尔摩斯小姐居然亲自来了！雷斯垂德和格雷格森都是瞎子，可夏洛蒂上午在拱廊一眼就剥光了我的黑皮手套——要是她走进这间后厨，我留在泥地上的鞋印和纱布根本瞒不过她！",
+      "next": "L04_S03_N034",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S03_N034",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "格雷格森警长",
+      "text": "这边请，福尔摩斯小姐，还有华生小姐！院子里泥泞不堪，两位千万当心脚下，案发现场就在前厅里头！",
+      "next": "L04_S03_N035",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S03_N035",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "当心脚下？格雷格森，你们那群警员像一群受惊的野牛一样把花园小径踩成了稀泥塘，现在才提醒我当心脚下，是不是稍微晚了两个钟头？",
+      "next": "L04_S03_N036",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L04_S03_N036",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "福尔摩斯，别一进门就数落格雷格森警长了。外面雾气越来越重，咱们先去看看那位遇害的美国绅士吧。",
+      "next": "L04_S03_N037",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_calm"
+    },
+    {
+      "id": "L04_S03_N037",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "连华生医生也来了！我把身体死死缩进煤灰最深处，透过木缝屏息盯向前厅。",
+      "next": "",
+      "background": "BG_crow_cellar_sanctum",
+      "background_path": "res://assets/backgrounds/BG_crow_cellar_sanctum.jpg",
+      "location": "伦敦布里克斯顿・劳里斯顿花园街3号凶宅后厨与储煤暗格",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    }
+  ]
+}

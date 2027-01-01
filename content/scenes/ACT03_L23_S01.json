@@ -1,0 +1,2021 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT03_L23_S01",
+  "volume_id": "ACT03_LOOP23",
+  "title": "门廊摘帽与古堡寒厅：隔绝白厅的哥特囚笼",
+  "source_file": "loop_23_v2_fixed.json",
+  "source_drive_id": "1Iqgt3xthB_uIiOvGWGlZBeJa-3Q8Z_0N",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L23_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+  "prev_scene": "ACT03_L22_S05",
+  "next_scene": "ACT03_L23_S02",
+  "historical_date": "1881年12月5日 17:30–19:15",
+  "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+  "bgm_id": "bgm_baskerville_hall_cold_hearth",
+  "tooltips": [
+    {
+      "term": "达特穆尔电报盲区",
+      "category": "地理隔绝",
+      "protagonist_note": "巴斯克维尔古堡无电报线，距格林盆邮局六英里泥路，每日仅一班邮车。迈克罗夫特的白厅眼线绝难一夜之间把手伸进这座石砌囚笼。"
+    },
+    {
+      "term": "巴里摩尔的泥炭与蜡渍",
+      "category": "现场破绽",
+      "protagonist_note": "老管家鞋跟沾着格林盆湿黑泥炭，右袖口凝着白蜡油。守在古堡里的世袭管家，深夜绝非只去巡查酒窖。"
+    },
+    {
+      "term": "雨果·巴斯克维尔画像",
+      "category": "古堡陈设",
+      "protagonist_note": "长廊尽头挂着十七世纪雨果爵士肖像，我更在意的是旁侧那幅标注着格林盆东缘废弃锡矿的古旧庄园图。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L23_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十二月五日，傍晚五点三十分。格林盆大泥潭传来的凄厉犬吠余音未散，湿冷暮雾涌上黑石门廊。",
+      "next": "L23_S01_SFX01",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "铁皮风灯在老管家颤抖的手中咯吱作响，昏黄灯焰被穿堂冷风压得歪斜。",
+      "next": "L23_S01_N002",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我立在黑橡木大门外，残废的左手裹着磨损黑皮手套垂在暗袋，单用右手攥紧黑胡桃木药箱铜扣。",
+      "next": "L23_S01_N003",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L23_S01_N003",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "快把门拉开些，巴里摩尔！外头这股泥沼腥气连骨头都能冻透，刚才那声鬼嚎听得我脊梁骨直发麻！",
+      "next": "L23_S01_N004",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N004",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老管家巴里摩尔",
+      "text": "是、是，爵士！请各位贵客快请进玄关。荒原入冬后湿雾来得极快，晚风刮过废弃锡矿井口，常会发出骇人的呼啸……",
+      "next": "L23_S01_N005",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N005",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "废弃矿井可不会把湿泥炭抹到你的鞋跟上，巴里摩尔先生。不过风口确实太冷，我们进屋再谈你的地质学高见。",
+      "next": "L23_S01_N006",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L23_S01_N006",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "爵士，请先迈过门槛吧。克劳先生，你手里提着沉重的药箱，门廊石阶湿滑，千万留神脚下。",
+      "next": "L23_S01_N007",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_doctor_hat_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_doctor_hat_suspicious"
+    },
+    {
+      "id": "L23_S01_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "多谢华生医生挂心，我右手拎得极稳。倒是福尔摩斯小姐一路迎风吹了半个下午，还是早些进屋烤火要紧。",
+      "next": "L23_S01_N008",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "L23_S01_N008",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "巴里摩尔转身时，右袖口白蜡油掠过灯影，鞋跟还嵌着湿黑泥炭。暗袋里那枚素数一六七黄铜牌贴着肋骨，冰冷刺骨。",
+      "next": "L23_S01_SFX02",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "L23_S01_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "众人跨入橡木玄关，巴里摩尔合上沉重门扇，粗铁门闩咔哒落锁，彻底隔绝了荒原夜雾。",
+      "next": "L23_S01_N009",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "玄关高悬褪色鹿角与古旧纹章，松明火把噼啪燃烧，却驱不散花岗岩墙壁渗出的阴冷潮气。",
+      "next": "L23_S01_N010",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "踏入玄关后，我将药箱暂放石阶旁，单用右手摘下黑色丝绸高礼帽，连同湿风衣递给老管家。",
+      "next": "L23_S01_N011",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂摘下深灰猎鹿帽，长黑发散落肩头，火光下她苍白的指节微不可察地蜷缩了一瞬。",
+      "next": "L23_S01_N012",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L23_S01_N012",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生解开领扣，取下沾满水汽的藏蓝圆帽挂在衣帽架上，神色仍带着几分荒原余悸。",
+      "next": "L23_S01_N013",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_calm"
+    },
+    {
+      "id": "L23_S01_N013",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巴里摩尔太太",
+      "text": "欢迎回府，亨利爵士……也欢迎福尔摩斯小姐、华生医生、莫蒂默医生与克劳先生。壁炉已生旺，晚宴半小时后便可上桌。",
+      "next": "L23_S01_N014",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "女管家双手紧绞围裙边缘，烛火下她眼眶明显红肿，眼角残留着强忍过的湿痕。",
+      "next": "L23_S01_N015",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N015",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "辛苦你了，巴里摩尔太太。只是……你的眼睛怎么红成这样？可是庄园里出了什么事，还是又想起了查尔斯叔父？",
+      "next": "L23_S01_N016",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N016",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巴里摩尔太太",
+      "text": "没、没什么，爵士……只是刚才在厨房添泥炭时烟灰迷了眼，加上天冷风硬，老毛病犯了。让贵客见笑了。",
+      "next": "L23_S01_N017",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N017",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "厨房的泥炭烟灰只会熏红眼白，却不会让上下眼睑同时浮肿发暗，巴里摩尔太太。那是连着哭了两三个钟头才留下的痕迹。",
+      "next": "L23_S01_N018",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L23_S01_N018",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老管家巴里摩尔",
+      "text": "小姐明鉴，拙荆自打老爵士过世后夜夜失眠，今天又听闻普林斯敦监狱逃出了那名凶徒，吓得躲在储藏室哭了一场……绝无旁的事！",
+      "next": "L23_S01_N019",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N019",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "莫蒂默医生",
+      "text": "好了好了，两位，一路舟车劳顿，大家又冷又饿。巴里摩尔夫妇在古堡侍奉了半辈子，先领我们去主厅暖暖身子吧。",
+      "next": "L23_S01_N020",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N020",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "莫蒂默医生说得极是。方才荒原雨雾连车厢缝都能钻透，还是先请诸位移步壁炉前，免得受了寒气。",
+      "next": "L23_S01_N021",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_N021",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "一个极力圆谎的男管家，一个眼眶哭肿的女管家——这座古堡才刚掀开第一页，底下就全是烂泥。",
+      "next": "L23_S01_N022",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L23_S01_N022",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "众人穿过阴暗拱门步入古堡主厅。橡木护墙板黑沉如铁，宽大石砌壁炉里燃着劈啪作响的桦木与泥炭。",
+      "next": "L23_S01_N023",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N023",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "天呐，我在加拿大住过十年木屋，也没见过这么阴森的老房子。巴里摩尔，明天一早就得请电工来，把大厅和走廊都装上明亮的灯！",
+      "next": "L23_S01_N024",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N024",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老管家巴里摩尔",
+      "text": "回爵士，庄园地处荒原腹地，最近的城镇也在十几英里外，要请工匠运料，恐怕得等开春泥路干透才行。",
+      "next": "L23_S01_N025",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N025",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "请教管家先生，若我们在伦敦有紧急事务需要联络，古堡里可拉了电报线？或是派马夫去附近邮局拍发，往返得耗时多久？",
+      "next": "L23_S01_N026",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_N026",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老管家巴里摩尔",
+      "text": "回克劳先生，古堡从无电报线。最近的格林盆小邮局在六英里外的泥路尽头，每日仅午后有一班邮车经过；若遇今夜这样的大雾，连马夫都不敢摸黑出庄园。",
+      "next": "L23_S01_N027",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N027",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "莫蒂默医生",
+      "text": "确实如此，克劳先生。我从格林盆村赶来一趟，单程就得晃悠将近两小时。冬夜大雾一封路，这儿简直就像孤悬海上的荒岛。",
+      "next": "L23_S01_N028",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N028",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "六英里泥路，没有电报，每天只有一班邮车……这么说来，如果夜里出了什么突发状况，我们连向警方求援都做不到？",
+      "next": "L23_S01_N029",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L23_S01_N029",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "正好相反，华生。没有多余的访客、没有嘈杂的电报员、也没有白厅那帮爱多管闲事的官僚——这儿是全英格兰最干净的实验皿。",
+      "next": "L23_S01_N030",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L23_S01_N030",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐所言甚合我意。隔绝了伦敦的喧嚣与杂音，是非曲直反而更容易在灯火下显出原形。",
+      "next": "L23_S01_N031",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L23_S01_N031",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "无电报线，六英里泥路，每日一班邮车。迈克罗夫特的白厅眼线被彻底斩断在荒原之外——这座哥特囚笼，简直是为我量身定做的猎场。",
+      "next": "L23_S01_N031B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L23_S01_N031B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "巴里摩尔，对了——我叔父临终前常在紫杉林小径散步，你当时是最先发现异样的人吗？怎么这屋里连个像样的守夜男仆都没见着？",
+      "next": "L23_S01_N031C",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N031C",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老管家巴里摩尔",
+      "text": "回爵士，老爵士出事那晚我确实在楼上歇着，是夜里十二点发现他没回房才提灯去找的……至于仆役，荒原传说闹得人心惶惶，年轻男仆们早辞工跑光了。",
+      "next": "L23_S01_N031D",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N031D",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "莫蒂默医生",
+      "text": "那晚我赶到紫杉林小径时，查尔斯爵士的脚印在半途突然从慢步变成了踮脚狂奔，而距他遗体二十码外的泥地上，赫然印着一头巨型猎犬的爪印。",
+      "next": "L23_S01_N031E",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N031E",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "踮脚狂奔说明他在生前最后五分钟里极度惊恐，却仍试图保持重心。巴里摩尔先生，那天夜里紫杉林外雾大不大？你提灯搜寻时可听见了别的脚步声？",
+      "next": "L23_S01_N031F",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L23_S01_N031F",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老管家巴里摩尔",
+      "text": "大雾弥漫，伸手不见五指，小姐！我只看见老爵士倒在铁门边，除此之外连半个人影都没瞧见，更没听见什么脚步声！",
+      "next": "L23_S01_N031G",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N031G",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "况且听说这两天普林斯敦监狱又逃出了诺丁山的凶徒塞尔登，荒原上藏着亡命之徒，难怪仆役们个个吓破了胆，连夜收拾包袱。",
+      "next": "L23_S01_N031H",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_N031H",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "什么魔犬、逃犯，全撞一块儿了！我在伦敦诺森伯兰酒店丢的那只旧黑皮靴还没着落，到了自家庄园倒先听了一耳朵鬼故事。",
+      "next": "L23_S01_N031I",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N031I",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "爵士，偷走你旧黑皮靴的人可不是为了讲鬼故事。那只靴子沾着你的气味，而这荒原上恰好有一头需要认味的畜生。",
+      "next": "L23_S01_N032",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L23_S01_N032",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "既然提到了提灯夜行，巴里摩尔先生，顺便替我解个惑——你刚才说一直待在屋里筹备晚宴，那你左脚鞋跟外侧的湿黑泥炭，是从酒窖石板缝里长出来的吗？",
+      "next": "L23_S01_N033",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L23_S01_N033",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "巴里摩尔浑身一僵，下意识将左脚往阴影里缩了半寸，浓黑胡须下的喉结剧烈滚动。",
+      "next": "L23_S01_N034",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N034",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老管家巴里摩尔",
+      "text": "这……小姐好眼力！下午马夫去镇上接各位前，我去后院柴房清点泥炭垛，许是踩滑了脚，沾上了些湿泥，忙着迎客一时忘了刷洗……",
+      "next": "L23_S01_N035",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N035",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "福尔摩斯小姐，这也太苛刻了些吧？乡下庄园满地泥巴，管家鞋底沾点黑土算不得什么稀奇事。",
+      "next": "L23_S01_N036",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N036",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "可柴房里堆的是晒干压块的燃料泥炭，你鞋跟上那块泥却湿滑发亮，还缠着半根沼泽苔藓的草丝……",
+      "next": "L23_S01_C1",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L23_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "巴里摩尔被步步紧逼已露慌乱，亨利爵士却不愿刚进家门就闹僵。站在壁炉侧影里，我决定递出哪一步暗棋：",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "温和开口替巴里摩尔打圆场，顺势瞥向他袖口那滴白蜡油，稳住老管家的戒心以便夜里放长线。",
+          "next": "L23_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "单用右手故意失手将黄铜怀表滑落在巴里摩尔脚边，借俯身拾表逼他挪步，让湿泥块彻底暴露在火光下。",
+          "next": "L23_S01_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "压低声音在华生耳畔点出巴里摩尔太太眼里的恐惧并非悲伤，把华生的注意力引向古堡内部的秘密。",
+          "next": "L23_S01_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "诸位且慢，荒原上雨雾太重，后门石阶旁的排水沟也常积着腐叶黑泥。管家先生忙前忙后迎候爵士，倒不必为半点鞋泥兴师动众。",
+      "next": "L23_S01_C1_A2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老管家巴里摩尔",
+      "text": "多、多谢克劳先生体谅！小的这就去厨房催促晚宴，绝不耽误各位贵客用膳。",
+      "next": "L23_S01_C1_A3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "克劳先生今日倒是格外宽厚。不过你替他圆场时，眼神可一直停在他右袖口那几滴廉价牛油蜡渍上。",
+      "next": "L23_S01_C1_A4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L23_S01_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "打草惊蛇只会让老狐狸缩进洞里，福尔摩斯小姐。先递块台阶，夜深时他自然会把尾巴露出来。",
+      "next": "L23_S01_M1",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L23_S01_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手取出怀表，指尖一松，铜表滚到巴里摩尔靴尖旁，我顺势屈膝单用右手拾起。",
+      "next": "L23_S01_C1_B2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "失礼了，一路颠簸手有些发僵。嗯？管家先生，这地板上刚掉了一小块带着铁锈腥味的黑泥，倒像是东边沼泽边上的泥炭。",
+      "next": "L23_S01_C1_B3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L23_S01_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老管家巴里摩尔",
+      "text": "这、这必是方才在门廊迎客时蹭上的！小的立刻叫仆人来擦净！",
+      "next": "L23_S01_C1_B4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "干得利落，克劳先生。不用争辩，一粒掉在亮处的铁锈泥块，比十句质问更管用。",
+      "next": "L23_S01_M1",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L23_S01_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，你方才留意巴里摩尔太太退下去时的背影了吗？她不是伤心，是在怕——怕我们追问下去，会牵出她拼命想藏住的人。",
+      "next": "L23_S01_C1_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你说得对……那种紧绷着肩膀、生怕一句失言就万劫不复的神情，我太熟悉了。这栋宅子里藏着他们夫妇不敢见光的软肋。",
+      "next": "L23_S01_C1_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L23_S01_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "嘘，先别声张。越是藏着软肋的人，夜里越睡不安稳。咱们只需静静看着。",
+      "next": "L23_S01_C1_C4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_C1_C4",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "“生怕失言就万劫不复的神情，我太熟悉了”——华生，你是在说女管家，还是在说伦敦那张伪造复核单？",
+      "next": "L23_S01_M1",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L23_S01_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "巴里摩尔退向厨房后，亨利爵士提议趁晚宴前的空档，由莫蒂默医生领着众人走一趟祖先画像长廊。",
+      "next": "L23_S01_N037",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N037",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手提起黑胡桃木药箱缓步跟上，残废的左手插在大衣侧袋内纹丝不动。",
+      "next": "L23_S01_N038",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_N038",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "瞧瞧这一排穿着天鹅绒礼服的老家伙，莫蒂默。这位戴黑羽帽、眼神凶得像狼一样的，想必就是那位招来魔犬诅咒的雨果·巴斯克维尔了吧？",
+      "next": "L23_S01_N039",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N039",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "莫蒂默医生",
+      "text": "正是，一六四七年的油画。据传他把一位农家少女锁在顶楼，追捕途中在荒原峡谷被巨犬咬断喉咙。而旁边这幅，则是前不久去世的查尔斯爵士。",
+      "next": "L23_S01_N040",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N040",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "画师的笔法倒是忠实。雨果的面部轮廓狭长、眉骨突出、下颌线条冷硬——有趣，巴斯克维尔家族的遗传特征，比传说的诅咒可靠得多。",
+      "next": "L23_S01_N040B",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L23_S01_N040B",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "莫蒂默医生",
+      "text": "福尔摩斯小姐果然一眼就看出了神韵！查尔斯爵士生前也常说，家族里隔代总会出现酷似雨果的面相，令人不寒而栗。",
+      "next": "L23_S01_N041",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N041",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "穿廊阴风掠过，夏洛蒂话音尾调极轻地一颤。她迅速插手入袋，灰眸余光骤然锁向我右手拎着的黑胡桃木药箱。",
+      "next": "L23_S01_N042",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L23_S01_N042",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "长途颠簸加上达特穆尔湿寒，她体内的药效早退干净了。骄傲如夏洛蒂，此刻正拼命拿理性硬扛失温冷颤。",
+      "next": "L23_S01_N043",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L23_S01_N043",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "夏洛蒂，你的嘴唇怎么发白了？这长廊连壁炉都没有，冷得像地窖，你把外套扣子系严实些吧。",
+      "next": "L23_S01_N044",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L23_S01_N044",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "闭嘴，华生，我只是在核算雨果画像与查尔斯爵士的年代差……无需你大惊小怪。克劳先生，那幅装框的庄园旧图上有什么，值得你盯了半分钟？",
+      "next": "L23_S01_N045",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L23_S01_N045",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我立在雨果画像旁的旧地图前，借袖口遮掩，单用右手暗中夹出素数一六七黄铜牌，无声比对格林盆东缘的锡矿刻度。",
+      "next": "L23_S01_N046",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L23_S01_N046",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "严丝合缝。铜牌缺口正指格林盆东缘三处废弃锡矿与高地夹角——从古堡西翼高窗望去，恰好能直视那片荒原盲点。",
+      "next": "L23_S01_N047",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L23_S01_N047",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "听见发问，我单用右手将黄铜牌滑回暗袋，从容转身，指尖轻搭在黑胡桃木药箱铜扣上。",
+      "next": "L23_S01_N048",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_N048",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我在看格林盆大泥潭的边界，福尔摩斯小姐。方才门外那声犬吠正是从东缘锡矿方向传来的，这片沼泽比地图上画得更贴近古堡西翼。",
+      "next": "L23_S01_N049",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_N049",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "东缘锡矿……哼，你的观察倒是越来越像个合格的助手了。只是这长廊的湿气实在令人作呕，我连握笔记录的指头都快冻僵了。",
+      "next": "L23_S01_N050",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L23_S01_N050",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "夏洛蒂绝不会当众低头讨药，所以她故意提“指头冻僵”，眼睛却死死钉着我右手边的黑胡桃木药箱。",
+      "next": "L23_S01_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L23_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂强撑着高冷推理的架子，失温冷颤却已爬上指尖，目光紧盯着我右手提着的药箱。我决定如何回应她：",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "不动声色上前半步替她挡住窄窗冷风，低声承诺晚宴一散便替她烧旺客房壁炉并配好夜间镇定剂。",
+          "next": "L23_S01_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "故意按兵不动，反而冷静请她凑近辨认地图东缘的矿道旧标，试探她高傲的理性能在失温煎熬里硬扛多久。",
+          "next": "L23_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "单用右手从内袋取出尚存余温的黄铜袖炉递过去，轻声提醒她荒原湿寒非同寻常，只有我带齐了精准配比的药材。",
+          "next": "L23_S01_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我侧身挡在窄窗与她之间，单用右手将黑胡桃木药箱换到靠近她一侧，声音压得极低。",
+      "next": "L23_S01_C2_A2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "再撑半个钟头，福尔摩斯小姐。药箱里的琥珀瓶与温水壶我都备齐了，晚宴一散，我立刻去西翼替你调好今晚的剂量。",
+      "next": "L23_S01_C2_A3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "……谁说我撑不住了。不过，你倒是总比华生更清楚什么时候该闭嘴、什么时候该递上温水。晚上七点半，别让我等太久。",
+      "next": "L23_S01_C2_A4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L23_S01_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "七点半整，我一定把门留着，绝不误了小姐的时辰。",
+      "next": "L23_S01_M2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L23_S01_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "既然福尔摩斯小姐精神尚佳，不妨劳烦近前一步——这地图东缘有行褪色小字，以我的眼力实在辨不清是不是旧矿井入口。",
+      "next": "L23_S01_C2_B2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L23_S01_C2_B2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂强迫自己凑近地图，冰凉指尖刚触到画框便微微一抖，喉间溢出一声冷哼。",
+      "next": "L23_S01_C2_B3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_withdrawal"
+    },
+    {
+      "id": "L23_S01_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "那是‘古锡矿排水渠’，克劳先生。……你明知我此刻指尖发冷，还故意拖着药箱不肯回房，你的恶趣味真是越来越不加掩饰了。",
+      "next": "L23_S01_C2_B4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_mock"
+    },
+    {
+      "id": "L23_S01_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "冤枉，我只是太敬重小姐的推理之眼。晚宴一结束，我立刻把药箱送到西翼客房赔罪。",
+      "next": "L23_S01_M2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L23_S01_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手从内袋摸出尚存余温的黄铜袖炉，轻轻递到她苍白的掌心前。",
+      "next": "L23_S01_C2_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "先捂捂指尖吧，福尔摩斯小姐。德文郡的湿寒专钻骨缝，若非我提前在贝克街按比例备齐了全套药剂，今夜怕真要让你吃尽苦头。",
+      "next": "L23_S01_C2_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "……你还真是什么都算在前面。袖炉倒还烫手，今晚七点半把药箱带到西翼客房，别让华生看见瓶子里的成色。",
+      "next": "L23_S01_C2_C4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_obsessed"
+    },
+    {
+      "id": "L23_S01_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "放心，小姐的私事，我一向守口如瓶。",
+      "next": "L23_S01_M2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_M2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "众人绕回主厅壁炉前。亨利爵士拉着莫蒂默医生去侧厅核对庄园账册，夏洛蒂则独自坐到窗边擦拭放大镜。",
+      "next": "L23_S01_N051",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N051",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生端着凉透的红茶立在壁炉边，听见风声拍打彩绘玻璃，握着杯耳的手指骤然收紧。",
+      "next": "L23_S01_N052",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L23_S01_N052",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生……你有没有觉得，这栋古堡里的每一双祖先眼睛，都在冷冰冰地盯着我们，好像谁身上只要沾了半点污点，就绝逃不过清算？",
+      "next": "L23_S01_N053",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L23_S01_N053",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生这是累坏了。老房子采光不好，加上一路听了不少魔犬与逃犯的传闻，难免让人心神不宁。",
+      "next": "L23_S01_N054",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_N054",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "不只是传闻……莫蒂默医生刚才说起查尔斯爵士的验尸记录时，我脑子里嗡的一声，全都是伦敦诊所那晚的墨水味……",
+      "next": "L23_S01_N055",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L23_S01_N055",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她朝窗边背对我们的夏洛蒂瞥了一眼，压低颤抖的嗓音，脚步不知不觉向我靠拢了半步。",
+      "next": "L23_S01_N056",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_broken"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_broken"
+    },
+    {
+      "id": "L23_S01_N056",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我亲手改了那份尸检复核单的签字，克劳先生。现在一听见‘尸检’‘法医’‘隐瞒真相’这些词，我就觉得自己跟巴里摩尔夫妇一样……满身都是见不得光的虚汗。",
+      "next": "L23_S01_N057",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L23_S01_N057",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别把你自己和那对鬼祟的仆人相提并论，华生医生。你不过是心软，不愿眼睁睁看着无辜的战地老友背上黑锅。",
+      "next": "L23_S01_N058",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_N058",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "你说……伦敦那边真的不会再有人翻出那份复核单了吧？如果夏洛蒂或者雷斯垂德警长哪天起疑，我连怎么面对她都不知道……",
+      "next": "L23_S01_N059",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_suspicious"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_suspicious"
+    },
+    {
+      "id": "L23_S01_N059",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "她不再向夏洛蒂寻求道德庇护，反而本能地转向我这个共犯讨要掩护。孤冷的古堡正好放大了她的愧疚。",
+      "next": "L23_S01_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L23_S01_C3",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "华生与伦敦伪造尸检复核单的负罪感剧烈共振，正神色慌乱地望向我寻求掩护。我决定如何回应她：",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "沉声安抚她那次落笔是为了保全战友清白，并强调在这座隔绝的古堡里，只有我与她能彼此守望。",
+          "next": "L23_S01_C3_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "冷静提醒她夏洛蒂最擅长从愧疚的沉默里嗅出破绽，叮嘱她只要莫蒂默提起验尸记录，便顺着我的话头转开。",
+          "next": "L23_S01_C3_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "单用右手接过她冰凉的茶杯放到壁炉石台上，笃定保证伦敦旧账已彻底封死，让她只管安心照看夏洛蒂。",
+          "next": "L23_S01_C3_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "joan_moral_decay",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_C3_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "看着我，华生医生。你那晚签字不是为了害人，是为了救你最敬重的战友。至于伦敦的尾巴，我早已替你清得干干净净。",
+      "next": "L23_S01_C3_A2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_C3_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "在这座六英里荒原隔绝的古堡里，别人看不懂你的苦衷，但我懂。只要你信我，我就绝不会让任何人拿那张纸伤你分毫。",
+      "next": "L23_S01_C3_A3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L23_S01_C3_A3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "……谢谢你，克劳先生。奇怪，明明知道这不该，可听你这么一说，我胸口那块压了一路的石头竟真的松了些。",
+      "next": "L23_S01_C3_A4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_blush"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_blush"
+    },
+    {
+      "id": "L23_S01_C3_A4",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "习惯了躲进恶棍的伞下，就再也受不了阳光的灼烤了。",
+      "next": "L23_S01_SFX03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "L23_S01_C3_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "华生医生，收起你眼里那点慌张。夏洛蒂哪怕正在忍着寒颤，对心虚的微表情也比猎犬还敏锐。",
+      "next": "L23_S01_C3_B2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "L23_S01_C3_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "往后只要莫蒂默再提尸检或法医记录，你不必硬撑着接话，只需看我一眼，顺着我递出去的话茬转开话题便是。",
+      "next": "L23_S01_C3_B3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_C3_B3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "我……我明白了。是我太沉不住气了。好在这次你跟着来了德文郡，不然单留我一个人对着莫蒂默和夏洛蒂，真怕迟早露馅。",
+      "next": "L23_S01_C3_B4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L23_S01_C3_B4",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "一旦开始默契配合掩盖谎言，她便彻底站到了我的战壕里。",
+      "next": "L23_S01_SFX03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L23_S01_C3_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我单用右手接过她发凉的瓷茶杯，轻轻搁在温暖的壁炉石台上。",
+      "next": "L23_S01_C3_C2",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_C3_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "伦敦那页纸已经彻底翻过去了，谁也翻不出半点波澜。你如今最该操心的，是晚宴后照看好自己，别让荒原湿寒拖垮了身子。",
+      "next": "L23_S01_C3_C3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "L23_S01_C3_C3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "克劳先生……我真不知道该怎么报答你。连夏洛蒂都没察觉我这几天夜夜惊醒，反倒是你总能第一时间接住我。",
+      "next": "L23_S01_C3_C4",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_joan_clinic_hatless_guilty"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_joan_clinic_hatless_guilty"
+    },
+    {
+      "id": "L23_S01_C3_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "举手之劳罢了。我们如今都在同一条船上，彼此照应本就是应当的。",
+      "next": "L23_S01_SFX03",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L23_S01_SFX03",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "沉闷的黄铜晚宴钟声在大厅深处敲响，回音撞在橡木梁上，显得格外空洞阴沉。",
+      "next": "L23_S01_M3",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_M3",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "老管家巴里摩尔",
+      "text": "亨利爵士，各位贵客，晚宴已经备齐。西翼的客房壁炉也已由女仆添足了木炭，用过晚餐后随时可以歇息。",
+      "next": "L23_S01_N060",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N060",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "亨利·巴斯克维尔爵士",
+      "text": "总算能吃口热汤了！莫蒂默，今夜浓雾这么大，你也别冒着黑赶回格林盆村了，就在东翼客房住一宿吧。",
+      "next": "L23_S01_N061",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N061",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "莫蒂默医生",
+      "text": "既然爵士盛情留客，那我便恭敬不如从命了。只是不知今夜的荒原，能不能让我们安安稳稳睡上一觉。",
+      "next": "L23_S01_N062",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L23_S01_N062",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "安稳？莫蒂默医生，在巴斯克维尔古堡里，真正的好戏往往都在熄灯之后才开场。走吧，克劳先生，华生。",
+      "next": "L23_S01_N063",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_charlotte_indoor_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_indoor_hatless_calm"
+    },
+    {
+      "id": "L23_S01_N063",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "请，福尔摩斯小姐。今夜漫长，我们不妨先用些热汤，好留足精力看清这座古堡夜里的真面目。",
+      "next": "L23_S01_N064",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "L23_S01_N064",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "我",
+      "text": "七点一刻。外头大雾锁死了一切退路，里头每个人都揣着鬼胎。晚宴一散，先稳住夏洛蒂的药，再去会会老管家深夜点亮的那支蜡烛。",
+      "next": "",
+      "background": "BG_lestrade_manor_study",
+      "background_path": "res://assets/backgrounds/BG_lestrade_manor_study.jpg",
+      "location": "巴斯克维尔古堡黑石门廊（室外戴帽） → 橡木玄关与祖先画像长廊大厅（室内全员摘帽）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    }
+  ]
+}

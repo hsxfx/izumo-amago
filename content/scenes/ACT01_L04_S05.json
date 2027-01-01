@@ -1,0 +1,887 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT01_L04_S05",
+  "volume_id": "ACT01_LOOP04",
+  "title": "雾巷交账与暗影棋手浮现",
+  "source_file": "loop_04_v2_fixed.json",
+  "source_drive_id": "18AuBfYDXnIu_tJjcX0WhtZ54wq7__CBp",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "L04_S05_N001",
+  "default_background": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+  "prev_scene": "ACT01_L04_S04",
+  "next_scene": "ACT01_L05_S01",
+  "historical_date": "1881年11月15日 晚19:30",
+  "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+  "bgm_id": "bgm_baker_street_mystery",
+  "tooltips": [
+    {
+      "term": "清道费（十五英镑）",
+      "category": "黑警残账",
+      "protagonist_note": "十一月十四日深夜的脏钱。十五英镑抵得上底层巡警两个月的薪水，买走了白教堂黑警私下跨区盯梢德雷伯资金交割、泄露南岸换防空档的勾当——结果复仇者抢先一步动手，幕后棋手顺水推舟直接切割。"
+    },
+    {
+      "term": "伦敦地下数学账网",
+      "category": "幕后暗影",
+      "protagonist_note": "隐藏在素数编码背后的无形巨兽。我连对方的名字、性别、长相都一无所知，可夏洛蒂在提起这个对手时眼里闪过的那道寒光，让我比看见绞刑架还要发冷。"
+    },
+    {
+      "term": "投名状",
+      "category": "求生抉择",
+      "protagonist_note": "雷斯垂德明晚就要清查灰雀烟馆。要想在苏格兰场、夏洛蒂和幕后暗网的三重夹缝里活下来，光靠磕头求饶没用——我必须亲手推出去一个替罪羊。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L04_S05_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夜幕彻底沉落，伦敦的黄灰浓雾死死捂住布里克斯顿大路两侧的煤气灯。我沿着湿滑墙根摸进第三盏灯下的僻静雾巷，一道戴猎鹿帽的冷硬剪影早已立在昏黄灯晕边缘。",
+      "next": "L04_S05_N002",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S05_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "听见我的脚步声，夏洛蒂甚至没有回头，指尖轻轻一弹，一缕沾着泥点与淡黄碘酊的白色棉纱飘落在我破皮靴前。",
+      "next": "L04_S05_N003",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S05_N003",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你迟到了四分钟，克劳先生。而且你钻进储煤暗格的姿势，简直像一只喝醉了廉价杜松子酒的笨鸭子——把华生上午刚给你的碘酊纱布，大大方方留在了雷斯垂德眼皮底下。",
+      "next": "L04_S05_N004",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L04_S05_N004",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐饶命，当时两位警长带着人突然破门，我这只废手实在撑不住发沉的煤槽木板，这才叫锈钉勾破了袖口……多亏您高抬贵脚替我踩碎了鞋印，小的这条烂命又欠您一回。",
+      "next": "L04_S05_N005",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S05_N005",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "少往自己脸上贴金。我替你抹掉脚印、替你糊弄华生，不是为了救你，而是因为你此刻一旦被雷斯垂德从煤灰堆里拎出来，我藏在壁炉底下的线索就会被苏格兰场那群蠢货彻底毁掉。",
+      "next": "L04_S05_N006",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S05_N006",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "拿出来吧。能让你宁可钻进发臭的储煤暗格也不肯丢掉的东西，应该就在你右胸那只鼓囊囊的暗袋里。",
+      "next": "L04_S05_N007",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S05_N007",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我右手从斗篷暗袋掏出沾满壁炉灰的油布账本存根捧稳，残废左手只隔着黑皮手套虚托在油布底角递了过去。",
+      "next": "L04_S05_N008",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L04_S05_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐请过目。我按您的线索撬开壁炉左下角那块松动地砖，掏出来的就是这本油布账本存根。前面全是哈格里夫斯在白教堂勒索烟馆和码头的烂账，可后面两页……邪门得很。",
+      "next": "L04_S05_N009",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L04_S05_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂借着昏黄摇曳的煤气灯光飞快翻到最后两页，指尖骤然停住。昏黄光晕落进她灰蓝色瞳孔，瞬间闪过一道令人骨髓发寒的兴奋锋芒。",
+      "next": "L04_S05_N010",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L04_S05_N010",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "……有趣。太有趣了。右上角主签章「M-07 / Σ-14」，页尾配着十七、三十一、八十九与四十三、七十一、一百零三——全是素数阶梯校验码，而且每组数字的差值都暗合伦敦南岸与东区的警务分区编号。",
+      "next": "L04_S05_N011",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L04_S05_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "素、素数校验码？小姐，小的只识得几个算账的阿拉伯数字，实在看不懂这鬼画符。我只瞧见旁边写着「十一月十四日・布里克斯顿暗桩清道费・十五英镑」——那不正是昨晚美国佬死在凶宅里的日子吗？",
+      "next": "L04_S05_N012",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S05_N012",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "不错，克劳，你那双只认得钱的眼睛倒是没看走眼。哈格里夫斯根本不是一个单纯靠敲诈白教堂烟馆混饭吃的低级黑警。",
+      "next": "L04_S05_N013",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S05_N013",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "看看这笔「清道费」的日期和金额：十一月十四日深夜，有人花十五英镑买通白教堂黑警哈格里夫斯，让他私下跨区盯梢德雷伯的流亡资金交割，并把当晚南岸一条暗桩换防空档透给外围联络人！",
+      "next": "L04_S05_N014",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L04_S05_N014",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "跨区盯梢还透换防空档？难不成是那个杀美国佬的凶手花钱买通了哈格里夫斯？可您刚才在凶宅里不是说，墙上的「RACHE」是私人复仇吗？一个报私仇的凶手哪来这么大本事用数学密码给警队发黑钱？",
+      "next": "L04_S05_N015",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S05_N015",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你终于问到点子上了，老鼠。毒死伊诺克·德雷伯的凶手，确实是一个怀揣跨海血仇的复仇者——从现场泥印、雪茄灰与慌乱跌落的金婚戒来看，那是一场充满个人执念的复仇。",
+      "next": "L04_S05_N016",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L04_S05_N016",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "但是！德雷伯这个美国佬逃到伦敦后，曾试图通过地下渠道洗白一笔流亡资产。掌控伦敦地下数学账网的幕后账房，原本派哈格里夫斯暗中盯梢并准备随时切割，却没料到复仇者抢先一步带着德雷伯进了空宅！",
+      "next": "L04_S05_N017",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L04_S05_N017",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "对方连一根手指都懒得弄脏，察觉复仇者捷足先登后索性顺水推舟，彻底切断与德雷伯和哈格里夫斯的一切联系——只花十五英镑的成本，就借一桩现成的个人复仇血案，干干净净地洗掉了一条脏账链！",
+      "next": "L04_S05_N017A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S05_N017A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐，您怎么单凭两串素数就能断定，背后是一个庞大的地下账网，而不是某个刚巧懂点算术的码头帮头目？",
+      "next": "L04_S05_N017B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S05_N017B",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "看看每一笔汇款的间隔天数与素数模运算余数！伦敦任何一家走私帮派的账房都写不出这种严密的数论嵌套结构——每一条支线被切断，其余节点都能在十二小时内自动隔离止损。",
+      "next": "L04_S05_N017C",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L04_S05_N017C",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "这绝不是东区地痞的手笔，克劳。伦敦的浓雾底下，正有一位精通高等数学的幕后棋手，把整座城市的犯罪、黑警与洗钱通道编织成了一张密不透风的蛛网。",
+      "next": "L04_S05_N018",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S05_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "借、借别人的复仇血案顺手洗掉自己的脏账链？！我的老天爷……那哈格里夫斯呢？他拿了十五英镑清道费，怎么昨晚又深更半夜跑去克勒肯维尔暗巷敲诈我？",
+      "next": "L04_S05_N019",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S05_N019",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "贪婪蒙蔽了蠢货的眼睛。幕后账主付完清道费，原本是要在克勒肯维尔派人收回存根顺便灭口的；哈格里夫斯发觉不对劲，先把存根藏进了凶宅壁炉地砖下，自己怀里只揣着几页残账想去交差敲竹杠——",
+      "next": "L04_S05_N020",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L04_S05_N020",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "结果幕后派去灭口的人还没到，倒先撞上了你这只急着抄近道回白教堂的惊弓之鸟。一截松动的烂砖头，阴差阳错替那位地下数学家省了一颗子弹。真是全伦敦最荒诞的黑色喜剧。",
+      "next": "L04_S05_N021",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L04_S05_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "省了一颗子弹？！这么说昨晚我要是晚走五分钟，在克勒肯维尔被灭口的就是我了……而且现在幕后那帮人要是发现壁炉底下的存根丢了，岂不是连我一块剁碎了喂鱼？！",
+      "next": "L04_S05_N022",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S05_N022",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂正要合上账本，指腹却忽然在最后一页右下角微微一顿，缓缓抬眼，灰蓝色瞳孔如冰锥般刺向我。",
+      "next": "L04_S05_N023",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S05_N023",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "在担心被幕后棋手剁碎之前，你最好先操心一下眼前的绞刑架。这本账本末页边缘留着新鲜的指腹揉搓潮痕，你在暗格里躲着的那二十分钟，可没少借着天光反复翻看吧？而且我刚听雷斯垂德嘀咕，明晚就要派便衣去白教堂烟馆抓替罪羊结案。",
+      "next": "L04_S05_N024",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S05_N024",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "老实告诉我，克劳——你在暗格里躲着的那二十分钟，除了发抖之外，有没有动什么不该动的小心思？还有，面对雷斯垂德明晚的抓捕，你这条野狗打算怎么活过这三天？",
+      "next": "L04_S05_CHOICE",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L04_S05_CHOICE",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂的目光像手术刀一样抵在你咽喉前。她既在试探你是否截留了账本私货，又抛出了雷斯垂德即将清查白教堂烟馆的催命符。此刻你打算如何接下这番敲打？",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "压低破软呢帽装出穷酸惶恐，把末页潮痕推给暗格煤灰湿气与手心冷汗，同时表态愿立刻回白教堂替她死盯黑警余党与烟馆动向，求她继续兜底。",
+          "next": "L04_S05_B1_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -1
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "赔着笑脸顺势试探，压低声音提醒她幕后数学账主连黑警都敢用完就扔，她独自去掀这张暗网，总缺一只钻阴沟的脏老鼠替她趟雷。",
+          "next": "L04_S05_B2_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "顺势抖出在储煤暗格里偷听到的雷斯垂德私下警告，指出苏格兰场急于掩盖黑警渎职丑闻，趁机向她试探引开警方视线的保命门路。",
+          "next": "L04_S05_B3_1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -2
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 1
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S05_B1_1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐冤枉啊！壁炉地砖底下潮得能拧出水来，我躲在煤槽里吓得手心直冒冷汗，抓着油布包死捂在胸口才蹭出这点潮痕，小的哪敢在您这位活神仙眼皮底下动什么歪心思？",
+      "next": "L04_S05_B1_2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S05_B1_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "至于雷斯垂德明晚去白教堂抓人，我这就连夜摸回灰雀烟馆，一边替您盯着有没有数学账网的生面孔来收尸，一边找法子把警方的鼻子往别处引，绝不给您添麻烦！",
+      "next": "L04_S05_B1_3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L04_S05_B1_3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "算你嘴甜，克劳。不管你刚才在暗格里是只用眼珠子死记，还是暗地里藏了什么自以为聪明的保命私货，记住一点——在伦敦，只有活着的棋子才配谈保命。别让我发现你在背后玩火。",
+      "next": "L04_S05_CONV",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L04_S05_B2_1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "福尔摩斯小姐，您刚才不是说，那位掌控数学账网的大人物连黑警都敢说扔就扔吗？您在贝克街戴着猎鹿帽讲推理，可那些见不得光的脏账和白教堂的烂摊子，总得有个人替您钻阴沟去摸底吧？",
+      "next": "L04_S05_B2_2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L04_S05_B2_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐刚才当着华生医生的面替小的踩碎靴印，小的哪敢高攀什么共犯……只是您查这数学账网总缺一只钻阴沟的脏老鼠，小的活在外面替您跑腿，总比吊在纽盖特牢里对您有用些吧？",
+      "next": "L04_S05_B2_3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L04_S05_B2_3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "……嘴皮子比今天上午利索了三分，克劳。很好，我确实讨厌一碰就碎的懦夫。既然你自认还有几分用处，那明晚之前就证明给我看，别只会在雾巷里赔笑耍滑。",
+      "next": "L04_S05_CONV",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_obsessed"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_obsessed"
+    },
+    {
+      "id": "L04_S05_B3_1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "小姐，我在暗格里亲耳听见雷斯垂德警告他手下那个叫巴顿的警员——苏格兰场怕内政部追责黑警跨区泄密丑闻，绝不敢把死警案和布里克斯顿并案！他只想要个白教堂烟馆或码头帮的替死鬼赶紧结案！",
+      "next": "L04_S05_B3_2",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L04_S05_B3_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "既然警长大人这么急着要个替死鬼，那我回白教堂替他挑一个最合适、嘴最脏、平时最该死的倒霉蛋递上去，既能保住我的狗命，也能顺便替您把水搅浑，您看怎么样？",
+      "next": "L04_S05_B3_3",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L04_S05_B3_3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "呵，底层臭水沟里爬出来的生存直觉果然敏锐。雷斯垂德那点可怜的仕途算盘，正好成了你喘气的缝隙。至于你打算出卖哪个倒霉同行来买命——那是你的脏活，我只看结果。",
+      "next": "L04_S05_CONV",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L04_S05_CONV",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂将油布账本合拢塞进深灰大衣内袋，抬手理了理猎鹿帽系带，望向布里克斯顿大路尽头沉沉的黑夜。",
+      "next": "L04_S05_N025",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S05_N025",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "德雷伯那桩「血字」复仇案，我很快就能替苏格兰场把真凶揪出来，让雷斯垂德和格雷格森去报纸上争那点可笑的虚名。但藏在这本账本素数编码背后的影子……才是伦敦真正值得我清醒的对手。",
+      "next": "L04_S05_N026",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S05_N026",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "滚回白教堂去吧，克劳。雷斯垂德的便衣最迟明晚就会搜查灰雀烟馆。如果不想被当成流窜劫匪吊死在纽盖特监狱，就自己想办法向这片阴影递出一份像样的投名状。",
+      "next": "L04_S05_N027",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_mock"
+    },
+    {
+      "id": "L04_S05_N027",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "对了——下次别再把贝克街的碘酊纱布掉在命案现场。华生虽然善良，但她不是瞎子；要是你害我不得不在她面前编造第二个更麻烦的谎言，我会先亲自送你去见哈格里夫斯。",
+      "next": "L04_S05_N027A",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S05_N027A",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "另外，顺便替我盯紧白教堂的烟土渠道。这桩大案一开，我接下来的推演负荷会成倍暴涨，贝克街药柜里那点七分溶液和干净烟膏很快就会见底——我不希望关键时刻断档。",
+      "next": "L04_S05_N027B",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_charlotte_detective_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_charlotte_detective_hat_calm"
+    },
+    {
+      "id": "L04_S05_N027B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "明白，小姐。灰雀烟馆老巴纳比手里的上等黑膏，我一定替您留出最干净的份量，绝不耽误您的兴致。",
+      "next": "L04_S05_N028",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_smirk"
+    },
+    {
+      "id": "L04_S05_N028",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……遵命，福尔摩斯小姐。我记住了，绝不会有下一次。",
+      "next": "L04_S05_N029",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_calm"
+    },
+    {
+      "id": "L04_S05_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂转身步入滚滚浓雾，猎鹿帽与大衣下摆转瞬隐没，只余下皮靴敲击湿润鹅卵石的清脆回响渐行渐远。",
+      "next": "L04_S05_N030",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S05_N030",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我弯腰用右手捏起脚边那缕沾着淡黄碘酊的白色纱布纤维，死死攥进掌心。",
+      "next": "L04_S05_N031",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    },
+    {
+      "id": "L04_S05_N031",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "夏洛蒂刚才眼中闪过的兴奋寒光，至今扎在我脊梁骨上。我原以为躲过了克勒肯维尔的绞索，今晚才彻底看清——自己已经踩进了比绞刑架更深的暗网漩涡。",
+      "next": "L04_S05_N032",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_sweat"
+    },
+    {
+      "id": "L04_S05_N032",
+      "type": "dialogue",
+      "speaker": "char_npc_generic",
+      "speaker_name": "巡夜警员",
+      "text": "喂！前头大路那边换班了！听说雷斯垂德警长刚下了死命令，明晚抽调人手重点清查白教堂的地下烟馆和码头客栈，伙计们都打起精神来！",
+      "next": "L04_S05_N033",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "L04_S05_N033",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "……清查白教堂烟馆？好啊，雷斯垂德、夏洛蒂，还有躲在素数后面的那位大人物——既然你们都要拿底层老鼠垫脚，明晚就别怪我先拿同行的血，去向这片阴影递出第一份投名状。",
+      "next": "L04_S05_N034",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cruel"
+    },
+    {
+      "id": "L04_S05_N034",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我将碘酊纱布塞进斗篷深处，右手压低沾满雾水的破软呢帽，残废左手缩在袖影里，转身扎进通往白教堂的漆黑寒雾之中。",
+      "next": "",
+      "background": "BG_baker_street_fog_night",
+      "background_path": "res://assets/backgrounds/BG_baker_street_fog_night.jpg",
+      "location": "伦敦布里克斯顿路外・第三盏煤气灯下的僻静雾巷",
+      "sprites": [
+        "PORTRAIT_mc_cloak_hat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_cloak_hat_cold"
+    }
+  ]
+}

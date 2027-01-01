@@ -1,0 +1,2309 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_holmes",
+  "schema_version_source": "4.2",
+  "scene_id": "ACT04_I04_S01",
+  "volume_id": "ACT04_INTERLUDE04",
+  "title": "暗渠石室：双盲封存与共治之约",
+  "source_file": "interlude_04_v3_fixed.json",
+  "source_drive_id": "1pSG8v-D2WFYX6yNT24UvC_27O0NQ_hT0",
+  "source_folder_id": "1wcW4C62Sd5qhmkUmOo660ZCr1Vmh7B6Y",
+  "entry": "I04_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+  "prev_scene": "ACT04_L43_S04",
+  "next_scene": "ACT04_I04_S02",
+  "historical_date": "1881年12月21日（星期三）23:30–12月22日（星期四）00:45",
+  "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+  "bgm_id": "bgm_sewer_ember_pact",
+  "tooltips": [
+    {
+      "term": "83克真密钥双盲封存盲单",
+      "category": "核心道具",
+      "protagonist_note": "无斜十字暗记的真瑞士金库密钥已封死在河底旧砖后，盲单拆为两联，我与艾琳各执一半防彼此私吞。"
+    },
+    {
+      "term": "假邮戳铜模残片与旧账",
+      "category": "清算证物",
+      "protagonist_note": "第四幕所有黑市过桥账、假邮戳铜模残片与封口收据，必须趁双王离英前夜在暗渠炭盆里彻底化灰。"
+    },
+    {
+      "term": "伦敦真空期共治密约",
+      "category": "势力暗线",
+      "protagonist_note": "双王出国期间，我与艾琳分守东区暗网与西区贵族线，以每周三午夜十二点歌剧院灯柱暗号互相制衡。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "I04_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十二月二十一日星期三深夜十一点半，泰晤士河畔旧暗渠的铁栅井口沉在煤灰味与冰冷的潮气里。",
+      "next": "I04_S01_SFX01",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S01_SFX01",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "生锈的铸铁插销发出一声压低的钝响，腐水滴落石阶的回声在干涸的检修涵洞深处一圈圈荡开。",
+      "next": "I04_S01_N002",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我站在井口石阶的暗影中，黑色丝绸高礼帽压低帽檐，残废的左手裹在磨损黑皮手套里垂在呢大衣左侧袋口。",
+      "next": "I04_S01_N003",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_cold"
+    },
+    {
+      "id": "I04_S01_N003",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "半个钟头前，两份致命坐标已经分别落进贝克街与查尔斯街的信匣。明天拂晓维多利亚车站的雾气里，两位女王都会准时登车。",
+      "next": "I04_S01_N004",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    },
+    {
+      "id": "I04_S01_N004",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "在她们离开伦敦的这几个小时里，我必须把地上所有能反咬我一口的尾巴剪干净。这里连泰晤士河的潮声都会替我吞掉灰烬。",
+      "next": "I04_S01_N005",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_smirk"
+    },
+    {
+      "id": "I04_S01_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我跨过干燥检修涵洞的石砌门槛，用裸露的右手摘下黑色丝绸高礼帽，掸去帽檐水汽，稳稳搁在入口干燥的砖台上。",
+      "next": "I04_S01_N006",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "涵洞密室里只燃着一只生铁炭盆，橘红余烬把青黑砖墙映得明暗交错。空气里飘着松节油、旧账纸和一丝极淡的苦橙花香。",
+      "next": "I04_S01_N007",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S01_N007",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳·艾德勒坐在石墩边缘，那顶黑羽酒红宽檐礼帽早已摘下放在身侧干布上。深色长发松松垂过肩头，火光映着她冷冽的眉眼。",
+      "next": "I04_S01_N008",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I04_S01_N008",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "你迟到了四分钟，克劳先生。在歌剧院后台，迟到四分钟足够让一个跑调的女高音毁掉整场谢幕。",
+      "next": "I04_S01_N009",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I04_S01_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "从查尔斯街外围绕回来，我多确认了两次巡警换岗。让一个背着满街暗哨的人准时钻进下水道，未免太苛刻了，艾琳。",
+      "next": "I04_S01_N010",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_N010",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "苛刻总比把追兵引到炭盆边强。东西都带来了？",
+      "next": "I04_S01_N011",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "I04_S01_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "都在这里。先看最要紧的那一份——八十三克真瑞士金库密钥的双盲封存盲单。",
+      "next": "I04_S01_N012",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_N012",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手从呢大衣内袋抽出两叠封了暗灰火漆的油纸袋，平摊在炭盆旁的木箱上，残废的左手始终静垂在身侧。",
+      "next": "I04_S01_N013",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_N013",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "让我看看。没有斜十字暗记的那一枚真钥，你确定已经锁进河底旧砖后的夹层里了？",
+      "next": "I04_S01_N014",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I04_S01_N014",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "昨晚亲手塞进去的。莫里亚蒂教授手里那枚复刻品克重分厘不差，同样是八十三克，只是齿槽内侧多了一道我用锉刀划出的斜十字。",
+      "next": "I04_S01_N014B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S01_N014B",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "锉刀？你的左手可使不上劲，那道斜十字是右手抵着台钳慢慢磨出来的吧。倒真难为你这只残废的爪子了。",
+      "next": "I04_S01_N014C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I04_S01_N014C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "右手足够稳，磨出一条不到半毫米的斜槽只要两分钟。验印老头用放大镜扫齿槽的时候，根本看不出那是后来添的刻痕，只会认定钥匙被私自翻模过。",
+      "next": "I04_S01_N014D",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_N014D",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "苏黎世那家私人银行最怕的不是假钞，而是钥匙被人二次拓印。一旦触发复核条款，别说朱迪丝本人，就是她派出的特使也会被当场请进警察局。",
+      "next": "I04_S01_N015",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I04_S01_N015",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "一旦她真在欧陆失手想动用瑞士金库退路，柜台验印的老头就会当场扣下假钥，顺带冻结整个暗账。",
+      "next": "I04_S01_N016",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I04_S01_N016",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不仅如此。盲单分成两联，上联归你保管取信口令，下联的砖缝坐标记在我脑子里。没有我俩同时签字，谁也别想在她们回来前私吞那笔钱。",
+      "next": "I04_S01_N016B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_N016B",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "你倒是把贪婪算进了规则里。万一你哪天死在贝克街的冷雾中，我的上联岂不是成了一张废纸？",
+      "next": "I04_S01_N016C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "I04_S01_N016C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "所以我才必须活着，艾琳。你越想拿到那笔金库里的筹码，就越得替我挡住背后的暗箭。",
+      "next": "I04_S01_N017",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S01_N017",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "双盲封存，听起来很像体面银行家的做派。可惜在座的两个人，谁都不信银行家的良心。",
+      "next": "I04_S01_N018",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I04_S01_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我从不奢望你信我的良心，艾琳。我只信你比谁都清楚，独吞一块烫手金砖会招来迈克罗夫特和莫兰的双重绞杀。",
+      "next": "I04_S01_N018B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_N018B",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "提到莫兰上校，他留在伦敦的那几个旧部今晚可是急疯了。歌剧院后巷的报童告诉我，他们把泰晤士河南岸的货运站翻了个底朝天。",
+      "next": "I04_S01_N018C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I04_S01_N018C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "翻不到什么的。货运站的发货底单早在两天前就被我换成了运往加来港的空箱回执，他们越急，越容易把注意力耗在码头上。",
+      "next": "I04_S01_N019",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_N019",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "这话倒还诚实。拿火漆戳来吧，让我核完编号与铅封暗纹，免得某人在纸背面给我留了空壳。",
+      "next": "I04_S01_N020",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "I04_S01_N020",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "她的指尖已经悬在火漆边上。这女人精明得像把双刃剃刀，盲单核验这一步不能有半点含糊，但也绝不能让她反过来捏住我的命门。",
+      "next": "I04_S01_N021",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_N021",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "怎么停住了？刚才在纸面上讲得头头是道，到了真要互相交底的时候，克劳先生反而怕了？",
+      "next": "I04_S01_N022",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_seductive"
+    },
+    {
+      "id": "I04_S01_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "怕倒是谈不上。只是这种要命的凭据，总得挑个让双方都睡得踏实的封存法子。",
+      "next": "I04_S01_C1",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳已伸手准备复核八十三克真密钥的双盲封存盲单，炭火映出她审视的目光。该如何敲定这第一道保险：",
+      "next": "",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "让艾琳亲手拓印上联铅封编号，再当面将下联坐标纸角裁成锯齿互为凭据。",
+          "next": "I04_S01_C1_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "moriarty_model_error",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "用右手推过半枚未刻暗记的旧蜡印，要求她先把歌剧院退路暗语也写进盲单背面。",
+          "next": "I04_S01_C1_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "坦白盲单只锁朱迪丝的瑞士金库而不动她私账，换她主动承诺绝不私查河底砖缝。",
+          "next": "I04_S01_C1_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S01_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手取出一把小铜剪，沿油纸袋边缘咔嚓裁出一道参差锯齿，将上联稳稳推到艾琳膝前的木箱上。",
+      "next": "I04_S01_C1_A2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "拓印编号，核对锯齿。少了一个齿，瑞士那边的验印箱就不会开，谁耍花样都藏不住。",
+      "next": "I04_S01_C1_A3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "粗糙却管用，倒真像东区老账房传下来的保命手艺。齿口对得挺准，我收下了。",
+      "next": "I04_S01_C1_A4",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "I04_S01_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "体面人的契约靠律师，暗渠里的契约靠这把剪子。等朱迪丝在欧陆碰壁，她连哭诉的地方都没有。",
+      "next": "I04_S01_C1_A5",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S01_C1_A5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳将那半截锯齿盲单折进袖口暗袋，指尖在炭盆边轻轻烤了烤，眼底闪过一丝冷淡的满意。",
+      "next": "I04_S01_M1",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I04_S01_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手食指抵住盲单滑过木箱，将半枚素面蜡印压在纸角上，没有立刻松手。",
+      "next": "I04_S01_C1_B2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "I04_S01_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "光锁朱迪丝的退路还不够，艾琳。你也得把歌剧院西侧地窖的应急暗语写在这背面，咱们才算绑在同一根绳上。",
+      "next": "I04_S01_C1_B3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "你倒是贪得无厌。连我都防到地窖门锁上来了，克劳先生，你不怕我今晚直接把火盆踢翻？",
+      "next": "I04_S01_C1_B4",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_cornered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_cornered"
+    },
+    {
+      "id": "I04_S01_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你不会的。你比谁都明白，真踢翻了这盆火，明天一早白厅的人就会先去敲歌剧院的门。",
+      "next": "I04_S01_C1_B5",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S01_C1_B5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她冷冷盯了我两秒，终究还是接过短铅笔，在盲单背面潦草地写下四个法文暗语字母。",
+      "next": "I04_S01_M1",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I04_S01_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手将两份油纸袋并排放平，往后退了半步，任由火光照清纸面上的每一个封口。",
+      "next": "I04_S01_C1_C2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "放心看吧，盲单只锁朱迪丝那八十三克真钥的提取权，不碰你皇家歌剧院的一分私账。前提是，你别派人去翻泰晤士河边的砖墙。",
+      "next": "I04_S01_C1_C3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "哟，太阳从泰晤士河底升起来了？克劳先生竟然也学会留出三分余地了。",
+      "next": "I04_S01_C1_C4",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "I04_S01_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我只把刀口对准该流血的人。跟你抢食太蠢了，艾琳，咱们一起把伦敦这桌冷饭吃干净才是正经。",
+      "next": "I04_S01_C1_C5",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_C1_C5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳轻笑一声，收起上联盲单，指尖顺势在炭盆铁沿上敲了两下，算是应下了这份默契。",
+      "next": "I04_S01_M1",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_seductive"
+    },
+    {
+      "id": "I04_S01_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "盲单封口再次按紧，炭盆里崩起一星橘红火星，啪嗒落在湿冷的石板上，转瞬熄成一道黑灰。",
+      "next": "I04_S01_N023",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S01_N023",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "金库那头锁死了。接下来呢？你背着那只鼓鼓囊囊的油布包，不会只是为了请我闻煤烟味吧。",
+      "next": "I04_S01_N024",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I04_S01_N024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "第四幕在伦敦撒出去的所有脏东西，今晚都要在这里化灰。一件也不留。",
+      "next": "I04_S01_N025",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_N025",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我蹲下身，仅凭裸露的右手解开油布包的麻绳，把一叠泛黄的黑市旧账、几张典当行副票和三块缺角的假邮戳铜模残片摊在膝前。",
+      "next": "I04_S01_N026",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_N026",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "左手在黑皮手套里僵冷发麻，一八七九年冬天白教堂那一刀留下的死结，每逢潮夜都在提醒我绝不能指望它使上半分力气。",
+      "next": "I04_S01_N027",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_sweat"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_sweat"
+    },
+    {
+      "id": "I04_S01_N027",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "单手拆结还挺利索。不过那三块铜模残片可值点心思，东区哪个黑作坊替你刻的？印纹居然能骗过白厅的旧邮差。",
+      "next": "I04_S01_N028",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I04_S01_N028",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "刻模的匠人上周已经拿钱坐船去了利物浦，下个月就会出现在纽约的移民名册上。死人不会开口，远走高飞的贪财鬼也一样。",
+      "next": "I04_S01_N029",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S01_N029",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "你现在做事越来越像朱迪丝了，连收尾的账目都算到太平洋那头。",
+      "next": "I04_S01_N030",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I04_S01_N030",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别拿我和她比。她算的是完美公式，我算的是怎么活过明天早上。",
+      "next": "I04_S01_SFX02",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_SFX02",
+      "type": "sfx",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "第一叠黑市旧账落进通红的炭火，纸页瞬间卷曲发黑，橙黄火舌蹿起半尺高，照亮了石室低矮的拱顶。",
+      "next": "I04_S01_N031",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S01_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手一页页撕开旧账，送进炭盆最旺的火心，残缺的假邮戳铜模残片随后滚落进去，很快在暗红焦炭里发乌变形。",
+      "next": "I04_S01_N032",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_N032",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "查尔斯街那边寄出的米黄粗纹信封，蜡印底子就是从这块残模上拓的吧？烧透了也好，省得苏格兰场哪天发疯翻出模痕。",
+      "next": "I04_S01_N032B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I04_S01_N032B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不仅蜡印，就连那张寄往贝克街的浅蓝棉纸也是按旧档的酸度洗过的。夏洛蒂要是拿显微镜查纤维，只会查到白厅前年淘汰的库存批号。",
+      "next": "I04_S01_N032C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_N032C",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "你连纸张的酸度都算计到了。难怪那位傲慢的侦探小姐，直到今天还以为自己手里捏着的是整条线索链的开头。",
+      "next": "I04_S01_N032D",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I04_S01_N032D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "聪明人最容易栽在自己最得意的学问里。夏洛蒂信显微镜，朱迪丝信概率，而我只信人心最怕失去的东西。",
+      "next": "I04_S01_N033",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S01_N033",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不止那封信。从白教堂黑市借出去的过桥钱、给码头眼线的封口银、还有替克拉拉掩盖她父亲书房锁痕的假工单，全在这盆火里。",
+      "next": "I04_S01_N033B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_N033B",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "那几个收了封口银的码头苦力呢？靠火烧纸片可堵不住活人的嘴。",
+      "next": "I04_S01_N033C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I04_S01_N033C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "他们拿的不是我的银子，是莫里亚蒂外围商行的汇票。真要是苏格兰场顺着查下去，第一个被咬出来的也是查尔斯街的账房。",
+      "next": "I04_S01_N034",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_N034",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "连那个小姑娘的尾巴你也顺手扫干净了。克劳先生，你对雷斯垂德家的小姐倒挺护短。",
+      "next": "I04_S01_N035",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I04_S01_N035",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "护的不是她，是她手里那把能随时摸进苏格兰场档案室的钥匙。明天两位大人物离开伦敦，这把钥匙比十箱金币还好使。",
+      "next": "I04_S01_N036",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_N036",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "火光下面还有一张硬纸片没烧。怎么，那上面记着哪位大人的把柄，舍不得扔？",
+      "next": "I04_S01_N037",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "I04_S01_N037",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳用折扇尖端指了指我右手边那张皱巴巴的暗蓝硬纸存根，唇角勾起一丝玩味的弧度。",
+      "next": "I04_S01_N038",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_seductive"
+    },
+    {
+      "id": "I04_S01_N038",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那是去年冬天我替第欧根尼俱乐部外围转递的一张空白放行条副根。烧掉最干净，可留下半角，也能在关键时刻敲打一下眼前这位聪明女人。",
+      "next": "I04_S01_C2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳盯住了最后一张暗蓝硬纸存根，火舌正舔舐着铜模残片。该如何处置这最后一件旧物：",
+      "next": "",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "用右手毫不犹豫地将其投入炭火最深处，再用铁钳搅碎灰烬，展示彻底清算的狠绝。",
+          "next": "I04_S01_C2_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_mycroft_watch",
+              "op": "add",
+              "value": -3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "当着艾琳的面撕成两半，只烧有编号的一半，将空白半截塞回怀里留作防身筹码。",
+          "next": "I04_S01_C2_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "反手递给艾琳，让她亲自投进火盆，把这份清算的因果也沾上她的指尖。",
+          "next": "I04_S01_C2_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            },
+            {
+              "type": "var",
+              "var_id": "mc_suspicion_yard",
+              "op": "add",
+              "value": -2
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S01_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手直接把暗蓝存根捅进炭火最亮处，随后抄起铁火钳将黑灰搅得粉碎，不留半片能拼合的字迹。",
+      "next": "I04_S01_C2_A2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "留着把柄的人，早晚会被把柄拖下水。迈克罗夫特要是真想查我，就让他查空气去吧。",
+      "next": "I04_S01_C2_A3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "果断得让人有点发冷。看来你今晚是真的打算把退路全押在明天那两趟列车上了。",
+      "next": "I04_S01_C2_A4",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I04_S01_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "不是押注，是收网。网眼越干净，鱼才挣不破。",
+      "next": "I04_S01_C2_A5",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_C2_A5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "火盆里的残纸彻底坍塌成一层灰白絮状物，艾琳轻轻收回折扇，神色比方才郑重了几分。",
+      "next": "I04_S01_M2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "I04_S01_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用右手沿折痕利落撕下印着编号的半边扔进火里，顺势用大衣襟遮住另一半空白纸角收进贴身内袋。",
+      "next": "I04_S01_C2_B2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S01_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "编号会招来绞刑架，但空白的纸纹有时能买一条命。做老鼠的，总得给自己留个钻得出头的洞。",
+      "next": "I04_S01_C2_B3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S01_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "嘴上说着全部化灰，骨子里还是那套小人保命的算盘。不过……我倒喜欢你这种不装圣人的诚实。",
+      "next": "I04_S01_C2_B4",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I04_S01_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "圣人在伦敦活不过一个冬天。你我能坐在这儿烤火，全靠心肠够硬。",
+      "next": "I04_S01_C2_B5",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_C2_B5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她没有再追问那半张纸的去向，只是默然看着炭盆把编号那一截舔成黑烟。",
+      "next": "I04_S01_M2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I04_S01_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手捏着暗蓝存根的边角，稳稳递到艾琳眼前，火光在两人之间轻轻跳动。",
+      "next": "I04_S01_C2_C2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "最后一张，劳烦你亲手送进去。烧完这张，今晚这盆灰就算咱们俩共同的投名状了。",
+      "next": "I04_S01_C2_C3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "拉我下水？克劳先生，你就不怕我反手把这张纸藏起来，明天拿去第欧根尼俱乐部换赏钱？",
+      "next": "I04_S01_C2_C4",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I04_S01_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你不会。迈克罗夫特的赏钱永远带着脚镣，而我给你的，是整个伦敦城里最值钱的自由。",
+      "next": "I04_S01_C2_C5",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S01_C2_C5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳挑眉笑了笑，接过纸片干脆利落地丢进炭火中心，看着火苗吞没了最后一个蓝边。",
+      "next": "I04_S01_M2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "I04_S01_M2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "石室里最后一点明火矮了下去，只剩炭块底层透出沉稳的暗红。铜模残片彻底埋进灰底，散发着微弱的焦铁味。",
+      "next": "I04_S01_N039",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S01_N039",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "账也烧了，模也毁了。现在来说说正事吧，吉迪恩。",
+      "next": "I04_S01_N040",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I04_S01_N040",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "正事就在眼前。明天一早，夏洛蒂带着华生坐上欧陆专列，朱迪丝带着莫兰随后跟进。伦敦城里的两条巨蟒，同时离巢了。",
+      "next": "I04_S01_N041",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_N041",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "巨蟒离巢，剩下的就是一群急着抢食的豺狗。迈克罗夫特的人会借机清查全城暗桩，莫兰留在东区的副手也会发疯似地找线索。",
+      "next": "I04_S01_N041B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I04_S01_N041B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "迈克罗夫特不会亲自下场，他只会坐在第欧根尼俱乐部的皮沙发上，指使白厅的文官用税单、查封令和密探名单一点点挤压灰产。",
+      "next": "I04_S01_N041C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_N041C",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "比动枪更恶心。上周我刚买通的一个邮政小吏，不过是替你多盖了两个转运戳，前天就被调去苏格兰高地数羊了。",
+      "next": "I04_S01_N041D",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I04_S01_N041D",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "所以这几周里，我们绝不能露出一丁点急躁。让西区的贵族们继续听歌剧，让东区的走私犯继续抢码头，越像平时，白厅就越找不到线头。",
+      "next": "I04_S01_N042",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S01_N042",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "所以伦敦这段真空期，谁先眨眼谁就得死。你管西区和皇家歌剧院的贵族情报线，我盯死东区暗网、码头和苏格兰场的卷宗口子。",
+      "next": "I04_S01_N042B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_N042B",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "苏格兰场那边你靠得住？雷斯垂德警长虽然算不上绝顶聪明，可他在警局里摸爬滚打了二十年，鼻子灵得很。",
+      "next": "I04_S01_N042C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I04_S01_N042C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我不需要他听我的，我只要他的书房门锁归我管。何况，他的女儿比他更清楚，哪些卷宗一旦外流会让父亲丢掉徽章。",
+      "next": "I04_S01_N043",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_N043",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "听上去很公平。可要是有人在背后递冷刀子呢？比如，趁我应付迈克罗夫特暗探的时候，顺手把我卖给白厅。",
+      "next": "I04_S01_N044",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I04_S01_N044",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "规矩简单得很：每周三午夜十二点，歌剧院北门灯柱换一次信标。只要有一方断联超过二十四个钟头，另一方立刻把封存的旧档副本匿名投进《泰晤士报》信箱。",
+      "next": "I04_S01_N044B",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S01_N044B",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "《泰晤士报》的编辑先生最喜欢这种半真半假的丑闻了。只要见报，无论是你的黑市旧账还是我的后台密档，谁也别想干干净净地脱身。",
+      "next": "I04_S01_N044C",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "I04_S01_N044C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "正因为一起下水，才没人敢先踢翻船板。这比发誓管用一万倍。",
+      "next": "I04_S01_N045",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_N045",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "互相掐着脖子走钢丝，倒真配得上我们俩的交情。好，真空期的共治协议，我认了。",
+      "next": "I04_S01_N046",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "I04_S01_N046",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳忽然倾身向前，昏暗火光在她深邃的瞳孔里碎成两点冷光。她离得极近，压低的声音带着锋利的试探。",
+      "next": "I04_S01_N047",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_seductive"
+    },
+    {
+      "id": "I04_S01_N047",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "不过，在我转身走出这道石门之前，我想听一句实话——你布了整整一年的脏局，把两位王同时引出英国，你到底想让哪一位活着回来？",
+      "next": "I04_S01_N048",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_seductive"
+    },
+    {
+      "id": "I04_S01_N048",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "是贝克街那位满脑子理性的大侦探，还是查尔斯街那位算尽天下的数学女皇？",
+      "next": "I04_S01_N049",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I04_S01_N049",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "艾琳问到了最核心的骨头。面对这样的同类，装谦卑只会让她觉得我虚伪。不如把遮羞布撕开一条缝，让她看清我到底想要什么。",
+      "next": "I04_S01_N050",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "I04_S01_N050",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "你觉得伦敦容得下两位完整无缺的王吗？",
+      "next": "I04_S01_N051",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_N051",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "容不下。所以你才逼她们去欧陆决个生死。可你挑的答案呢，吉迪恩？你总得押一个赢家。",
+      "next": "I04_S01_C3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I04_S01_C3",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "炭火将尽，艾琳直直盯着我的眼睛，逼问我究竟希望哪一位王活着回到伦敦。该如何亮出底牌：",
+      "next": "",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "冷冷直言我谁都不押赢——我要的是两个都折翼，都只能抓着我的手活下去。",
+          "next": "I04_S01_C3_A1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 5
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "低声承认夏洛蒂的理性裂纹已深、朱迪丝的退路已锁，活下来不重要，谁先屈服才重要。",
+          "next": "I04_S01_C3_B1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "charlotte_crack",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "type": "var",
+              "var_id": "judith_wall_damage",
+              "op": "add",
+              "value": 2
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "反问艾琳自己想不想取代她们的王座，顺势将她的野心也彻底钉死在我的棋盘上。",
+          "next": "I04_S01_C3_C1",
+          "effects": [
+            {
+              "type": "var",
+              "var_id": "irene_entanglement",
+              "op": "add",
+              "value": 6
+            },
+            {
+              "type": "var",
+              "var_id": "mc_composure",
+              "op": "add",
+              "value": 4
+            },
+            {
+              "type": "var",
+              "var_id": "mc_depravity",
+              "op": "add",
+              "value": 3
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S01_C3_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "艾琳，你还是把我看得太仁慈了。我既不想让夏洛蒂完好无损地凯旋，也不想让朱迪丝全身而退。",
+      "next": "I04_S01_C3_A2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "I04_S01_C3_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我要的是她们两个在欧陆拼到筋疲力尽，双双折断翅膀。等那一天，不管谁还喘着气，都只能死死抓着我的手腕才能站稳。",
+      "next": "I04_S01_C3_A3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_C3_A3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳的呼吸微微一滞，那双向来从容的眸子里第一次掠过一丝真实的寒意，随即又被更危险的兴奋盖过。",
+      "next": "I04_S01_C3_A4",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_cornered"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_cornered"
+    },
+    {
+      "id": "I04_S01_C3_A4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "……真是个疯子。连一只手都废了的小人物，竟然敢想着给两位女王折翼。",
+      "next": "I04_S01_C3_A5",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "I04_S01_C3_A5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "正是因为我废了一只手，才比任何人都懂得，怎么把高高在上的人拽进同一片泥里。",
+      "next": "I04_S01_M3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S01_C3_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "死人没有用处，艾琳。夏洛蒂的理性早被我撕开了缝，朱迪丝在伦敦和瑞士的退路也被我一寸寸锯断了。",
+      "next": "I04_S01_C3_B2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_C3_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我要两个都活着跌进我的网里。谁先断了傲骨、先伸手讨一口热汤，谁就能多喘半口气。",
+      "next": "I04_S01_C3_B3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cruel"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cruel"
+    },
+    {
+      "id": "I04_S01_C3_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳沉默了片刻，指尖无意识地摩挲着身侧宽檐帽上的黑羽，眼神像在重新称量一头隐藏在暗处的狼。",
+      "next": "I04_S01_C3_B4",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I04_S01_C3_B4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "好胃口。但愿你这副身板，真吞得下两顶带着毒刺的皇冠。",
+      "next": "I04_S01_C3_B5",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I04_S01_C3_B5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "吞不吞得下，明年春天见分晓。你只要替我看紧西区的风声就够了。",
+      "next": "I04_S01_M3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_C3_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "既然两位王都要远行，艾琳，与其操心谁活着回来，不如想想这几个礼拜，你打算怎么替自己坐稳伦敦的暗处？",
+      "next": "I04_S01_C3_C2",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_smirk"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_smirk"
+    },
+    {
+      "id": "I04_S01_C3_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "至于她们俩——折翼之后，留在伦敦当我的笼中雀，还是坠入泥潭，都由我来决定。",
+      "next": "I04_S01_C3_C3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_C3_C3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳忽地低笑出声，抬起戴着薄蕾丝手套的手指，隔空朝我比了个极轻的举杯礼。",
+      "next": "I04_S01_C3_C4",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_seductive"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_seductive"
+    },
+    {
+      "id": "I04_S01_C3_C4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "这句话我爱听。只要你的棋盘够大，我不介意陪你把这出戏唱到幕布落下。",
+      "next": "I04_S01_C3_C5",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_smile"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_smile"
+    },
+    {
+      "id": "I04_S01_C3_C5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "那就记住每周三午夜十二点的灯柱暗号。别让我先等不到你的回信。",
+      "next": "I04_S01_M3",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_M3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "远处的圣保罗大教堂隐约传来沉闷的午夜钟尾，石室顶部的水珠恰好滴在炭盆余烬上，嗤地冒起一缕白烟。",
+      "next": "I04_S01_N052",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [],
+      "choices": [],
+      "source_portrait": ""
+    },
+    {
+      "id": "I04_S01_N052",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "快一点钟了。我从东侧旧排水道走，十分钟后你再出去。炭灰我会用湿泥封死，半点火星也留不下。",
+      "next": "I04_S01_N053",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I04_S01_N053",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "保重，艾琳。接下来的日子，伦敦城里少不了暗箭。",
+      "next": "I04_S01_N054",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_calm"
+    },
+    {
+      "id": "I04_S01_N054",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "你也别死在哪个湿巷子里，吉迪恩。不然我的双盲盲单找谁对锯齿去？",
+      "next": "I04_S01_N055",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_mock"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_mock"
+    },
+    {
+      "id": "I04_S01_N055",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳俯身拎起干布上的黑羽酒红宽檐礼帽，却没有急着戴上，只冲我极淡地颔了颔首，便悄然隐入东侧拱洞的黑暗中。",
+      "next": "I04_S01_N056",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_irene_backstage_hatless_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_irene_backstage_hatless_calm"
+    },
+    {
+      "id": "I04_S01_N056",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我独自站在冷寂下来的石室里，回头看了一眼灰白平静的炭盆，确认再无一片纸角残留。",
+      "next": "I04_S01_N057",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_hatless_dark_cold"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_hatless_dark_cold"
+    },
+    {
+      "id": "I04_S01_N057",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用裸露的右手拿起砖台上的黑色丝绸高礼帽，跨出检修涵洞门槛，重重戴回发顶。夜雾扑面而来，下一站是贝克街二百二十一号。",
+      "next": "",
+      "background": "BG_whitechapel_opium_den",
+      "background_path": "res://assets/backgrounds/BG_whitechapel_opium_den.jpg",
+      "location": "伦敦旧暗渠干燥检修涵洞密室（室外抵口戴帽：我gentleman_tophat；入室摘帽：我hatless_dark，艾琳backstage_hatless；离室戴帽：我gentleman_tophat）",
+      "sprites": [
+        "PORTRAIT_mc_gentleman_tophat_calm"
+      ],
+      "choices": [],
+      "source_portrait": "PORTRAIT_mc_gentleman_tophat_calm"
+    }
+  ]
+}
