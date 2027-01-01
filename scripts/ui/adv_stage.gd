@@ -32,7 +32,7 @@ func _init() -> void:
 	history_panel.add_child(history_label)
 	add_child(history_panel)
 	help_panel = _overlay_panel()
-	var help := AdvTheme.label("点击或按空格：先显示全文，再进入下一句。\n标出的词可以点开或悬停查看。\n自动：全文出现后稍候前进。\n跳过：快进到选择或结束。\n隐藏：收起对话框，再点一次恢复。\n回看：查看已经读过的句子。", 18, AdvTheme.PAPER, true)
+	var help := AdvTheme.label("点击或按空格：先显示全文，再进入下一句。\n标出的词可以点开或悬停查看。词条开在对话框上方。\n语速：在慢、中、快之间切换出字速度。\n自动：全文出现后稍候前进。\n跳过：快进到选择或结束。\n隐藏：收起对话框，再点一次恢复。\n回看：查看已经读过的句子。", 18, AdvTheme.PAPER, true)
 	help_panel.add_child(help)
 	add_child(help_panel)
 	history_panel.visible = false
@@ -105,7 +105,7 @@ func _on_ended(reason: String) -> void:
 
 
 func _open_glossary(entry_id: String, anchor: Vector2) -> void:
-	glossary_popup.open_entry(entry_id, anchor, Rect2(Vector2.ZERO, size))
+	glossary_popup.open_entry(entry_id, anchor, Rect2(Vector2.ZERO, size), Rect2(dialogue.position, dialogue.size))
 
 
 func _on_advance() -> void:

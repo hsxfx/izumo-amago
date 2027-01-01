@@ -92,6 +92,7 @@ func _show_title() -> void:
 	if Game.pack != null:
 		title.set_scene_title(Game.pack.title)
 	title.set_portrait(root_ui.size.y > root_ui.size.x)
+	title.sync_speed()
 
 
 func _start_demo() -> void:
@@ -245,6 +246,9 @@ func _run_capture() -> void:
 
 func _run_review_capture() -> void:
 	DirAccess.make_dir_recursive_absolute(_capture_dir)
+	Game.set_text_speed("中")
+	title.sync_speed()
+	stage.dialogue._refresh_speed_label()
 	await _wait_frames(8)
 	await _save_shot("title")
 	_start_demo()

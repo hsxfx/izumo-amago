@@ -19,6 +19,7 @@ var controls: HBoxContainer
 var name_plate: PanelContainer
 var page_label: Label
 var auto_btn: Button
+var speed_btn: Button
 var _full_text := ""
 var _presentation := "narration"
 var _pages: PackedStringArray = []
@@ -33,37 +34,37 @@ var _portrait := false
 var _laid_width := 0.0
 var _choice_rows: Array = []
 
-const CPS := 16.0
-const FOOTER := 62.0
-const TEXT_GAP := 18.0
+const FOOTER := 82.0
+const TEXT_GAP := 20.0
+const LINE_GAP := 16.0
 
 
 func _init() -> void:
 	mouse_filter = Control.MOUSE_FILTER_STOP
 	var col := VBoxContainer.new()
 	col.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	col.offset_left = 34
-	col.offset_right = -34
-	col.offset_top = 28
+	col.offset_left = 38
+	col.offset_right = -38
+	col.offset_top = 26
 	col.offset_bottom = -FOOTER
-	col.add_theme_constant_override("separation", 10)
+	col.add_theme_constant_override("separation", 12)
 	add_child(col)
 
 	name_plate = PanelContainer.new()
 	var name_style := StyleBoxFlat.new()
-	name_style.bg_color = Color(0.16, 0.08, 0.07, 0.96)
-	name_style.border_color = Color(0.72, 0.28, 0.20, 0.95)
-	name_style.border_width_left = 4
+	name_style.bg_color = Color(0.22, 0.09, 0.08, 0.98)
+	name_style.border_color = Color(0.86, 0.70, 0.40, 0.95)
+	name_style.border_width_left = 6
 	name_style.border_width_top = 1
 	name_style.border_width_right = 1
-	name_style.border_width_bottom = 1
-	name_style.content_margin_left = 14
-	name_style.content_margin_right = 16
-	name_style.content_margin_top = 4
-	name_style.content_margin_bottom = 5
+	name_style.border_width_bottom = 2
+	name_style.content_margin_left = 16
+	name_style.content_margin_right = 18
+	name_style.content_margin_top = 6
+	name_style.content_margin_bottom = 7
 	name_plate.add_theme_stylebox_override("panel", name_style)
 	name_plate.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
-	speaker_label = AdvTheme.label("", 22, AdvTheme.GOLD_SOFT, false, true)
+	speaker_label = AdvTheme.label("", 24, AdvTheme.GOLD_SOFT, false, true)
 	name_plate.add_child(speaker_label)
 	col.add_child(name_plate)
 
@@ -75,9 +76,11 @@ func _init() -> void:
 	body.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	body.mouse_filter = Control.MOUSE_FILTER_STOP
 	body.add_theme_font_override("normal_font", AdvTheme.ensure_serif())
+	body.add_theme_font_override("bold_font", AdvTheme.ensure_bold())
 	body.add_theme_font_size_override("normal_font_size", 24)
+	body.add_theme_font_size_override("bold_font_size", 24)
 	body.add_theme_color_override("default_color", AdvTheme.NARRATION)
-	body.add_theme_constant_override("line_separation", 10)
+	body.add_theme_constant_override("line_separation", int(LINE_GAP))
 	body.visible_characters_behavior = TextServer.VC_CHARS_AFTER_SHAPING
 	body.meta_clicked.connect(_on_meta)
 	body.meta_hover_started.connect(_on_meta_hover)
@@ -87,30 +90,33 @@ func _init() -> void:
 	choice_box.add_theme_constant_override("separation", 8)
 	col.add_child(choice_box)
 
-	page_label = AdvTheme.label("", 13, AdvTheme.MUTED)
+	page_label = AdvTheme.label("", 16, AdvTheme.GOLD_SOFT, false, true)
 	page_label.set_anchors_preset(Control.PRESET_BOTTOM_LEFT)
-	page_label.offset_left = 28
-	page_label.offset_top = -46
-	page_label.offset_right = 120
-	page_label.offset_bottom = -16
+	page_label.offset_left = 34
+	page_label.offset_top = -58
+	page_label.offset_right = 140
+	page_label.offset_bottom = -22
 	add_child(page_label)
 
 	controls = HBoxContainer.new()
 	controls.set_anchors_preset(Control.PRESET_BOTTOM_WIDE)
-	controls.offset_left = 140
-	controls.offset_right = -18
-	controls.offset_top = -50
-	controls.offset_bottom = -12
+	controls.offset_left = 148
+	controls.offset_right = -28
+	controls.offset_top = -64
+	controls.offset_bottom = -20
 	controls.add_theme_constant_override("separation", 6)
 	controls.alignment = BoxContainer.ALIGNMENT_END
 	controls.mouse_filter = Control.MOUSE_FILTER_STOP
 	add_child(controls)
+	speed_btn = _quiet_button("语速中", _cycle_speed)
+	controls.add_child(speed_btn)
 	auto_btn = _quiet_button("自动", _toggle_auto)
 	controls.add_child(auto_btn)
 	controls.add_child(_quiet_button("跳过", func(): skip_requested.emit()))
 	controls.add_child(_quiet_button("隐藏", func(): hide_requested.emit()))
 	controls.add_child(_quiet_button("回看", func(): history_requested.emit()))
 	controls.add_child(_quiet_button("标题", func(): title_requested.emit()))
+	_refresh_speed_label()
 
 	gui_input.connect(_on_gui_input)
 	resized.connect(_reflow_text)
@@ -118,18 +124,27 @@ func _init() -> void:
 
 func _draw() -> void:
 	var r := Rect2(Vector2.ZERO, size)
-	draw_rect(Rect2(r.position + Vector2(0, 8), r.size), Color(0, 0, 0, 0.42), true)
-	draw_rect(r, Color(0.07, 0.06, 0.06, 0.97), true)
-	draw_rect(Rect2(10, 16, size.x - 20, size.y - FOOTER - 22), Color(0.11, 0.10, 0.09, 0.72), true)
-	draw_rect(Rect2(0, size.y - FOOTER, size.x, FOOTER), Color(0.05, 0.045, 0.04, 0.88), true)
-	draw_rect(r.grow(-1.0), Color(0.78, 0.64, 0.38, 0.95), false, 2.0)
-	draw_rect(r.grow(-7.0), Color(0.42, 0.32, 0.20, 0.75), false, 1.0)
-	draw_line(Vector2(18, 12), Vector2(size.x - 18, 12), Color(0.72, 0.24, 0.16, 0.95), 2.0)
-	draw_line(Vector2(18, size.y - FOOTER), Vector2(size.x - 18, size.y - FOOTER), Color(0.78, 0.64, 0.38, 0.5), 1.0)
-	var tick := Color(0.86, 0.72, 0.42, 0.95)
-	for p in [Vector2(12, 12), Vector2(size.x - 12, 12), Vector2(12, size.y - 12), Vector2(size.x - 12, size.y - 12)]:
-		draw_line(p + Vector2(-6, 0), p + Vector2(6, 0), tick, 1.5)
-		draw_line(p + Vector2(0, -6), p + Vector2(0, 6), tick, 1.5)
+	draw_rect(Rect2(r.position + Vector2(0, 10), r.size), Color(0, 0, 0, 0.48), true)
+	draw_rect(r, Color(0.06, 0.05, 0.05, 0.98), true)
+	draw_rect(Rect2(14, 18, size.x - 28, size.y - FOOTER - 28), Color(0.12, 0.10, 0.09, 0.78), true)
+	draw_rect(Rect2(10, size.y - FOOTER + 6, size.x - 20, FOOTER - 16), Color(0.04, 0.035, 0.03, 0.94), true)
+	draw_rect(r.grow(-1.0), Color(0.86, 0.70, 0.40, 0.98), false, 2.0)
+	draw_rect(r.grow(-8.0), Color(0.38, 0.28, 0.18, 0.82), false, 1.0)
+	draw_rect(Rect2(0, 0, size.x, 5), Color(0.62, 0.20, 0.16, 0.98), true)
+	draw_line(Vector2(22, 14), Vector2(size.x - 22, 14), Color(0.86, 0.70, 0.40, 0.55), 1.0)
+	draw_line(Vector2(22, size.y - FOOTER), Vector2(size.x - 22, size.y - FOOTER), Color(0.86, 0.70, 0.40, 0.55), 1.0)
+	var tick := Color(0.92, 0.78, 0.48, 0.98)
+	var arm := 16.0
+	for corner in [
+		[Vector2(10, 10), Vector2(1, 1)],
+		[Vector2(size.x - 10, 10), Vector2(-1, 1)],
+		[Vector2(10, size.y - 10), Vector2(1, -1)],
+		[Vector2(size.x - 10, size.y - 10), Vector2(-1, -1)],
+	]:
+		var origin: Vector2 = corner[0]
+		var dir: Vector2 = corner[1]
+		draw_line(origin, origin + Vector2(dir.x * arm, 0), tick, 2.0)
+		draw_line(origin, origin + Vector2(0, dir.y * arm), tick, 2.0)
 
 
 func present(view: Dictionary) -> void:
@@ -191,6 +206,7 @@ func open_first_term() -> bool:
 func set_auto(on: bool) -> void:
 	_auto = on
 	auto_btn.text = "自动中" if on else "自动"
+	_paint_toggle(auto_btn, on)
 
 
 func is_auto() -> bool:
@@ -202,21 +218,23 @@ func set_portrait(portrait: bool) -> void:
 	_apply_type_style()
 	for child in controls.get_children():
 		if child is Button:
-			(child as Button).custom_minimum_size.y = 34 if portrait else 32
-			(child as Button).add_theme_font_size_override("font_size", 15 if portrait else 16)
-	speaker_label.add_theme_font_size_override("font_size", 20 if portrait else 22)
+			(child as Button).custom_minimum_size.y = 36 if portrait else 34
+			(child as Button).add_theme_font_size_override("font_size", 14 if portrait else 16)
+	speaker_label.add_theme_font_size_override("font_size", 22 if portrait else 24)
+	page_label.add_theme_font_size_override("font_size", 15 if portrait else 16)
+	_refresh_speed_label()
 
 
 func preferred_height(portrait: bool) -> float:
 	var lines := maxi(1, _page_plain().split("\n").size())
 	var font := _body_font()
 	var font_size := _body_size()
-	var line_h := font.get_height(font_size) + 11.0
-	var h := 28.0 + 10.0 + float(lines) * line_h + FOOTER + TEXT_GAP
+	var line_h := font.get_height(font_size) + LINE_GAP
+	var h := 28.0 + 12.0 + float(lines) * line_h + FOOTER + TEXT_GAP
 	if name_plate.visible:
-		h += 42.0
+		h += 48.0
 	if choice_box.visible:
-		h += float(choice_box.get_child_count()) * 54.0 + 8.0
+		h += float(choice_box.get_child_count()) * 58.0 + 10.0
 	return h
 
 
@@ -239,7 +257,7 @@ func _body_font() -> Font:
 
 func _body_size() -> int:
 	if _presentation == "spoken":
-		return 22 if _portrait else 24
+		return 23 if _portrait else 25
 	return 21 if _portrait else 23
 
 
@@ -247,9 +265,11 @@ func _apply_type_style() -> void:
 	if body == null:
 		return
 	body.add_theme_font_override("normal_font", _body_font())
+	body.add_theme_font_override("bold_font", AdvTheme.ensure_bold())
 	body.add_theme_font_size_override("normal_font_size", _body_size())
+	body.add_theme_font_size_override("bold_font_size", _body_size())
 	body.add_theme_color_override("default_color", AdvTheme.DIALOGUE if _presentation == "spoken" else AdvTheme.NARRATION)
-	body.add_theme_constant_override("line_separation", 11 if _presentation != "spoken" else 9)
+	body.add_theme_constant_override("line_separation", int(LINE_GAP))
 
 
 func _page_plain() -> String:
@@ -270,21 +290,45 @@ func _page_total() -> int:
 func _rebuild_pages() -> void:
 	var width := body.size.x if body != null else 0.0
 	if width <= 8.0:
-		width = maxf(80.0, size.x - 68.0)
+		width = maxf(80.0, size.x - 76.0)
 	_laid_width = width
-	var wrapped := AdvTheme.wrap_cjk(_full_text, _body_font(), _body_size(), width)
-	var lines := wrapped.split("\n")
-	var limit := 6 if _portrait else 5
+	var wrap_width := maxf(80.0, width - 10.0)
+	var font := _body_font()
+	var font_size := _body_size()
 	_pages = PackedStringArray()
-	var bucket: PackedStringArray = []
-	for line in lines:
-		bucket.append(line)
-		if bucket.size() >= limit:
-			_pages.append("\n".join(bucket))
-			bucket = PackedStringArray()
-	if bucket.size() > 0 or _pages.is_empty():
-		_pages.append("\n".join(bucket))
+	var group := ""
+	for sentence in _split_sentences(_full_text):
+		var trial := group + sentence
+		var trial_lines := AdvTheme.wrap_cjk(trial, font, font_size, wrap_width).split("\n").size()
+		if group != "" and trial_lines > 3:
+			_pages.append(AdvTheme.wrap_cjk(group, font, font_size, wrap_width))
+			group = sentence
+		else:
+			group = trial
+	if group != "" or _pages.is_empty():
+		_pages.append(AdvTheme.wrap_cjk(group, font, font_size, wrap_width))
 	_page = clampi(_page, 0, _pages.size() - 1)
+
+
+func _split_sentences(text: String) -> PackedStringArray:
+	var out: PackedStringArray = []
+	var buf := ""
+	var i := 0
+	while i < text.length():
+		var ch := text.substr(i, 1)
+		buf += ch
+		i += 1
+		if ch in ["。", "！", "？", "；"]:
+			while i < text.length() and text.substr(i, 1) in ["」", "』", "】", "”", "’"]:
+				buf += text.substr(i, 1)
+				i += 1
+			out.append(buf)
+			buf = ""
+	if buf.strip_edges() != "":
+		out.append(buf)
+	if out.is_empty():
+		out.append(text)
+	return out
 
 
 func _show_page(restart: bool) -> void:
@@ -297,8 +341,10 @@ func _show_page(restart: bool) -> void:
 	_apply_visible()
 	if _pages.size() > 1:
 		page_label.text = "%d / %d" % [_page + 1, _pages.size()]
+		page_label.visible = true
 	else:
 		page_label.text = ""
+		page_label.visible = false
 
 
 func _apply_visible() -> void:
@@ -314,24 +360,45 @@ func _quiet_button(text: String, cb: Callable) -> Button:
 	var b := AdvTheme.button(text, cb, true)
 	b.add_theme_font_size_override("font_size", 15)
 	b.add_theme_font_override("font", AdvTheme.ensure_font())
-	b.add_theme_color_override("font_color", Color(0.90, 0.84, 0.72, 1.0))
-	b.add_theme_color_override("font_hover_color", AdvTheme.GOLD_SOFT)
-	b.custom_minimum_size = Vector2(64, 32)
+	b.add_theme_color_override("font_color", Color(0.93, 0.88, 0.76, 1.0))
+	b.add_theme_color_override("font_hover_color", Color(1.0, 0.94, 0.78, 1.0))
+	b.add_theme_color_override("font_pressed_color", AdvTheme.GOLD_SOFT)
+	b.custom_minimum_size = Vector2(58, 34)
 	var normal := StyleBoxFlat.new()
-	normal.bg_color = Color(0.12, 0.10, 0.09, 0.9)
-	normal.border_color = Color(0.62, 0.50, 0.30, 0.55)
+	normal.bg_color = Color(0.14, 0.11, 0.09, 0.96)
+	normal.border_color = Color(0.70, 0.56, 0.32, 0.78)
 	normal.set_border_width_all(1)
+	normal.border_width_bottom = 2
 	normal.content_margin_left = 10
 	normal.content_margin_right = 10
-	normal.content_margin_top = 4
-	normal.content_margin_bottom = 4
+	normal.content_margin_top = 5
+	normal.content_margin_bottom = 5
 	var hover := normal.duplicate()
-	hover.bg_color = Color(0.22, 0.16, 0.12, 0.95)
-	hover.border_color = AdvTheme.GOLD
+	hover.bg_color = Color(0.28, 0.18, 0.12, 0.98)
+	hover.border_color = AdvTheme.GOLD_SOFT
+	var pressed := normal.duplicate()
+	pressed.bg_color = Color(0.36, 0.14, 0.11, 0.98)
+	pressed.border_color = AdvTheme.VERMILLION
 	b.add_theme_stylebox_override("normal", normal)
 	b.add_theme_stylebox_override("hover", hover)
-	b.add_theme_stylebox_override("pressed", hover)
+	b.add_theme_stylebox_override("pressed", pressed)
+	b.add_theme_stylebox_override("focus", normal)
+	b.set_meta("style_normal", normal)
+	b.set_meta("style_hover", hover)
 	return b
+
+
+func _paint_toggle(button: Button, on: bool) -> void:
+	if button == null or not button.has_meta("style_normal"):
+		return
+	var normal: StyleBoxFlat = button.get_meta("style_normal")
+	if on:
+		var active := normal.duplicate()
+		active.bg_color = Color(0.34, 0.16, 0.10, 0.98)
+		active.border_color = AdvTheme.GOLD_SOFT
+		button.add_theme_stylebox_override("normal", active)
+	else:
+		button.add_theme_stylebox_override("normal", normal)
 
 
 func _process(delta: float) -> void:
@@ -340,7 +407,7 @@ func _process(delta: float) -> void:
 	if _pause > 0.0:
 		_pause -= delta
 		return
-	_reveal_accum += delta * CPS
+	_reveal_accum += delta * Game.text_cps()
 	var total := _page_total()
 	var n := mini(total, int(_reveal_accum))
 	if n != _visible_chars:
@@ -350,7 +417,7 @@ func _process(delta: float) -> void:
 		if _visible_chars > 0 and _visible_chars <= shown.length():
 			var ch := shown.substr(_visible_chars - 1, 1)
 			if ch in ["。", "！", "？", "；"]:
-				_pause = 0.28
+				_pause = 0.34
 	if _visible_chars >= total and total > 0:
 		_revealing = false
 		_apply_visible()
@@ -378,28 +445,33 @@ func _rebuild_choices(choices: Array) -> void:
 		var b := Button.new()
 		b.text = str(ch.get("text", "..."))
 		b.focus_mode = Control.FOCUS_NONE
-		b.custom_minimum_size = Vector2(0, 48)
+		b.custom_minimum_size = Vector2(0, 52)
 		b.add_theme_font_override("font", AdvTheme.ensure_font())
 		b.add_theme_font_size_override("font_size", 18)
 		b.add_theme_color_override("font_color", AdvTheme.PAPER)
-		b.add_theme_color_override("font_hover_color", AdvTheme.GOLD_SOFT)
+		b.add_theme_color_override("font_hover_color", Color(1.0, 0.94, 0.78, 1.0))
+		b.add_theme_color_override("font_pressed_color", AdvTheme.GOLD_SOFT)
 		var st := StyleBoxFlat.new()
-		st.bg_color = Color(0.12, 0.10, 0.09, 0.94)
-		st.border_color = Color(0.72, 0.58, 0.34, 0.55)
-		st.border_width_left = 3
+		st.bg_color = Color(0.13, 0.10, 0.09, 0.96)
+		st.border_color = Color(0.78, 0.62, 0.36, 0.82)
+		st.border_width_left = 5
 		st.border_width_top = 1
 		st.border_width_right = 1
-		st.border_width_bottom = 1
-		st.content_margin_left = 16
-		st.content_margin_right = 14
-		st.content_margin_top = 8
-		st.content_margin_bottom = 8
+		st.border_width_bottom = 2
+		st.content_margin_left = 18
+		st.content_margin_right = 16
+		st.content_margin_top = 10
+		st.content_margin_bottom = 10
 		var hv := st.duplicate()
-		hv.bg_color = Color(0.22, 0.15, 0.11, 0.96)
-		hv.border_color = AdvTheme.GOLD
+		hv.bg_color = Color(0.28, 0.18, 0.12, 0.98)
+		hv.border_color = AdvTheme.GOLD_SOFT
+		var pr := st.duplicate()
+		pr.bg_color = Color(0.34, 0.13, 0.11, 0.98)
+		pr.border_color = AdvTheme.VERMILLION
 		b.add_theme_stylebox_override("normal", st)
 		b.add_theme_stylebox_override("hover", hv)
-		b.add_theme_stylebox_override("pressed", hv)
+		b.add_theme_stylebox_override("pressed", pr)
+		b.add_theme_stylebox_override("focus", st)
 		b.pressed.connect(func(): choice_requested.emit(idx))
 		choice_box.add_child(b)
 	if changed:
@@ -426,6 +498,18 @@ func _reflow_text() -> void:
 func _toggle_auto() -> void:
 	set_auto(not _auto)
 	auto_toggled.emit(_auto)
+
+
+func _cycle_speed() -> void:
+	Game.cycle_text_speed()
+	_refresh_speed_label()
+
+
+func _refresh_speed_label() -> void:
+	if speed_btn == null:
+		return
+	speed_btn.text = "语速%s" % Game.text_speed
+	speed_btn.tooltip_text = "文字速度：%s" % Game.text_speed
 
 
 func _on_meta(meta: Variant) -> void:

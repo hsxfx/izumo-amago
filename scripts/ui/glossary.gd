@@ -69,7 +69,7 @@ static func mark(text: String) -> String:
 	for hit in hits:
 		var at := int(hit["at"])
 		out += _style_plain(text.substr(cursor, at - cursor))
-		out += "[url=%s][color=#e7c98a]%s[/color][/url]" % [str(hit["id"]), _escape(str(hit["term"]))]
+		out += "[url=%s][u][color=#ffd978]%s[/color][/u][/url]" % [str(hit["id"]), _escape(str(hit["term"]))]
 		cursor = at + int(hit["len"])
 	out += _style_plain(text.substr(cursor))
 	return out
@@ -97,7 +97,7 @@ static func _paint_pair(text: String, open_mark: String, close_mark: String) -> 
 			break
 		out += text.substr(cursor, start - cursor)
 		var inner := text.substr(start, end + close_mark.length() - start)
-		out += "[color=#f0d7a2]%s[/color]" % inner
+		out += "[b][color=#ffe7b0]%s[/color][/b]" % inner
 		cursor = end + close_mark.length()
 	return out
 

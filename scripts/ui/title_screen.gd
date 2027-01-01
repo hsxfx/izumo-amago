@@ -13,6 +13,9 @@ var _rule: ColorRect
 var _menu: VBoxContainer
 var _start: Button
 var _help: Button
+var _speed_row: HBoxContainer
+var _speed_label: Label
+var _speed_btns: Dictionary = {}
 
 
 func _init() -> void:
@@ -50,6 +53,17 @@ func _init() -> void:
 	_help = _menu_button("说明", func(): help_requested.emit())
 	_menu.add_child(_start)
 	_menu.add_child(_help)
+	_speed_row = HBoxContainer.new()
+	_speed_row.add_theme_constant_override("separation", 8)
+	_speed_row.mouse_filter = Control.MOUSE_FILTER_STOP
+	add_child(_speed_row)
+	_speed_label = AdvTheme.label("文字速度", 16, AdvTheme.PAPER_DIM, false, true)
+	_speed_row.add_child(_speed_label)
+	for speed in ["慢", "中", "快"]:
+		var btn := _speed_button(speed)
+		_speed_btns[speed] = btn
+		_speed_row.add_child(btn)
+	sync_speed()
 	resized.connect(_layout)
 
 
@@ -65,7 +79,30 @@ func set_scene_title(text: String) -> void:
 
 func set_portrait(portrait: bool) -> void:
 	_title.add_theme_font_size_override("font_size", 52 if portrait else 72)
+	sync_speed()
 	_layout()
+
+
+func sync_speed() -> void:
+	for speed in _speed_btns.keys():
+		var btn: Button = _speed_btns[speed]
+		var on := str(speed) == Game.text_speed
+		btn.add_theme_color_override("font_color", AdvTheme.GOLD_SOFT if on else AdvTheme.PAPER)
+		var style := StyleBoxFlat.new()
+		style.bg_color = Color(0.28, 0.14, 0.10, 0.94) if on else Color(0.08, 0.06, 0.06, 0.82)
+		style.border_color = AdvTheme.GOLD_SOFT if on else Color(0.78, 0.64, 0.38, 0.7)
+		style.set_border_width_all(1)
+		style.border_width_bottom = 2 if on else 1
+		style.content_margin_left = 12
+		style.content_margin_right = 12
+		style.content_margin_top = 6
+		style.content_margin_bottom = 6
+		var hover := style.duplicate()
+		hover.bg_color = Color(0.22, 0.13, 0.10, 0.96)
+		hover.border_color = AdvTheme.GOLD_SOFT
+		btn.add_theme_stylebox_override("normal", style)
+		btn.add_theme_stylebox_override("hover", hover)
+		btn.add_theme_stylebox_override("pressed", hover)
 
 
 func _menu_button(text: String, cb: Callable) -> Button:
@@ -94,25 +131,42 @@ func _menu_button(text: String, cb: Callable) -> Button:
 	return b
 
 
+func _speed_button(speed: String) -> Button:
+	var b := Button.new()
+	b.text = speed
+	b.focus_mode = Control.FOCUS_NONE
+	b.custom_minimum_size = Vector2(52, 36)
+	b.add_theme_font_override("font", AdvTheme.ensure_bold())
+	b.add_theme_font_size_override("font_size", 18)
+	b.pressed.connect(func():
+		Game.set_text_speed(speed)
+		sync_speed()
+	)
+	return b
+
+
 func _layout() -> void:
 	if size.x <= 1.0:
 		return
 	var portrait := size.y > size.x
 	if portrait:
-		_kicker.position = Vector2(28, size.y - 340)
-		_title.position = Vector2(26, size.y - 310)
-		_rule.position = Vector2(30, size.y - 236)
+		_kicker.position = Vector2(28, size.y - 430)
+		_title.position = Vector2(26, size.y - 400)
+		_rule.position = Vector2(30, size.y - 326)
 		_rule.size = Vector2(72, 3)
-		_subtitle.position = Vector2(28, size.y - 222)
-		_menu.position = Vector2(28, size.y - 176)
+		_subtitle.position = Vector2(28, size.y - 312)
+		_menu.position = Vector2(28, size.y - 262)
+		_speed_row.position = Vector2(28, size.y - 118)
 	else:
-		_kicker.position = Vector2(84, size.y * 0.28)
-		_title.position = Vector2(80, size.y * 0.32)
-		_rule.position = Vector2(86, size.y * 0.32 + 92)
+		_kicker.position = Vector2(84, size.y * 0.26)
+		_title.position = Vector2(80, size.y * 0.30)
+		_rule.position = Vector2(86, size.y * 0.30 + 92)
 		_rule.size = Vector2(88, 3)
-		_subtitle.position = Vector2(84, size.y * 0.32 + 108)
-		_menu.position = Vector2(84, size.y * 0.32 + 168)
+		_subtitle.position = Vector2(84, size.y * 0.30 + 108)
+		_menu.position = Vector2(84, size.y * 0.30 + 168)
+		_speed_row.position = Vector2(84, size.y * 0.30 + 312)
 	_menu.size = Vector2(240, 130)
+	_speed_row.size = Vector2(280, 40)
 	_title.size = Vector2(size.x * 0.7, 90)
 	_subtitle.size = Vector2(size.x * 0.7, 36)
 	_kicker.size = Vector2(size.x * 0.6, 28)

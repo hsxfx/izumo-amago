@@ -12,11 +12,56 @@ var scene_index := 0
 var flags: Dictionary = {}
 var played_scenes: Array = []
 var chain_scenes := true
+var text_speed := "中"
+
+const SETTINGS_PATH := "user://izumo_settings.cfg"
 
 
 func _ready() -> void:
+	_load_settings()
 	_load_catalog()
 	reload_pack()
+
+
+func text_cps() -> float:
+	match text_speed:
+		"慢":
+			return 6.0
+		"快":
+			return 12.0
+		_:
+			return 8.0
+
+
+func cycle_text_speed() -> void:
+	match text_speed:
+		"慢":
+			set_text_speed("中")
+		"中":
+			set_text_speed("快")
+		_:
+			set_text_speed("慢")
+
+
+func set_text_speed(speed: String) -> void:
+	if speed != "慢" and speed != "中" and speed != "快":
+		speed = "中"
+	text_speed = speed
+	_save_settings()
+
+
+func _load_settings() -> void:
+	var cfg := ConfigFile.new()
+	if cfg.load(SETTINGS_PATH) != OK:
+		return
+	set_text_speed(str(cfg.get_value("reading", "text_speed", "中")))
+
+
+func _save_settings() -> void:
+	var cfg := ConfigFile.new()
+	cfg.load(SETTINGS_PATH)
+	cfg.set_value("reading", "text_speed", text_speed)
+	cfg.save(SETTINGS_PATH)
 
 
 func _load_catalog() -> void:
