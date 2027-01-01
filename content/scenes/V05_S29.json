@@ -1,0 +1,1011 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "V05_S29",
+  "volume_id": "V05",
+  "title": "冷枪铅弹与半盏残茶：五月十日凌晨的暗室验货",
+  "source_file": "V05_S29.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "V05_S29_N001",
+  "default_background": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+  "prev_scene": "V05_S28",
+  "next_scene": "V05_S30",
+  "historical_date": "1882-05-10 00:30-01:25",
+  "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+  "bgm_id": "bgm_cellar_cold_tea_reckoning",
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V05_S29_01",
+      "term": "私炉铸槽铅弹",
+      "category": "关键物证",
+      "unlock_node_id": "V05_S29_N013",
+      "short_def": "莫兰在贝克街对面空屋失手后，梅格趁乱从窗缝灰堆里抠回的一颗散落特制铅弹，弹头压有三道浅槽，弹底偏重，非英国军械厂制式通货。",
+      "protagonist_note": "弹底刻号早被朱迪丝磨平一半，足以证明真伪，却不至直接牵出欧陆私炉旧址。"
+    },
+    {
+      "tooltip_id": "TT_V05_S29_02",
+      "term": "素数暗账进位破绽",
+      "category": "反制线索",
+      "unlock_node_id": "V05_S29_N028",
+      "short_def": "伯尔斯通密码在质数位须往前倒推三位记账，白厅抄本遗漏此规则，误将三笔暗款并入同一特别拨款户头。",
+      "protagonist_note": "这是朱迪丝交出的反制把柄，天亮赴第欧根尼俱乐部时可借此逼迈克罗夫特让步。"
+    },
+    {
+      "tooltip_id": "TT_V05_S29_03",
+      "term": "星期三清晨六点期限",
+      "category": "倒计时节点",
+      "unlock_node_id": "V05_S29_N001",
+      "short_def": "迈克罗夫特划定的总期限，跨过五月十日午夜后进入星期三凌晨：零点半剩五个半小时，一点二十五分剩四个半小时出头。",
+      "protagonist_note": "白厅要在日报出街前压下所有风声，留给白教堂暗室反制的余地越来越窄。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "V05_S29_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年五月十日，星期三，凌晨零点三十分。白教堂老哈罗德后巷药房的地下暗室，距清晨六点迈克罗夫特划下的总期限，还剩五个半小时。",
+      "next": "V05_S29_N002",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我推上两道铁门插销，反手试了试门框的松紧，这才摘下黑丝绒面纱女帽挂回门侧铁钉。暗赤铜长发松松散过肩头，手上的黑羊皮长手套依然紧扣腕口，严严实实地遮住了右腕的旧疤。",
+      "next": "V05_S29_N003",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "炭炉里余火暗红，没再添新的煤块。旧木桌旁那盏粗瓷茶已经冷透了大半，茶面浮着一层极薄的涩膜。朱迪丝坐在对面的木椅上，仍旧没戴帽子，深炭灰高领素面毛衣衬得颈侧发白，指尖带着铁胆墨水的淡痕，脊背挺得跟白天一样直。",
+      "next": "V05_S29_N004",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N004",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「钟楼刚敲过换日子的点。」",
+      "next": "V05_S29_N005",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「您倒还熬着呢。我还以为这会儿下来，能瞧见您伏在桌上打个盹儿。炭盆再闷下去，真像替谁守夜了。」",
+      "next": "V05_S29_N006",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N006",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「闭眼也睡不踏实。不如听听外头的动静。」",
+      "next": "V05_S29_N007",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N007",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「门刚推开，一股子潮湿火药味和西区石灰灰就灌进来了。贝克街对面那间空屋，收场了？」",
+      "next": "V05_S29_N008",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我拉过矮凳坐下，从呢料大衣内袋里摸出一颗裹着黑枪油与灰尘的散落铅弹，顺手推过木桌，叮一声停在那半盏残茶旁边。",
+      "next": "V05_S29_N009",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哎呀，这鼻子比苏格兰场的猎犬还灵。给您带回一颗散落的夜宵，趁乱从窗缝灰堆里抠回来的，您自个儿验验成色吧。」",
+      "next": "V05_S29_N010",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N010",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「顺便捎个准信儿，莫兰上校十点半前后栽了。那一枪虽打穿了玻璃，可没响动也没伤着人，刚想重装第二发就被按住了，枪和整包弹头全叫警长抱走了。」",
+      "next": "V05_S29_N011",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N011",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（我没提是谁先动的手，也没提那间空屋最后交给了哪边收尾。她耳朵尖得很，多余的话少说一句，反倒少留一处缝隙。）",
+      "next": "V05_S29_N012",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N012",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝没有立刻接话。她伸出沾着淡墨的手指，捏起桌面上那颗沉甸甸的散落铅弹，凑近炭炉微暗的火光掂了掂分量。",
+      "next": "V05_S29_N013",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N013",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「铜皮边缘磨旧了，弹头侧面压进去三道浅槽。这不是伦敦军械厂出来的通货，连膛线留下的吃痕都偏了一厘。」",
+      "next": "V05_S29_N014",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N014",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「去年冬天我叫人在欧陆私炉浇铸的那批，弹底加了重铅，专配改装过的风压长枪。你从哪儿抠出来的？」",
+      "next": "V05_S29_N015",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N015",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「沾着黑枪油和灰白的壁灰，气味骗不了人。真货。」",
+      "next": "V05_S29_C1",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝验完了散落铅弹的铸槽真伪，目光正停在桌面上等你把空屋的实情交代明白。该怎样接话：",
+      "next": "",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "摊开实情不绕弯：直言莫兰已被拷住收走，天亮前白厅必然严密封口，别再指望旧部通风报信。",
+          "next": "V05_S29_C1_A1",
+          "effects": {
+            "flags": {
+              "v05_s29_c1_lay_bare_capture": true
+            }
+          },
+          "conditions": []
+        },
+        {
+          "text": "轻佻打岔顺势反将：笑她先认铅弹再问活人，问她莫兰落网后那批私炉弹药还要不要收尾清账。",
+          "next": "V05_S29_C1_B1",
+          "effects": {
+            "flags": {
+              "v05_s29_c1_tease_and_hedge": true
+            }
+          },
+          "conditions": []
+        },
+        {
+          "text": "拿清晨倒计时压她：把五个半钟头的期限摆上台面，催她核完真伪趁早算清白厅天亮后的动作。",
+          "next": "V05_S29_C1_C1",
+          "effects": {
+            "flags": {
+              "v05_s29_c1_push_whitehall_clock": true
+            }
+          },
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哪敢糊弄您呀。十点二十分刚过，贝克街斜对面那间空屋二楼，人连长枪一块儿落了网。」",
+      "next": "V05_S29_C1_A2",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「铁铐已经扣死了，人也压走了。不管最后是谁接手审讯，天亮以前白厅必然把消息封死，您可别盼着他还有本事递半句活话出来。」",
+      "next": "V05_S29_C1_A3",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「他向来嫌自己命长。白天刚嘱咐过避开贝克街旧线，偏要往窗口低位去钻。打碎一扇空窗、连第二发都没装上就落了铐，倒省了不少麻烦。」",
+      "next": "V05_S29_C1_A4",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「啧，您这口气倒挺省心。」",
+      "next": "V05_S29_N016",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哎哟，先摸铅弹的槽口，再问活人的下场，教授这心肠可真够凉薄的。」",
+      "next": "V05_S29_C1_B2",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「莫兰十点半前后连枪带匣全栽在空屋里啦，这会儿早铐稳了。私炉剩下的那批货，您打算叫白厅替您封存，还是教我认个暗门去收走？」",
+      "next": "V05_S29_C1_B3",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「铅丸不会招供，人才会。弹底暗记早磨平了一半，查不回私炉旧址。」",
+      "next": "V05_S29_C1_B4",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「行吧，怪不得他栽得那么利索，您连后手都替自己抹干净了。」",
+      "next": "V05_S29_N016",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「都快凌晨一点了，离清晨六点满打满算也就五个钟头出头。验完真假就别拖着啦。」",
+      "next": "V05_S29_C1_C2",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「莫兰十点半前后栽了跟头，第欧根尼俱乐部那位爷听见风声，必定抢在早报出街前把所有旧案封死。咱们可没工夫在这儿怀旧。」",
+      "next": "V05_S29_C1_C3",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「急躁填不平漏掉的账。把弹头收好，我已经在算白厅天亮前第一道封口令会落在哪张桌子上。」",
+      "next": "V05_S29_C1_C4",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「那正好，您算您的，我歇会儿。」",
+      "next": "V05_S29_N016",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝把那颗散落铅弹放回桌心，指腹抵住冰凉的瓷茶杯沿，停了好一会儿没再说话。",
+      "next": "V05_S29_N017",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "暗室里只剩炭火偶尔崩裂的细响。头顶药铺的木地板静悄悄的，怀表指针正悄悄逼近凌晨一点。",
+      "next": "V05_S29_N018",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N018",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「伊芙琳那边彻底断了音讯。南岸旧印务仓多半被白厅盯死了，今夜连半张对账草稿都没送过来。」",
+      "next": "V05_S29_N019",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N019",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「如今莫兰又在空屋折了手。苏黎世三号柜空了，北仓贴了封条，外头连个跑腿收尾的人都不剩了。」",
+      "next": "V05_S29_N020",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N020",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「五年攒下来的班子，散干净了。」",
+      "next": "V05_S29_N021",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「听着确实够惨的。」",
+      "next": "V05_S29_N022",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「不过您也瞧瞧四周嘛，至少头顶还有药铺的瓦片遮着雨，炭盆里还有火气。我这不也没把您绑去苏格兰场换赏钱么。」",
+      "next": "V05_S29_N023",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N023",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「卖了我才蠢。留着活人在地下，还能替你算出迈克罗夫特不敢见光的那笔烂账。」",
+      "next": "V05_S29_N024",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N024",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（她嗓音很快又冷了回去，听不出多少怨气，倒比昨儿午后刚醒那会儿更像彻底认清了眼下的唯一活路。）",
+      "next": "V05_S29_N025",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N025",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「纸笔拿来。我不能叫你两手空空地去第欧根尼俱乐部挨宰。」",
+      "next": "V05_S29_N026",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我拉开木桌抽屉，递出半张干净草纸和一截削短的铅笔。朱迪丝铺平纸面，悬腕写下三行极工整的数字，末尾重重圈住了一个素数。",
+      "next": "V05_S29_N027",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N027",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「迈克罗夫特急着催要素数残册，想赶在早报前把波西米亚停兑和南岸货栈的损耗一笔抹平。前天你拿回来的白厅回执编号缺了两格，他手底下那群书吏一准按老复式账法急抄，抄漏了。」",
+      "next": "V05_S29_N028",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N028",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「按伯尔斯通的老规矩，逢质数位须往前倒退三位。白厅的抄本少退了这一步，硬生生把三笔见不得光的暗款并进了同一栏。」",
+      "next": "V05_S29_N029",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N029",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「户头背面盖着内阁特别拨款章。梅格，天亮赴约别把东西全交出去，留一手。」",
+      "next": "V05_S29_N030",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N030",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「噢哟，这可是专门勒白厅领口的套索呀。教授倒真舍得，把这么大一份礼直接塞我手里？」",
+      "next": "V05_S29_N031",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N031",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「不给你，难道等他明早收完残册，转头就封了这间药铺？到时候连我也得陪你移进白厅的铁栅栏里候审。」",
+      "next": "V05_S29_C2",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝主动交出了白厅素数暗账的进位破绽，并叮嘱你天亮赴约务必留一手。该怎样收下这把反制的刀：",
+      "next": "",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "记下破绽并反扣印记：把素数进位背进脑海，原稿仍留在朱迪丝手边，明早直接拿尾数试探迈克罗夫特。",
+          "next": "V05_S29_C2_A1",
+          "effects": {
+            "flags": {
+              "v05_s29_c2_memorize_cipher_trap": true
+            }
+          },
+          "conditions": []
+        },
+        {
+          "text": "双份誊抄各留半页：把真账数拆成上下两截，半页压在药铺灶砖下，半页揣进袖口带去赴约。",
+          "next": "V05_S29_C2_B1",
+          "effects": {
+            "flags": {
+              "v05_s29_c2_split_ledger_backup": true
+            }
+          },
+          "conditions": []
+        },
+        {
+          "text": "立下天亮后退路约定：许诺活着回来便续炭开锁，倘若白厅翻脸，就按这组素数搅浑伦敦金融城。",
+          "next": "V05_S29_C2_C1",
+          "effects": {
+            "flags": {
+              "v05_s29_c2_demand_dawn_vow": true
+            }
+          },
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「这几行数字我背熟了。草纸还是留给您收着吧，别叫衣兜里的炭灰给蹭花了。」",
+      "next": "V05_S29_C2_A2",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「天亮我进了第欧根尼，先只报出那笔并错了的拨款尾数。我倒要瞧瞧，那位大爷端茶的手会不会抖一下。」",
+      "next": "V05_S29_C2_A3",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「算你懂规矩。先露一点锋口就够了，聪明人自己会递出刀鞘。」",
+      "next": "V05_S29_N032",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「独一份儿全揣兜里容易翻船。咱们拆开誊抄两份，半页压在老哈罗德灶砖底下，半页我带去白厅周旋。」",
+      "next": "V05_S29_C2_B2",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「万一明早我没按时下楼开锁，您自个儿摸出那半页去跟外头做买卖，也算我不曾拖累您。」",
+      "next": "V05_S29_C2_B3",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「这法子稳妥。不过药铺灶砖底下的湿气重，外面记得再多裹一层防潮的油纸。」",
+      "next": "V05_S29_N032",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「那就这么定了。天亮要是顺利过了关，我提壶热姜茶和几块干炭下来陪您接着算账。」",
+      "next": "V05_S29_C2_C2",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「倘若白厅真不讲半点体面，那就劳烦教授按这组素数，把那几份贴着内阁暗章的缺口数全漏给泰晤士街的报馆。」",
+      "next": "V05_S29_C2_C3",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「你尽管放心去谈。只要我这双手还能写字，没人能让我们空着口袋离开伦敦。」",
+      "next": "V05_S29_N032",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N032",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我起身端起木桌上那半盏残茶倒进墙角灰桶，重新斟了半杯温水放回原处，再把那颗散落铅弹收拢进大衣内袋，指尖隔着黑羊皮按过三号瑞士铜匙的棱角。",
+      "next": "V05_S29_N033",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N033",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「一点二十五分了，我该动身了。」",
+      "next": "V05_S29_N034",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N034",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「去吧。铁门记得反锁，天亮后回来开锁。」",
+      "next": "V05_S29_N035",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S29_N035",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我取下铁钉上的黑丝绒面纱女帽重新扣稳，把暗赤铜长发全拢进帽檐底下，拉开铁门退出暗室反手落锁。门外夜雾顺着冰凉的石阶往下灌，暗道里只剩靴跟踩过湿砖的轻响。",
+      "next": "",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

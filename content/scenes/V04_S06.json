@@ -1,0 +1,1175 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "V04_S06",
+  "volume_id": "V04",
+  "title": "幕间 B｜冷茶渍与瑞士电报草稿：迈克罗夫特的开春推演",
+  "source_file": "V04_S06.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "V04_S06_N001",
+  "default_background": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+  "prev_scene": "V04_S05",
+  "next_scene": "V04_S07",
+  "historical_date": "1882-03-31 22:30-23:25",
+  "location": "Z6_第欧根尼俱乐部内室",
+  "bgm_id": "bgm_diogenes_cold_tea",
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V04_S06_01",
+      "term": "《帕丁顿计划》潜艇图纸残页",
+      "category": "核心道具",
+      "unlock_node_id": "V04_S06_N008",
+      "short_def": "海军部遗失的潜艇图纸残页（衔接4/9/14号缺页与221B既有半张），自旧排水沟油纸包中寻获，背面加盖南岸码头仓位印。",
+      "protagonist_note": "正面船体曲线缺了东半边，背面伪装的南岸仓位印却与多佛港夜班货船载重吻合。"
+    },
+    {
+      "tooltip_id": "TT_V04_S06_02",
+      "term": "伯尔斯通暗码",
+      "category": "暗线线索",
+      "unlock_node_id": "V04_S06_N009",
+      "short_def": "三行成对排布的数字抄本，表面似乡间地名代码，实为拆解后的银号编号与欧陆汇兑起算日期。",
+      "protagonist_note": "与海底电报线截获的素数序号并排核对时，缺口正好指向五月一日后的承兑日。"
+    },
+    {
+      "tooltip_id": "TT_V04_S06_03",
+      "term": "迈林根汇兑草稿",
+      "category": "时空锚点",
+      "unlock_node_id": "V04_S06_N012",
+      "short_def": "白厅于三月二十九日夜截留的欧陆电报抄件，资金经巴塞尔与苏黎世转付瑞士迈林根邮局账户，收款栏留白，仅标素数序号。",
+      "protagonist_note": "账款未曾落地之前，白厅封口只会打草惊蛇；落笔签字那一刻才是收网之时。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "V04_S06_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年三月三十一日，晚十点三十分。第欧根尼俱乐部内室的炉火压得很低，白骨瓷茶托里积着一圈早已发凉的褐色茶渍。",
+      "next": "V04_S06_N002",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我摘了礼帽靠在深褐皮扶手椅里，拇指抵着合拢的黄铜怀表。门外传来两声急促叩门，门房没敢拦我早就放过的特许客，门轴轻响，夏洛蒂带着一身帕尔迈尔大街的湿冷煤烟气进来，把深灰猎鹿帽搁在茶几沿上。我没起身，只推开了冷茶盘。",
+      "next": "V04_S06_N003",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N003",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「茶凉透了。要是俱乐部舍不得煤，下回我站门房里讲完。」",
+      "next": "V04_S06_N004",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N004",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「八点泡的，原本等内务部的报表。」",
+      "next": "V04_S06_N005",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N005",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「那报表大概也冷了。我带了两样东西，够你多看半个钟头。」",
+      "next": "V04_S06_N006",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂拉开暗绿大衣的内袋，抽出两张压平的纸片排在暗橡木茶几上。一张边缘参差，沾着机油与炭灰，正面留着海军部船体曲线与缺页编号痕迹，背面却加盖了一枚南岸码头的仓位印；旁边是撕开的横格纸条，上面抄着三行成对数字，蓝黑墨迹尚未干透。",
+      "next": "V04_S06_N007",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N007",
+      "type": "monologue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "（她食指搭在扶手木缘上，敲得比上个月急，也没带那截石楠木烟斗。看来她比嘴上说的更坐不住。）",
+      "next": "V04_S06_N008",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N008",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「海军部丢的那套潜艇图纸。背面竟压着南岸仓印，你刚从货栈过来？」",
+      "next": "V04_S06_N009",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N009",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「油纸包里翻出来的，正能接上二十二号那晚留在二二一B桌上的半张。船体曲线缺了东半边，旁边是伯尔斯通抄本，写的是银号和日子。」",
+      "next": "V04_S06_N010",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N010",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「眼力没退步。」",
+      "next": "V04_S06_N011",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我从膝侧的褐皮公文夹里抽出两张淡黄色电报草稿，连同一纸盖着红章的多佛港停泊令，压在伯尔斯通暗码右边。",
+      "next": "V04_S06_N012",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N012",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「白厅前天夜里从海底电报截下来的。巴塞尔转苏黎世，承兑邮局落在瑞士迈林根，起算日卡在五月一日后。收款栏空着，只压了两组素数序号，和南岸与巴黎截过的旧电同源。」",
+      "next": "V04_S06_N013",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N013",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「四月中旬夜班货船的吨位，正对得上这枚仓印。外务部就打算压在抽屉里发霉？」",
+      "next": "V04_S06_N014",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N014",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「承兑人落笔之前封银号，白折损三名驻外文书，还会惊动巴黎那头。放那张素数网把支票开齐，内阁才有足够的印章锁死整条航线。」",
+      "next": "V04_S06_N015",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N015",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「好一笔体面的预算。等你们落了印，泰晤士南岸早烧成灰了。」",
+      "next": "V04_S06_N016",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N016",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「帝国只看年底结余，不看单个码头少了几箱煤。顺带一提，你三月里往东区药铺跑得比二月勤。」",
+      "next": "V04_S06_N017",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N017",
+      "type": "monologue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "（她垂在茶几边的指尖停了一拍。拿图纸残页和暗码来换我的电报草稿，说明她手里还捂着没摊开的东西。）",
+      "next": "V04_S06_N018",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N018",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「少拿药铺打岔。三月二十九日多佛港那班运煤驳船延误六小时，谁签的放行条？」",
+      "next": "V04_S06_N019",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N019",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「副港务司代签的，字迹干净。港务员却在收发簿背面补记了一笔，当晚有人付足先令取走回执，戴着黑羊皮手套，袖口带点松节油味。」",
+      "next": "V04_S06_N020",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N020",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我翻开公文夹末页，把一张卷边眼线便条推到灯影底下，没碰那张潜艇图纸残页。",
+      "next": "V04_S06_N021",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N021",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「去年秋天在你门前送药的那丫头。我的人只见她在白教堂和西区边沿走动，从不留住处。你怎么算她？」",
+      "next": "V04_S06_N022",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N022",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「认钱不认人的跑腿人。克勒肯维尔的砖灰沾在靴边，药管蜡封里掺了奎宁，右手那只黑羊皮手套从不摘。夜里替谁跑单，我没眼线。」",
+      "next": "V04_S06_N023",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N023",
+      "type": "monologue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "（梅费尔私宅的访客簿我查不到，地下暗渠也没有我的岗哨。至于三月二十七日我在外间亲手递给她的「白厅项圈」，限她今晚午夜退潮前交第一份实证这桩私账，更没必要摊在夏洛蒂面前。这丫头至今没递只字片语，是在拖，还是在等潮水？）",
+      "next": "V04_S06_N024",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N024",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「两头沾手的小鬼容易养出毛病。今晚午夜退潮前若还没有实话递上来，明早我便叫人请她进内务部问话。」",
+      "next": "V04_S06_N025",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N025",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「你明早抓她，天黑前迈林根那边就会换掉整套印鉴。素数链背后那位冷血得很，断一根线，她立刻剪掉整张网的结头。」",
+      "next": "V04_S06_N026",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N026",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「怕她换印鉴，还是怕贝克街少了唯一肯跟你讨价还价的人？」",
+      "next": "V04_S06_N027",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N027",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「我只保住还在钩子边的活饵。你嫌我手长，现在就签拘票，顺便自己找人解伯尔斯通暗码。」",
+      "next": "V04_S06_N028",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "壁炉里塌下一小块灰烬。我把目光从干裂的茶渍移回那张眼线便条。",
+      "next": "V04_S06_C1",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂护着《帕丁顿计划》图纸残页，不再开口。三月二十七日我给那丫头套的「白厅项圈」，今晚午夜退潮便到期，夏洛蒂却还被蒙在鼓里。这本四月的暗账上，我得先给她定性：",
+      "next": "",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "列为暗棋筹码：暂不动人，派外围眼线盯紧她与多佛港、贝克街的往来，留作反制素数网的活饵。",
+          "next": "V04_S06_C1_A1",
+          "effects": {
+            "flags": {
+              "v04_s06_c1_list_meg_leverage": true
+            }
+          },
+          "conditions": []
+        },
+        {
+          "text": "签发低声预警：划入浮动损耗红线，限夏洛蒂在四月中旬前收回借道权限，否则白厅自行收网。",
+          "next": "V04_S06_C1_B1",
+          "effects": {
+            "flags": {
+              "v04_s06_c1_mark_meg_threat": true
+            }
+          },
+          "conditions": []
+        },
+        {
+          "text": "暂不入档：不往内阁密电写她的名字，把明面处置权押给夏洛蒂，换取伯尔斯通暗码其余半页。",
+          "next": "V04_S06_C1_C1",
+          "effects": {
+            "flags": {
+              "v04_s06_c1_keep_meg_off_ledger": true
+            }
+          },
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「既然她喜欢在两头跑，就派两个人轮班缀着。看她今晚潮落前把信送去哪个码头。」",
+      "next": "V04_S06_C1_A2",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「靴泥都洗不干净的闲人？不出三天就被她甩在菜市里。」",
+      "next": "V04_S06_C1_A3",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「白厅买得到比菜贩更不起眼的人。只要她碰多佛港的信袋，抄件会送到你桌上。」",
+      "next": "V04_S06_C1_A4",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C1_A4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我拿起铅笔，在便条角落画了个淡钩记，压回皮夹底端。",
+      "next": "V04_S06_N029",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「活饵咬断绳，先拖下水的是放饵的人。给你留到四月十五日，届时再串话，白厅照规矩清人。」",
+      "next": "V04_S06_C1_B2",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「拿日历判死期？十五天够我摸清东家，也够你惊走整窝老鼠。」",
+      "next": "V04_S06_C1_B3",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「内政部只肯等十五天。回去管好你自己的门铃。」",
+      "next": "V04_S06_C1_B4",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C1_B4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂冷哼一声，没再接话，只把猎鹿帽往自己手边挪近了半掌。",
+      "next": "V04_S06_N029",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「内阁没空多记一个跑腿人的名字。今晚我不把她写进密电，但你手里扣着的那半页伯尔斯通暗码得留个副本。」",
+      "next": "V04_S06_C1_C2",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「行。明晚前塞进后廊信箱，省得你半夜撬我抽屉。」",
+      "next": "V04_S06_C1_C3",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「撬你抽屉太费事。这页便条今晚只留在我夹层里。」",
+      "next": "V04_S06_C1_C4",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C1_C4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把眼线便条对折收好，灯芯轻跳了一下，映出她紧抿的唇角。",
+      "next": "V04_S06_N029",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "座钟滑向十一点零五分，雨丝斜敲石窗台，外厅静得只听见水壶余温散去的细响。",
+      "next": "V04_S06_N030",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N030",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「那丫头的事先搁一边。四月一到，白厅打算在伦敦收网，还是放对面兑去瑞士？」",
+      "next": "V04_S06_N031",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N031",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「多佛港一堵死，金融城明早就知道伦敦码头漏了空。让承兑人踏进迈林根，外事部倒能不惊动报纸把事情按平。」",
+      "next": "V04_S06_N032",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N032",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「按平？出了国境，苏格兰场的拘票就是废纸。你那些文书连幕后算账那人的正脸都没见过。」",
+      "next": "V04_S06_N033",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N033",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「文书只管盖印和扣电报。真要有人坐渡轮去加莱，只会拿私人护照出行。」",
+      "next": "V04_S06_N034",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N034",
+      "type": "monologue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "（我心里清楚这笔损益。夏洛蒂是手边最利、也最不肯听差遣的一把刀；若她真在欧陆折断，白厅名册里找不到第二件。）",
+      "next": "V04_S06_N035",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N035",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「收起那种打量废铁的眼神。要是又在想哪家疗养院的铁栏杆结实，趁早省了吧。」",
+      "next": "V04_S06_N036",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N036",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「疗养院每年白耗三百英镑，却产不出一份勘验报告。守住一条规矩，待在贝克街更划算。」",
+      "next": "V04_S06_N037",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N037",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「说吧，哪条？」",
+      "next": "V04_S06_N038",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N038",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「今晚第一道电令发往巴塞尔和多佛港。我不许你擅自去碰我留着听响的那根电报线。」",
+      "next": "V04_S06_C2",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "离午夜截报只剩三十八分钟，桌案上摊着瑞士迈林根汇兑草稿与多佛港停泊令。我必须定下四月开局的第一道实令：",
+      "next": "",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "放长迈林根汇兑：密令瑞士领事馆暗记承兑签名，暂不惊动欧陆银号，等对方五月亲自踏进套索。",
+          "next": "V04_S06_C2_A1",
+          "effects": {
+            "flags": {
+              "v04_s06_c2_watch_meiringen_draft": true
+            }
+          },
+          "conditions": []
+        },
+        {
+          "text": "收紧多佛港停泊令：借检疫与货损名目滞留四月中旬前后的夜班邮船，先掐断泰晤士向欧陆吐金的喉咙。",
+          "next": "V04_S06_C2_B1",
+          "effects": {
+            "flags": {
+              "v04_s06_c2_tighten_dover_berth": true
+            }
+          },
+          "conditions": []
+        },
+        {
+          "text": "有限共享白厅电报通道：把伯尔斯通暗码交由外务部密电室破译，准许夏洛蒂借帕尔迈尔后门收取回电。",
+          "next": "V04_S06_C2_C1",
+          "effects": {
+            "flags": {
+              "v04_s06_c2_share_cipher_channel": true
+            }
+          },
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「让瑞士领事馆暗记那几组素数序号和承兑笔迹，巴塞尔银号照常开门。伦敦越安静，五月迈林根伸出来的脖子越长。」",
+      "next": "V04_S06_C2_A2",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「祈祷你挑的抄写员别抄串行。漏了风声，就全白查了。」",
+      "next": "V04_S06_C2_A3",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「抄串一行就撤掉一个驻站领事，这笔账他们比你我更怕算错。」",
+      "next": "V04_S06_C2_A4",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C2_A4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把迈林根的淡黄草稿挪到最上层，用黄铜镇纸压紧了边缘。",
+      "next": "V04_S06_N039",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「今晚发函海关与多佛港务司，以霉变检疫为由，把四月十日至二十日的夜班邮船滞留六小时。」",
+      "next": "V04_S06_C2_B2",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「痛快。船卡在港里，老鼠自会在街头乱撞，提醒雷斯垂德睁大眼。」",
+      "next": "V04_S06_C2_B3",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「苏格兰场看不住整座码头，够递第一声哨响了。」",
+      "next": "V04_S06_C2_B4",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C2_B4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把红章停泊令折出一道清楚的折痕，留待楼下机要信差连夜送往港务署。",
+      "next": "V04_S06_N039",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「伯尔斯通暗码抄件送进外务部密电室，三日出底表。回电只走后门灰漆信箱，不准派贝克街的小孩敲前厅。」",
+      "next": "V04_S06_C2_C2",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「小孩不会脏你的门垫。底表抄全，别扣最后两行缩写。」",
+      "next": "V04_S06_C2_C3",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「我只扣掉会招来无谓流血的那几行，其余数字一个不差。」",
+      "next": "V04_S06_C2_C4",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_C2_C4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂挑了下眉，默许了这个交换，终于停下敲击扶手的手指。",
+      "next": "V04_S06_N039",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N039",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "拇指轻按，黄铜怀表盖脆响弹开。表盘指针指向十一点二十二分。",
+      "next": "V04_S06_N040",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N040",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「时间到了。再过三十八分钟就是四月一日，想赶上夜班马车，现在就收东西。」",
+      "next": "V04_S06_N041",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N041",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂利落地收起潜艇图纸残页与伯尔斯通暗码原纸，唯独把一张没签名的边角临摹留在茶几上。她扣紧深灰猎鹿帽，拉高暗绿大衣领口。",
+      "next": "V04_S06_N042",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N042",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「别全押在一个抄写员的笔迹上。走了，记得叫人把茶倒了。」",
+      "next": "V04_S06_N043",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S06_N043",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门轴轻合，脚步声融进帕尔迈尔大街的雨里。我没起身，按合怀表放进马甲口袋，将多佛港停泊令与瑞士迈林根电报草稿一并理齐，紧挨着骨瓷茶托里那圈干透的冷茶渍。",
+      "next": "",
+      "background": "BG_DIOGENES_OUTER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/BG_DIOGENES_CORRIDOR_NIGHT_V1.jpg",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

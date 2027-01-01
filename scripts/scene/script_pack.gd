@@ -2,7 +2,7 @@ class_name ScriptPack
 extends RefCounted
 ## Loads fog-holmes-normalized-1 scene files and the import lookup tables.
 
-const BG_L01 := "res://assets/backgrounds/BG_baker_street_fog_night.jpg"
+const BG_L01 := "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg"
 const RESOLVE_PATH := "res://content/resolve.json"
 
 var id := ""
@@ -12,6 +12,8 @@ var placeholder := false
 var start_id := ""
 var next_scene := ""
 var volume_id := ""
+var bgm_id := ""
+var location := ""
 var nodes: Dictionary = {}
 var backgrounds: Dictionary = {}
 var sprites: Dictionary = {}
@@ -73,7 +75,12 @@ func _load_normalized(data: Dictionary) -> void:
 	placeholder = false
 	start_id = str(data.get("entry", ""))
 	next_scene = _text_or_empty(data.get("next_scene", ""))
-	backgrounds = {"title": BG_L01, "stage": BG_L01}
+	bgm_id = _text_or_empty(data.get("bgm_id", ""))
+	location = _text_or_empty(data.get("location", ""))
+	var default_bg := _text_or_empty(data.get("default_background", ""))
+	if default_bg == "":
+		default_bg = BG_L01
+	backgrounds = {"title": default_bg, "stage": default_bg}
 	var bg_table: Dictionary = _resolve.get("backgrounds", {})
 	for key in bg_table.keys():
 		backgrounds[str(key)] = str(bg_table[key])

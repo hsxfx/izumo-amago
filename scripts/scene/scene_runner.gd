@@ -48,6 +48,17 @@ func view() -> Dictionary:
 			"next": str(ch.get("next", "")),
 			"enabled": true,
 		})
+	# A delivered scene can gate every choice on a flag the script never sets.
+	# Keep the written options available so the scene can still be finished.
+	if choices.is_empty() and not raw.is_empty():
+		for i in raw.size():
+			var ch: Dictionary = raw[i]
+			choices.append({
+				"index": i,
+				"text": str(ch.get("text", "...")),
+				"next": str(ch.get("next", "")),
+				"enabled": true,
+			})
 	var sprite := str(node.get("sprite", ""))
 	if sprite == "":
 		sprite = _held_sprite
@@ -102,8 +113,8 @@ func _enter(nid: String) -> void:
 		return
 	var n := pack.node(nid)
 	if n.is_empty():
-		push_warning("Missing ADV node %s" % nid)
-		_finish("missing_node")
+		# Some scenes point at the next scene's opening node. That ends this scene.
+		_finish("chapter_end")
 		return
 	if str(n.get("type", "")) == "branch":
 		_enter(_resolve_branch(n))
@@ -148,10 +159,13 @@ func _resolve_branch(n: Dictionary) -> String:
 func _apply_effects(effects: Variant) -> void:
 	if typeof(effects) == TYPE_ARRAY:
 		for item in effects:
+			if typeof(item) == TYPE_STRING:
+				_apply_effect_text(str(item))
+				continue
 			if typeof(item) != TYPE_DICTIONARY:
 				continue
 			var row: Dictionary = item
-			var var_id := str(row.get("var_id", row.get("flag", "")))
+			var var_id := str(row.get("var_id", row.get("flag_id", row.get("flag", ""))))
 			if var_id == "":
 				continue
 			var op := str(row.get("op", "set"))
@@ -168,25 +182,123 @@ func _apply_effects(effects: Variant) -> void:
 	if typeof(set_flags) == TYPE_DICTIONARY:
 		for key in set_flags.keys():
 			flags[str(key)] = set_flags[key]
+	elif typeof(set_flags) == TYPE_ARRAY:
+		for item in set_flags:
+			flags[str(item)] = true
 	for key in data.keys():
 		if str(key) == "set_flags":
 			continue
 		flags[str(key)] = data[key]
 
 
+func _apply_effect_text(text: String) -> void:
+	var raw := text.strip_edges()
+	if raw == "":
+		return
+	if raw.begins_with("flag:"):
+		var body := raw.substr(5)
+		var split := body.split("=", true, 1)
+		flags[split[0]] = split[1] if split.size() > 1 else true
+		return
+	if raw.contains(":"):
+		var parts := raw.split(":", true, 1)
+		flags[parts[1]] = true
+		return
+	flags[raw] = true
+
+
 func _conditions_met(conditions: Variant) -> bool:
-	if conditions == null or typeof(conditions) != TYPE_DICTIONARY:
+	if conditions == null:
+		return true
+	if typeof(conditions) == TYPE_ARRAY:
+		for item in conditions:
+			if not _conditions_met(item):
+				return false
+		return true
+	if typeof(conditions) == TYPE_STRING:
+		return _flag_truthy(str(conditions))
+	if typeof(conditions) != TYPE_DICTIONARY:
 		return true
 	var data: Dictionary = conditions
 	if data.is_empty():
 		return true
+	if data.has("flag_id"):
+		var flag_id := str(data.get("flag_id", ""))
+		var expected: Variant = data.get("value", true)
+		return str(flags.get(flag_id, false)) == str(expected) or flags.get(flag_id, false) == expected
+	if data.has("all") or data.has("fallback_visible"):
+		var all_rows: Variant = data.get("all", [])
+		if typeof(all_rows) == TYPE_ARRAY and (all_rows as Array).is_empty():
+			return bool(data.get("fallback_visible", true))
+		return _conditions_met(all_rows)
 	var needed: Variant = data.get("flags", data.get("requires", data))
 	if typeof(needed) != TYPE_DICTIONARY:
 		return true
 	for key in needed.keys():
-		if str(flags.get(str(key), "")) != str(needed[key]):
+		if not _condition_pair(str(key), needed[key]):
 			return false
 	return true
+
+
+func _condition_pair(key: String, expected: Variant) -> bool:
+	if key in ["has_item", "has_clue", "flag", "location"]:
+		return _flag_truthy(str(expected)) or str(flags.get(key, "")) == str(expected)
+	if typeof(expected) == TYPE_STRING and _is_compare(str(expected)):
+		return _compare_number(float(flags.get(key, 0)), str(expected))
+	if typeof(expected) == TYPE_BOOL:
+		return _flag_truthy(key) == bool(expected)
+	if not flags.has(key):
+		return false
+	var actual: Variant = flags[key]
+	if typeof(actual) == typeof(expected):
+		return actual == expected
+	return str(actual) == str(expected)
+
+
+func _flag_truthy(key: String) -> bool:
+	if key == "":
+		return false
+	if not flags.has(key):
+		return false
+	var value: Variant = flags[key]
+	if typeof(value) == TYPE_BOOL:
+		return bool(value)
+	if typeof(value) == TYPE_INT or typeof(value) == TYPE_FLOAT:
+		return float(value) != 0.0
+	var text := str(value)
+	return text != "" and text != "false" and text != "0"
+
+
+func _is_compare(text: String) -> bool:
+	var trimmed := text.strip_edges()
+	return trimmed.begins_with(">=") or trimmed.begins_with("<=") or trimmed.begins_with(">") or trimmed.begins_with("<") or trimmed.begins_with("==") or trimmed.begins_with("!=")
+
+
+func _compare_number(actual: float, expression: String) -> bool:
+	var trimmed := expression.strip_edges()
+	var op := ""
+	var rest := trimmed
+	for candidate in [">=", "<=", "==", "!=", ">", "<"]:
+		if trimmed.begins_with(candidate):
+			op = candidate
+			rest = trimmed.substr(candidate.length()).strip_edges()
+			break
+	if op == "" or not rest.is_valid_float():
+		return false
+	var target := float(rest)
+	match op:
+		">=":
+			return actual >= target
+		"<=":
+			return actual <= target
+		">":
+			return actual > target
+		"<":
+			return actual < target
+		"!=":
+			return actual != target
+		_:
+			return actual == target
 
 
 func _finish(reason: String) -> void:

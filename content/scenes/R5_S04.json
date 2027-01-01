@@ -1,0 +1,1149 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "R5_S04",
+  "volume_id": "R5",
+  "title": "文具火漆铺的旧印模与后巷门缝的暗号回信",
+  "source_file": "R5_S04.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "R5_S04_N001",
+  "default_background": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+  "prev_scene": "R5_S03",
+  "next_scene": "R5_S05",
+  "historical_date": "1882-05-10 10:30-11:30",
+  "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+  "bgm_id": "bgm_wax_seal_and_alley_scout",
+  "tooltips": [
+    {
+      "tooltip_id": "TT_R5_S04_01",
+      "glossary_id": "GL_R5_C17_WAX_DIE",
+      "term": "旧铜印模",
+      "category": "关键物证",
+      "unlock_node_id": "R5_S04_C1",
+      "short_def": "苏格兰场东侧文具火漆铺供货的旧铜印模，今晨被白厅文书官借走核验。",
+      "protagonist_note": "内务部连旧印模都提前握在手里，午后三点双签绝不是走个过场。"
+    },
+    {
+      "tooltip_id": "TT_R5_S04_02",
+      "glossary_id": "GL_R5_INK_BOTTLE_SIGNAL",
+      "term": "窗台旧蓝墨水瓶暗号",
+      "category": "接头暗号",
+      "unlock_node_id": "R5_S04_N032",
+      "short_def": "克拉拉在加密回信末尾与梅格约定的实时信号：午后一点半至两点十分的实操窗口内，若证物库东侧通风小窗台放着旧蓝墨水瓶，即代表格雷格森已被暂时绊住，可安全动手。",
+      "protagonist_note": "四十分钟足够调换外层麻绳火漆封，只要那只瓶子摆在窗台上。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "R5_S04_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年五月十日，星期三上午十点半。苏格兰场东侧那条铺着旧花岗岩方砖的窄街刚散开一层浓雾，檐下的铁皮招牌在冷风里吱呀晃动。我拎紧了藤篮，踩着湿滑的石板停在文具火漆铺门口。",
+      "next": "R5_S04_N002",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "橱窗后摆满了一排排深红与暗褐的火漆棒、成捆粗麻绳、铜柄印章和泛黄的牛皮纸封套。店门半掩着，门边挂了一只铜铃。我压低了黑丝绒面纱女帽的檐边，确认街角没有巡警，这才推门进去。",
+      "next": "R5_S04_N003",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N003",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「早啊，老东家。外头潮得很，您这屋里倒满是松香和火漆的味道，闻着暖和多了。」",
+      "next": "R5_S04_N004",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N004",
+      "type": "dialogue",
+      "speaker": "char_stationer_old",
+      "speaker_name": "文具火漆铺老东家",
+      "text": "「要买墨水还是封信的纸？柜台左边自己挑，小姑娘，别乱碰里头那排铜模。」",
+      "next": "R5_S04_N005",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N005",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "（老头子戴着深呢鸭舌帽，围裙上沾满了暗红的蜡屑，眼睛却一直往柜台底下那本蓝皮供货簿上瞟，又急着拦我别碰那排铜模。莫非今早有人先来过，动过那排印模？）",
+      "next": "R5_S04_N006",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N006",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「我不乱碰。只是替白教堂的药铺来补两捆扎药包的细绳，顺便打听一句：今早贵铺是不是给苏格兰场那边送过旧货？」",
+      "next": "R5_S04_N007",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N007",
+      "type": "dialogue",
+      "speaker": "char_stationer_old",
+      "speaker_name": "文具火漆铺老东家",
+      "text": "「送货是天天有的，哪一笔都记在公账上。你是打哪家药铺跑腿的，怎么张口就问警署的供货？」",
+      "next": "R5_S04_N008",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「老哈罗德药铺。上回给警署送止咳散，里头的管事嫌我们扎纸包的绳子太软，说要换贵铺供的那批双股麻绳和暗红火漆。」",
+      "next": "R5_S04_N009",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N009",
+      "type": "dialogue",
+      "speaker": "char_stationer_old",
+      "speaker_name": "文具火漆铺老东家",
+      "text": "「哦，那批加粗的麻绳倒是有。至于火漆……今早刚走了一位穿深灰大衣、戴灰皮手套的先生，把同批次的备货提走了一大半，连旧铜印模子都顺带借去核验了。」",
+      "next": "R5_S04_N010",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N010",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "（深灰大衣、灰皮手套，正是刚才堵在苏格兰场侧巷口盘问我的那位白厅内务部文书官。他连旧铜印模都提前取走了，午后三点格雷格森警长双签复核，只怕真要逐纹比对压缝的印子了。）",
+      "next": "R5_S04_N011",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「呀，那位先生的架子倒不小，连旧铜模都要借走？他有没有说什么时候送还，或者往哪个方向去了？」",
+      "next": "R5_S04_N012",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N012",
+      "type": "dialogue",
+      "speaker": "char_stationer_old",
+      "speaker_name": "文具火漆铺老东家",
+      "text": "「打听这么多做什么！客人的去向我可不敢乱嚼舌根，万一招来了白厅查账，我这小铺子还要不要开门了？」",
+      "next": "R5_S04_N013",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老东家合上了柜台上的蓝皮簿子，手掌压住封皮，戒备地盯着我戴了黑羊皮长手套的右手。门外街角传来双轮马车的铁轮滚过湿砖的闷响，时间已经逼近十点四十了。",
+      "next": "R5_S04_N014",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N014",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "（不能空手出去。我得赶在十一点半前回到白教堂的老药铺后巷取克拉拉那封回信，可眼下必须先从这老头子的嘴里抠出旧火漆印模和白厅文书官那点底细。）",
+      "next": "R5_S04_C1",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "文具火漆铺的老东家捂紧了蓝皮供货簿，不肯透露同批旧火漆印模与白厅文书官的去向。我必须在几分钟内套出实话。",
+      "next": "",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "花两先令买下同批暗红火漆与双股麻绳，顺口套取钟点。",
+          "next": "R5_S04_C1_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s04_c1_buy_wax_and_probe",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "压低嗓门搬出警署文书科退换货规矩，诈他摊开供货簿。",
+          "next": "R5_S04_C1_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s04_c1_cite_yard_order",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "献出藤篮里的甘草润喉散与薄荷润喉片作人情，换句私房透风。",
+          "next": "R5_S04_C1_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s04_c1_trade_cough_powder",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我从衣袋里摸出两枚亮闪闪的先令硬币，当的一声搁在了木柜台正中，指尖轻点橱窗角落的那盒暗红火漆棒。",
+      "next": "R5_S04_C1_A2",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「老东家敞亮些，生意归生意。这两先令我买三条同批的暗红火漆，再加一捆双股的防拆麻绳。您把账算清了，顺口告诉我那位灰大衣先生几时来的、往哪边走的，不算破规矩吧？」",
+      "next": "R5_S04_C1_A3",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_stationer_old",
+      "speaker_name": "文具火漆铺老东家",
+      "text": "「……钱货两清，倒是痛快。他今早九点半刚到，提走了那枚缺了个小口子的旧铜印模，还拿走了三卷防拆的粗绳。出门叫了辆双轮马车，车夫吆喝着说去白厅南门。」",
+      "next": "R5_S04_C1_A4",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「缺了个小口子？老东家的记性真好。那这几条火漆麻烦包紧实些，别沾了湿气。」",
+      "next": "R5_S04_C1_A5",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C1_A5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "（白白耗掉了两先令私房钱，藤篮里又多了股刺鼻的新火漆味，待会儿凑近老药铺得留神别让人闻出来了。不过这趟花得值，九点半取走缺口旧铜模，赶去白厅南门，摆明早备好了套子等午后三点。）",
+      "next": "R5_S04_N015",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「老东家，别怪我没提醒您。苏格兰场的文书科向来按批次编号记退换货，您手里那本供货簿要是少了跨页签字，午后双签复核真追问起来，白厅那位先生可不会替您兜底。」",
+      "next": "R5_S04_C1_B2",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_stationer_old",
+      "speaker_name": "文具火漆铺老东家",
+      "text": "「你……你一个小丫头怎么懂跨页签字？你到底是替哪位警长跑腿的？」",
+      "next": "R5_S04_C1_B3",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哪位警长您就甭问了，我只核一眼上午那一栏。要真是记岔了批次，省得午后人家拿您当了替罪羊。」",
+      "next": "R5_S04_C1_B4",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C1_B4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老东家咽了口唾沫，勉强掀起了蓝皮簿子的一角，手指抖着压住上半页。我隔着黑面纱飞快扫过那行红铅笔批注：上午九时二十五分，内务部来员领走了丙七旧模及双层红蜡。",
+      "next": "R5_S04_C1_B5",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「多谢配合了。今日戴面纱的女客来过，老东家心里清楚就好，免得多嘴招了祸。」",
+      "next": "R5_S04_C1_B6",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C1_B6",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "（老头子脸色发白，眼神一直往我的帽檐和手套上扫。这一诈倒把丙七旧模与双层红蜡看真切了，可他也定然记牢了我的装束，要是午后有人来盘查，风声怕是要漏到我的头上了。）",
+      "next": "R5_S04_N015",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老东家刚开口说完「白厅查账」，嗓子眼却突然发紧，捂着嘴闷咳了两声。我眼尖，立刻从藤篮最上层摸出了两包折得齐整的甘草润喉散与薄荷润喉片，顺手推过柜台。",
+      "next": "R5_S04_C1_C2",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哎呀，松香灰呛肺了吧？这两包是白教堂新配的甘草润喉散和薄荷润喉片，本该送交主顾的，我自己倒贴给您泡茶压咳。咱东区人不搞白厅那套冷脸，您就私下透我半句吧？」",
+      "next": "R5_S04_C1_C3",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_stationer_old",
+      "speaker_name": "文具火漆铺老东家",
+      "text": "「咳……这包药倒是实在，比白厅那些吝啬鬼有人情味多了。小姑娘，听我一句劝：他们今早借走的那枚旧铜模，右边第二道齿有旧裂，压出来的蜡印会略偏一线。」",
+      "next": "R5_S04_C1_C4",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「难怪……还有别的记号吗？」",
+      "next": "R5_S04_C1_C5",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C1_C5",
+      "type": "dialogue",
+      "speaker": "char_stationer_old",
+      "speaker_name": "文具火漆铺老东家",
+      "text": "「那先生临走前冷着脸嘱咐过，午后两点前，谁问起也别提白教堂的药铺。我看这事邪乎得很，你赶紧收起藤篮回家，别往里头凑了！」",
+      "next": "R5_S04_C1_C6",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C1_C6",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "（折进去了两包药粉，回药铺怕是要挨老哈罗德一顿念叨了。可老东家这句实话太要紧，对方竟连白教堂药铺都提前打过招呼，看来门缝那边八成已经有人盯上了！）",
+      "next": "R5_S04_N015",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N015",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "上午十点五十五分，我走出了文具火漆铺，借着煤车与行人的掩护快步绕过两道横街，搭乘一趟便道马车赶回东区。等我钻进白教堂老哈罗德药铺的后巷外围时，远方的教堂钟声刚敲过十一点十五分。",
+      "next": "R5_S04_N016",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "后巷的墙皮湿漉漉长满了青苔，拐角堆着破木箱与空煤桶。我放缓脚步，隔着半堵矮墙往老药铺那扇漆面剥落的后木门望去：门缝最底下，果真露出了一角叠得极其规整的厚灰信纸。",
+      "next": "R5_S04_N017",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N017",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "（折角朝左、内扣双折，是克拉拉说的老暗号！她真的在十一点半前把回信塞进来了。）",
+      "next": "R5_S04_N018",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "可我还没迈步，余光便瞥见巷口那盏熄灭的煤气灯柱旁靠着一个人影。那人戴着硬圆顶礼帽，穿了件深褐粗呢外套，嘴里叼着只没点火的石楠木烟斗，一双灰眼睛正冷不丁地往药铺后门方向扫。",
+      "next": "R5_S04_N019",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N019",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "（靴底干净、站姿笔挺，绝不是白教堂巷子里的醉汉或苦力。苏格兰场的便衣外勤！他故意守在门缝外围试探动静，就等着看谁来取信了。）",
+      "next": "R5_S04_N020",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N020",
+      "type": "dialogue",
+      "speaker": "char_yard_scout",
+      "speaker_name": "苏格兰场外勤探员",
+      "text": "「这位小姑娘，前头是死胡同，还散发着股烂草药的味道，你站在这墙根底下瞧什么呢？」",
+      "next": "R5_S04_N021",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「先生吓了我一跳。我给后门的灶房送药包呀，见您站在这儿像等人，怕挡了道才停了停脚。」",
+      "next": "R5_S04_N022",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N022",
+      "type": "dialogue",
+      "speaker": "char_yard_scout",
+      "speaker_name": "苏格兰场外勤探员",
+      "text": "「送药？大白天的药铺前门大开着，偏偏绕来潮湿的后巷送药？把你篮子里的东西拎过来我瞧瞧。」",
+      "next": "R5_S04_N023",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N023",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「前门都是体面的主顾，我这一身泥水味哪好意思往正堂挤呀？再说我篮子里就几捆甘草、几只空瓶，没您想的洋货私烟。」",
+      "next": "R5_S04_N024",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N024",
+      "type": "dialogue",
+      "speaker": "char_yard_scout",
+      "speaker_name": "苏格兰场外勤探员",
+      "text": "「少贫嘴了。上头交代过，今天上午凡摸近这扇后门的女客，都得多问两句。你要是真没鬼，就把篮子放下，自己从巷口退回去。」",
+      "next": "R5_S04_N025",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N025",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "（退回去？信就在门缝里露出了一小截，再过一刻钟就到十一点半了，要是被这便衣先一步低头看见，或者等换班的人来搜查，克拉拉冒死送出的消息全得泡汤。得当机立断把信弄到手！）",
+      "next": "R5_S04_C2",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "苏格兰场的便衣探员守在老药铺后巷口紧盯动静，克拉拉塞进门缝里的暗号回信近在咫尺。我必须立刻取信脱身。",
+      "next": "",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "佯装绊倒打翻藤篮的空瓶与药包，趁探员分神顺脚勾出信笺。",
+          "next": "R5_S04_C2_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s04_c2_drop_basket_distract",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "大摇大摆上前拍门讨账，借泼辣嘴皮子逼退他半步扫走回信。",
+          "next": "R5_S04_C2_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s04_c2_play_errand_girl_banter",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "假装退走绕进对面的煤棚暗门，隔排水槽铁栅悄悄伸手钩信。",
+          "next": "R5_S04_C2_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s04_c2_use_drain_cover_loop",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我脚下假意踩滑了湿青苔，惊叫一声踉跄着扑向门边。藤篮倾斜，一只玻璃药瓶啪地砸在青砖上碎成了几片，半包薄荷碎末泼得到处都是，顺势遮住了门缝底那角灰信纸。",
+      "next": "R5_S04_C2_A2",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哎哟！我的药瓶！这破巷子长满了青苔也不垫点煤渣，摔坏了东家又要扣我的工钱啦！」",
+      "next": "R5_S04_C2_A3",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_yard_scout",
+      "speaker_name": "苏格兰场外勤探员",
+      "text": "「别嚎了！大惊小怪的招什么巡警！快把玻璃渣扫开，别扎着人了。」",
+      "next": "R5_S04_C2_A4",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C2_A4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "探员蹙眉弯腰去挡一只滚向墙脚的完好小瓶。他的深褐外套翻起一角，我眼尖瞥见他内袋里露出半截红边手令，隐约盖着格雷格森警长的草签。我趁这空档低头拾灰布，黑羊皮的指尖一勾，顺手把门缝那封灰信纸卷进了袖口。",
+      "next": "R5_S04_C2_A5",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C2_A5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「捡好了捡好了，不劳先生费心了。这就回前街找掌柜交代！」",
+      "next": "R5_S04_C2_A6",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C2_A6",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "（碎了一只常用的药瓶还洒了半包薄荷，这下动静大得连巷口卖煤的都探头了，那探员一定记牢了我的面纱与嗓音。不过信已经入手，还确认了他是直接拿格雷格森的手令来蹲守的。）",
+      "next": "R5_S04_N026",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「退回去？您给发工钱啊？老哈罗德欠我昨天跑腿的两便士呢，不敲这扇后门讨现钱，我中午拿什么买面包去？」",
+      "next": "R5_S04_C2_B2",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C2_B2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我拎紧藤篮大摇大摆越过了矮墙，装作气鼓鼓要拍门板，靴尖却故意擦着探员的皮靴前缘扫过去，逼得他本能往后撤了半步。",
+      "next": "R5_S04_C2_B3",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_yard_scout",
+      "speaker_name": "苏格兰场外勤探员",
+      "text": "「喂！别乱敲了！格雷格森警长有话在先，只盯往门缝塞纸条的女人，不准惊动药铺正门的掌柜！」",
+      "next": "R5_S04_C2_B4",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「噢，原来您专门守纸条呀？那跟我讨两便士有什么干系。诺，门缝底下没纸条，倒掉着根干草梗，要不您自己蹲下看个清楚？」",
+      "next": "R5_S04_C2_B5",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C2_B5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "说话间我假意俯身系鞋带，黑手套顺势捏住门缝那角厚灰信纸往掌心一缩，连着裙摆的遮掩藏进了袖筒。起身时我冲他咧嘴做了个欠揍的鬼脸，拎着篮子往外退。",
+      "next": "R5_S04_C2_B6",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C2_B6",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "（嘴皮子讨了便宜，还套出了他奉的是格雷格森的口谕、压根不知暗号主人长什么样。只是我这么明晃晃在老药铺后门露过脸，今后想再扮陌生的路人可就没那么容易了。）",
+      "next": "R5_S04_N026",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「行，先生您说了算，我不讨这霉头了。这就退回去走前门，省得碍了您的眼。」",
+      "next": "R5_S04_C2_C2",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C2_C2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我温顺退到巷口转角，确认探员转回视线去点烟斗了，立刻闪身钻进对面堆煤棚虚掩着的矮木门。里面潮湿漆黑，满地是煤灰，我贴墙猫腰摸到挨着后门排水槽的锈铁栅后头。",
+      "next": "R5_S04_C2_C3",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C2_C3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "外头忽传来急促的碎步声，是一名帽檐压低的传信童跑进巷口跟探员交接话头。我趁两人背身低语的空档，从铁栅缝隙里斜探出黑羊皮手套，指尖险险擦过锈铁边沿，硬生生把门缝底那封灰信纸钩了出来。",
+      "next": "R5_S04_C2_C4",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_yard_scout",
+      "speaker_name": "苏格兰场外勤探员",
+      "text": "「……记住，两点四十五分证物库换岗，到时前头要是没动静，咱俩一并撤回去复命了。」",
+      "next": "R5_S04_C2_C5",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_C2_C5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "（手套掌心沾满了黑煤灰和铁锈，右腕边缘险些被铁栅倒刺划开，整整耽误了八分钟，钟点已逼近十一点二十六。好在信毫发无损，还意外听清两点四十五分证物库换岗，这帮人盯梢倒挺准时的。）",
+      "next": "R5_S04_N026",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "上午十一点二十八分，我甩开了后巷外围，拐进白教堂货仓旁无人经过的背风石廊。黑丝绒面纱女帽与黑羊皮长手套依然严实穿戴，我背靠潮冷石墙，从袖口小心抽出了那封厚灰信纸。",
+      "next": "R5_S04_N027",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "信纸没用封蜡，只在右下角用极细的铅笔点了一枚小十字，正是我和克拉拉定下的「急件无假」暗号。展开后里面只有寥寥两行端正却急促的小楷，字迹清瘦利落，没有半点涂改。",
+      "next": "R5_S04_N028",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N028",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「梅格亲启：旧铜模右齿已缺，确是白厅文书官今早提走。老工匠午休于十二点四十，证物库东侧的通风小窗铁闩已松。一点半至两点十分之间，可借换送茶水之机调换外层的麻绳火漆封或补加双封。」",
+      "next": "R5_S04_N029",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N029",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "（一点半到两点十分。只有短短四十分钟！她连证物库东侧通风小窗铁闩松动都摸清了，还特意挑在午后三点双签复核之前，留出这截没人盯死的空档。）",
+      "next": "R5_S04_N030",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N030",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「……这丫头，真比我想的还要稳当。」",
+      "next": "R5_S04_N031",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我翻到信纸的背面，发现角落还有一行更轻的铅笔附注，笔尖显然有些发颤，却写得极其决绝。",
+      "next": "R5_S04_N032",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N032",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「别担心我父亲那里，两点前我自会想法子绊住格雷格森警长，替你守好廊口。记住，千万别硬闯正门。若见窗台放着旧蓝墨水瓶，便是稳妥的暗号。」",
+      "next": "R5_S04_N033",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N033",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "（窗台的旧蓝墨水瓶。从前那个缩在档案架后怕父亲责骂的大小姐，如今居然肯亲自替我挡在格雷格森前面。既然她已经把退路和窗口铺得这么准，这四十分钟绝不能出差错了。）",
+      "next": "R5_S04_N034",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N034",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我将那封灰信纸折成寸宽细条，稳稳塞进了贴身裙袋的暗夹里，顺手抚平了黑丝绒面纱下缘。远方圣保罗大教堂方向隐隐传出了十一点半的沉重钟声。",
+      "next": "R5_S04_N035",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S04_N035",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我拎起藤篮走出石廊，朝苏格兰场方向迈进了渐散的白雾之中。",
+      "next": "",
+      "background": "BG_STATIONERY_SHOP_AND_BACK_ALLEY_MORNING_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场东侧文具火漆铺外街至白教堂老哈罗德药铺后巷门缝接头点",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

@@ -1,0 +1,863 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "V01_S26",
+  "volume_id": "V01",
+  "title": "《血字的研究》结案前夜：琼·华生的退伍军医手记",
+  "source_file": "V01_S26.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "V01_S26_N001",
+  "default_background": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+  "prev_scene": "V01_S25",
+  "next_scene": "V02_S01",
+  "historical_date": "1881年11月25日（星期五）22:30–23:20",
+  "location": "贝克街221B二楼起居室（室内）",
+  "bgm_id": "",
+  "tooltips": [
+    {
+      "glossary_id": "GLOSS_V01_26_01",
+      "term": "定制药管奎宁反应",
+      "unlock_node_id": "V01_S26_N006",
+      "status": "unlocked",
+      "protagonist_note": "我趁夏洛蒂睡沉时拿残液做过基础试剂核验，里面混着微苦沉淀，绝不是单纯的生物碱酊剂。梅格·凯恩右腕那道酸蚀旧疤总让我放心不下。",
+      "category": "clue"
+    },
+    {
+      "glossary_id": "GLOSS_V01_26_02",
+      "term": "阿富汗未封口旧信",
+      "unlock_node_id": "V01_S26_N002",
+      "status": "unlocked",
+      "protagonist_note": "信纸折痕已经发毛，写给坎大哈旧营老友的话删了三遍还是没能寄出去。只要一想到伦敦的湿冷雾夜，左肩那块旧弹片伤就会跟着发酸。",
+      "category": "document"
+    },
+    {
+      "glossary_id": "GLOSS_V01_26_03",
+      "term": "砖拱巷焦布片疑点",
+      "unlock_node_id": "V01_S26_N015",
+      "status": "unlocked",
+      "protagonist_note": "夹在巡警遇害抄本背页的那点焦布和血污警徽记录，连苏格兰场都压着没往报馆透半个字。公开稿里到底该留几分，我不敢替夏洛蒂乱赌。",
+      "category": "clue"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "V01_S26_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "11月25日夜里十点半，贝克街的黄雾厚厚压住窗棂，壁炉余烬偶尔爆出一声轻响，二楼起居室的煤气灯罩透出温沉暖光。",
+      "next": "V01_S26_N002",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V01_S26_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把钢笔规整放回吸墨纸旁，右手隔着薄毛呢袖口按住左肩锁骨下发酸的旧伤。书案左侧压着夏洛蒂近两周的脉象沉缓记录，右侧压着那封始终没封口的阿富汗旧信。",
+      "next": "V01_S26_N003",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "里间的琴声刚停，夏洛蒂提着小提琴匣走出来，黑发松散垂在肩侧。她把琴匣搁上边柜，顺手将沙发扶手上的深灰猎鹿帽拉近半尺，在炉火对面坐下。",
+      "next": "V01_S26_N004",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N004",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "琼，你的钢笔在稿纸上停了快一刻钟。要是连结案序言都让你皱成这样，那家杂志社的编辑明天怕是要退稿了。",
+      "next": "V01_S26_N005",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N005",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "编辑退不退稿不要紧。你先看看这张纸，夏洛蒂。过去十四天，你凌晨两点以后的脉搏慢得像刚失过血，白天又靠浓茶和烟斗硬撑着不肯合眼。",
+      "next": "V01_S26_N006",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N006",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "我昨天趁你出门，用剩下来的半管底液做过基础试剂核验。里面除了大烟生物碱，还沉出了一层带苦味的奎宁反应。老哈罗德绝不会好心往私货里掺退热药。",
+      "next": "V01_S26_N007",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N007",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你偷翻了我的药管匣子？看来军医的职业病比我想的还难戒。那点奎宁沉淀我前天就闻出来了，剂量压得很低，死不了人。",
+      "next": "V01_S26_N008",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N008",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "死不了人就能随便往血管里送吗？你知道上回那位红发姑娘来南岸诊所时，我替她看腕伤，右手腕那片酸蚀疤还没长结实，拿药箱都偷偷避着劲。",
+      "next": "V01_S26_N009",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N009",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "她一个东区跑腿的小姑娘，沾着这种说不清来路的药渣，又频频往二百二十一号送管子。夏洛蒂，咱们得把梅格·凯恩挡在门外，彻底断了这批药。",
+      "next": "V01_S26_N010",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N010",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "挡在门外容易。可你有没有想过，老哈罗德封蜡粗糙得像拿拇指糊上去的，凯恩小姐亲手封的那第三支管子却匀称干净。她不是只会替黑市跑腿的傻丫头。",
+      "next": "V01_S26_N011",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N011",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "正因她不傻，我才更担心她别有用心。那天雨夜在诊所里她替我递热茶，手脚利落得叫人挑不出毛病，可眼睛一直在往桌角抄单上扫。",
+      "next": "V01_S26_N012",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N012",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "琼，别用救护站那套规矩替我划禁区。迈克罗夫特派了多少眼睛蹲在街对面我都不理会，你如今倒想把唯一主动送上门的线索往雾里赶？",
+      "next": "V01_S26_C1",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂的食指在椅背扶手上轻轻敲了两下，节奏快了些。我把黑皮药箱拉近膝前，决定先就这批含奎宁反应的药管表态：",
+      "next": "",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "把剩下的药管全数锁进黑皮药箱，要求夏洛蒂今夜当面保证不再碰凯恩小姐的货。",
+          "next": "V01_S26_C1_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s26_lock_quinine_vials",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "留半支残液准备明早送南岸诊所复核，只要求她把红发姑娘拦在二百二十一号门廊外。",
+          "next": "V01_S26_C1_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s26_keep_sample_for_clinic",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "提议明天一早连同老哈罗德的黑药铺一起向雷斯垂德警长报备，别再独自兜着风险。",
+          "next": "V01_S26_C1_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s26_warn_police_about_harold",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V01_S26_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "我不管她封蜡手艺有多巧。剩下的两支药管今晚先锁进我的药箱，钥匙归我管。你哪怕为了查案，也不能再拿自己的心跳去试东区的野药。",
+      "next": "V01_S26_C1_A2",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "行，你赢了，上尉。药管你拿去锁好。不过先说清楚，下次她在楼下按门铃，我还是会开门听她说两句。",
+      "next": "V01_S26_C1_A3",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "听她说两句可以，但茶水我来倒，人不能单独留在你阁楼化验室里。",
+      "next": "V01_S26_N013",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "我不拦你查线头，可药理上的账得算清。我留半支残液带回南岸诊所再核一次奎宁配比，往后她要递话就隔着门廊，别再往二楼起居室放。",
+      "next": "V01_S26_C1_B2",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "把她挡在门廊外头，反倒方便我看她往哪边巷口回头。算你还有几分常识，琼。",
+      "next": "V01_S26_C1_B3",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "别只顾着看她的鞋跟和退路，你自己也记得今晚早点歇着，少抽半斗烟。",
+      "next": "V01_S26_N013",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "老哈罗德挂着黑药贩的名声却敢往西区送货，单靠咱们两个人压不住。明早我去苏格兰场见雷斯垂德警长，请他们按无照配药查封那间铺子。",
+      "next": "V01_S26_C1_C2",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "叫雷斯垂德去查老哈罗德？那等于提前敲响警钟，让白教堂整条街连夜搬空。你真要把那点奎宁残渣交给他，他只会当成普通感冒散扔进档案袋。",
+      "next": "V01_S26_C1_C3",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "那你总得告诉我，你究竟想从那间黑铺子里钓出什么，好叫我别在盲人摸象的时候白白替你提心吊胆。",
+      "next": "V01_S26_N013",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂起身踱到书案前，目光越过黑皮药箱亮晶晶的铜扣，落在那叠刚改过一半的探案草稿和旁边发毛的旧信封上。她俯身嗅了嗅墨水与旧纸味，没去碰那封信。",
+      "next": "V01_S26_N014",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N014",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "阿富汗来的那封信你又晾了三天。现在说说你这篇准备卖去报馆的体面稿子吧，琼。你把结案过程删得只剩干净利落的推演了？",
+      "next": "V01_S26_N015",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N015",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "报馆编辑要的是能让体面读者在早餐桌边安心读完的破案故事。砖拱巷那块焦布片，还有巡警领口那枚沾了血的警徽异常，我都没敢照实往正文里写。",
+      "next": "V01_S26_N016",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N016",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "体面读者。哼，伦敦市民花两便士买早报，无非想听见恶人落网、好人安睡。可你我心里都清楚，克勒肯维尔那条砖拱巷里，根本没那么干净。",
+      "next": "V01_S26_N017",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N017",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "我比谁都清楚战场上和暗巷里的血有多难洗。可那块焦布片连苏格兰场都还没查明白来历，就凭咱们手头这点残缺记录写出去，只会招来无端恐慌和麻烦。",
+      "next": "V01_S26_N018",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N018",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "更何况，稿子一旦署上你的名字，那些藏在雾后头的人就会立刻盯死二百二十一号。你白天刚说过白厅那边也在翻东区的旧账。",
+      "next": "V01_S26_N019",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N019",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "白厅盯着的何止东区。西区的门面、南岸的仓库、白教堂的药铺，还有我那位坐在安静俱乐部里的兄长，全都在这礼拜同时收紧了眼线。",
+      "next": "V01_S26_N020",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N020",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "你在稿纸上删掉几行血迹，外头那几块地方照样不会太平。倒是你自己，琼，把所有难看的东西都吞进肚子里重写一遍，夜里真能睡得踏实吗？",
+      "next": "V01_S26_N021",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N021",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我低头拿起钢笔，笔尖悬在写着“血迹警徽”那一行旁边，轻轻在稿纸边缘划出一道极细的墨线。煤气灯芯轻轻嘶响，把桌角两份手稿的影子拉得斜长。",
+      "next": "V01_S26_N022",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N022",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "我睡不睡得踏实不要紧。我在坎大哈见过太多人为了掩盖失误把军报改得干干净净，可这次不一样，我改稿子是不想让你提前变成众矢之的。",
+      "next": "V01_S26_C2",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "离杂志社截稿只剩两天，窗外湿冷的雾气正往屋缝里钻。我盯着稿纸边缘那道细墨线，得先定下这第一篇探案稿的处理方式：",
+      "next": "",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "彻底删去砖拱巷焦布片与红发姑娘的影迹，只保留体面破案逻辑护住夏洛蒂。",
+          "next": "V01_S26_C2_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s26_sanitize_manuscript_alley",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "在稿件结尾隐晦埋下警徽血污与药行异常的暗记，替日后真要翻案留个活口。",
+          "next": "V01_S26_C2_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s26_leave_badge_hint_in_draft",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "暂缓寄出这篇探案稿，今晚先把阿富汗旧信封口收好，再整理近两周脉象原档。",
+          "next": "V01_S26_C2_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s26_hold_manuscript_seal_letter",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V01_S26_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "那就按最干净的版本定稿。焦布片和那个红发姑娘的名字全都不提，只留你的推理顺序。外头的人想从报纸上套你的底细，休想捞着半个字。",
+      "next": "V01_S26_C2_A2",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "用最温润的墨水把血腥全抹平。琼，你明明最讨厌掩盖真相，偏偏又为了我把那页草稿撕了。",
+      "next": "V01_S26_C2_A3",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "原稿我锁在抽屉里没烧。等哪天事情真正水落石出了，再拿出来对账也不迟。",
+      "next": "V01_S26_N023",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "我不会把未证实的猜测摊开给报社乱炒，可我也不能假装那枚警徽没沾过血。我只在结尾添一句关于东区潮雾与药铺的闲笔，懂行的人自然看得懂。",
+      "next": "V01_S26_C2_B2",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "有意思。连我也没想到，最讲规矩的华生医生会学着在正文里藏暗记。只怕这句话登出去，最先坐不住的不会是苏格兰场。",
+      "next": "V01_S26_C2_B3",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "要是真有人坐不住，反倒省得我们在雾里干等。总好过一直蒙在鼓里。",
+      "next": "V01_S26_N023",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "这篇稿子我今晚不寄了。事情还没彻底收尾，贸然见报只会打草惊蛇。我先腾出手把阿富汗那封旧信封好，再把你这两周的脉象表重新抄齐。",
+      "next": "V01_S26_C2_C2",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "难得见你愿意把已经写完大半的稿子压回抽屉。不过确实，眼下东区和南岸都在起风，早两天发表换不来半点安宁。",
+      "next": "V01_S26_C2_C3",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "等伦敦这阵阴雨散开些再谈刊印吧。现在最要紧的是我们俩都平平安安站在屋里。",
+      "next": "V01_S26_N023",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N023",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夜里十一点一刻，楼下巡夜马车的铁轮声碾过湿漉漉的石板路，很快又被浓雾吞没。起居室壁钟轻轻敲了一下。",
+      "next": "V01_S26_N024",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V01_S26_N024",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "行了，把笔盖合上吧，琼。你肩膀又开始发酸了吧？阴雨天别总硬撑着坐到午夜。",
+      "next": "V01_S26_N025",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N025",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "炉边壶里还有半杯温红茶，你趁热喝完就回房歇着。明天一早不管谁先敲门，我都陪你一起看着。",
+      "next": "V01_S26_N026",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N026",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "晚安，琼。但愿下礼拜的伦敦别比今晚更冷。",
+      "next": "V01_S26_N027",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    },
+    {
+      "id": "V01_S26_N027",
+      "type": "monologue",
+      "speaker": "char_joan",
+      "speaker_name": "我",
+      "text": "我拧低煤气灯火苗，屋里只留炉灰微弱的红光。药管里的奎宁沉淀、梅格发僵的右腕、砖拱巷那块焦布片，桩桩件件都还没见底。无论接下来西区、东区还是南岸要起多大风浪，我总得替这间二百二十一号守住灯火。",
+      "next": "",
+      "background": "BG_baker_street_221b_night",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "贝克街221B二楼起居室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "221b_indoor"
+    }
+  ]
+}

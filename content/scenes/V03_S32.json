@@ -1,0 +1,1001 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "V03_S32",
+  "volume_id": "V03",
+  "title": "埃克塞特站台的冷风与煤烟：返程特快前的暗道封口",
+  "source_file": "V03_S32.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "V03_S32_N01",
+  "default_background": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+  "prev_scene": "V03_S31",
+  "next_scene": "V03_S33",
+  "historical_date": "1882年3月13日（星期一）15:40–16:00",
+  "location": "埃克塞特火车站站台煤水车旁（室外）",
+  "bgm_id": "BGM_EXETER_STATION_STEAM",
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V03_S32_01",
+      "term": "煤水车旁的粗呢大衣",
+      "category": "人物伪装",
+      "unlock_node_id": "V03_S32_N03",
+      "short_def": "莫兰上校弃下格林彭泥潭的猎装后换上的深褐色粗呢大衣，帽檐压低，借煤水车白汽与站台阴影掩盖身份。",
+      "protagonist_note": "粗呢大衣压得再低，袖口那股烟油味也迟早叫军医嗅出不对劲。"
+    },
+    {
+      "tooltip_id": "TT_V03_S32_02",
+      "term": "南岸157号清场警告",
+      "category": "暗线代号",
+      "unlock_node_id": "V03_S32_N11",
+      "short_def": "莫兰在返程特快前抛出的最后通牒：一五七号火漆体系的南岸旧货仓即将在明晚转移，追查格林彭风声的源头。",
+      "protagonist_note": "他在逼我交出底牌，可荒原那笔账还没算完，回到伦敦才真正见真章。"
+    },
+    {
+      "tooltip_id": "TT_V03_S32_03",
+      "term": "湿冷肩伤与诊箱盯梢",
+      "category": "人物状态",
+      "unlock_node_id": "V03_S32_N02",
+      "short_def": "琼·华生在达特穆尔湿冷天气下复发的左肩旧伤，她戴深绿圆帽、右手提黑皮诊箱，全程警惕站台动向。",
+      "protagonist_note": "老兵的脚步声和雪茄味都逃不过她，返程一路坐在对面，可得把贴身内袋捂严实些。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "V03_S32_N01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "1882年3月13日，星期一，下午三点四十分。埃克塞特火车站的站台灌满了冷风和湿煤烟，返往伦敦的特快列车正停在煤水车旁嘶嘶喷着白汽。",
+      "next": "V03_S32_N02",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N02",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压严深灰旧羊毛帽，把斗篷领口扣高，暗赤铜长发全收在帽衬里，黑羊皮长手套紧包着右腕旧疤。十来步外的铁柱旁，琼·华生戴着深绿维多利亚圆帽，右手提黑皮诊箱站得笔直，左手隔着呢大衣按了一下发酸的左肩，冷眼朝我这边扫过来。",
+      "next": "V03_S32_N03",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N03",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我刚绕过堆满木箱的行李推车，煤水车铁皮后便斜跨出半个肩影。那人换了一件深褐色粗呢大衣，帽檐压得很低，袖口透出浓重的印度雪茄焦味与擦枪油气。",
+      "next": "V03_S32_N04",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N04",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「别动。站影子里来。」",
+      "next": "V03_S32_N05",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N05",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哎呀，上校换了身粗呢大衣，差点没叫我认出来。格林彭前阵子蹲点不过瘾，怎么改行来站台送行了？」",
+      "next": "V03_S32_N06",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N06",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「少打哈哈。衣襟里裹着荒原的东西吧？南岸要清场了。」",
+      "next": "V03_S32_N07",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N07",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「我兜里就两张硬纸车票和几枚铜板，还能藏什么。」",
+      "next": "V03_S32_N08",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N08",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰拇指和食指无声翻着一枚旧银币，冷硬的视线越过白汽，朝铁柱子那头停了一瞬。",
+      "next": "V03_S32_N09",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N09",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「那位军医一直在揉左肩，抬手慢半拍。可站台上动静划不来。」",
+      "next": "V03_S32_N10",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N10",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「划不来就好。南岸到底出什么岔子了？」",
+      "next": "V03_S32_N11",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N11",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「一五七号那批货明晚换仓。埃克塞特邮路压了一天多，底单也缺联。」",
+      "next": "V03_S32_N12",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N12",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「雾这么重，邮路耽搁三十多个钟头稀奇什么。这笔账扣我头上，上校找错人了。」",
+      "next": "V03_S32_N13",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N13",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「副联少的那六个字，对得上南岸货号。敢把脏纸带回伦敦，明晚连你那间阁楼一块扫。」",
+      "next": "V03_S32_N14",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N14",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「上校口气挺硬。既然当成宝贝，怎么不早点在庄园后门拦人，偏挑煤烟里站着？」",
+      "next": "V03_S32_N14_B",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N14_B",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「少废话。四点整发车，只剩一刻钟。报准话，风声谁漏的。」",
+      "next": "V03_S32_N15",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N15",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "莫兰是专程来封口的。他没亮家伙，却已经把南岸一五七号清场的话撂在了明面上。余光里琼的右手把诊箱往身侧收紧，肩背绷直，随时可能朝煤水车这边迈过来。我既不能显得好捏，也不能把真底牌白白摊给他看。",
+      "next": "V03_S32_C1",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "煤烟混着冷风扑面而来，莫兰在煤水车阴影里卡死了我的退路，我该怎么回他这句话：",
+      "next": "",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "冷声提醒他伦敦警局已经盯上南岸货道，再硬清场只会先把自己人搭进去。",
+          "next": "V03_S32_C1_A_1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s32_c1_warn_moran_of_yard",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "继续装傻充愣当个跑腿丫头，咬死风声是庄园邮路耽搁才闹出来的乌龙。",
+          "next": "V03_S32_C1_B_1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s32_c1_play_dumb_errand_girl",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "拿庄园后院靴印与南岸货号残页作筹码，换他暂缓明晚对旧货仓的清场。",
+          "next": "V03_S32_C1_C_1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s32_c1_trade_exeter_post_name",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C1_A_1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「上校，我要是您，这会儿就先给伦敦拍电报叫停。苏格兰场最近紧盯南岸货道，一五七号火漆本来就招眼，明晚还连夜换仓，正往人家的网里撞呢。」",
+      "next": "V03_S32_C1_A_2",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C1_A_2",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「苏格兰场也配盯我的船？你在空唬我，还是听见风声了。」",
+      "next": "V03_S32_C1_A_3",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C1_A_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「缺角火漆的账早落在伦敦卷宗边上了。信不信随您，免得真闹僵了谁也讨不到便宜。」",
+      "next": "V03_S32_C1_A_4",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C1_A_4",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「行，这话我记下了。回伦敦要发现是空话，南岸那笔账加倍算。」",
+      "next": "V03_S32_N20",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C1_B_1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「我一个打杂跑腿的，连电报机长什么样都没见过。邮路压了三十多个钟头，多半是普林斯顿的值班伙计打盹弄丢了副联，问我能问出什么。」",
+      "next": "V03_S32_C1_B_2",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C1_B_2",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「还装？戴黑手套遮腕子，在石堤上拿油壶跟我讨价，你像烧水的？」",
+      "next": "V03_S32_C1_B_3",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C1_B_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「黑灯瞎火吓得嘴瓢罢了。真要查消息，不如问站台外头提诊箱那位医生。」",
+      "next": "V03_S32_C1_B_4",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C1_B_4",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「滑头。不认也罢，上了车，南岸的账迟早落回你脸上。」",
+      "next": "V03_S32_N20",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C1_C_1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「想追埃克塞特的漏子，我有两样东西：庄园后院铁门外那枚宽跟右斜靴印，还有夹着南岸货号的残页。明晚先缓一缓旧仓，我就把残页拓本给您。」",
+      "next": "V03_S32_C1_C_2",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C1_C_2",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「哼，空口拿鞋印换缓仓？先报货号尾数，别拿残页糊弄我。」",
+      "next": "V03_S32_C1_C_3",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C1_C_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「报全了我就没命了。尾数是双数，带埃克塞特旧邮戳。明晚真要掀摊子，您也查不到根上。」",
+      "next": "V03_S32_C1_C_4",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C1_C_4",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「算盘打得精。只要货号尾数对得上，明晚旧仓先缓十二个钟头。」",
+      "next": "V03_S32_N20",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N20",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "煤水车的铁皮加水口轰然合拢，车头吐出一股浓白蒸汽，贴着湿漉漉的石板翻滚过来。铁柱子那头传来一声诊箱搭扣轻响，琼压低深绿圆帽的帽檐，稳稳朝这边切了过来。",
+      "next": "V03_S32_N21",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N21",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "「梅格！列车员喊最后一次检票了，站在煤水车旁边做什么，还不快过来。」",
+      "next": "V03_S32_N22",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N22",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰指背上的银币倏地收回掌心，他顺势往蒸汽阴影里退了半步，把粗呢大衣的领口拉高到下巴底。",
+      "next": "V03_S32_N23",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N23",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「打发走她。露半个字，今晚就别想上车。」",
+      "next": "V03_S32_N24",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N24",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼已经走近到三步之内。她左手仍习惯性地按着大衣左肩，眼神越过我的帽檐，冷冷锁住站在铁梯旁的粗呢大衣背影，鼻子轻动了两下。",
+      "next": "V03_S32_N25",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N25",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "「梅格，这位先生打听哪趟车？这么重的煤烟里，竟还混着股印度雪茄焦味和擦枪油气。」",
+      "next": "V03_S32_N26",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N26",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "不愧是上过战场的军医，隔着两层白汽都能嗅出枪油味。琼的脚跟已停在半步外的水渍边，随时会抬手挡到我前头。发车前最后的几十秒，我得落稳这一子，把荒原账单安安全全带回伦敦。",
+      "next": "V03_S32_C2",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼提着诊箱逼到半步外冷眼盯梢，莫兰藏在粗呢大衣阴影里蓄势待动，我立刻落子：",
+      "next": "",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "借列车喷汽的掩护，顺手把折好的南岸接应暗条塞进莫兰大衣外兜。",
+          "next": "V03_S32_C2_A_1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s32_c2_slip_note_to_moran",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "故意抱怨雪茄味与枪油味呛人，把琼的警觉直接挑到莫兰身上逼他退场。",
+          "next": "V03_S32_C2_B_1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s32_c2_expose_moran_cigar_scent",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "假装返程车票滑落湿石板，弯腰招呼琼挡风捡拾，放莫兰趁隙退进煤烟。",
+          "next": "V03_S32_C2_C_1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s32_c2_feign_ticket_drop_delay",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C2_A_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我假装被蒸汽呛得侧身一咳，左手扶住帽檐挡住琼的视线，黑羊皮手套包着的右手飞快擦过粗呢大衣边沿，把一张压扁的纸条滑进了莫兰外兜。",
+      "next": "V03_S32_C2_A_2",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C2_A_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「咳，呛人得很！医生别误会，这位退伍老爷子刚找我打听去帕丁顿要转哪趟慢车，嗓门又粗又冲。」",
+      "next": "V03_S32_C2_A_3",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C2_A_3",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「谢了，小姑娘。路我自己找得着。」",
+      "next": "V03_S32_C2_A_4",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C2_A_4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "「帕丁顿慢车不从这条站台发。梅格，你右手刚才一直贴着他袖口，是不是碰到了什么？」",
+      "next": "V03_S32_N35",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C2_B_1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「医生鼻子真灵！我也正纳闷呢，哪儿飘来这么冲的烟油味，还以为站台上来了位带家伙的老兵！」",
+      "next": "V03_S32_C2_B_2",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C2_B_2",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「丫头，你找死。伦敦见。」",
+      "next": "V03_S32_C2_B_3",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C2_B_3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "「退后，梅格！站住，先生！这里是火车站台，大衣底下藏着什么，请把帽檐抬起来！」",
+      "next": "V03_S32_C2_B_4",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C2_B_4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼把诊箱往脚边一放，腾出右手去挡我的肩头；那件粗呢大衣一拧身，借着浓白煤烟滑进了煤水车后的货运窄道。",
+      "next": "V03_S32_N35",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C2_C_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我装作手滑一慌，两张硬纸三等车票啪嗒飘落在湿石板水洼边，忙蹲下身去捂，顺嘴朝煤水车那头极轻地吐出两个字：后通道。",
+      "next": "V03_S32_C2_C_2",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C2_C_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哎呀，车票！医生快帮我挡风，别让水汽冲进铁轨缝里，没了票今晚就得睡硬木长凳了！」",
+      "next": "V03_S32_C2_C_3",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C2_C_3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "「别慌，踩住角落！我来按这张……等等，刚才煤水车后头那个穿粗呢大衣的人呢？」",
+      "next": "V03_S32_C2_C_4",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_C2_C_4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "湿石板边只剩一个被靴跟踩碎的雪茄烟蒂和两滴油渍。琼捏起濡湿的硬纸票根，眉头锁得更紧了。",
+      "next": "V03_S32_N35",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N35",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "站台的穿堂风慢慢扯散煤烟，煤水车铁梯旁已经空无一人，只余几片潮湿的雪茄灰粘在青灰石砖缝里，散出一缕还没褪净的焦油气。",
+      "next": "V03_S32_N36",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N36",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "「那人步幅很稳，右脚比左脚沉，临走那句话也带着杀气，是摸惯长枪的老兵。梅格，别打马虎眼，刚才他压低嗓门冲你说了什么？」",
+      "next": "V03_S32_N37",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N37",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「华生医生果然眼尖。他嫌我挡了道，顺嘴问了句伦敦南岸那趟货车晚不晚点，脾气臭得很，许是哪位退伍的老军官吧。」",
+      "next": "V03_S32_N38",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N38",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "「退伍老兵不会专挑背光处站着等你路过。荒原邮路压了三十多个钟头、电报缺联，夏洛蒂已先在前厢等我们，回伦敦后你最好别瞒着她。」",
+      "next": "V03_S32_N39",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N39",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哪能瞒着，我比谁都盼着回伦敦烤火。左肩又受潮发酸了吧，把领子裹严些，车门那边吹哨了。」",
+      "next": "V03_S32_N40",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N40",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "「少拿我的伤岔开话。上车吧，进伦敦前我坐你对面盯着。」",
+      "next": "V03_S32_N41",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N41",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "莫兰退进了煤烟里，可南岸一五七号明晚换仓的时辰已经悬在了头顶。贴身内袋里压着荒原邮路的缺角回执和那几笔账单，等这趟车回到伦敦，先得赶在明晚前把人盯住。",
+      "next": "V03_S32_N42",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S32_N42",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "下午四点整，汽笛拉响长鸣，浓白蒸汽漫过埃克塞特站台。我扶紧深灰旧羊毛帽与黑羊皮手套，跟在戴深绿圆帽、右手提着诊箱的琼身后跨进返程特快车厢，窗外湿冷的铁轨很快向伦敦方向飞退过去。",
+      "next": "",
+      "background": "BG_EXETER_STATION_PLATFORM_V1",
+      "background_path": "res://assets/backgrounds/BG_EXETER_STATION_FOG_V1.jpg",
+      "location": "埃克塞特火车站站台煤水车旁（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

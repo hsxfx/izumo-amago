@@ -1,0 +1,1455 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "V03_S14",
+  "volume_id": "V03",
+  "title": "雾灯、狗吠与黑火药：格林彭泥潭石径的绝境伏击",
+  "source_file": "V03_S14.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "n001",
+  "default_background": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+  "prev_scene": "V03_S13",
+  "next_scene": "V03_S15",
+  "historical_date": "1882年2月19日（星期日）20:40–21:35",
+  "location": "格林彭泥潭荒原石径岔口（室外）",
+  "bgm_id": "",
+  "tooltips": [
+    {
+      "tooltip_id": "tt_v03_s14_01",
+      "term": "磷粉恶犬与铜猎哨",
+      "category": "clue",
+      "unlock_node_id": "n010",
+      "short_def": "涂抹磷粉在浓雾中发声引路的猎犬与金属猎哨，常被莫兰用作掩盖伏击声响与驱赶目标的佯攻工具。",
+      "protagonist_note": "哨音从东北拐到北坡，听着是赶人进泥潭，其实正替巨石后头那杆猎枪打掩护。"
+    },
+    {
+      "tooltip_id": "tt_v03_s14_02",
+      "term": "潮湿黑火药与双管猎枪",
+      "category": "weapon",
+      "unlock_node_id": "n017",
+      "short_def": "达特穆尔大雾夜里易受潮的旧式黑火药双管猎枪，近距离威力足以瞬间击穿肩背，但响声会引来猎场看守。",
+      "protagonist_note": "老兵宁愿冒受潮风险也蹲在青灰巨石后，说明这一枪压根没打算留活口。"
+    },
+    {
+      "tooltip_id": "tt_v03_s14_03",
+      "term": "带压痕的黄铜弹壳",
+      "category": "evidence",
+      "unlock_node_id": "n056",
+      "short_def": "莫兰上校撤退前折枪退出的旧黄铜猎枪弹壳，底火边缘留有独特的撞针偏斜压痕，可与特种枪机撞针痕迹交叉比对。",
+      "protagonist_note": "他以为丢在泥苔里没人捡得住，其实到了我手里，就是下回跟他讲价的硬筹码。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雾气裹着泥腥往领口灌。夏洛蒂压低深灰硬檐帽，把防风铜灯放低到膝盖高度，靴底在碎石岔口顿住，抬手截住了我的去路。",
+      "next": "n002",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n002",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「停。右脚别往草坡里偏，底下的烂泥刚吃过一只野羊。」",
+      "next": "n003",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n003",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「知道啦，福尔摩斯小姐。您这灯火晃得我眼花，哪分得清哪块石头结实哪块发软。」",
+      "next": "n004",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低深灰旧羊毛圆帽，塞严暗赤铜长发，黑羊皮长手套拉紧遮住右腕。",
+      "next": "n005",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n005",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「少贫嘴。刚才北坡那道灯影晃了两下就没了，脚印还热着。跟紧半步，掉进泥塘我可懒得伸手捞你。」",
+      "next": "n006",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n006",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「您这话可真暖心。要不是我熟荒原东边的老骡道，您单拎着这盏破铜灯，早就绕回巴斯克维尔庄园的门口了。」",
+      "next": "n007",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n007",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「东边的骡道早荒了三年。梅格，别在我眼皮底下瞎编。」",
+      "next": "n008",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哎哟，三年算久呀。我叔父前年还赶羊抄过近道呢。……嘘，您听。」",
+      "next": "n009",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "东北浓雾里响起两声哑犬吠，紧接着尖短的铜猎哨破雾吹了两遍。",
+      "next": "n010",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n010",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「磷粉恶犬。叫声沉，贴着湿草皮追的。吹哨的人站在高处，风向不对，哨音是从东北拐到北坡来的。」",
+      "next": "n011",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「这么晚还放狗追人呀。荒原上住着的那几位乡绅，夜里都不睡觉，专挑大雾天出来遛狗嘛。」",
+      "next": "n012",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n012",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「不是遛狗。哨声在压阵，狗在驱赶，有人要把咱俩往岔口西边那片死泥潭里赶。灯给我端稳点。」",
+      "next": "n013",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n013",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "风口一偏，潮湿黑火药的硫磺腥混着烈性印度雪茄的焦苦气钻进鼻尖，里头还夹着熟枪油的冷味。",
+      "next": "n014",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "北侧七八步外耸着一块一人高的青灰花岗岩巨石，浓雾贴地翻涌，把石背后的轮廓吞掉了大半。",
+      "next": "n015",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n015",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「发什么愣。把灯往右偏三寸，石缝底下好像有新踩出来的鞋印。」",
+      "next": "n016",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n016",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「别急呀，我鞋带松了，踩歪脚踝您还得背我走，多亏得慌。」",
+      "next": "n017",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我假装系鞋带斜瞥过去，花岗岩北侧探出两截烤蓝双管猎枪口，架在苔石上，直指夏洛蒂的右肩背。",
+      "next": "n018",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "石影里半蹲着塞巴斯蒂安·莫兰上校，咬着掐灭的雪茄头，食指已扣在扳机护圈内。",
+      "next": "n019",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n019",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "犬吠和猎哨全是幌子，真杀招搁在这块石头后头。不到八步的距离，风声正乱，得趁他扣下去前把枪线搅歪。",
+      "next": "n020",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n020",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「别动。手离那盏灯远点。」",
+      "next": "n021",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n021",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰压低嗓音躲在风声里警告。夏洛蒂背对巨石俯身看东侧泥迹，还没听见。",
+      "next": "n022",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n022",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「梅格，你在石缝边嘀咕什么。鞋带系好了没。」",
+      "next": "n023",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n023",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「马上马上，泥糊结实了，解半天呢。」",
+      "next": "n024",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n024",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「往左挪两步。南岸那笔157号的账先记着，今晚先放倒这位大侦探，再算你这双乱摸的手套。」",
+      "next": "n025",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n025",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「上校，枪管沾露水了，开火不怕炸膛？我喊一嗓子，您蹲得住？」",
+      "next": "n026",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n026",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「你喊呀。话没落地，她肩胛骨先开个窟窿，下一枪归你帽檐底下。」",
+      "next": "n027",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n027",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "在这几十秒里，你打算怎么打偏莫兰的枪线？",
+      "next": "",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "假摔踢翻铜灯，让灯影滚向泥洼打偏瞄准线",
+          "next": "n030a",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s14_c1_kick_lantern",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "借浓雾向石后暗递两指横切手势，先亮筹码压住扳机",
+          "next": "n030b",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s14_c1_fog_signal",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "朝东侧石坡甩出石子惊动犬哨，逼夏洛蒂侧身避开枪口",
+          "next": "n030c",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s14_c1_call_hound",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "n030a",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我脚踝一软栽倒，鞋尖磕翻夏洛蒂脚边的防风铜灯。灯身滚进泥洼，光柱斜甩进莫兰眼角。",
+      "next": "n031a",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n031a",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哎哟！这石头怎么长苔呀，摔疼我膝盖啦！」",
+      "next": "n032a",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n032a",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「看脚下！灯都快灭了。」",
+      "next": "n033a",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n033a",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「滑头丫头，故意踢的。」",
+      "next": "n034a",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n034a",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「荒原的路滑得很，连灯火都不帮您。刚才真扣了下去，光影一晃打偏半尺，可就白白露了面。」",
+      "next": "n040",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n030b",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我垂下左手，隔着黑羊皮手套朝石楞后干脆横切两下，那是白教堂暗桩叫停的手势。",
+      "next": "n031b",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n031b",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「谁教你的手势。白教堂那几个老东西全死绝了。」",
+      "next": "n032b",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n032b",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「死绝了才值钱呀。您要是今夜把她打死在这儿，明早伦敦码头那批特制烟膏账本就得顺风飘到苏格兰场门口。」",
+      "next": "n033b",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n033b",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「梅格，把你那只手收回来，雾里摆弄什么。」",
+      "next": "n034b",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n034b",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「拍蚊子呢，小姐！泥潭边冷飕飕的，蚊子倒挺精神。」",
+      "next": "n040",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n030c",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我扣起湿砾石反手抛进东坡灌木。枯枝脆响惊起恶犬狂吠，夏洛蒂拽灯跨步闪出枪口死角。",
+      "next": "n031c",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n031c",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「退到石头这边来。狗往咱们这面压了，别傻蹲着！」",
+      "next": "n032c",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n032c",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「来啦来啦！您走太快，我都快喘不上气了。」",
+      "next": "n033c",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n033c",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「会挑时候扔石头。把她挡出枪线，算你手快。」",
+      "next": "n034c",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n034c",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「谢上校夸奖，我扔石头可比您端枪稳当点。」",
+      "next": "n040",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n040",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂提灯照向东侧泥洼，风声恰好刮过石隙。我趁空当滑过这七八步贴到巨石侧背，压低帽檐逼近莫兰肩头。",
+      "next": "n041",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n041",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「胆子挺肥，黑手套丫头。不怕我调转枪口顶你脑门？」",
+      "next": "n042",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n042",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「您不敢。黑火药这么潮，响枪一炸，猎场看守全得扑过来。您这身印度雪茄混枪油的味儿，往哪儿藏？」",
+      "next": "n043",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n043",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「鼻子倒灵。你以为我真在乎几个庄园看守？」",
+      "next": "n044",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n044",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「看守您不在乎，可南岸157号的黑蜡封跟三号泊位缺的那批氯仿，您总得顾着。真在这儿响了枪，白厅的人顺手查下来，谁也兜不住。」",
+      "next": "n045",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n045",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「知道得越多死得越快。这趟差事，没人吩咐留你活口。」",
+      "next": "n046",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n046",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「留不留活口您自己掂量。响了枪惊动庄园，天亮前特种底火的弹壳和黑火药的残渣就得摆上白厅的桌面，您逃得出德文郡？」",
+      "next": "n047",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n047",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「梅格！你绕到巨石后头干什么，灯影晃不到那边，回来！」",
+      "next": "n048",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n048",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "夏洛蒂的声线已经冷了。她再退三步灯火就会照到石背，莫兰随时准备动手。",
+      "next": "n049",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n049",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「小姐，我瞧见半截烂木桩，像是刚才提灯那人踩折的！您再往东照照，别让狗绕到咱们背后去！」",
+      "next": "n050",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n050",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「少乱指挥。泥洼里没有新脚印，狗被哨声往北边引走了。你给我站出来，别缩在石头缝里。」",
+      "next": "n051",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n051",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「听见没，她起疑了。十秒，伸手让我搜，确认没带白厅暗记我就退。」",
+      "next": "n052",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n052",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「搜我？您碰完这双黑羊皮手套，先掂量掂量那位大侦探的鼻子，嗅不嗅得出您袖口的雪茄灰。」",
+      "next": "n053",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n053",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我退后半步，左手轻按右腕旧疤。远处猎哨突然连吹两声急音，夏洛蒂的铜灯光圈也正朝巨石边缘扫来，莫兰扫了一眼手套，冷哼着收了半步。",
+      "next": "n054",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n054",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「哨声催撤，今晚没工夫跟你耗。三号泊位那笔账，回伦敦我连本带利讨回来。」",
+      "next": "n055",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n055",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「慢走，上校。下回挑个干爽夜晚，大雾天蹲泥坑，挺掉身价的。」",
+      "next": "n056",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n056",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "远处铜猎哨变调吹出两短一长。莫兰折开猎枪退掉先前试风偏留下的旧壳，一枚带撞针偏斜压痕的黄铜弹壳滚落湿石苔间。",
+      "next": "n057",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n057",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「别捡。留着给那位小姐慢慢查。」",
+      "next": "n058",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n058",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「不一定，掉在泥里的东西，归谁捡得看谁手快。」",
+      "next": "n059",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n059",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「梅格！你在跟谁说话？我听见金属敲石头的响声了。」",
+      "next": "n060",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n060",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂的靴声已经折返逼近岔口，面对石缝里那枚弹壳和退进雾里的莫兰，你怎么收尾？",
+      "next": "",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "趁乱把莫兰遗落的黄铜弹壳扫进袖袋，留作日后反咬底牌",
+          "next": "n070a",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s14_c2_pocket_shell",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "丢下一句定制烟膏暗线暗号，逼莫兰今夜彻退让路",
+          "next": "n070b",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s14_c2_strike_deal",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "先声夺人喊夏洛蒂盯住南侧伪灯影，顺脚踩糊北坡撤退印",
+          "next": "n070c",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s14_c2_bait_charlotte",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "n070a",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我脚尖勾近黄铜弹壳，黑羊皮指尖飞快抄起，滑进大衣左袖袋深处。",
+      "next": "n071a",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n071a",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「手脚挺利落。拿好那壳子，迟早烫穿你的口袋。」",
+      "next": "n072a",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n072a",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「烫穿了我自己缝。北坡泥滑，上校别摔着。」",
+      "next": "n073a",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n073a",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「怎么没动静了。刚才叮当响的是什么东西，掏出来给我看。」",
+      "next": "n074a",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n074a",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「我的黄铜鞋扣啦，蹭石头上蹦掉了。回头回巴斯克维尔庄园再找补，先盯紧您面前那盏灯吧。」",
+      "next": "n080",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n070b",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「上校，极光号那张假核销单和157号黑蜡封，我还替您捂着呢。今夜收枪，算扯平一期。」",
+      "next": "n071b",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n071b",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「157号封条……行，这账我记下了。伦敦见。」",
+      "next": "n072b",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n072b",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰收枪翻入矮蕨丛，没溅起多少泥声，转眼沉进浓雾。",
+      "next": "n073b",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n073b",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「我听见压低嗓子的男声了。梅格，你刚才跟石后什么人做交易呢。」",
+      "next": "n074b",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n074b",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「交易？小姐您这耳朵也太容易捕风捉影了，荒原上风吹石缝呜呜响，您也能听成讨价还价呀。」",
+      "next": "n080",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n070c",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「小姐快看南边！刚才那道灯影又闪了一下，往老教堂坡那边跑了！」",
+      "next": "n071c",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n071c",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "趁夏洛蒂偏头望向南坡，我踩着石北两道军靴印拧转抹泥，糊平了宽齿印。",
+      "next": "n072c",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n072c",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "「会替我擦屁股。欠你一次，丫头。」",
+      "next": "n073c",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n073c",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「南边什么都没有。梅格，你故意把我支开，靴底踩进哪儿了。」",
+      "next": "n074c",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n074c",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「踩泥里了呗，您瞧我这一鞋帮子黑浆。刚才兴许是磷火晃眼，吓我一跳。」",
+      "next": "n080",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n080",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂提灯走回巨石旁，光圈扫过湿苔，慢慢抬高定在我的靴尖与黑羊皮手套上。",
+      "next": "n081",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n081",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「犬吠停了，哨声往北坡去了。梅格，你刚才贴在石背那边，灯影晃了两次，真打算装作什么都没看见？」",
+      "next": "n082",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n082",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哎哟，我这小鼻子哪有大侦探灵光呀。刚才是风大，吹得我睁不开眼，光顾着护帽子了。」",
+      "next": "n083",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n083",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「石棱上蹭了新鲜的靴泥，你袖角又沾了一点雪茄灰。刚才要是真有人瞄准了我，梅格，你猜他为什么收了枪？」",
+      "next": "n084",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n084",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「兴许火药受潮，兴许人家改了主意。雾越来越沉，再磨蹭连回巴斯克维尔庄园的石径都找不见了。」",
+      "next": "n085",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n085",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我收起笑意，轻碰袖袋扣严领口，转身踏回石径。",
+      "next": "n086",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n086",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「走吧。今晚回巴斯克维尔庄园后，把你那双手套摘下来给我瞧瞧，看看里头藏了多少泥。」",
+      "next": "n087",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "n087",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「那可不行，福尔摩斯小姐。查案归查案，我手冷，今晚可不摘。」",
+      "next": "",
+      "background": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+      "background_path": "res://assets/backgrounds/bg_grimpen_mire_fog_trail_v1.jpg",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

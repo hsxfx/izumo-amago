@@ -1,0 +1,1070 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "V04_S29",
+  "volume_id": "V04",
+  "title": "停摆的铜药秤与灰信封：白教堂后巷的白厅最后通牒",
+  "source_file": "V04_S29.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "V04_S29_N001",
+  "default_background": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+  "prev_scene": "V04_S28",
+  "next_scene": "V04_S30",
+  "historical_date": "1882-04-26 21:20-22:15",
+  "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+  "bgm_id": "bgm_whitechapel_apothecary_night",
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V04_S29_01",
+      "glossary_id": "GL_V04_WHITEHALL_GREY_SEAL",
+      "term": "白厅灰火漆通牒",
+      "category": "核心证物",
+      "unlock_node_id": "V04_S29_N015",
+      "short_def": "迈克罗夫特亲临白教堂递交的最后通牒，限四月底（四月三十日午夜）前交出莫里亚蒂离境欧陆路线与一五七火漆总账。",
+      "protagonist_note": "盖得四四方方的灰火漆，不过是一张催命账单，接不接都得先看谁手里握着刀。"
+    },
+    {
+      "tooltip_id": "TT_V04_S29_02",
+      "glossary_id": "GL_V04_HAROLD_BAIL_RECORD",
+      "term": "陈年保释底档",
+      "category": "人物要挟",
+      "unlock_node_id": "V04_S29_N015",
+      "short_def": "老哈罗德七年前因私炼管制生物碱留下的未销账保释抄页，被迈克罗夫特拿来施压白教堂药房。",
+      "protagonist_note": "老头子平时抠门又嘴碎，真撞上白厅大官，倒也没往后退半步。"
+    },
+    {
+      "tooltip_id": "TT_V04_S29_03",
+      "glossary_id": "GL_V04_PARTINGTON_GAP",
+      "term": "帕廷顿缺页",
+      "category": "反制凭据",
+      "unlock_node_id": "V04_S29_C1_B2",
+      "short_def": "海军部遗失的《帕廷顿计划》潜艇图纸残页（四号、九号、十四号），是白厅内阁同样急于在四月底前平账的隐患。",
+      "protagonist_note": "既然阁下爱算公账，那海军部丢掉的那几页图纸也得一并摆上秤盘。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "V04_S29_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年四月二十六日，星期三，夜里九点二十分。白教堂老哈罗德药房早落了前门木板，后院配药室只剩一盏拧低芯子的黄铜风灯，暗黄灯影斜压在墙角停摆的铜药秤上。",
+      "next": "V04_S29_N002",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把深灰旧羊毛圆帽压低了些，暗赤铜长发严严实实拢进领口。昨夜从苏格兰场旧档案塔暗换出来的那张真拘捕签押底单，折成方块贴在大衣内衬里，硬角正抵着肋骨。黑羊皮长手套包住右腕那道酸蚀旧疤，左手指缝那道粗黑缝线蹭过桌沿，带来一阵发闷的涩感。老哈罗德在屋里没戴帽，系着沾满药灰的旧皮围裙，枯瘦指尖正擦铜药秤锈住的横梁。",
+      "next": "V04_S29_N003",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N003",
+      "type": "dialogue",
+      "speaker": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "text": "「咳、咳……这杆铜秤打去年冬天游码卡死，我就懒得修它了。梅格，前铺后巷风大，药粉受潮要亏秤，你手里那张货单早点抄完，早点塞进灰桶边干处去。」",
+      "next": "V04_S29_N004",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_harold_apothecary_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N004",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「急什么呀，老头。南岸药价还没对平，少算半先令，回头这买卖亏的可是您自己。」",
+      "next": "V04_S29_N005",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N005",
+      "type": "dialogue",
+      "speaker": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "text": "「我这把老骨头，还亏得起半先令？倒是外头……你听见没有，巷口马蹄声不对劲，慢吞吞压着石板，不像是醉鬼，也不像是收酒税的巡警。」",
+      "next": "V04_S29_N006",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_harold_apothecary_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我搁下蘸水笔，隔着黑羊皮手套按住右腕。窗缝外没有杂乱吆喝，只有一对裹了厚布的马蹄停在后巷石板路上，紧接着是铁踏板落地的闷响。",
+      "next": "V04_S29_N007",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N007",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（这么晚拐进白教堂后巷，不挂红灯也不惊动巡警。马蹄还包了布——八成是第欧根尼俱乐部那位怕脏靴子的阁下。）",
+      "next": "V04_S29_N008",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "后门木板响起三声叩门。间隔匀称，不轻不重，压着东区潮湿的煤烟味。",
+      "next": "V04_S29_N009",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N009",
+      "type": "dialogue",
+      "speaker": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "text": "「咳……你往柜台后头站半步，帽子压好。我去拉栓。」",
+      "next": "V04_S29_N010",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_harold_apothecary_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老哈罗德在围裙上擦干手，走到门边拉栓。门板敞开半扇，迈克罗夫特·福尔摩斯跨进配药室，高大身形把矮屋衬得越发局促。他微微蹙眉，避开地上那滩湿泥，摘下深灰圆顶礼帽，连同黑柄长伞一道搁上药柜干处。",
+      "next": "V04_S29_N011",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N011",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「哈罗德先生，凯恩小姐。白教堂夜里的煤烟，比简报上写的更呛人。马车在巷口只停一刻钟，直接说正事吧。」",
+      "next": "V04_S29_N012",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哎呀，这破铺子可找不出干净茶杯呢。阁下若不嫌椅腿歪了一根，凑合坐坐？」",
+      "next": "V04_S29_N013",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N013",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「不必坐了。你的茶我也喝不惯。」",
+      "next": "V04_S29_N014",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特连看也没看歪腿木椅，只从大衣内袋抽出两样东西，搁在停摆的铜药秤底座旁。左边是一封棱角锋利、盖着白厅灰火漆印的信封；右边是一叠纸边泛黄、盖着旧年治安庭蓝戳的抄页。",
+      "next": "V04_S29_N015",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N015",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「哈罗德先生七年前因私炼管制生物碱留下的保释底档，当年保释金记在东区一间倒闭的船行名下。内政部那边，这笔旧账至今没销。」",
+      "next": "V04_S29_N016",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N016",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（他只翻出七年前的旧船行来压老头，显然还不晓得，昨夜我从苏格兰场旧档案塔换出来的真拘捕签押底单就贴在自己大衣内衬里。不过——倒闭船行的底细，是谁递到他手里的？）",
+      "next": "V04_S29_N017",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N017",
+      "type": "dialogue",
+      "speaker": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "text": "「咳……阁下，七年前那桩旧事，手印是我按的，罚金也一便士没少交。这铺子卖的是苦药水、熬的是止痛膏，真要是贴了封条，我这把老骨头明儿就得喝西北风。梅格不过是个替我抄方子跑腿的丫头，您留着我打听东区的行情，比拿她凑数划算得多。」",
+      "next": "V04_S29_N018",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_harold_apothecary_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老哈罗德说完，没有像平时查税那样缩脖子，只把沾着药渍的手交叠在围裙前，脚尖恰好挡在铜药秤与我之间半步。",
+      "next": "V04_S29_N019",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N019",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「很有算盘，哈罗德先生。可惜内政部不按东区的人情算账。我在那页底档上落一行字，明早白教堂这间铺子就得查封，你在南岸租的两间干货窖也得一并清点。白厅没兴致替无用的旧桩子留着体面。」",
+      "next": "V04_S29_N020",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N020",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（南岸那两间干货窖要是被翻个底朝天，里头没贴标签的箱子就藏不住了。我得先接住这一记，不能让他今夜把话钉死。）",
+      "next": "V04_S29_C1",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "那份泛黄的保释底档压在停摆的铜药秤边，老哈罗德仍挡在我前面半步。这一记暗压我怎么接：",
+      "next": "",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "保老哈罗德：揽下药房里的所有干系，逼白厅把老头子的名字划出账外。",
+          "next": "V04_S29_C1_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s29_c1_shield_harold",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "反拿帕廷顿缺页反制：点破海军部潜艇图纸缺页未平，逼他收手。",
+          "next": "V04_S29_C1_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s29_c1_counter_partington",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "拖延报价：装乖嫌条件太急，先要白厅撤掉巷口耳目再谈正题。",
+          "next": "V04_S29_C1_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s29_c1_stall_quote",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我上前一步，隔着黑羊皮手套把老哈罗德往旁侧拉开半尺，顺手按住那叠泛黄抄页的边角。",
+      "next": "V04_S29_C1_A2",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「这铺子近半年经手的货，哪一笔不是从我手里过？您真封了铺子抓老头，东区那群药贩子明早就会把嘴缝死。先把他的名字划出去，咱们再谈。」",
+      "next": "V04_S29_C1_A3",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「胆子不小，凯恩小姐。这页底档我暂缓落笔，至于划不划得掉，得等听完今晚的正事再议。」",
+      "next": "V04_S29_C1_A4",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "text": "「梅格……咳，你这丫头，何苦替我把话接得那么满。」",
+      "next": "V04_S29_N021",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_harold_apothecary_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我没有去碰那叠保释底档，只是略微抬高帽檐，直视迈克罗夫特平静的眼睛。",
+      "next": "V04_S29_C1_B2",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「海军部《帕廷顿计划》四号、九号、十四号那三张缺页，月底前要是还没归档，白厅可比这间破铺子先冒冷汗。您现在封铺，东区和南岸那条线今晚就断。」",
+      "next": "V04_S29_C1_B3",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「连海军部的缺页编号都记这么清。把别的衙门牵进来不算聪明，凯恩小姐，不过你的话我记下了。」",
+      "next": "V04_S29_C1_B4",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C1_B4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特没抬高音量，只用右手拇指摩挲了一下衣袋里合拢的黄铜怀表边缘。",
+      "next": "V04_S29_N021",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「阁下一进来就把旧底档拍在秤台上，火气也太急了。巷口那几双盯着后门的眼睛还没撤呢，我哪有心思开价呀？」",
+      "next": "V04_S29_C1_C2",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「那几双眼睛是白厅必要的开销。只要凯恩小姐给出的消息够分量，我随时可以让马车夫绕道走，不必留在白教堂吹夜风。」",
+      "next": "V04_S29_C1_C3",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「既然您肯先留步谈条件，那就把那封灰信封拆开，让我瞧瞧究竟写了什么。」",
+      "next": "V04_S29_C1_C4",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "text": "「咳……梅格，慢着点看，别叫灯影闪了眼。」",
+      "next": "V04_S29_N021",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_harold_apothecary_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N021",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "墙上老挂钟的铜摆慢慢敲过九点四十五分。风灯玻璃罩里凝着一层薄薄的烟霜，将三个人的影子拉长在药柜上。",
+      "next": "V04_S29_N022",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N022",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特把泛黄的保释底档往回挪了半寸，转而用两指把那封白厅灰火漆通牒推到停摆的铜药秤底座旁。「不必急着现在看，」他冷淡道，「灰火漆我没动，留给你自己回去启封核对。」",
+      "next": "V04_S29_N023",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N023",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「苏格兰场那边把白教堂的拘捕单复核压了整整一天，迟迟没交回白厅，我今晚正好顺路听句准话。四月三十日星期日午夜前，我要两样东西：朱迪丝·莫里亚蒂离境欧陆的精确路线与换乘站台，还有牵连南岸与多佛港的一五七火漆总账。」",
+      "next": "V04_S29_N024",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N024",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「账算得很明白。月底前东西送到帕尔迈尔大街，哈罗德先生的保释底档、水警那份暗档，连同药房的旧罚单，我一并给你销账。五月一日一早若是桌面上还是空的，内政部的封条就准时贴满整条后巷。白厅没工夫替摇摆的人宽限第二个月。」",
+      "next": "V04_S29_N025",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N025",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "老哈罗德喉结动了一下，咬紧牙关没插嘴，只把旧皮围裙下的拳头攥紧又松开。",
+      "next": "V04_S29_N026",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N026",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（朱迪丝若真要动身，一五七总账就是她留在伦敦最后一块压舱石。一旦把底全交出去，五月一号起我就再没保命的凭据了。）",
+      "next": "V04_S29_N027",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N027",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「四月三十日？阁下倒真会挑日子。这两样东西可不是地摊上的烂洋葱，伸手就能装进篮子里。」",
+      "next": "V04_S29_N028",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N028",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「我只看结果，不问你用什么篮子。给我一个能写进今晚简报里的答复。」",
+      "next": "V04_S29_C2",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "白厅灰火漆通牒正压在铜药秤底座旁，迈克罗夫特在等我的最终答复。我怎么回他：",
+      "next": "",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "有条件接单：应下四月底限期，咬死先封存保释底档与撤走耳目三条规矩。",
+          "next": "V04_S29_C2_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s29_c2_conditional_deal",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "半真半假拆卖：先抛一段欧陆路线风声换三天喘息，扣死一五七总账作凭据。",
+          "next": "V04_S29_C2_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s29_c2_partial_fake_trade",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "硬顶拒交：冷脸顶回灰火漆通牒，挑明硬逼只会让欧陆线连夜改道。",
+          "next": "V04_S29_C2_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s29_c2_hard_refusal_hedge",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「行，四月三十日午夜前给您回音。但规矩三条：底档今晚封存，巷口盯梢撤干净，交货顺序由我定。」",
+      "next": "V04_S29_C2_A2",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「明哨明早八点前撤，暗里的眼睛白厅照旧留着。至于封存底档，你须在后日正午之前先递一份可验的字据到帕尔迈尔大街；月底前总账若见不到影，那两间干货窖照封不误。」",
+      "next": "V04_S29_C2_A3",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「够干脆。那阁下回去等着吧，别忘了管好手下那帮爱偷听的报童。」",
+      "next": "V04_S29_C2_A4",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C2_A4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特微微颔首，将那份泛黄的保释底档缓缓折成两折，重新塞回自己的大衣内袋。",
+      "next": "V04_S29_N029",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「全交不可能，哪有把老本一次掏空的道理？四月二十九日晚，我先给您一段欧陆换乘风声当定金。一五七总账，等我看清白厅真把老哈罗德的旧账抹平了再谈。」",
+      "next": "V04_S29_C2_B2",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「宽限你三日，但别指望凭半真半假的闲话白白喘气。二十九日晚上的风声若掺了水，白厅不等五月一日，天亮就先封了他在南岸的两间干货窖。」",
+      "next": "V04_S29_C2_B3",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「真假您一验就清楚，总比两手空空强不是？」",
+      "next": "V04_S29_C2_B4",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C2_B4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特不置可否地收回视线，将那叠泛黄的保释底档折成两折，塞回大衣内袋，指尖又拂去灰火漆信封边角并不存在的微尘。",
+      "next": "V04_S29_N029",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「这封灰火漆通牒我接不了。拿封铺子和旧底档顶在我脑门上，逼急了我只会两手一摊。朱迪丝·莫里亚蒂耳朵长着呢，这边一闹大，她连夜就能把欧陆路线改干净。」",
+      "next": "V04_S29_C2_C2",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「很有胆色，凯恩小姐。拒接白厅通牒的代价向来不轻。信封留在这里，底档我原样带回去挂在公账案头，随时等着落章。四月三十日之前你还能改主意，过了时辰，全盘落空也由不得你。」",
+      "next": "V04_S29_C2_C3",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「改不改主意，看您那边的诚意值多少价码呗。话我已经撂这儿了。」",
+      "next": "V04_S29_C2_C4",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_C2_C4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特没有再多言，将那份泛黄的保释底档折好塞回大衣内袋。屋里空气骤沉，老哈罗德低低咳了一声，没有挪开守在铜药秤前的脚步。",
+      "next": "V04_S29_N029",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "挂钟时针滑过十点零八分。白教堂湿冷雾气贴着玻璃渗进来，把屋角那杆停摆的铜药秤裹进更深的暗影里。",
+      "next": "V04_S29_N030",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N030",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特弹开黄铜怀表盖扫了一眼，咔哒合拢，脆响在寂静配药室里格外冷硬。他没有收回那封未拆封的白厅灰火漆通牒，只让它压在铜药秤底座边缘。",
+      "next": "V04_S29_N031",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N031",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「我该回帕尔迈尔大街了。记住，帝国的公账只认最后的数字。四月三十日午夜前，帕尔迈尔的门一直留着；过了时辰，白教堂自己承担代价。哈罗德先生，劳驾送门。」",
+      "next": "V04_S29_N032",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N032",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特转身走到药柜干处，戴正深灰圆顶礼帽，拎起黑柄长伞。老哈罗德赶上前拨开门栓拉开门扇，迈克罗夫特挺直背脊跨进黏稠夜雾，后头门板轻轻掩上。片刻后，后巷响起暗篷马车启程的轮声，沿着湿石板路一路向西远去。",
+      "next": "V04_S29_N033",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N033",
+      "type": "dialogue",
+      "speaker": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "text": "「咳、咳……这位白厅大爷总算抬脚出了门。梅格，老头子这把骨头刚才真差点散在秤台边，腿肚子这会儿还发软呢。」",
+      "next": "V04_S29_N034",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "char_harold_apothecary_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N034",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「行了老头，刚才挡在我前头时倒挺硬气。去前铺烧壶热水压压惊吧，后门我锁。」",
+      "next": "V04_S29_N035",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N035",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（隔着大衣摸到内衬里那张真拘捕签押底单，硬角还在。只剩四天——这笔账，谁先动手谁先输。）",
+      "next": "V04_S29_N036",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S29_N036",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十点十五分，我反手拨落铁栓确认扣死，走回台边拾起那封灰火漆依旧完好的白厅通牒，塞进大衣内衬暗袋。隔着黑羊皮长手套，我按住停摆的铜药秤横梁，左手指腹摩挲过指缝里那道粗黑缝线，直到后巷最后一声车轮响动散在冷雾里。",
+      "next": "",
+      "background": "BG_WHITECHAPEL_APOTHECARY_V1",
+      "background_path": "res://assets/backgrounds/bg_whitechapel_apothecary_v1.jpg",
+      "location": "伦敦·白教堂老哈罗德药房后院配药室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

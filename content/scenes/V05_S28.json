@@ -1,0 +1,981 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "V05_S28",
+  "volume_id": "V05",
+  "title": "幕间 B｜银柄小剪与未燃尽的提单：南岸冷库的午夜断尾",
+  "source_file": "V05_S28.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "V05_S28_N001",
+  "default_background": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+  "prev_scene": "V05_S27",
+  "next_scene": "V05_S29",
+  "historical_date": "1882-05-09 22:50-23:45",
+  "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+  "bgm_id": "bgm_southbank_embers",
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V05_S28_01",
+      "term": "未燃尽的多佛黑金提单副联",
+      "category": "核心道具",
+      "unlock_node_id": "V05_S28_N009",
+      "short_def": "伊芙琳·万斯自南岸旧印务仓冒险抢出的焦边副联，载有五月二日夜多佛西堤灯房少报两箱铅锭的去向数字。",
+      "protagonist_note": "提单背面残留着牵涉萨里郡邮局的旧木章，一旦落进白厅手里，我那条乡下退路就真要暴露了。"
+    },
+    {
+      "tooltip_id": "TT_V05_S28_02",
+      "term": "伯尔斯通残码索引",
+      "category": "暗线线索",
+      "unlock_node_id": "V05_S28_N017",
+      "short_def": "两页窄条薄笺，收录维也纳与苏黎世七个备付账户的换算基数，末尾亦压着多佛雾夜辨别船灯的海事信标暗码。",
+      "protagonist_note": "万斯宁肯冒险夜闯冷库也不肯把它交给白厅，说明教授那边还没彻底认输。"
+    },
+    {
+      "tooltip_id": "TT_V05_S28_03",
+      "term": "萨里郡骑缝木章",
+      "category": "关键伏笔",
+      "unlock_node_id": "V05_S28_N011",
+      "short_def": "多佛黑金提单背面留下的模糊转寄戳记，与四月十九日至五月三日走萨里郡挂号路的退票回执笔迹暗合。",
+      "protagonist_note": "绝不能让白厅顺着这枚邮戳摸到乡下，今晚无论留不留万斯的船位，这道尾巴都得剪断。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "V05_S28_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年五月九日，星期二，夜里十点五十分。南岸皇家歌剧院地下道具冷库，厚木包铁门从里头落了两道栓。",
+      "next": "V05_S28_N002",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把宽檐毡帽摘下来搁在彩绘道具箱盖上，指间慢悠悠转着一把银柄小剪，左手无名指外侧套着那枚空心藏刃银戒。对面站着伊芙琳·万斯，同样免着帽，黑发挽成紧实低髻，深色立领口别着磨去徽记的旧铜针。",
+      "next": "V05_S28_N003",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N003",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「门栓我都核过了两遍，外头的戏服库也早散了人。说吧，万斯小姐，大晚上的不守着你那间旧印务仓，钻我这儿的冷库做什么？这地方冻得连《卡门》的红裙子都发硬。」",
+      "next": "V05_S28_N004",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N004",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「南岸旧印务仓不能留了。今傍晚六点一刻，仓外的巷口停了两辆不挂牌照的灰篷马车，车夫靴底沾着白厅内院特有的白碎石粉。」",
+      "next": "V05_S28_N005",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N005",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「哦？迈克罗夫特那位爷手伸得够快。我还当他要拖到明早六点才肯收网呢。」",
+      "next": "V05_S28_N006",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N006",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「白厅的封港令比预想早了半天。多佛和福克斯通夜渡全部加查箱单，连送戏服的货船也被扣在南岸三号栈桥核验。莫兰上校打从昨夜起就一直没传回过暗号，按约定本该在今晚八点前给我报一次平安。」",
+      "next": "V05_S28_N007",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N007",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「上校那脾气向来横着走，没准自己找地方喝闷酒去了。你大老远摸进歌剧院地下，总不至于是来跟我打听一个老兵的下落？」",
+      "next": "V05_S28_N008",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "万斯没接我这句打趣，从大衣内衬取出一只扁铁盒，掀盖后抽出半张边缘烧焦的硬纸，连同两页折得齐整的窄条薄笺，一起按在了道具箱的木板上。",
+      "next": "V05_S28_N009",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N009",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「这是昨夜急着清仓时没来得及烧透的半张多佛黑金提单副联，还有伯尔斯通残码索引。我从巴塞尔返英时留了一手，今天白厅盯死旧仓，这两样东西不能跟着我回北岸。」",
+      "next": "V05_S28_N010",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N010",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「焦成这样还烫手呢。万斯小姐，我靴底的泥还没晾干，你就急着把这么一份能要命的焦纸往我箱子上拍？咱们的交情，好像还没熟到这一步吧。」",
+      "next": "V05_S28_N011",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N011",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「你刚从苏黎世回来，这事可绕不开。提单副联左下角那排数字，记着五月二日夜里多佛西堤灯房少报的两箱铅锭去向。而残纸背面的骑缝转寄戳，盖的是萨里郡乡下邮局的旧木章。」",
+      "next": "V05_S28_N012",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N012",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我指间转着的银柄小剪咔哒停住，锋口贴着箱盖的木纹静止了不动。",
+      "next": "V05_S28_N013",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N013",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「万斯小姐，有话直说。我这人喜欢算账，不喜欢听人拿无关的邮戳吓唬我。乡下邮局一天过手几百个麻袋，一个糊了半边的木章也能往我身上栽？」",
+      "next": "V05_S28_N014",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N014",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「我没有猜的习惯，艾德勒小姐。四月十九日到五月三日，一共三封走萨里郡挂号路的退票回执，寄件栏全用同一个褪色紫墨水。这副联上留着的铅笔批注，也是那批水手的笔迹。」",
+      "next": "V05_S28_N015",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N015",
+      "type": "monologue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "（她查得比我想象中还细，多半是多佛旧船帮那群粗手水手误用了同一家萨里郡挂号驿站的转寄邮袋，幸亏我从没把人名住址写进回执里。不过听这口风，她既不知道莫兰此刻出了什么岔子，也没提教授在伦敦的落脚处，看来她那边也在盲人摸象。）",
+      "next": "V05_S28_N016",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N016",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「行啊，查账的本事确实利索。那你跟我透个底，伯尔斯通那套残码索引你带在身上，是打算明早拿去卖给白厅保命，还是替你家教授把最后一批货码齐？」",
+      "next": "V05_S28_N017",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N017",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「我从不拿教授的东西换活路。索引里夹着维也纳与苏黎世七个备付账户的换算基数，少这一张，多佛那笔黑金永远平不了账。至于莫兰上校失联，我只管按最坏的打算收尾，不等他回话。」",
+      "next": "V05_S28_N018",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N018",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「死忠心我佩服，可这间冷库归我管。纸摊开了，你想让我替你扛风险，先看我乐不乐意碰这堆焦边。」",
+      "next": "V05_S28_C1",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "未燃尽的多佛黑金提单副联与伯尔斯通残码索引就摊在道具箱盖上，背面残留着牵涉萨里郡邮局的骑缝木章。我该怎么处置这张纸：",
+      "next": "",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "借验看火漆真伪顺手扣下多佛提单副联，逼万斯先交出接应船号。",
+          "next": "V05_S28_C1_A1",
+          "effects": {
+            "flags": {
+              "v05_s28_c1_seize_dover_copy": true
+            }
+          },
+          "conditions": []
+        },
+        {
+          "text": "用银柄小剪裁掉牵涉萨里郡邮局的骑缝记号，余下数字还给她核账。",
+          "next": "V05_S28_C1_B1",
+          "effects": {
+            "flags": {
+              "v05_s28_c1_clip_surrey_seal": true
+            }
+          },
+          "conditions": []
+        },
+        {
+          "text": "不碰提单原纸，拿出苏黎世对账暗印换万斯吐露残码索引的真用途。",
+          "next": "V05_S28_C1_C1",
+          "effects": {
+            "flags": {
+              "v05_s28_c1_trade_cipher_mirror": true
+            }
+          },
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我探手按住焦边提单，借着凑近气灯验看暗纹火漆，手腕一翻，把那张副联折进了掌心，空心银戒的戒面顺势抵在桌面。",
+      "next": "V05_S28_C1_A2",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「这张副联我先收着。既然上头沾着我惹不起的邮戳，我得替自己留份底。把明早多佛接应船号报出来，不然这纸片连灰都别想留下。」",
+      "next": "V05_S28_C1_A3",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「你倒是比黑市的船头还要干脆。明早五点半退潮，外锚地有一艘运煤平底驳，船尾挂两盏遮半面的白纸灯，口令是『巴塞尔旧账』。我把真船号给你了，副联不准落进白厅手里。」",
+      "next": "V05_S28_C1_A4",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「放心，落进我口袋的东西，白厅想掏出去也得先崩掉两颗牙。」",
+      "next": "V05_S28_N019",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我挑开银柄小剪，沿着提单背面萨里郡骑缝木章的外缘稳稳地剪下了两寸宽的窄条，拢在铁碟里，凑近灯罩点成了一缕青烟，剩下的半张黑金数字原样推回万斯手边。",
+      "next": "V05_S28_C1_B2",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「数字归你，邮戳归火盆。万斯小姐，萨里郡那条线往后谁也别碰，无论白厅的人怎么逼，你那账本上都不准再出现半个字母。」",
+      "next": "V05_S28_C1_B3",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「少了个旧木章，不影响我核对两箱铅锭的折算额。只要你不把残码泄露出去，萨里郡那几封旧信我本就烧净了。」",
+      "next": "V05_S28_C1_B4",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「烧净了最好。记牢今晚这股焦糊味，我真急了可不止剪纸。」",
+      "next": "V05_S28_N019",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我没去碰箱盖上的焦边提单，反倒从袖口暗袋摸出一枚薄铜片，那是五月六日在苏黎世箱行结账时拓下来的半个对账暗印，轻轻地搁在了两张残纸旁边。",
+      "next": "V05_S28_C1_C2",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「你的纸我懒得摸，省得沾一身煤灰。我拿苏黎世这半张暗印跟你换句实话，伯尔斯通那套残码除了对账，到底还藏着什么？」",
+      "next": "V05_S28_C1_C3",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「这枚暗印是三号备付匣的副匙印模……难怪多佛与苏黎世账面平不上。实话告诉你，伯尔斯通残码末尾压着一串夜渡信标的灯序周期，能在多佛雾夜辨出白厅巡逻艇和私船的灯序。」",
+      "next": "V05_S28_C1_C4",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「原来还能认船灯。早这么痛快交底，咱俩还能省点吹冷风的工夫。」",
+      "next": "V05_S28_N019",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "头顶木楼板隐约传来巡夜更夫走过的靴声，很快远去。气灯火焰轻晃一下，墙角铁皮挂钟的指针走过十一点二十分，距五月十日清晨六点只剩六小时四十分钟。",
+      "next": "V05_S28_N020",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N020",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「离天亮只剩六个多钟头了。南岸旧仓我今夜彻底弃了，白厅既然敢提前封港，多半在等莫兰那边先露破绽。」",
+      "next": "V05_S28_N021",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N021",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「要我说，莫兰上校早该听劝收手。迈林根都闹出那样大的动静，官电和报纸连讣闻都登出来了，伦敦这边还敢硬扛？你明早怎么走？」",
+      "next": "V05_S28_N022",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N022",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「只要教授一天没亲自发来结案电报，我就得把伦敦最后一截尾线收干净。三号栈桥被封死，北岸火车站也有暗探守着。我知道你手里握着歌剧院后巷的货运水门，还有多佛旧船帮的夜灯暗语。」",
+      "next": "V05_S28_N023",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N023",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「瞧瞧，绕了半天还是奔着我的退路来的。我手底下那些戏服女工和南岸船夫都是靠手艺吃饭的老实人，明早一旦走漏风声，白厅查封的可是整个歌剧院。」",
+      "next": "V05_S28_N024",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N024",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「五月六日苏黎世箱行三号匣恰在同一天被提空，跟凯恩小姐一起动了多佛黑金里最干净那一截的人，除了你还能有谁？现在白厅扑向南岸，歌剧院的水门早晚也在搜查名单上。艾德勒小姐，你现在把我推到门外，明早天一亮未必就能独自脱身。」",
+      "next": "V05_S28_N025",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N025",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把银柄小剪咔哒合拢，稳稳地收进了掌心，倚着道具箱沿抬眼看她。冷库里湿冷的霉味直往衣领里钻，外头的伦敦正一点点地合上了铁笼。",
+      "next": "V05_S28_N026",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N026",
+      "type": "monologue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "（她说得倒不假，这潭浑水谁也别想全须全尾地爬上岸。只是放不放她走我这条暗渠、留不留这笔多佛黑金副联，得算清哪一笔买卖最不亏本。况且萨里郡那边绝对容不得半点闪失。）",
+      "next": "V05_S28_N027",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N027",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「少拿凯恩小姐压我，她算盘打得比你还响。万斯小姐，给你三句话工夫，明早离港这条路，我凭什么替你留位置？」",
+      "next": "V05_S28_N028",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N028",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「第一，莫兰上校若失手，我手里残存的维也纳转账暗记能保你在欧陆安稳过五年。第二，我知道白厅巡哨明早四点半换班的空当。第三，我从不欠人情，也绝不会把你供出去。」",
+      "next": "V05_S28_C2",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "五月十日清晨六点总期限逼近，莫兰失联、白厅封港。关于多佛黑金副联与万斯明早离港的退路，我该怎么拍板：",
+      "next": "",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "当场吞下多佛黑金副联与残码底页，拒留歌剧院暗渠船位，各自过关。",
+          "next": "V05_S28_C2_A1",
+          "effects": {
+            "flags": {
+              "v05_s28_c2_swallow_black_gold_cut": true
+            }
+          },
+          "conditions": []
+        },
+        {
+          "text": "替万斯留明早五点半货运驳船空位，换她写下绝不牵连萨里郡的死字据。",
+          "next": "V05_S28_C2_B1",
+          "effects": {
+            "flags": {
+              "v05_s28_c2_reserve_dawn_berth": true
+            }
+          },
+          "conditions": []
+        },
+        {
+          "text": "借多佛旧船帮放出假信标引开白厅巡哨，让万斯自走煤场小道赶码头。",
+          "next": "V05_S28_C2_C1",
+          "effects": {
+            "flags": {
+              "v05_s28_c2_plant_false_dover_lamp": true
+            }
+          },
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我干脆利落地把残码薄笺连同副联一并归拢，塞进道具箱夹层的绒布暗袋里扣上铜搭扣，朝她抬了抬下巴。",
+      "next": "V05_S28_C2_A2",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「货底我吞下了，歌剧院后巷的船位不借。你也别怪我不讲交情，你家教授的人失了联，把你放进我的船舱，等于把白厅的猎犬直接领到我家里。」",
+      "next": "V05_S28_C2_A3",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「算盘够狠，也够清醒。既如此，这笔账就此两清。只是艾德勒小姐，吞下黑金底页之后，下回白厅搜到多佛，可别指望有人替你挡风。」",
+      "next": "V05_S28_C2_A4",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「我本来就没指望过谁替我挡风。请吧，万斯小姐，趁巡街的还没绕回来。」",
+      "next": "V05_S28_N029",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我从箱底抽出半张空白演目单，连同一截铅笔推过去，指尖点着纸面停顿了半瞬。",
+      "next": "V05_S28_C2_B2",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「明早五点半，后巷货运水门留一条装布景板的小驳船，船头挂两块破帆布，我安排了熟人送你出去。条件只有一个，写下了字据，不管你和教授那边落到了什么地步，萨里郡那条线永远封死。」",
+      "next": "V05_S28_C2_B3",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「公道。」",
+      "next": "V05_S28_C2_B4",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C2_B4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她拔下领口那枚旧铜针在演目单背面划下记号，又添了两行工整而冷硬的字，连同残码索引一并压在我的手背旁。我扫了一遍，折好收进了贴身的袖袋。",
+      "next": "V05_S28_N029",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我摊开手心记下的多佛灯号，用银柄小剪在演目单的边角剪出了三个锯齿缺口，递到万斯面前。",
+      "next": "V05_S28_C2_C2",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「歌剧院水门不能动，里头住着我的戏班子。不过明早四点，我让多佛旧船帮在西堤外放一盏假信标，白厅那帮巡哨艇准得全扑过去。你趁那半小时空当，自己走南岸煤场小道赶码头。」",
+      "next": "V05_S28_C2_C3",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「假信标引开西堤巡哨，比水门稳妥得多。这份情我记在账上，多佛旧账一旦平了，我不会忘了今晚这一盏灯。」",
+      "next": "V05_S28_C2_C4",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「别记账了，往后各自少惹白厅的眼睛，就算你我还清。」",
+      "next": "V05_S28_N029",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夜里十一点四十分，冷库气灯里的气压稳稳地降了一格，昏黄光圈缩回道具箱边缘。",
+      "next": "V05_S28_N030",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N030",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "万斯将那只空铁盒扣回大衣内袋，伸手整理了一下低髻边的几缕碎发，重新别正领口那枚磨徽旧铜针，转身握住通往后巷货运暗道的冷铁拉手。",
+      "next": "V05_S28_N031",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N031",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「多佛那边风紧，明早六点之后伦敦大概又要变天。艾德勒小姐，祝你好运。」",
+      "next": "V05_S28_N032",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N032",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「也祝你别让雾气呛着，万斯小姐。出门往左拐过第三根铁柱，脚下有积水，走慢点。」",
+      "next": "V05_S28_N033",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S28_N033",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "后巷暗门无声地开合了，万斯的背影融进了午夜的湿雾里。我重新落死了两道铁栓，顺手抄起箱盖上那顶宽檐毡帽，旋暗气灯，指间的银柄小剪轻敲一下银戒边缘，转身走进了黑漆漆的后台通道。",
+      "next": "",
+      "background": "BG_SOUTHBANK_WAREHOUSE_V1",
+      "background_path": "res://assets/backgrounds/BG_PARIS_OPERA_CELLAR_BOX7_V1.jpg",
+      "location": "伦敦·南岸皇家歌剧院地下道具冷库（密闭私密暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

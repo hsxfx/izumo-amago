@@ -1,0 +1,1134 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "V05_S25",
+  "volume_id": "V05",
+  "title": "蜡像轮廓与燃气壁灯：贝克街二二一B的空屋诱饵",
+  "source_file": "V05_S25.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "V05_S25_N001",
+  "default_background": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+  "prev_scene": "V05_S24",
+  "next_scene": "V05_S26",
+  "historical_date": "1882-05-09 19:15-20:10",
+  "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+  "bgm_id": "bgm_baker_st_empty_house_eve",
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V05_S25_01",
+      "glossary_id": "GL_V05_WAX_BUST_DECOY",
+      "term": "蜡像胸像与壁灯投影",
+      "category": "核心道具",
+      "unlock_node_id": "V05_S25_N003",
+      "short_def": "夏洛蒂按自身坐姿比例定制并披上旧睡袍的齐胸蜡像，借调低的燃气壁灯投射侧影于厚呢窗帘，用于诱使街对面空屋的莫兰上校开枪暴露。",
+      "protagonist_note": "影子的肩颈高度得反复卡准，隔着雾气和玻璃，莫兰那双老花眼准得认成活人。"
+    },
+    {
+      "tooltip_id": "TT_V05_S25_02",
+      "glossary_id": "GL_V05_UNSEALED_MANUSCRIPT",
+      "term": "未封口《最后一案》手稿",
+      "category": "关键证物",
+      "unlock_node_id": "V05_S25_N011",
+      "short_def": "琼·H·华生五月八日清早携回伦敦的连载草稿，尚未点上封口火漆，也未落笔写死终局死讯，在空屋收网前暂作留白稳住耳目。",
+      "protagonist_note": "医生嘴上硬气，可没敢封口火漆的那一瞬，就已经留着等夏洛蒂回来的门缝了。"
+    },
+    {
+      "tooltip_id": "TT_V05_S25_03",
+      "glossary_id": "GL_V05_AIR_GUN_AMBUSH",
+      "term": "特制无声气枪",
+      "category": "危机伏笔",
+      "unlock_node_id": "V05_S25_N023",
+      "short_def": "莫兰上校自欧陆潜回伦敦后携带的高压改装气枪，发射旧式左轮弹头，声响极低，正潜伏瞄准贝克街二二一B起居室窗帘投影。",
+      "protagonist_note": "响声压得跟风吹窗栓一样，真挨上一发颈窝就全完了，难怪要让蜡像替咱们先吃这颗弹子。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "V05_S25_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年五月九日，星期二的傍晚七点十五分。贝克街二二一B二楼的起居室厚呢窗帘拉严了，黄铜门栓也插紧了。距离明早六点的总期限，只剩下了不到十一个钟头。",
+      "next": "V05_S25_N002",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "炉火压得极低，壁炉旁的矮凳上摆着一尊齐胸的蜡像，肩头披着旧睡袍，侧轮廓正对着窗帘的缝隙。我摘了旧羊毛圆帽搁在椅背上，暗赤铜色的红发散在颈侧，黑羊皮长手套严实地扣住了右腕的旧疤。",
+      "next": "V05_S25_N003",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂也已经摘下了宽檐旧帽，长黑发垂落到旧灰斗篷的领口。她握着黄铜长杆调低了燃气壁灯的灯芯，灯影晃在布面上，投出了一道略微前倾的瘦削剪影。",
+      "next": "V05_S25_N004",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N004",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「左肩再往火炉偏一点。从街对面的二楼看过来，刚才那道影子显得太高了，莫兰上校的眼力毒得很，别头一眼就瞧出是个哑巴蜡疙瘩。」",
+      "next": "V05_S25_N005",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N005",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「少操心高度。这尊胸像是按我的坐姿比例捏的，领口留着睡袍的褶皱，只要隔着雾气和玻璃看，弹头只会往颈窝上钻。」",
+      "next": "V05_S25_N006",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N006",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「手背还抖着呢，昨晚车上您还嘴硬。」",
+      "next": "V05_S25_N007",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N007",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「闭嘴，凯恩。把你那套看病人的腔调收起来。哈德森太太刚被我支去了楼下的后厨热汤，楼梯那边有动静了，你站到门后的灯影里去。」",
+      "next": "V05_S25_N008",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「脚步挺沉的，手里提着硬家伙，走法倒是干脆。是哪位客人？」",
+      "next": "V05_S25_N009",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N009",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「是琼。我没打算瞒她一辈子。今晚要是不把话说透了，她明早真把那卷稿纸送去报馆封板，莫兰那边倒省事了。」",
+      "next": "V05_S25_N010",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂搁下了黄铜长杆，快步抽开了门栓，又退回了壁炉旁蜡像的侧后方。门外的脚步在门槛上停了一瞬，木门随后被轻轻地推开了。",
+      "next": "V05_S25_N011",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼·H·华生怀里夹着一卷未封口的稿纸，帽檐上还沾着傍晚街面的湿气。她刚迈进了半步，目光撞上了壁灯旁站着的夏洛蒂，整个人定在了门槛边。",
+      "next": "V05_S25_N012",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N012",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "未封口的稿纸松了半圈，险些滑落到地上。琼的右手一把抬起按住左肩旧伤，盯着壁炉旁那尊蜡像和旁侧活人，半晌发不出声。",
+      "next": "V05_S25_N013",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N013",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「……夏洛蒂？」",
+      "next": "V05_S25_N014",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N014",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「把门带严了，琼，别站在走廊的亮光里。还有，松开你的左肩，阴天本就容易抽痛，稿纸掉了待会儿不好捡。」",
+      "next": "V05_S25_N015",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N015",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我顺势从门后伸手拨上了门栓，没去碰琼的袖口。屋里的灯影偏暗，琼转过头，终于看清了我披散在肩头的暗赤铜红发与黑羊皮长手套。",
+      "next": "V05_S25_N016",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N016",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「活人好端端地站在这儿，怎么还会摆个蜡人？福尔摩斯小姐，你告诉我，从瑞士返英的这两天，你究竟打算瞒我到什么时候。」",
+      "next": "V05_S25_N017",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N017",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「连一张报平安的短笺都不肯留，叫我昨天清早捧着这卷未封口的稿纸独自坐回了伦敦。你倒好，一声不吭地就把这个东区来的小丫头带回屋里了。」",
+      "next": "V05_S25_N018",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N018",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（连称呼都退回生硬的“福尔摩斯小姐”了。她压着嗓门站在门槛边，比听见摔门还叫人不好受，我也跟着往灯影里又缩了半步。）",
+      "next": "V05_S25_N019",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N019",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「迈林根那边涉险脱了身，细节眼下没工夫细讲。我拿挪威旧印花护照从多佛上岸，一路没给你递信，是不想莫兰的人顺着信使摸上你住处。」",
+      "next": "V05_S25_N020",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N020",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「不想连累我，却敢信她？夏洛蒂，你忘了前阵子谁往烟膏里掺奎宁压你脉象，忘了她这双手在白教堂碰过多少脏货吗。」",
+      "next": "V05_S25_N021",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N021",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哎呀，华生医生，您一进门就数落我呀。我也想在白教堂躲清静呢，这不是昨晚刚从多佛把人接回来，还得替两位盯着对面那条街的煤窖嘛。」",
+      "next": "V05_S25_C1",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼压着火气把目光钉在我戴手套的右手上，夏洛蒂却冷眼站在一旁不替我打圆场。我该怎么接这一句？",
+      "next": "",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "轻佻认账药管旧事：承认掺过奎宁烟膏，反笑若不是压着脉象，夏洛蒂早熬不过冬天。",
+          "next": "V05_S25_C1_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s25_c1_tease_opium_ledger",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "点破她怀里未封口稿纸：问她为何迟迟不写死讯落款，拆穿她本来也没信夏洛蒂真死了。",
+          "next": "V05_S25_C1_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s25_c1_show_manuscript_gap",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "收起笑意提醒窗外杀机：劝她先别站在灯影下动怒，莫兰的气枪正对着对面二楼窗口。",
+          "next": "V05_S25_C1_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s25_c1_plain_window_warning",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「奎宁确实是我配的，我也没打算赖账。可医生您摸着良心说说，去年冬天要不是那点发苦的粉压住心率，她哥早就找借口把人锁进乡下疗养院了。」",
+      "next": "V05_S25_C1_A2",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「别拿这种鬼话搪塞我。没有行医执照的人私改药量，在野战医院里够关你半个月禁闭了。你凭什么替她拿主意？」",
+      "next": "V05_S25_C1_A3",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「行了，琼。那笔账我昨晚在火车上已经跟她算过一回。她虽然手不干净，可今晚肯冒着被气枪打穿的风险陪我跑空屋后巷，比白厅那些光会喝茶的体面人管用。」",
+      "next": "V05_S25_C1_A4",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「……你总能替自己挑最危险的搭档。算了，奎宁的账我记着，待会儿再找你们算。」",
+      "next": "V05_S25_N022",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「医生您先别急着骂我呀。您怀里那卷《最后一案》昨天清早带回伦敦，封口火漆到今晚上都没点过。说到底，您自个儿心里不也留了个空档吗？」",
+      "next": "V05_S25_C1_B2",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「没封口是因为我写不下去。把活生生的人写进讣告里，哪怕只是草稿，笔尖也是沉的。你一个局外人懂什么？」",
+      "next": "V05_S25_C1_B3",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「别冲她撒气，琼。稿纸没封口正好帮了我大忙。要是你今早真急着交去《斯特兰德杂志》排印，今晚这条街上连一点回旋余地都没有。」",
+      "next": "V05_S25_C1_B4",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「……所以连我熬了一宿改稿子，最后也正好替你垫了脚？行，你先把今晚的局摊清楚给我听。」",
+      "next": "V05_S25_N022",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「医生，您再往壁灯这边站半步，窗帘上就能多印出一个影子。要训我等今晚把人抓住了慢慢训，这会儿街对面那扇黑窗户正盯着屋里呢。」",
+      "next": "V05_S25_C1_C2",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「你倒提醒我规矩了。我在坎大哈躲狙击手的时候，你大概还在东区巷子里拾煤渣呢。不过你说得对，现在站太近确实不妥。」",
+      "next": "V05_S25_C1_C3",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「退到书架旁边来吧，琼。刚才我拉帘时就留好了角度，灯影只准照在蜡像胸口，活人不许靠近窗框。」",
+      "next": "V05_S25_C1_C4",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「好，我退过去。夏洛蒂，把对面空屋和莫兰的事原原本本说一遍，别再省字了。」",
+      "next": "V05_S25_N022",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N022",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼往书架阴影里退了半步，把未封口的稿纸紧紧护在胸前，右手仍虚搭在左肩旧伤处。夏洛蒂重新拿起黄铜长杆，将灯焰又拧暗了一分。",
+      "next": "V05_S25_N023",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N023",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「莫兰上校比我早一天过了海，就蹲在对面那栋空屋二楼。他带着一把特制无声气枪，只要窗帘上亮起我的侧影，就会开响。」",
+      "next": "V05_S25_N024",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N024",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「无声气枪？他敢在伦敦西区正街动手？巡警每半个钟头就走过一趟街口。」",
+      "next": "V05_S25_N025",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N025",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「打的是旧式左轮弹头，压缩气筒一吐气，声响压得跟风吹窗栓差不多。对面那栋空屋后巷连着煤窖，动完手他顺着小巷就能混进泰晤士雾里。」",
+      "next": "V05_S25_N026",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N026",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「所以这尊蜡像得留在这儿挨枪子儿。傍晚赶来前我摸过对面后巷锁眼，煤窖铁门锈得不轻，只要把退路卡紧，他连人带枪都插翅难飞。」",
+      "next": "V05_S25_N027",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N027",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「那我这卷《最后一案》怎么办？报馆下午已经派学徒来问过一次了，催着要明早的定稿版面。」",
+      "next": "V05_S25_N028",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N028",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「先留白，绝不许封口，也不准落终局死讯。今晚拿下莫兰之前，全伦敦越以为我生死未卜，他才越敢露面开枪。明早六点前要是传出去半点活人回英的风声，咱们全白忙了。」",
+      "next": "V05_S25_N029",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "起居室里安静下来，燃气灯芯发出极细微的嘶嘶声。琼低头看了一眼怀里那卷没封口的稿纸，又望向墙角蜡像微斜的肩颈，肩头慢慢松了下来。",
+      "next": "V05_S25_N030",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N030",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「行吧。稿纸我先不交印，留在身边锁紧。你既然还没死，我总不能眼睁睁看着那个军官在街对面再放冷枪。说吧，今晚我站哪个位置？」",
+      "next": "V05_S25_N031",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N031",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（到底是上过战场的老军医，气归气，咬起牙来干脆利落。不过夏洛蒂这双手余颤还没褪净，待会儿进空屋之前总得把分工敲实。）",
+      "next": "V05_S25_N032",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N032",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「傍晚前我托小分队递了字条，雷斯垂德九点后才从警署转调便衣赶往贝克街。离八点十分还有二十分钟，得先把南口接应和屋里的灯影定实。」",
+      "next": "V05_S25_C2",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "三人总算凑在同一张桌前，距天亮总期限不到十一小时。今晚这套诱饵局怎么落子，轮到我开口表态了：",
+      "next": "",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "让琼守拐角接应警队：把稿纸锁好交给她看管，我随夏洛蒂去对面空屋后巷卡死退路。",
+          "next": "V05_S25_C2_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s25_c2_seal_draft_blind",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "接过黄铜杆预调灯影：离室前按刻钟周期调准灯焰与蜡像倾斜角，好让夏洛蒂歇口气稳住手腕余颤。",
+          "next": "V05_S25_C2_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s25_c2_adjust_lamp_interval",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "递出清苦应急药管稳手：不掺致睡成分，条件是今晚擒住莫兰后当面划掉砖拱巷旧账。",
+          "next": "V05_S25_C2_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s25_c2_hold_extra_vial",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「让华生医生把未封口稿纸锁进内袋，先去南口拐角接应雷斯垂德吧。他九点后才转调过来，她左肩旧伤遇雾天发酸，空屋后巷那把锈铁门还是交给我和夏洛蒂去啃。」",
+      "next": "V05_S25_C2_A2",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「用不着你替我省力气，我拿左轮还是稳当的。不过雷斯垂德那头确实缺个熟人接应，免得他九点后赶到按捺不住，提前吹哨惊走了莫兰。」",
+      "next": "V05_S25_C2_A3",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「就这么定。你先去街口等警长赶到，听见玻璃碎响前绝不许露面。凯恩，蜡像挪完角度后你跟我走后门穿过去。」",
+      "next": "V05_S25_C2_A4",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「得令。医生您可把怀里那卷稿纸护紧了，别被雾气濡湿了纸角。」",
+      "next": "V05_S25_N033",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「黄铜杆给我吧，夏洛蒂。您手背发颤，待会儿要是把灯影拨晃了反而露出破绽。趁离室前这阵子，我按刻钟周期把灯焰高低和胸像倾斜角一次预调稳当，够把莫兰钓得心浮气躁了。」",
+      "next": "V05_S25_C2_B2",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「留点神，别踩在灯影直线上。从壁炉侧边摸矮凳底座，肩线稍微往前倾一点就够，太歪反倒露馅。」",
+      "next": "V05_S25_C2_B3",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「你先坐下歇口气，夏洛蒂。我顺便把后门那盏油灯拧熄，省得咱们一会儿撤出去时楼道透光。」",
+      "next": "V05_S25_C2_B4",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「放心，矮凳垫稳了，灯焰也收得刚好。调完我就跟你们一块儿从后门撤，不留活人在屋里替枪子儿当靶子。」",
+      "next": "V05_S25_N033",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「我大衣内兜里还留着一支纯苦药管，没掺致睡的脏东西，光压戒断手颤。拿去垫垫吧，条件照旧，莫兰落网后当着医生面把砖拱巷那笔账划了。」",
+      "next": "V05_S25_C2_C2",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「先给我瞧一眼瓶签！夏洛蒂，成分没验清之前不许碰。……闻着倒是纯奎宁苦味，没混别的鸦片渣。」",
+      "next": "V05_S25_C2_C3",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「收着吧，今晚用不着。等抓住了莫兰，只要他吐出汇兑上家，砖拱巷的事我自会替你做个了断。少在这儿趁机抬价，凯恩。」",
+      "next": "V05_S25_C2_C4",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「医生作证，福尔摩斯小姐亲口应下的。药管我先收回内兜，省得空屋里落下多余把柄。」",
+      "next": "V05_S25_N033",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N033",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "几人复核怀表、来回校过矮凳与灯芯高低，壁炉边的小座钟咔哒敲了八点零五分。旧睡袍披在蜡像肩头，在厚呢窗帘上投出稳当的瘦削侧影。",
+      "next": "V05_S25_N034",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N034",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「稿纸我压进外套内袋贴身带着，没有你的点头绝不封口。还有梅格，待会儿撬后巷那扇锈铁门时留心右手旧疤，别真绷裂了；奎宁药管的账，等抓了莫兰我再找你清算。」",
+      "next": "V05_S25_N035",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N035",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「谢谢您嘞，天亮我还喘气就去。」",
+      "next": "V05_S25_N036",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N036",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「别贫嘴了，把帽子戴好。楼下雾气重，待会儿从后门小巷散开，谁也别走正街门廊。」",
+      "next": "V05_S25_N037",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N037",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂抓起宽檐旧帽扣紧长黑发，拢起旧灰斗篷领口。我也重新压低深灰炭绿旧羊毛圆帽，遮严实暗赤铜红发，隔着黑羊皮长手套按了按右腕旧疤。",
+      "next": "V05_S25_N038",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N038",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（假影留给屋里，活人该下楼钻雾了。）",
+      "next": "V05_S25_N039",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S25_N039",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "晚八点十分，木门轻轻拉开又合严。贝克街二二一B起居室的燃气壁灯独自燃着，在厚呢窗帘上投下一道静止的蜡像剪影，静待街对面黑暗里的那一声气枪轻响。",
+      "next": "",
+      "background": "BG_BAKER_STREET_221B_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街221B二楼起居室（拉帘私密室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

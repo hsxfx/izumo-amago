@@ -1,0 +1,1033 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "V04_S30",
+  "volume_id": "V04",
+  "title": "幕间 B｜焦炭炉灰与莱辛巴赫车票：夏洛蒂·福尔摩斯的离岸前夜",
+  "source_file": "V04_S30.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "V04_S30_N001",
+  "default_background": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+  "prev_scene": "V04_S29",
+  "next_scene": "V05_S01",
+  "historical_date": "1882-04-27 23:10-23:55",
+  "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+  "bgm_id": "bgm_baker_street_ember_night",
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V04_S30_01",
+      "term": "多佛—巴塞尔—迈林根联程车票",
+      "category": "核心道具",
+      "unlock_node_id": "V04_S30_N003",
+      "short_def": "自伦敦维多利亚站五月一日清晨六点半启程、经多佛港白班渡轮与瑞士巴塞尔转往迈林根的三截硬纸联程车票，单程约两天路程。",
+      "protagonist_note": "离开伦敦的湿雾并不难，难的是确认谁会跟上这条通往阿尔卑斯山脚的铁路线。"
+    },
+    {
+      "tooltip_id": "TT_V04_S30_02",
+      "term": "花房双匙与帕廷顿煤灰",
+      "category": "暗线线索",
+      "unlock_node_id": "V04_S30_N007",
+      "short_def": "夏洛蒂亲眼观测到的可验证破绽：四月十四日梅格靴底的帕廷顿煤渣蜡渍、四月二十日花房避茶的右手与巴塞尔暗匙，以及四月二十三日带黑火药硝烟味的烧焦多佛车票与靴跟白垩粉。",
+      "protagonist_note": "我没有看见白厅铁柜或她袖口底下的旧伤，但我只信眼睛和鼻尖验得出的硬账。"
+    },
+    {
+      "tooltip_id": "TT_V04_S30_03",
+      "term": "左轮枪油布",
+      "category": "关键伏笔",
+      "unlock_node_id": "V04_S30_N034",
+      "short_def": "浸过鲸油的灰色粗布，夏洛蒂用来擦拭六发左轮弹巢与击锤，离岸前夜收束于深灰猎鹿帽檐下的联程车票旁。",
+      "protagonist_note": "枪油抹得越匀，周一踏上多佛渡轮甲板时手就越稳。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "V04_S30_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年四月二十七日，星期四，深夜十一点十分。贝克街二二一B二楼书房的焦炭烧到了尽头，炉灰偶尔发出一声极轻的坍响，窗外湿雾贴着玻璃缓慢下沉。离五月一日启程还有三天。",
+      "next": "V04_S30_N002",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我坐在壁炉前的旧扶手椅里，长黑发散在肩背上，没戴帽。深灰猎鹿帽搁在左手触手可及的矮凳边缘，右膝上铺着一块浸过鲸油的灰色粗布，布心压着那把六发左轮。",
+      "next": "V04_S30_N003",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "茶几一角摊着三截连在一起的硬纸车票：五月一日周一清晨六点半自维多利亚站发车，抵多佛港转白班渡轮，再经巴塞尔与卢塞恩换乘赴迈林根。票面墨印还新，边角已被我翻检过两遍。",
+      "next": "V04_S30_N004",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N004",
+      "type": "monologue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（约两天路程。从泰晤士河口到阿尔卑斯山脚，够把伦敦的吵嚷甩在身后，也够让那个精于算计的女人跟上来。只是临行前这三天，脑子里总晃过那副黑羊皮长手套。）",
+      "next": "V04_S30_N005",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我捏起枪油布一角，沿转轮轴心慢慢抹过。火光把桌面上那几张旧便笺照出泛黄的毛边，上头分别记着雾夜的靴灰、花房里的茶盏，还有四天前那张带黑火药硝烟味的烧焦车票。",
+      "next": "V04_S30_N006",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N006",
+      "type": "monologue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（帕廷顿的硬煤渣、旧蜡渍，还有四天前在长桌上摊开的那张烧焦多佛车票。黑火药的硝烟味没散干净，靴跟沾着肯特郡的白垩粉，嘴上却还拿东区跑腿来搪塞。）",
+      "next": "V04_S30_N007",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N007",
+      "type": "monologue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（梅费尔花房里更露骨。两盏苦杏仁红茶，两把带巴塞尔齿轮印的暗匙。梅格左手扶杯稳当得很，右手却始终压在膝边，连面纱都只掀了半幅。）",
+      "next": "V04_S30_N008",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "走廊传来轻微而克制的脚步声，门板被敲响两下后才推开。琼端着一只粗瓷托盘走进来，同样没戴帽，浅褐色头发在灯影里收得整整齐齐。",
+      "next": "V04_S30_N009",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N009",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "「还没收拾完？茶我泡得浓些，没放糖，趁热喝两口。离五月一日周一早班车还有三天，这三天先按兵不动清尾账，用不着今晚把眼睛熬坏。」",
+      "next": "V04_S30_N010",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她把瓷杯搁在车票外侧两寸处，刻意避开枪油味。直起身时，她右手极快地按了一下左肩锁骨下方，停顿不到一秒又垂回身侧。",
+      "next": "V04_S30_N011",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N011",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「放着吧。左肩又酸了？窗边风大，坐下说。」",
+      "next": "V04_S30_N012",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N012",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "「老毛病，死不了人。倒是你，油布擦了二十分钟了，烤蓝都快磨花了。想什么呢？」",
+      "next": "V04_S30_N013",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N013",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「梅格的手。花房里她连茶杯把手都躲得像躲火炭，哪像只送黑纱边料的。」",
+      "next": "V04_S30_N014",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N014",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "「我早说她手腕不对劲。每回进屋都把手捂得严严实实，你偏要把她留在眼皮底下。」",
+      "next": "V04_S30_N015",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N015",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「我要的是线头。掺假奎宁、帕廷顿煤灰、花房暗匙，再加四天前那张带硝烟的多佛焦票和白垩粉，全对得上号。她手里还压着没交底的货。」",
+      "next": "V04_S30_N016",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N016",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "「那就说清楚吧，夏洛蒂。盯了她一冬天，这三天清尾账，你到底把这些破绽算成哪一笔？」",
+      "next": "V04_S30_C1",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "壁炉余烬发暗，琼垂手等在茶几对面。面对梅格从花房毒茶局到二二一B雾夜对质留下的可观测破绽，我的判断落在何处：",
+      "next": "",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "两头押注的探针：她仍在替白厅与梅费尔各卖一半力气，破绽是走钢丝时露出的马脚。",
+          "next": "V04_S30_C1_A1",
+          "effects": {
+            "flags": {
+              "v04_s30_c1_double_probe": true
+            }
+          },
+          "conditions": []
+        },
+        {
+          "text": "故意留缝的自保：花房里她避开茶盘却把关键话引到钥匙上，是在借我们的手先撕破脸。",
+          "next": "V04_S30_C1_B1",
+          "effects": {
+            "flags": {
+              "v04_s30_c1_deliberate_leak": true
+            }
+          },
+          "conditions": []
+        },
+        {
+          "text": "别人递来的试金石：那些煤灰与蜡渍太齐整，背后多半有迈克罗夫特或莫里亚蒂借她探底。",
+          "next": "V04_S30_C1_C1",
+          "effects": {
+            "flags": {
+              "v04_s30_c1_third_party_test": true
+            }
+          },
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「贪心的中介。白教堂收一笔，梅费尔摸一把，还想从贝克街讨筹码。」",
+      "next": "V04_S30_C1_A2",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "「贪心的人最容易把命搭在半路上。花房里她没喝那杯苦杏仁茶，可下一次朱迪丝不会只摆茶盏。」",
+      "next": "V04_S30_C1_A3",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「那是她自选的路。连及早抽身都学不会，怪不到别人头上。」",
+      "next": "V04_S30_C1_A4",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "「你嘴上冷，真不在乎的话，这几张便笺早扔壁炉里当引火纸了。」",
+      "next": "V04_S30_N017",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「她没慌。在花房明知我盯着右手，偏借你的名字把话头甩向那两把巴塞尔暗匙。」",
+      "next": "V04_S30_C1_B2",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "「她肯冒着得罪莫里亚蒂的风险露这道缝？一个踩进南岸盐仓和多佛局的丫头，图什么？」",
+      "next": "V04_S30_C1_B3",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「图活命。朱迪丝迟早会清掉用旧的棋子。拽进贝克街，她省得自己先撕破脸。」",
+      "next": "V04_S30_C1_B4",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "「这丫头心眼比我想的还重。可朱迪丝一旦回头对账，头一个遭殃的就是她。」",
+      "next": "V04_S30_N017",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「破绽齐整得过了头。煤灰刚好够我追查，花房里又刚好摆出那两把暗匙。莫里亚蒂或迈克罗夫特，多半拿她探路。」",
+      "next": "V04_S30_C1_C2",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "「你哥哥也掺和进来了？他上回在帕廷顿点过她的名，白厅到底想拿一个牵涉多佛局的人做什么？」",
+      "next": "V04_S30_C1_C3",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「迈克罗夫特只挑便宜又好使的砝码。他绝不会白放一只手脚伶俐的老鼠在伦敦乱窜。」",
+      "next": "V04_S30_C1_C4",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "「那更麻烦了。莫里亚蒂和白厅一合拢，哪还有她插脚的缝。」",
+      "next": "V04_S30_N017",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "炉里的焦炭又塌下一块，微弱的橘红光短暂舔过墙上那张欧洲铁路图。从多佛港到巴塞尔的红线早已画实，末端停在迈林根的山谷标记旁。",
+      "next": "V04_S30_N018",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼拉过对面那张矮木椅坐下，双手交叠放在膝上，先低头把托盘边歪斜的一把小银匙拨正。这是她准备说重话前惯有的动作。",
+      "next": "V04_S30_N019",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N019",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "「夏洛蒂，五月一日周一清晨六点半发车，这三天先按兵不动清尾账了。梅格·凯恩呢？你真打算把她甩在伦敦？」",
+      "next": "V04_S30_N020",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N020",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「甩？她不是南岸诊所里等包扎的伤兵。我亲眼验过掺假的奎宁药管，也见过她右手避力的习惯。」",
+      "next": "V04_S30_N021",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N021",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "「我没替她辩护。我知道她心眼多，那手奎宁掺假也害你难受过。可坎大哈见多了被两边当弃子的人，她才多大？」",
+      "next": "V04_S30_N022",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N022",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「年纪不算豁免。一五七、一六三、一六七，下一个是一七三。莫里亚蒂把伦敦都算进了账本，我们伸手拽不干净。」",
+      "next": "V04_S30_N023",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N023",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "「没人让你包庇她，也没人让你替她善后。我只怕咱们从瑞士回来，在报馆冷栏里看见她死在泰晤士河边。」",
+      "next": "V04_S30_N024",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N024",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我的右手食指在左轮枪柄上极轻地叩了两下，停住。屋里安静得只剩挂钟秒针走动的细响，浓茶表面的白雾已经散得差不多了。",
+      "next": "V04_S30_N025",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N025",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「周一的火车还没坐稳，倒先替一个嘴里没几句实话的红头发操心。我只管把迈林根的行程理稳当，省得连累你白挨海风。」",
+      "next": "V04_S30_N026",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N026",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "「海风吹不到我骨头里，旧弹片早惯了伦敦湿气。这三天清尾账，你不给白教堂留句话，真放得下？」",
+      "next": "V04_S30_N027",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N027",
+      "type": "monologue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（琼总扎在最不体面的地方。我厌恶温情，也绝不替梅格求宽容。可这颗不听话的棋子若在伦敦提前碎了，迈林根那盘棋就少了个活变量。）",
+      "next": "V04_S30_N028",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N028",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「素笺递过来。还有笔。」",
+      "next": "V04_S30_C2",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "离五月一日周一启程只剩三天，茶几上并排摆着素笺、钢笔与那三截联程车票。在动身前往多佛与迈林根前，我该如何处置与梅格·凯恩的最后一条线：",
+      "next": "",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "留暗信指明素数：托老报童天亮前塞进白教堂门缝，只写“一七三”与渡轮班次，来不来由她自己定。",
+          "next": "V04_S30_C2_A1",
+          "effects": {
+            "flags": {
+              "v04_s30_c2_coded_note": true
+            }
+          },
+          "conditions": []
+        },
+        {
+          "text": "彻底断了往来不留只字：合上笔帽把素笺放回抽屉，不给伦敦留任何能追查到贝克街的纸屑。",
+          "next": "V04_S30_C2_B1",
+          "effects": {
+            "flags": {
+              "v04_s30_c2_clean_cut": true
+            }
+          },
+          "conditions": []
+        },
+        {
+          "text": "抛假票引开耳目：写一张改过钟点的巴塞尔假副票留作诱饵，既替她遮一层风声，也试她敢不敢跟来。",
+          "next": "V04_S30_C2_C1",
+          "effects": {
+            "flags": {
+              "v04_s30_c2_decoy_ticket": true
+            }
+          },
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我扯过半张无水印素笺，蘸极少的墨，写下“一七三”和五月一日维多利亚早班车转多佛渡轮的时刻，没署名，也没留半句劝告。",
+      "next": "V04_S30_C2_A2",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「明早五点半叫卖报的小子跑一趟白教堂，从药房侧门塞进去，放下就走。」",
+      "next": "V04_S30_C2_A3",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "「只写三个数字？她万一看不明白，或者当成哪一方下的恐吓信呢？」",
+      "next": "V04_S30_C2_A4",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「连三个数字都读不懂，那就不必跟来了。收好，明早送出去。」",
+      "next": "V04_S30_N029",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我盯着空白素笺停了两秒，终究没去碰那支蘸水笔，直接把纸盒推回抽屉原位，指尖顺手将铜扣按严。",
+      "next": "V04_S30_C2_B2",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「算了，一字不留。多一张纸片，就多一分漏出周一班次的破绽。」",
+      "next": "V04_S30_C2_B3",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "「真打算彻底断了往来？她在伦敦可没人兜底，不像咱们还有迈克罗夫特。好吧，你向来不领他的人情。」",
+      "next": "V04_S30_C2_B4",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「断干净才稳妥。不沾贝克街的墨水，梅费尔也没借口先动她。到此为止。」",
+      "next": "V04_S30_N029",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我从旧信封抽出一张作废的旧副票条，划掉原钟点，改填比周一实际发车晚三小时的巴塞尔班次，又把边角沿帕廷顿煤灰折痕压齐。",
+      "next": "V04_S30_C2_C2",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「明早塞老哈罗德药房的旧报箱。盯梢的人若够勤快，会照着假钟点算误差。」",
+      "next": "V04_S30_C2_C3",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "「拿假票晃人眼，万一她真扑了个空，回头不得记恨你一辈子？」",
+      "next": "V04_S30_C2_C4",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「记恨总比丢命强。凭咱们和她共同经手的那份车次表，煤灰折痕旁晚了三小时的破绽她认得出，看她上不上钩。」",
+      "next": "V04_S30_N029",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "书房墙上的挂钟咔哒一响，指针已经逼近十一点五十五分。壁炉里最后一点焦炭余烬彻底暗下去，灰面泛起一层冷白。",
+      "next": "V04_S30_N030",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N030",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼起身端起凉透的粗瓷杯，临到门边又回头看了一眼桌上的左轮和油布。她没再劝，只是右手搭在门把上停了停。",
+      "next": "V04_S30_N031",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N031",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·华生",
+      "text": "「早点睡吧，夏洛蒂。这三天先按兵不动把尾账清了，五月一日周一清晨六点前哈德森太太会叫门。左轮退到保险位，多佛渡轮上风大，别忘了带围巾。」",
+      "next": "V04_S30_N032",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N032",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「嗯。少拿左肩硬扛，早点滚去睡。周一六点半的车不等人。」",
+      "next": "V04_S30_N033",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N033",
+      "type": "monologue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "（三天清尾账，周一早班车。她若真想活，自会跟来。）",
+      "next": "V04_S30_N034",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S30_N034",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门轴合拢。我吹熄煤气壁灯旁那截矮蜡烛，用折齐的枪油布将左轮弹巢裹紧，再把三截前往多佛、巴塞尔与迈林根的联程车票压在深灰猎鹿帽檐下。楼下湿石板路上，最后一辆夜行马车的铁轮声渐渐远去。",
+      "next": "",
+      "background": "BG_BAKER_STREET_221B_STUDY_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/bg_baker_street_221b_interior_v1.jpg",
+      "location": "伦敦·贝克街 221B 二楼书房壁炉前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

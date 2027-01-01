@@ -1,0 +1,968 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "V05_S16",
+  "volume_id": "V05",
+  "title": "幕间 A｜红带封条与旧铜别针：苏格兰场侧厅的五月保档",
+  "source_file": "V05_S16.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "V05_S16_N001",
+  "default_background": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+  "prev_scene": "V05_S15",
+  "next_scene": "V05_S17",
+  "historical_date": "1882-05-04 星期四 15:30-16:20",
+  "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+  "bgm_id": "bgm_scotland_yard_rain_annex",
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V05_S16_01",
+      "glossary_id": "GL_V05_WHITEHALL_RED_TAPE",
+      "term": "白厅红带查封令",
+      "category": "核心信物",
+      "unlock_node_id": "V05_S16_N003",
+      "short_def": "内政部与白厅用于封存涉密旧档的红色布带与深红火漆封令，一旦落章即须送入白厅地下库。",
+      "protagonist_note": "红带子绑得再紧，总有针脚能挑开一道缝。"
+    },
+    {
+      "tooltip_id": "TT_V05_S16_02",
+      "glossary_id": "GL_V05_OLD_BRASS_PIN",
+      "term": "旧铜别针",
+      "category": "关键道具",
+      "unlock_node_id": "V05_S16_N002",
+      "short_def": "克拉拉常年别在左袖口内侧的磨亮小铜别针，既用来理线订页，也能在装订封条时暗作掩护。",
+      "protagonist_note": "这枚小铜别针陪我进了两次档案室，针尖都磨得有些弯了。"
+    },
+    {
+      "tooltip_id": "TT_V05_S16_03",
+      "glossary_id": "GL_V05_HAROLD_BAIL_COPY",
+      "term": "老哈罗德保释副本",
+      "category": "核心证物",
+      "unlock_node_id": "V05_S16_N007",
+      "short_def": "七年前白教堂老哈罗德因私炼管制生物碱留下的保释抄页，当年保释金挂在东区一间倒闭船行名下。",
+      "protagonist_note": "这张发黄的保释副本牵着老药师的身家，绝不能随随便便落进白厅库房。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "V05_S16_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年五月四日，星期四，下午三点半——距离白厅东翼截档还有整整一日。细雨敲打着苏格兰场二层侧厅的高窗，昏光斜照在一排牛皮纸档案袋上。",
+      "next": "V05_S16_N002",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "蕾丝束带软帽搁在窗台，发髻收整。我低头替父亲理着泛潮的卷夹，指尖擦过了左袖口内侧的旧铜别针。",
+      "next": "V05_S16_N003",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门后挂着父亲滴水的硬檐礼帽。雷斯垂德警长把一卷红带查封令搁上橡木案，解开了两粒铜扣。",
+      "next": "V05_S16_N004",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N004",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "「克拉拉，把最里头那两个灰纸夹拿出来。局长刚才在楼上发了好大的脾气，说五月二日那张搜查令压根没堵住缺口，白厅的红带封条都直接压到门口了。」",
+      "next": "V05_S16_N005",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N005",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「知道了，父亲。多佛旧仓和白教堂药房这两夹我早已替您按日序理顺了，怕潮气浸花了墨迹，还没往底层送呢。」",
+      "next": "V05_S16_N006",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N006",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "「还是你细心。四月三十日的限期一过，上头便死盯着苏格兰场不放。格雷格森又躲去了南岸巡区，这件棘手的差事全推到我头上了。」",
+      "next": "V05_S16_N007",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N007",
+      "type": "monologue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（四月二十五日夜里换出的真底单早已离开警署，可夹子底下，还压着南岸夜诊所账页与老哈罗德的保释副本。）",
+      "next": "V05_S16_N008",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我替父亲斟了半杯温红茶，顺手把桌角的杂务簿往里一推，遮住了底下的蓝墨水页角。",
+      "next": "V05_S16_N009",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N009",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「父亲，您先润润嗓子。白厅过来核查，只看签押和封条吧？这几本退回重抄的旧药草账单，要不要先搁去侧架上，免得乱了案面？」",
+      "next": "V05_S16_N010",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N010",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "「别乱动，一会儿迈克罗夫特·福尔摩斯先生要亲自清点。你穿得体面来帮我理文件，待会儿见了白厅来人，安安静静斟茶便是，切莫多言。」",
+      "next": "V05_S16_N011",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "三点四十分，走廊响起了三声匀称的叩门，巡警低声通报，侧厅木门推开了半扇。",
+      "next": "V05_S16_N012",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N012",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特跨进屋，避开湿泥，摘下高礼帽与黑柄长伞搁上矮几，整了整袖口。",
+      "next": "V05_S16_N013",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N013",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「午安，警长，雷斯垂德小姐。伦敦五月的潮气总爱钻进旧档案室里，但愿案上的纸页还没浸花。」",
+      "next": "V05_S16_N014",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N014",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "「福尔摩斯先生亲自走这一趟，苏格兰场实在不敢怠慢。茶刚温好，您先请坐，多佛旧仓与白教堂药房的签押卷宗都在案子上。」",
+      "next": "V05_S16_N015",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N015",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「不必坐了。四月三十日午夜的限期已过了四天，五月二日的搜查回执又缺了关键的一页。帕尔迈尔大街等不及，内政部只好亲自来系红带。旁边那叠没贴封条的杂档，又是什么？」",
+      "next": "V05_S16_N016",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N016",
+      "type": "monologue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（他眼风极利，进门便扫住了杂务簿底下的页角。我得抢在父亲慌神前把话头接过去。）",
+      "next": "V05_S16_C1",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特的视线定在了杂档边角上，父亲一时没接上话。我先如何应对：",
+      "next": "",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "端茶上前理顺页码，顺势把签押原夹与杂档拆开摆放。",
+          "next": "V05_S16_C1_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s16_c1_offer_tea_divert_order",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "借旧铜别针暂扣退回重抄的索引签，称其为旧药草错账。",
+          "next": "V05_S16_C1_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s16_c1_pin_index_slip",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "轻声抬出局长签过的归档簿，引迈克罗夫特先验多佛旧仓一册。",
+          "next": "V05_S16_C1_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s16_c1_cite_father_ledger",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我放稳瓷杯，将牛皮纸原夹推向迈克罗夫特，顺手把杂务簿往茶盘旁拨开了半尺。",
+      "next": "V05_S16_C1_A2",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「先生请先阅这两夹原件吧。底下那些是书记官上周漏改的旧收条，纸边都发毛了，我怕沾了茶渍污了您的手，才先挪到一旁去的。」",
+      "next": "V05_S16_C1_A3",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「雷斯垂德小姐的手脚很利落。可惜内政部的公账从不怕脏手。先看原夹倒也省事，一会儿再请警长一并交代旁边的旧纸。」",
+      "next": "V05_S16_N017",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我取下左袖口的旧铜别针，在杂务簿封面压平折痕盖住蓝墨页角，随即别回袖口。",
+      "next": "V05_S16_C1_B2",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「先生见笑了，那是药房前些日报上来的旧草药账单，抄错了几行剂量，父亲叫我先折角理出等着退回重誊，还没入正档呢。」",
+      "next": "V05_S16_C1_B3",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「一枚旧铜别针倒是趁手，既能理纸，也能压住不想给人瞧见的骑缝。罢了，我先翻多佛旧仓这一册。」",
+      "next": "V05_S16_N017",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「父亲，您早间不是把局长签押的内务归档簿放在案头了吗？先生公务繁忙，不如先核对多佛旧仓的编号，免得耽误他回帕尔迈尔大街。」",
+      "next": "V05_S16_C1_C2",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "「对、对，编号都在这本绿皮簿子上，一页没差。福尔摩斯先生先核正档，杂账待会儿慢慢清也不迟。」",
+      "next": "V05_S16_C1_C3",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「警长有这样守规矩的女儿替你盯台面，倒省心了不少。拿过来吧，多佛旧仓的编号我正好背得熟。」",
+      "next": "V05_S16_N017",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "挂钟走过了三点五十五分。高窗外雨势转密，屋里炭盆早熄了，冷风顺着窗缝钻进来。",
+      "next": "V05_S16_N018",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特翻开多佛旧仓的牛皮夹，指尖滑过签押，在末页骑缝号上停了两息才合上。",
+      "next": "V05_S16_N019",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N019",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「多佛旧仓的船期抄件像是新近补写的，墨色偏浅了些。白教堂药房那一栏，四月底报去白厅的回执也缺了半截，警长可知道缘故？」",
+      "next": "V05_S16_N020",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N020",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "「先生明鉴，定是楼下的书记官近来偷懒，把墨水兑稀了！明早我定严厉训斥他，令他照着旧式重抄一遍送往帕尔迈尔大街。」",
+      "next": "V05_S16_N021",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N021",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「不必重抄了。内政部只算眼前的损耗，不听墨水稀不稀。老哈罗德七年前那份保释旧档尚未销案，南岸两间干货窖也入了巡查单。明日梅费尔那边的旧账恐也要异动，今日便先封了此处。」",
+      "next": "V05_S16_N022",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N022",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特自内袋抽出红带封条与深红火漆搁上案心。父亲脸色发干，摸向了印章。",
+      "next": "V05_S16_N023",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N023",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "楼梯口传来老书记下楼的拐杖轻响，四点的钟声隔门闷传进来，侧厅里只剩我们三人。",
+      "next": "V05_S16_N024",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N024",
+      "type": "monologue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（再过几分钟，红带火漆便要把卷宗封进白厅库房。南岸账页与老哈罗德副本一旦收走，东区那条线就断了。）",
+      "next": "V05_S16_N025",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N025",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「父亲，火漆印盒我刚挪去里侧窗台了，您拿的时候当心沾灰。先生的红带封条，我先替您理平吧。」",
+      "next": "V05_S16_C2",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "父亲转身去窗台取印盒了，迈克罗夫特正低头整着怀表链。只有这几息空档，我如何保档：",
+      "next": "",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "借旧铜别针挑开夹层，把南岸账页塞进作废船务簿，留保释副本在明面受封。",
+          "next": "V05_S16_C2_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s16_c2_shield_clinic_ledger",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "抽走老哈罗德保释副本折入围裙暗袋，让南岸账页混入旧药草单随箱封存。",
+          "next": "V05_S16_C2_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s16_c2_protect_harold_bail",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "用旧铜别针在红带线头勾出隐蔽活结，把两样真页压入废档袋，换空白副页受封。",
+          "next": "V05_S16_C2_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s16_c2_double_pin_dummy_seal",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用旧铜别针挑松作废船务簿的装订线，将南岸账页滑进夹层，别针随即扣回袖口。",
+      "next": "V05_S16_C2_A2",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「父亲，印盒取到了吗？先生要封的旧保释副本我都给您理齐了，红带一系便妥当了。」",
+      "next": "V05_S16_C2_A3",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C2_A3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特垂眼扫过案面，未翻废船务簿，两指拉直了红带按在副本封皮正中。",
+      "next": "V05_S16_C2_A4",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「保释副本留着凑数足够了。至于桌角少的那几页账，但愿雷斯垂德小姐自己心里有数，别叫风吹丢了。」",
+      "next": "V05_S16_N026",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "趁父亲背身找印泥，我将保释副本折方滑进围裙暗袋，把南岸账页混进药草错账推回原位。",
+      "next": "V05_S16_C2_B2",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「先生，这几本药草账和杂单我都捆齐了，等父亲落下火漆，这就一道装箱吧。」",
+      "next": "V05_S16_C2_B3",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C2_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特合上怀表盖，目光掠过我贴在围裙侧缘的指尖，却没有拆开纸夹。",
+      "next": "V05_S16_C2_B4",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「箱子封进去容易，再想取出来可就难了。老药师的旧案少了一页副本，倒也没碍着白厅结总账，先这么封吧。」",
+      "next": "V05_S16_N026",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我借拉平红带之机将两样真页抽入废档袋，换进空白副页，拿铜别针勾出活结后收回袖口。",
+      "next": "V05_S16_C2_C2",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「父亲，红带我已经替您压顺了，里头的页脚也齐整，您这就落火漆印吧，省得先生久等。」",
+      "next": "V05_S16_C2_C3",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C2_C3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "父亲未及细翻便重重按下了火漆。迈克罗夫特指尖在红带结口略停半息，随即移开。",
+      "next": "V05_S16_C2_C4",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「手艺比我预想的还要细，雷斯垂德小姐。留个活结也好——我也想看看，明日之后，究竟是谁敢伸手来解白厅的红带。」",
+      "next": "V05_S16_N026",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "四点一刻，深红火漆冷硬成形，印纹方正压在牛皮纸夹上，厅内浮着旧纸潮味与松香。",
+      "next": "V05_S16_N027",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特接过蘸水笔，在查封清单末尾工整签了名，吹干墨迹，走向矮几。",
+      "next": "V05_S16_N028",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N028",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「今日的差事便到此为止。夏洛蒂这周不在伦敦，苏格兰场内外谁的手伸得太长，帕尔迈尔大街自有账本记着。警长好自为之。」",
+      "next": "V05_S16_N029",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "他戴正高礼帽，拎起黑柄长伞，向我们略一颔首，步履平稳地跨出了木门。",
+      "next": "V05_S16_N030",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N030",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "「呼……总算把这位难缠的大人物送走了。克拉拉，今日多亏了你在旁照应，沉得住气。你先歇着，我去楼梯口叫人把封箱抬上马车。」",
+      "next": "V05_S16_N031",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "父亲取下硬檐礼帽扣正，大步离厅。侧厅重归寂静，只剩高窗外的细雨轻敲。",
+      "next": "V05_S16_N032",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N032",
+      "type": "monologue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "（我隔着袖布按了按针尖微弯的旧铜别针，指腹仍留着火漆温热。五月已过四日，但愿海峡对岸的她此刻还平安。）",
+      "next": "V05_S16_N033",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S16_N033",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "四点二十分，楼下响起了马车铁轮轧过湿石板的闷响。我将保下的纸页贴身藏妥，扣牢左袖口的旧铜别针，赶在五点点卯前轻轻锁住了侧厅木门。",
+      "next": "",
+      "background": "BG_SCOTLAND_YARD_RECORD_ANNEX_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

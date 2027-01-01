@@ -1,0 +1,850 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "V03_S23",
+  "volume_id": "V03",
+  "title": "暗窖封条与银版底片：多佛夜班前的最后交接",
+  "source_file": "V03_S23.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "V03_S23_N001",
+  "default_background": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+  "prev_scene": "V03_S22",
+  "next_scene": "V03_S24",
+  "historical_date": "1882-02-28 23:10",
+  "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+  "bgm_id": "BGM_VELVET_DECEPTION",
+  "tooltips": [
+    {
+      "id": "TT_V03_S23_01",
+      "term": "维也纳剧团封条",
+      "category": "clue",
+      "description": "艾琳·艾德勒用来制造假离境假象的剧团火漆封签，贴在空戏箱上，专用于将波西米亚灰大衣密探引向多佛。",
+      "unlock_node_id": "V03_S23_N008"
+    },
+    {
+      "id": "TT_V03_S23_02",
+      "term": "加密银版底片",
+      "category": "clue",
+      "description": "藏于旧歌剧乐谱封底夹层、装在黑漆锡匣内的银版底片；早年在维也纳留有旧账底稿，近日在伦敦对上南岸157号汇兑戳，需用暗红滤纸斜光辨读。",
+      "unlock_node_id": "V03_S23_N018"
+    },
+    {
+      "id": "TT_V03_S23_03",
+      "term": "空心银戒",
+      "category": "character",
+      "description": "艾琳左手无名指外侧常戴的素银戒指，内藏可割断麻绳的薄钢片，是她面对近身威胁时的最后一道暗刃。",
+      "unlock_node_id": "V03_S23_N004"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "V03_S23_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "1882年2月28日夜里十一点十分，多佛夜班驿站外的湿雾顺着石缝灌进邻街的小巷。歌剧院道具地窖伏在砖拱底下，两盏煤气壁灯嘶嘶吐着昏黄的火苗，厚重丝绒幕布沿墙垛成暗红一堆，松香、霉气与旧油彩混在闷热的空气里。",
+      "next": "V03_S23_N002",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我反手抵好后门木栓，摘下黑丝绒面纱女帽挂在铁钉上，指尖隔着黑羊皮手套按了按耳后发网，低髻把红发拢得严严实实的。地窖里的暖气泛着炭灰味，我没解袖口，手套边缘依旧扣紧了腕骨。",
+      "next": "V03_S23_N003",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N003",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「木栓再往里推半掌。楼板薄，廊上靴底一落这里就听见。帽子都摘了还这么绷着，我这地窖藏不住第二个波西米亚人。」",
+      "next": "V03_S23_N004",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳倚在铺了旧天鹅绒的长案旁，酒红宽檐礼帽搁在手边戏箱盖上。她左手无名指外侧转着那枚空心银戒，右手捏着一柄小银剪，剪断了封口翘起的红线，刃尖随手往桌沿一点。",
+      "next": "V03_S23_N005",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "「艾德勒小姐，这屋里就咱们俩，您拿剪子对着谁呢。驿站货场我绕过看了，南岸那边的风声刚压下去，后巷车轴也上好了油，够您演完这场假离境了。」",
+      "next": "V03_S23_N006",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N006",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「波西米亚那伙穿灰呢子的还没散干净。今晚这出戏演给多佛看，我人得留在伦敦暗处避几日。十二点十分开拔，只剩最后一道哨了。」",
+      "next": "V03_S23_N007",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N007",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "角落那扇运煤斜门轻响三声，两短一长。艾琳抬指叩两下桌面，木门才挤开一道窄缝。伊芙琳·万斯穿着笔挺的深灰收腰外套走进来，头发梳得一丝不苟，肩臂发力，稳稳将一口贴满维也纳剧团封条的空戏箱拖过门槛。她看也不看地上的煤灰，反手合死门闩，目光冷冷扫过桌面。",
+      "next": "V03_S23_N008",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N008",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "万斯",
+      "text": "「箱子到了。封条按旧印压的，漆还没干透。两张多佛到加莱的三等舱假票在夹层最上面，名字用的是早已除籍的水手。」",
+      "next": "V03_S23_N009",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "「万斯小姐的手脚倒是利落。怎么，外头驿站门口蹲着几个人，您顺道点过数了？」",
+      "next": "V03_S23_N010",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N010",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "万斯",
+      "text": "「两个。一个守北侧水井，一个靠着马厩棚子。拐角停着一辆没挂灯的黑篷车，不是寻常脚夫。」",
+      "next": "V03_S23_N011",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N011",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「连车灯都灭了，波西米亚那边这回倒肯下本钱。这口空箱足够把他们牵去多佛。万斯小姐，莫里亚蒂教授既然默许您来清场，十一点半头钟一响，就劳您按规矩推往外面。」",
+      "next": "V03_S23_N012",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N012",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "万斯",
+      "text": "「教授只说别让外来人搅乱南岸货路。我只走这一趟。凯恩小姐，定个法子，这诱饵往哪边放？」",
+      "next": "V03_S23_C1",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "距离头钟还有一刻多钟，万斯小姐垂手立在门边，等着我定下清场诱饵的走法。",
+      "next": "",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "让万斯小姐趁头钟响起，直接把封条戏箱推过东拱门，将两个灰呢子引向码头雾带。",
+          "next": "V03_S23_C1A_1",
+          "effects": {
+            "decoy_trunk_east_arch": true
+          },
+          "conditions": []
+        },
+        {
+          "text": "先叫万斯小姐把假船票存根塞进驿站车夫货单里，诱得灰呢子去查空名额。",
+          "next": "V03_S23_C1B_1",
+          "effects": {
+            "forged_stub_manifest_swap": true
+          },
+          "conditions": []
+        },
+        {
+          "text": "留万斯小姐在地窖铁栅边多盯十分钟，排清黑篷车旁有没有藏着第三个暗桩。",
+          "next": "V03_S23_C1C_1",
+          "effects": {
+            "vance_alley_third_tail_check": true
+          },
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_C1A_1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "「东拱门斜坡陡，铁轮碾过去半条街都听得见。头钟一响，把箱子往码头雾里推，磕掉半块封条留给他们捡。」",
+      "next": "V03_S23_C1A_2",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_C1A_2",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "万斯",
+      "text": "「东面货栈死角多，磕半块封条足够了。行。」",
+      "next": "V03_S23_C1A_3",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_C1A_3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「那段雾浓，巡警灯笼照不穿。把人引过水井就撤，别恋战。」",
+      "next": "V03_S23_N013",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_C1B_1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "「光靠一只箱子他们未必肯全撤。把假票存根折进车夫货单里，叫驿站掌柜自己念出加莱舱位号。」",
+      "next": "V03_S23_C1B_2",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_C1B_2",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "万斯",
+      "text": "「多走一步路，风险高一成。掌柜认得我，不能由我亲手塞。」",
+      "next": "V03_S23_C1B_3",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_C1B_3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「塞进活页夹外袋就行，不必照面。借掌柜的嘴递信，比推十口空箱省力。」",
+      "next": "V03_S23_N013",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_C1C_1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "「拐角那辆黑篷车不对劲，别急着露面。万斯小姐，先贴着铁栅多守十分钟，确认车里有没有第三个暗桩。」",
+      "next": "V03_S23_C1C_2",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_C1C_2",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "万斯",
+      "text": "「多耗十分钟会压到头钟。车帘没动过，但你要确认，我照办。」",
+      "next": "V03_S23_C1C_3",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_C1C_3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「小心没坏处。十分钟我等得起，只要马厩里那匹老马别先躁起来。」",
+      "next": "V03_S23_N013",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N013",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "万斯",
+      "text": "「就按定下的办。今晚过后，我没见过艾德勒小姐，也没见过凯恩小姐。波西米亚人被引去了多佛，南岸货路清静了，交易就算两清。」",
+      "next": "V03_S23_N014",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "伊芙琳·万斯合上怀表盖，没有再多留一句寒暄。她走到运煤斜门旁侧耳听了听石巷里的动静，双手稳稳扣住戏箱提手，按定好的法子退回斜门外侧把门掩严，候准时机行事。地窖里很快静下来，只剩煤气阀轻微的嘶鸣和头顶断续传来的蹄声。",
+      "next": "V03_S23_N015",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N015",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳走到墙边旋小了其中一盏煤气阀，昏黄光圈立刻缩紧到长案中央。她从丝绒幕布后面抽出一册边角起毛的旧歌剧乐谱，小银剪顺着封底衬布挑开一道细缝，取出一只薄小的黑漆锡匣。",
+      "next": "V03_S23_N016",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N016",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「南岸157号那边的动静你先放一边。这东西留在我手里，就算我躲进了伦敦的暗处，迟早也得惹来麻烦；交给你，或许还能撬开一只真装金子的抽屉。」",
+      "next": "V03_S23_N017",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "「艾德勒小姐的算盘向来打得响。这里头装的什么烫手货？太沉的买卖我可接不住。」",
+      "next": "V03_S23_N018",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N018",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「一张加密银版底片。上面的欧陆旧账底稿早年已在维也纳留过档，这几天我才在伦敦把边角暗码跟南岸157号的汇兑戳对上号。哪家钱庄接单、哪天转出伦敦，全记在上头。」",
+      "next": "V03_S23_N019",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N019",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "我没急着伸手，指尖停在黑漆锡匣外面。能在这种夜里拿出来的东西，绝不会只是半张旧账单。",
+      "next": "V03_S23_N020",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N020",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "「这么金贵的东西交给我，您就不怕我转手卖给第欧根尼，或者拿去贝克街讨赏？」",
+      "next": "V03_S23_N021",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N021",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「卖给第欧根尼，头一个先查你；卖给福尔摩斯小姐，你靴底沾的煤灰都藏不住。你舍不得冒这个险，小红雀。」",
+      "next": "V03_S23_N022",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N022",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳往前倾过身子，合拢了小银剪，轻轻在案角叩出一声脆响，目光落在我垂在桌沿的袖口与黑羊皮手套上。",
+      "next": "V03_S23_N023",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N023",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「更何况，你袖口和这双黑羊皮手套里藏着的秘密，并不比我少。摘了帽还把发网压得这样死，谁也没有把底牌全亮在桌面上。」",
+      "next": "V03_S23_N024",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N024",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "右腕内侧隔着羊皮发出一阵细微的紧绷。她没碰我的手套，也没有翻我口袋，可单凭这份分寸，就足够叫人不敢轻敌了。",
+      "next": "V03_S23_C2",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "黑漆锡匣就推在煤气灯影里，艾琳正等着看我怎么接下这桩交接。",
+      "next": "",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "挑眉笑了回去，打趣彼此都把外套扣得严实，爽快地收下黑漆锡匣。",
+          "next": "V03_S23_C2A_1",
+          "effects": {
+            "irene_handoff_banter_trust": true
+          },
+          "conditions": []
+        },
+        {
+          "text": "收起笑意把利害账摊平了，明言南岸的金主一旦翻脸，两人都脱不开干系。",
+          "next": "V03_S23_C2B_1",
+          "effects": {
+            "irene_handoff_cold_bargain": true
+          },
+          "conditions": []
+        },
+        {
+          "text": "反手点一句她那枚空心银戒和维也纳剧团的封条，先问清这桩托付的价码。",
+          "next": "V03_S23_C2C_1",
+          "effects": {
+            "irene_handoff_counter_probe": true
+          },
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_C2A_1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "「艾德勒小姐倒是仔细。伦敦这鬼天气，谁出门不把大衣扣子系到喉咙口呀。您不怕托错了人，这匣子我就替您揣着了，总比留在别人的保险柜里安生。」",
+      "next": "V03_S23_C2A_2",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_C2A_2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我探手按住锡匣边缘，隔着黑羊皮顺势把它滑进贴身暗袋，动作干脆利落，没碰桌面上的银剪。",
+      "next": "V03_S23_C2A_3",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_C2A_3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「不哭不闹，接脏活还笑得出来。拿不准暗码的时候，去药房找片暗红滤纸对着煤油灯斜照，字迹自己会浮出来的。」",
+      "next": "V03_S23_N025",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_C2B_1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "「我手套里藏着什么，就不劳您费心了。南岸157号背后那位真要掀桌子，就算您拿假船票把人引去了加莱，自己在伦敦躲着也躲不了多久。这底片我收着，省得咱们栽进同一个坑里。」",
+      "next": "V03_S23_C2B_2",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_C2B_2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我垂眼收起笑意，抬手把黑漆锡匣按进大衣内衬里，顺手扣紧袖口铜扣。",
+      "next": "V03_S23_C2B_3",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_C2B_3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「一提正经利害就收起了笑脸。行，按买卖算。银版右下角藏着解法，用暗红滤纸斜光一照，钱庄抬头和转账日都在里面。」",
+      "next": "V03_S23_N025",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_C2C_1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "「说我手套里有鬼，您左手那枚空心银戒里装的怕也不只是装饰吧。戏箱一推走，真家伙倒塞进我手里了。这桩好意，您打算让我替您还哪笔账？」",
+      "next": "V03_S23_C2C_2",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_C2C_2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳指尖转动的银戒停了一拍，她没避开我的视线，只把嘴角压平了一瞬，又缓缓弯起一点弧度。",
+      "next": "V03_S23_C2C_3",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_C2C_3",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「盯得够细。账很简单：哪天你把南岸157号那位金主逼出了水面，往歌剧院旧暗信箱里留张纸条就行。至于银版上的暗码，得靠暗红滤纸斜着对灯。」",
+      "next": "V03_S23_N025",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N025",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "地窖里的煤气灯焰又矮下去不少，转眼过了半个多钟头，逼近午夜十二点。头顶木梁陡然轻颤，多佛夜班驿站那辆四轮重车隆隆碾过鹅卵石院子，铜铃叮当响成一片，车夫嘶声吆喝着催客上车。",
+      "next": "V03_S23_N026",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N026",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「动静起了，外头灰大衣该被那口箱子牵往多佛了。我趁乱进伦敦暗处躲几天，别让别人先摸到你袖口里的东西。查南岸157号前，先看清自己站在谁家的地毯上。」",
+      "next": "V03_S23_N027",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳把酒红宽檐礼帽重新戴稳了，黑羽帽檐压低半边眉眼，收起小银剪和空壳乐谱塞进手提皮包，推开后台暗梯门，转身隐进了更深的走廊阴影里。",
+      "next": "V03_S23_N028",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我在昏黄灯影里多站了片刻，隔着大衣按了按贴身暗袋里那只微凉的黑漆锡匣。随后我取下铁钉上的黑丝绒面纱女帽重新戴好，压稳发网低髻，确认黑羊皮手套紧裹着双腕，这才旋熄了最后一点火苗。",
+      "next": "V03_S23_N029",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S23_N029",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "黑漆锡匣贴着肋骨凉得发沉。头顶车轮声刚滚出了巷口，天亮前，我得赶去药房找片暗红滤纸，先撬开这张底片的嘴。",
+      "next": "",
+      "background": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+      "background_path": "res://assets/backgrounds/bg_royal_opera_backstage_v1.jpg",
+      "location": "伦敦·多佛夜班驿站旁歌剧院道具地窖",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

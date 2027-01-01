@@ -3,6 +3,7 @@ extends Control
 
 signal start_requested
 signal help_requested
+signal settings_requested
 
 var _bg: TextureRect
 var _shade: ColorRect
@@ -13,6 +14,7 @@ var _rule: ColorRect
 var _menu: VBoxContainer
 var _start: Button
 var _help: Button
+var _settings: Button
 var _speed_row: HBoxContainer
 var _speed_label: Label
 var _speed_btns: Dictionary = {}
@@ -42,7 +44,7 @@ func _init() -> void:
 	_rule.color = Color(0.72, 0.28, 0.18, 0.95)
 	_rule.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(_rule)
-	_subtitle = AdvTheme.label("福尔摩斯的共犯", 22, AdvTheme.GOLD_SOFT)
+	_subtitle = AdvTheme.label("绯烬共犯", 22, AdvTheme.GOLD_SOFT)
 	add_child(_subtitle)
 
 	_menu = VBoxContainer.new()
@@ -51,8 +53,10 @@ func _init() -> void:
 	add_child(_menu)
 	_start = _menu_button("开始", func(): start_requested.emit())
 	_help = _menu_button("说明", func(): help_requested.emit())
+	_settings = _menu_button("设置", func(): settings_requested.emit())
 	_menu.add_child(_start)
 	_menu.add_child(_help)
+	_menu.add_child(_settings)
 	_speed_row = HBoxContainer.new()
 	_speed_row.add_theme_constant_override("separation", 8)
 	_speed_row.mouse_filter = Control.MOUSE_FILTER_STOP
@@ -155,8 +159,8 @@ func _layout() -> void:
 		_rule.position = Vector2(30, size.y - 326)
 		_rule.size = Vector2(72, 3)
 		_subtitle.position = Vector2(28, size.y - 312)
-		_menu.position = Vector2(28, size.y - 262)
-		_speed_row.position = Vector2(28, size.y - 118)
+		_menu.position = Vector2(28, size.y - 292)
+		_speed_row.position = Vector2(28, size.y - 88)
 	else:
 		_kicker.position = Vector2(84, size.y * 0.26)
 		_title.position = Vector2(80, size.y * 0.30)
@@ -165,7 +169,7 @@ func _layout() -> void:
 		_subtitle.position = Vector2(84, size.y * 0.30 + 108)
 		_menu.position = Vector2(84, size.y * 0.30 + 168)
 		_speed_row.position = Vector2(84, size.y * 0.30 + 312)
-	_menu.size = Vector2(240, 130)
+	_menu.size = Vector2(240, 190)
 	_speed_row.size = Vector2(280, 40)
 	_title.size = Vector2(size.x * 0.7, 90)
 	_subtitle.size = Vector2(size.x * 0.7, 36)

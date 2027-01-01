@@ -1,0 +1,1115 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "R6_S02",
+  "volume_id": "R6",
+  "title": "茶铺窗后的两拨湿大衣：帕丁顿转诊单与不黑化的代价",
+  "source_file": "R6_S02.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "R6_S02_N001",
+  "default_background": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+  "prev_scene": "R6_S01",
+  "next_scene": "R6_S03",
+  "historical_date": "1882-05-10 08:30-09:30",
+  "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+  "bgm_id": "bgm_paddington_fog_watchers",
+  "tooltips": [
+    {
+      "tooltip_id": "TT_R6_S02_01",
+      "term": "早茶铺的两拨湿大衣",
+      "category": "敌我动态",
+      "unlock_node_id": "R6_S02_N004",
+      "short_def": "左桌为白厅派出的便衣眼线，右桌为南岸旧债帮的收账打手。两拨人互不通气，却同时将目光钉在帕丁顿诊所与东区老哈罗德药铺的转诊往来上。",
+      "protagonist_note": "我这边才刚想着退让抹名呢，那边两双湿鞋就已经堵到门口来了。"
+    },
+    {
+      "tooltip_id": "TT_R6_S02_02",
+      "term": "急诊转诊单与赊账条",
+      "category": "关键证据",
+      "unlock_node_id": "R6_S02_N016",
+      "short_def": "帕丁顿诊所与东区老哈罗德药铺半年来的往来底账，背面盖有诊所蓝印，正面留有东区街牌号。一旦外泄，两边都会被顺藤查封或砸铺。",
+      "protagonist_note": "烧成灰倒利索，可往后这间诊所的灯还靠什么挡风？"
+    },
+    {
+      "tooltip_id": "TT_R6_S02_03",
+      "term": "不问来路的诊室灯",
+      "category": "人物关系",
+      "unlock_node_id": "R6_S02_N035",
+      "short_def": "琼在不知白教堂地窖与白厅内情的情况下，仅凭医者直觉察觉梅格背负沉重冷意，仍承诺替她保留帕丁顿后屋的夜间灯火。",
+      "protagonist_note": "医生这人就是太实在，实在得叫我心里发酸又不敢多靠一步。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "R6_S02_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年五月十日，星期三早上八点三十分。离开诊所侧门五十来分钟，我刚绕回帕丁顿主街拐角，就被对面早茶铺起雾的窗玻璃绊住了脚步。",
+      "next": "R6_S02_N002",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低黑丝绒面纱女帽的檐口，假装在报摊边挑份早报，斜眼扫过茶铺靠街那两张圆桌。玻璃凝着白雾，可坐着的人袖口和雨伞却一点没藏住。",
+      "next": "R6_S02_N003",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N003",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（左桌两个男人穿着浆硬领子的深灰湿大衣，伞柄并排倚在椅边，茶杯早凉了没动过一口。右桌那仨人敞着毛呢衣襟，鞋帮糊着南岸码头的煤黑泥，手指头敲得桌子发闷。）",
+      "next": "R6_S02_N004",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N004",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（一拨八成是白厅便衣，一拨多半是南岸旧债帮的收账打手。两拨人都没互相瞧，眼珠子却一齐钉在街对面帕丁顿诊所的铜铃门廊上。）",
+      "next": "R6_S02_N005",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我没敢在街口久站，趁着送菜板车挡住茶铺视线，贴着湿墙拐进后巷，推开诊所虚掩的后院菜门，轻叩了三下后屋木板。",
+      "next": "R6_S02_N006",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N006",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「怎么又回来了？纱布渗血了？」",
+      "next": "R6_S02_N007",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「先别问，把门栓插严。」",
+      "next": "R6_S02_N008",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼见我步子急，没再追问，反手落稳门栓。我解开颈下系带摘下黑丝绒面纱女帽挂好，暗赤铜长发松松散过肩头，那副黑羊皮长手套依旧扣紧在腕上，没露一点皮肤。",
+      "next": "R6_S02_N009",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N009",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「前门十点才开诊，你怎么绕菜门进来？」",
+      "next": "R6_S02_N010",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N010",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「华生医生，您去窗帘缝边上瞄一眼。斜对面那间早茶铺，窗后头坐着两拨穿湿大衣的闲汉。」",
+      "next": "R6_S02_N011",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼没戴帽子，袖口仍利落地挽着。她走到窗边挑开半指宽的纱帘缝，只扫了一眼，眉梢就沉了下来。",
+      "next": "R6_S02_N012",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N012",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「左桌那两个人坐姿笔直，伞柄并排倚在椅边，不是普通商客。」",
+      "next": "R6_S02_N013",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N013",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「右桌那几个也不像来喝早茶的。」",
+      "next": "R6_S02_N014",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N014",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「右桌敞着领口、靴帮还挂着干泥，敲桌子的架势像码头催债的帮派。梅格，早上的手稿我才刚按干墨水，你也没走前门。他们怎么会同时盯到帕丁顿来？」",
+      "next": "R6_S02_C1",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼松开纱帘转回身，目光直直落在我脸上。白教堂地窖和冷厅三方交易半个字也不能漏，我该怎么解释街对面那两拨盯梢者的来路？",
+      "next": "",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "推给东区旧债与巡查：说药铺欠了码头的货款，街警又凑巧来查无牌药材。",
+          "next": "R6_S02_C1_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r6_s02_c1_blame_old_debt",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "半真半假摊开实情：承认公家便衣与南岸打手都闻着了转诊往来的味儿。",
+          "next": "R6_S02_C1_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r6_s02_c1_half_truth_both",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "笑刺稿纸招风：打趣说是有人急着打听《空屋》底稿，顺便捎上旧账。",
+          "next": "R6_S02_C1_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r6_s02_c1_tease_manuscript",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「还不是东区老哈罗德那点陈年烂账嘛。前年冬天进了两箱便宜海盐和药草，赊了南岸码头几个子儿，一直没结清。」",
+      "next": "R6_S02_C1_A2",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「至于左桌那俩，估摸着是顺着昨晚的风声来查药铺单据的街警便衣。两边凑巧撞一块儿，倒显得挺热闹。」",
+      "next": "R6_S02_C1_A3",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「梅格，我在军营里见过太多撒谎的眼神。普通街警不会穿着浆硬领子的雨衣坐在帕丁顿茶铺里喝冷茶。」",
+      "next": "R6_S02_C1_A4",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「行吧，兴许是我眼拙，瞧错人啦。」",
+      "next": "R6_S02_N015",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「瞒您干嘛呢，华生医生。左桌八成是白厅出来的便衣，右桌多半是南岸旧债帮的人。两路人马互不搭界，却一齐盯着诊所门廊，多半是顺着这儿和东区药铺的往来摸上门了。」",
+      "next": "R6_S02_C1_B2",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「白厅？你平日就在药铺里捣药抓方子，怎么惹上那边的眼睛了？」",
+      "next": "R6_S02_C1_B3",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「我又没去敲内阁大门。就是经手过几笔不干净的药单，顺带沾了点上头不想见光的旧灰。您别问是谁，问了我也不敢说。」",
+      "next": "R6_S02_C1_B4",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「我不逼你说。可他们既然盯上了门口，咱们就得把屋里的账清一清。」",
+      "next": "R6_S02_N015",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哎呀，医生您那篇《空屋》还没送去报馆呢，外头的客人都已经迫不及待来捧场啦。一拨想核实官府面子，一拨想趁乱追讨南岸旧账，真是给足了脸面。」",
+      "next": "R6_S02_C1_C2",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「别在这时候嘴贫。稿子锁在抽屉里，半个字没出过这间屋子。他们不是冲着报纸来的，是冲着人。」",
+      "next": "R6_S02_C1_C3",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「好吧好吧，是我嘴欠。您别瞪我呀，咱们先顾着把纸片收干净。」",
+      "next": "R6_S02_C1_C4",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「早该如此。抽屉钥匙在我腰里，过来帮我搭把手。」",
+      "next": "R6_S02_N015",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N015",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼大步走到白漆药柜旁，掏出黄铜钥匙拧开最底层的暗屉，抱出两只扎着麻绳的硬纸夹。我凑近桌面，隔着黑羊皮手套按住了纸夹边角。",
+      "next": "R6_S02_N016",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N016",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「这是这半年来，东区药铺跟帕丁顿诊所之间所有的急诊转诊单，一共十四张。底下那叠蓝色窄条，是老哈罗德帮我垫付的樟脑和止痛药赊账条。」",
+      "next": "R6_S02_N017",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「十四张……连去年冬天给码头短工缝针的那几张也留着？」",
+      "next": "R6_S02_N018",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N018",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「开诊所本来就要留底账，好方便复查药量。我哪想到——」",
+      "next": "R6_S02_N019",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我翻开最上面两张蓝色赊账条。落款处用铅笔歪歪斜斜写着白教堂老哈罗德药铺的街牌号，背面还盖着诊所那枚椭圆形蓝印。一旦落到白厅或者南岸手里，顺着印泥就能连根拔起。",
+      "next": "R6_S02_N020",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N020",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「一张都不能留，华生医生。穿浆硬领子那拨人最爱顺着纸片抓人，南岸的打手不看公文，他们只认谁家账上挂着东区的名字，就去砸谁家的药柜。」",
+      "next": "R6_S02_N021",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N021",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「铁盆就在灶台边。我搬过来，你把印着东区街牌号的单子全挑出来。」",
+      "next": "R6_S02_N022",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N022",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼端来一只搪瓷铁盆搁在地板砖上，划亮一根火柴丢进盆底。我们俩蹲在盆边，我隔着黑羊皮手套把一张张转诊单撕成细条，连着蓝色赊账条一并喂进暗黄色的火苗里。",
+      "next": "R6_S02_N023",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N023",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（一个钟头前我还蹲在桌边，指望靠《空屋》里那两行虚线的分寸退一步，就能换来一屋子安稳的碘酒味。多可笑。人家根本不看报馆印不印我的名，手边没有能反咬回去的筹码，光靠退让和烧纸，连这间诊所都护不住。）",
+      "next": "R6_S02_N024",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「……真没用啊。」",
+      "next": "R6_S02_N025",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N025",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「你说什么？火声吵，我没听清。」",
+      "next": "R6_S02_N026",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N026",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「我说，早上在稿纸上费那番心思，一点儿用也没有。我越往后退，他们越觉得帕丁顿好捏、东区好欺负。早知道退让挡不住门外的眼睛，我就——」",
+      "next": "R6_S02_N027",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N027",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「你就怎样？梅格，停下，别把手指头烤焦了。」",
+      "next": "R6_S02_N028",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我硬生生收住话头，火舌舔着纸边在屋里投出摇晃的影子。琼怕我烤焦指尖，伸手把最后两张空白转诊联从我手里抽了过去。",
+      "next": "R6_S02_N029",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N029",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「我不晓得你在东区背了多沉的债，也不晓得外头那两拨人为什么盯着你。可你身上那股冷劲儿，连屋里的煤炉都烘不暖。」",
+      "next": "R6_S02_N030",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N030",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「就算真是为了护住老哈罗德这间药铺，你也不能再把自己逼进死巷子里去。剩下来这两张空白联，怎么处置，你拿个准主意。」",
+      "next": "R6_S02_C2",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "铁盆里最后几星火星将熄未熄，琼手里还捏着那两张没填名字的转诊联。我该立刻彻底切断与帕丁顿诊所的全部明面往来，还是留一条隐秘急诊暗线？",
+      "next": "",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "彻底切断明面往来：连空白联一并烧尽，往后绝不踏进帕丁顿前廊半步。",
+          "next": "R6_S02_C2_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r6_s02_c2_cut_all_ties",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "毁账留一条急诊暗线：烧掉所有字据，只约好一记不留字迹的救命暗号。",
+          "next": "R6_S02_C2_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r6_s02_c2_keep_secret_line",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "留一张假货商单据作遮挡：毁光东区旧条，只留一张清白账面应付盘查。",
+          "next": "R6_S02_C2_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r6_s02_c2_leave_clean_decoy",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「全烧了吧。连这两张空白的也别留，往后老哈罗德那边就算断了药，我也绝不让他往帕丁顿递半张条子。」",
+      "next": "R6_S02_C2_A2",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「断得这么干脆？真要是遇上急病或刀伤，你上哪儿找干净纱布和退烧药？」",
+      "next": "R6_S02_C2_A3",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「东区自有东区的野路子，饿不死也流不干血。您这诊所安安生生开门看病就行，别叫我的脏泥沾了您的门槛。」",
+      "next": "R6_S02_C2_A4",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「话虽这么说……行，我顺着你把单子烧光。可真到扛不住那天，后院菜门我还是不锁死。」",
+      "next": "R6_S02_N031",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「纸片一张不留，明面上的往来全断干净。不过医生，咱们私下留个暗号吧，万一东区真出了人命急事，总得有个敲门的门路。」",
+      "next": "R6_S02_C2_B2",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「不用写纸条。往后你若把两只空奶瓶并排搁在后院矮墙角，瓶口朝街里，我就知道是急诊。我拎着药箱绕后巷走。」",
+      "next": "R6_S02_C2_B3",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哎呀，医生您学这手暗地里通气倒是挺快嘛。行，我记下了，不到万不得已，绝不往您矮墙根摆奶瓶。」",
+      "next": "R6_S02_C2_B4",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「记住别硬撑。两只空奶瓶，少一只我都不会出门，免得叫外头人诈了去。」",
+      "next": "R6_S02_N031",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「东区的名字全烧干净。不过抽屉要是空得一根毛不剩，回头有人翻进来查账反而更显眼。剩下一张空白联，写上西区城里那家大药商的名号，充充门面吧。」",
+      "next": "R6_S02_C2_C2",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「用一张清白单据替药铺遮眼？你是连我诊所抽屉里放什么都要算计进去啊。」",
+      "next": "R6_S02_C2_C3",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「这哪叫算计呀，这叫体面周全。真叫外头那俩湿大衣摸进来，瞧见个空抽屉，灶底下又堆着新鲜纸灰，您这儿反而说不清了。」",
+      "next": "R6_S02_C2_C4",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「……行吧。西区那家批发药商原本也跟我有生意往来，记上一笔算不上作假。只是往后东区的条子，再不许往这儿递了。」",
+      "next": "R6_S02_N031",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "最后一片纸角蜷成黑灰落进铁盆，琼端起半杯凉水轻轻浇了一圈，升起一小缕苦涩的青烟。她站起身，把灰盆塞进灶门底下的灰坑盖稳。",
+      "next": "R6_S02_N032",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N032",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「快九点半了，前廊快到开门钟点了。我待在这儿久了，对面那两拨湿大衣怕是要换班盯梢啦。」",
+      "next": "R6_S02_N033",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N033",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「梅格，等等。你手套上沾了纸灰，我拿湿毛巾给你擦擦。」",
+      "next": "R6_S02_N034",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N034",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「不用不用，拍两下就掉了。这副黑羊皮经脏得很。」",
+      "next": "R6_S02_N035",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N035",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「我还是那句话。我不管你瞒着什么，也不问你从哪条巷子绕过来。只要我这间诊所还挂着铜牌，后屋那盏灯就替你留着。夜里要是没地方去，或者手腕子又疼得受不住，尽管敲门。」",
+      "next": "R6_S02_N036",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N036",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「……嗯。您也别老对着冷窗发愣，左肩又该发酸了。先忙前诊去吧。」",
+      "next": "R6_S02_N037",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N037",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我从衣帽架取下黑丝绒面纱女帽重新扣稳，把暗赤铜长发一丝不露地拢进网纱底下，理了理紧扣在腕口的黑羊皮长手套。琼替我拉开后屋木门，朝后院菜门方向轻轻点了一下头。",
+      "next": "R6_S02_N038",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R6_S02_N038",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "上午九点三十分，我贴着湿漉漉的砖墙钻出后院菜门。帕丁顿的晨雾已经散尽，街角早茶铺的玻璃门忽然推开半扇，左桌那两名穿湿大衣的男人正结账起身，径直朝诊所前廊与东区马车站方向迈开步子。",
+      "next": "",
+      "background": "BG_PADDINGTON_CLINIC_DAWN_V1",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "伦敦·帕丁顿街角早茶铺外至琼·H·华生私人诊所后屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

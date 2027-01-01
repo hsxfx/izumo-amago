@@ -1,0 +1,1676 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "R2_S05",
+  "volume_id": "",
+  "title": "盐仓栈桥与松节油存根：假药桶里的二次换装",
+  "source_file": "R2_S05.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "R2_S05_N001",
+  "default_background": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+  "prev_scene": "R2_S04",
+  "next_scene": "R2_S06",
+  "historical_date": "",
+  "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+  "bgm_id": "",
+  "tooltips": [
+    {
+      "glossary_id": "TIP_FAKE_APOTHECARY_BARREL",
+      "term": "假药材行木桶",
+      "unlock_node_id": "R2_S05_N011",
+      "status": "unlocked",
+      "protagonist_note": "崭新铁箍配旧橡木，桶身印着金盏草徽记，用于混进干姜药料单子转运‘甲四十七’铅锭箱暗层夹包。"
+    },
+    {
+      "glossary_id": "TIP_TURPENTINE_TELEGRAM_STUB",
+      "term": "松节油折角电报存根",
+      "unlock_node_id": "R2_S05_N029",
+      "status": "unlocked",
+      "protagonist_note": "夏洛蒂在栈桥系缆桩底座拾得的湿纸角，浸透松节油味，发报局戳记被撕去，残墨指向今夜多佛快车或南岸密仓。"
+    },
+    {
+      "glossary_id": "TIP_LEFT_LIMP_COURIER",
+      "term": "「左脚沉」高瘦提货人",
+      "unlock_node_id": "R2_S05_N008",
+      "status": "unlocked",
+      "protagonist_note": "与南岸冷仓及金融城转运栈脚印特征吻合的高瘦男人，左脚靴跟落地偏沉，亲自督办旧盐仓北角二次换装并在察觉异常后提前解缆离去。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "R2_S05_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十点二十分，北岸的江雾泛着咸腥盐味。旧盐仓北角那堵半塌砖墙，正好挡住了装卸栈桥的侧风口。",
+      "next": "R2_S05_N002",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我贴着潮湿砖缝停了步，把黑丝绒面纱女帽压低了些，顺势拢紧黑羊皮长手套的袖口。旁边夏洛蒂扶正了深灰猎鹿帽檐，指节轻轻抵住砖棱。",
+      "next": "R2_S05_N003",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N003",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「别出声。栈桥南头有煤油灯在晃。」",
+      "next": "R2_S05_N004",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N004",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「看见了。我们这身打扮，倒像两只怕雨的乌鸦。」",
+      "next": "R2_S05_N005",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N005",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「少打趣。盯紧了跳板。」",
+      "next": "R2_S05_N006",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "隔着砖墙豁口望去，河面泊着一条吃水偏深的平底驳船。两个粗布短打搬运工抬出了两口熟悉木箱，箱角还留着‘甲四十七’的湿墨残痕。",
+      "next": "R2_S05_N007",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「真赶上好时候了。领头那位，左靴跟踩得可够深。」",
+      "next": "R2_S05_N008",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N008",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「左脚落地偏沉。和金融城转运栈留下脚印的是同一个人。」",
+      "next": "R2_S05_N009",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N009",
+      "type": "dialogue",
+      "speaker": "char_left_limp_courier",
+      "speaker_name": "",
+      "text": "「手脚麻利点。撬开箱子暗底，把里头夹包都挪进新桶里。动作快些，别误了潮水。」",
+      "next": "R2_S05_N010",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N010",
+      "type": "dialogue",
+      "speaker": "char_salt_porter",
+      "speaker_name": "",
+      "text": "「这桶身印着金盏草，真混在干姜单子里过关？出了事可别算我头上。」",
+      "next": "R2_S05_N011",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N011",
+      "type": "dialogue",
+      "speaker": "char_left_limp_courier",
+      "speaker_name": "",
+      "text": "「少多嘴。蜡印盖紧了，混进干姜药料单子里。真招来了海关查验，谁都别想领工钱。」",
+      "next": "R2_S05_N012",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「铅锭换成草药，税官翻账单的时候，大概还要夸他生意做得规整。」",
+      "next": "R2_S05_N013",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N013",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「看桶箍。新铁箍配旧橡木，明显是临时改换。这批桶没走正经报关行。」",
+      "next": "R2_S05_N014",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "搬运工撬起了铅锭箱底板，抽出了几只油布包紧的扁匣，迅速塞进了两只橡木桶。夏洛蒂攥紧衣袋边缘，食指指节却不受控轻颤了一下。",
+      "next": "R2_S05_N015",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N015",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「您的手背发僵了，福尔摩斯小姐。是江风太冷，还是昨晚没睡踏实？」",
+      "next": "R2_S05_N016",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N016",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「管好你的眼睛。盯住了暗层的蜡色，别分神。」",
+      "next": "R2_S05_N017",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N017",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她嗓音发哑，指节贴在砖棱上借了点力。我把面纱边缘再压低了些，挡住耳鬓露出的赤红碎发，又往袖口里收紧了右腕那道旧疤。",
+      "next": "R2_S05_N018",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「桶盖马上就钉死了，干瞪着眼可拿不到半点实打实的凭据。」",
+      "next": "R2_S05_N019",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N019",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「离装船没剩几分钟了。你拿主意，怎么把暗层实证截下来。」",
+      "next": "R2_S05_C1",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "假药材行木桶即将封盖装船，必须抢在解缆前截取暗层实证，采取哪一步？",
+      "next": "",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "故意推倒货栈边空盐筐制造混乱，掩护夏洛蒂抢抄木桶编号与蜡印样本。",
+          "next": "R2_S05_C1_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s05_c1_basket_distraction",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "绕上盐仓二楼破气窗俯瞰，记下接货驳船船名与旗号。",
+          "next": "R2_S05_C1_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s05_c1_loft_window_watch",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "假扮白教堂药行送货跑腿上前搭话，套出提货人下一站落脚处。",
+          "next": "R2_S05_C1_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s05_c1_apothecary_runner_bluff",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「我去踹翻东边的空盐筐，你趁乱贴到木桶旁边摸样本。」",
+      "next": "R2_S05_C1_A2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「动作要快。弄出响动后我只待三秒，抄完立刻回撤。」",
+      "next": "R2_S05_C1_A3",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_A3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我弯腰贴墙溜至货栈转角，鞋尖用力一勾，半人高竹编空盐筐哗啦滚上了青石板，扬起了一片白花花粗盐粉。",
+      "next": "R2_S05_C1_A4",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_salt_porter",
+      "speaker_name": "",
+      "text": "「谁踢翻了盐筐！快过去扶一把，别叫野狗把地上的盐糟蹋了。」",
+      "next": "R2_S05_C1_A5",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_A5",
+      "type": "dialogue",
+      "speaker": "char_left_limp_courier",
+      "speaker_name": "",
+      "text": "「一群蠢货，一个去看筐，另一个给我在船边盯紧了！」",
+      "next": "R2_S05_C1_A6",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_A6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「抱歉，先生，江风太急，吹得我站不稳了。」",
+      "next": "R2_S05_C1_A7",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_A7",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "借着搬运工奔向转角的空当，夏洛蒂低身掠过了木桶旁，用小刀刃尖刮下了桶口半片暗红残蜡，扫一眼桶身白漆字号便退回了阴影。",
+      "next": "R2_S05_C1_A8",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_A8",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「到手了。假编号写着‘药七十九’，蜡色与南岸冷仓一致，错不了。」",
+      "next": "R2_S05_C1_A9",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_A9",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「手脚够利索。可惜我这双皮鞋全沾上粗盐粒了。」",
+      "next": "R2_S05_C1_A10",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_A10",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「鞋能擦干净，证物可不能丢。先退回砖墙后头，别被提货人瞥见了帽檐。」",
+      "next": "R2_S05_N020",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「底下太扎眼，不如绕上二楼的破气窗看船名更稳当。」",
+      "next": "R2_S05_C1_B2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「行。跟紧我，木梯有些朽了，尽量踩外沿的梁木。」",
+      "next": "R2_S05_C1_B3",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我和夏洛蒂循着外墙窄木梯无声攀上旧盐仓二楼。半扇缺了玻璃的百叶气窗正对着栈桥，咸湿江风灌进积灰窗棂，底下驳船一览无遗。",
+      "next": "R2_S05_C1_B4",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「船尾的漆字模糊得跟泡了水的旧账单似的。」",
+      "next": "R2_S05_C1_B5",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「白漆底，黑字写着‘灰鹭号’。桅顶还挂着半截黄蓝斜旗，吃水比空船深了两成。」",
+      "next": "R2_S05_C1_B6",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_B6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「黄蓝斜旗？那不是报关行豁免抽检的私航记号么。」",
+      "next": "R2_S05_C1_B7",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_B7",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「不错。船东肯挂这种假旗，说明水路背后有人兜着，巡河艇不会拦。」",
+      "next": "R2_S05_C1_B8",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_B8",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我探身去记旗角破口时，脚底碎瓦喀啦滑下了窗台。楼下的提货人立刻仰头，帽檐阴影扫向了二楼气窗。",
+      "next": "R2_S05_C1_B9",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_B9",
+      "type": "dialogue",
+      "speaker": "char_left_limp_courier",
+      "speaker_name": "",
+      "text": "「二楼有动静！谁躲在气窗后头？」",
+      "next": "R2_S05_C1_B10",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_B10",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「船名和旗号都记牢了。趁他还没绕到梯口，立刻退回墙根死角。」",
+      "next": "R2_S05_N020",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「我装作白教堂药行的送货跑腿上前搭话，探探他下家的落脚处。」",
+      "next": "R2_S05_C1_C2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「别露出袖口里的湿货签。我留在阴影里盯着你的退路。」",
+      "next": "R2_S05_C1_C3",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_C3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我整了整黑纱帽与长手套，拎起半旧牛皮纸包轻步走近了栈桥，稳稳停在了离提货人几步外的湿木板上。",
+      "next": "R2_S05_C1_C4",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「打扰了，先生。白教堂的康沃尔药行托我来口头核对一声，怕账房把干姜数目记岔了。」",
+      "next": "R2_S05_C1_C5",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_C5",
+      "type": "dialogue",
+      "speaker": "char_left_limp_courier",
+      "speaker_name": "",
+      "text": "「康沃尔药行？我没叫跑腿的。货票拿过来，别挡着搬货。」",
+      "next": "R2_S05_C1_C6",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_C6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「单子没带在身上，掌柜只怕误了潮水船期，让我问一句这批桶还送不送南岸仓？」",
+      "next": "R2_S05_C1_C7",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_C7",
+      "type": "dialogue",
+      "speaker": "char_left_limp_courier",
+      "speaker_name": "",
+      "text": "「没货票就滚远点！你们几个，手脚快点，别再按南岸老单装了，今晚西头货场的接应可不等潮水！」",
+      "next": "R2_S05_C1_C8",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_C8",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「听明白了，那我这就回药行跟掌柜交代一声，免得跑错码头。」",
+      "next": "R2_S05_C1_C9",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_C9",
+      "type": "dialogue",
+      "speaker": "char_left_limp_courier",
+      "speaker_name": "",
+      "text": "「等等。你这双黑羊皮手套，可不像东区跑腿能穿得起。哪家夫人派你来的？」",
+      "next": "R2_S05_C1_C10",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C1_C10",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「教区旧货摊上捡的便宜货，挡江风罢了。您忙着装船，我先告辞，这就往巷口去。」",
+      "next": "R2_S05_N020",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N020",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "栈桥那头煤油灯剧烈晃动了两下。提货人霍然转身，灯光在他帽檐下切出一片暗影，随即朝驳船船夫挥下了手臂。",
+      "next": "R2_S05_N021",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N021",
+      "type": "dialogue",
+      "speaker": "char_left_limp_courier",
+      "speaker_name": "",
+      "text": "「不对劲！别等十点四十五了，现在就给我解缆离泊。」",
+      "next": "R2_S05_N022",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N022",
+      "type": "dialogue",
+      "speaker": "char_salt_porter",
+      "speaker_name": "",
+      "text": "「缆绳结还绷得死紧呢，这会儿水流太急，不好解呀！」",
+      "next": "R2_S05_N023",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N023",
+      "type": "dialogue",
+      "speaker": "char_left_limp_courier",
+      "speaker_name": "",
+      "text": "「砍断也得走！把那几只假药桶全压进底舱去。」",
+      "next": "R2_S05_N024",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N024",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "粗麻缆绳哗地抽离了湿木桩，驳船缓缓滑入了浓雾。我与夏洛蒂缩在半塌砖墙死角，听着船桨击水声渐渐远去。",
+      "next": "R2_S05_N025",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N025",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「他起疑了，连涨潮的钟点都等不及。」",
+      "next": "R2_S05_N026",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N026",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「船跑了，留下的东西倒没清干净。等一下，看那个系缆木桩底座。」",
+      "next": "R2_S05_N027",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂弯下了腰，在方才提货人站过的系缆桩旁捻起了一片硬纸角，凑近帽檐嗅了嗅，眉心随即一紧。",
+      "next": "R2_S05_N028",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N028",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「捡着什么了？你这神色可比刚才盯跳板时还紧。」",
+      "next": "R2_S05_N029",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N029",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「折角电报存根。纸纤维里浸透了松节油味，刚沾上不久的。」",
+      "next": "R2_S05_N030",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N030",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「松节油？那是用来擦油漆的，还是洗印油的？」",
+      "next": "R2_S05_N031",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N031",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「多半来自报关刷漆房，或者改假单据暗房。字迹被江水泡缺了半截。」",
+      "next": "R2_S05_N032",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N032",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她摊开了掌心。潮软存根角上只余几枚歪斜蓝印，隐约能辨出‘今夜’、‘多佛快车’与‘南岸密仓’的残笔，尾行墨迹晕成模糊一团。",
+      "next": "R2_S05_N033",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N033",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「一次写两个地方，还偏偏隔着一条河。咱们只有两条腿，正午怎么分身？」",
+      "next": "R2_S05_N034",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N034",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「不止如此。电报局接单戳记被特意撕掉了，发报人显然怕白厅顺号反查。」",
+      "next": "R2_S05_N035",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N035",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「啧，这位幕后账房的心思真细，比您还能藏尾巴呢。」",
+      "next": "R2_S05_N036",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N036",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "远处巷口突然炸开了两声急促巡警铜哨，尖锐哨音劈开泰晤士北岸厚雾，由东往西逼近。",
+      "next": "R2_S05_N037",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N037",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「哨音隔着两条街。再不抽身，就等着被巡警拦在巷口盘问。」",
+      "next": "R2_S05_N038",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N038",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「看您脸色白成了纸，站得稳么？可别硬撑着晕在泥里。」",
+      "next": "R2_S05_N039",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N039",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂背脊一晃，伸手扶住湿砖墙稳住重心。腾出手之前，她顺势将那张带松节油味的折角存根塞进了我的掌心，随后指节扣紧了粗糙的砖缝。",
+      "next": "R2_S05_N040",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N040",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「少操心。提货人刚钻进了街口的黑篷马车，还没走远。」",
+      "next": "R2_S05_N041",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N041",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "警哨又短促响了一声。栈桥边还剩只待搬的空底药桶，黑篷马车马蹄声沿鹅卵石路渐远。夏洛蒂指节颤得厉害，撤离和追线得立刻定下。",
+      "next": "R2_S05_C2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "远距警哨逼近、夏洛蒂戒断眩晕发作，同时黑篷马车即将驶离，怎么收尾？",
+      "next": "",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "立刻撤往安全巷口，先稳住夏洛蒂戒断眩晕再复盘电报存根。",
+          "next": "R2_S05_C2_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s05_c2_retreat_steady_charlotte",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "顺手在栈桥余留木桶底沿抹上白教堂夜光煤灰，做暗中追踪记号。",
+          "next": "R2_S05_C2_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s05_c2_mark_barrel_ash",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "放慢半步记住提货人登上的黑篷马车牌号，锁定车行去向。",
+          "next": "R2_S05_C2_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s05_c2_memorize_cab_plate",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「马车跑了还能再查，您要是栽在这儿可没人捞。快跟我走。」",
+      "next": "R2_S05_C2_A2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「别扶我的胳膊。我自己能跟上。」",
+      "next": "R2_S05_C2_A3",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_A3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "话虽硬气，她迈过湿滑青石沟时，仍顺着我黑羊皮手套的力道借了把劲。两人迅速拐入了西侧堆满木箱的干巷。",
+      "next": "R2_S05_C2_A4",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「先靠墙把气喘匀了，大侦探。你塞给我的存根，我贴身收稳了，谁也抢不走。」",
+      "next": "R2_S05_C2_A5",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_A5",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「嗯。刚才要是再慢半步，就被堵在栈桥上了。」",
+      "next": "R2_S05_C2_A6",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_A6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「听见了？您这句实话可比两先令茶钱值钱多了，回头得让我记上一笔。」",
+      "next": "R2_S05_C2_A7",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_A7",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「闭嘴。把刚才塞给你的存根拿出来，巷里光暗，我得核对边纹。」",
+      "next": "R2_S05_N042",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「等等我，顺手给那只漏装的药桶留点见面礼。」",
+      "next": "R2_S05_C2_B2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「给你三秒。巡警已经转过盐仓的拐角了。」",
+      "next": "R2_S05_C2_B3",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我拧开出发前备下的小锡盒，指尖隔着黑羊皮手套捻了撮白教堂夜光煤灰，飞快蹭进了栈桥余留木桶底沿的旧漆缝。",
+      "next": "R2_S05_C2_B4",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「妥了。白天看不出痕迹，夜里受潮就泛暗光，甩不掉。」",
+      "next": "R2_S05_C2_B5",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_B5",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「够阴损。等它转去南岸密仓，顺着灰痕就能摸到暗门入口了。」",
+      "next": "R2_S05_C2_B6",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_B6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「礼尚往来。快撤吧，再慢就轮到我们被请进巡警局了。」",
+      "next": "R2_S05_C2_B7",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_B7",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「走西巷。别把煤灰蹭到袖口上。」",
+      "next": "R2_S05_N042",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「您先往巷口退，我盯一眼那辆黑篷马车的牌号。」",
+      "next": "R2_S05_C2_C2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「别探出半个身子。哨子就在二十码外头。」",
+      "next": "R2_S05_C2_C3",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_C3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低了黑丝绒帽檐放慢半步，趁雾气被街灯撕开道缝，紧紧盯住了高瘦提货人钻进的双轮黑篷马车尾板。",
+      "next": "R2_S05_C2_C4",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「记牢了。黑底白字，牌号四零八二，右轮毂还缺了块泥。」",
+      "next": "R2_S05_C2_C5",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_C5",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「四零八二。市政注册号归东城车行管，中午就能查清是谁包的车。」",
+      "next": "R2_S05_C2_C6",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_C6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「马车夫挥鞭往西南拐了。快跑，巡警的灯笼已经照过来了。」",
+      "next": "R2_S05_C2_C7",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_C2_C7",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「收紧帽檐，钻进西巷。」",
+      "next": "R2_S05_N042",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N042",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十点五十五分，远方钟声隔着浓雾闷闷响起。我和夏洛蒂彻底脱开巡警视线，停在旧盐仓西侧死巷的石阶阴影里。",
+      "next": "R2_S05_N043",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N043",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「那张折角存根给我再看一眼。上头的松节油味还没散尽。」",
+      "next": "R2_S05_N044",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N044",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「给你。墨迹晕成这样，你真能断出今晚该先堵哪一头？」",
+      "next": "R2_S05_N045",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N045",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「两头未必冲突。驳船顺流去南岸卸货，陆路马车赶去车站或西头交接。发报人留了双线，就是防我们死盯一边。」",
+      "next": "R2_S05_N046",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N046",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「留得真够周全。你的手还在抖，下午打算先拆哪一头？」",
+      "next": "R2_S05_N047",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N047",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「先找间街角茶摊买杯热红茶，再摸清那家印着金盏草徽记的空壳药行。正午之前必须动身。」",
+      "next": "R2_S05_N048",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N048",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「买茶行，记你账上。多佛快车不等人，入夜前咱们得把这半张残纸拼全。」",
+      "next": "R2_S05_N049",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S05_N049",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她将折角存根按回大衣内袋，指节仍抵着袋口。我搓了搓黑羊皮手套指尖残留的松节油味，抬头望向雾里的钟楼指针。离正午还有个把钟头。",
+      "next": "",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "泰晤士北岸旧盐仓北角装卸栈桥、半塌砖墙阴影与盐仓二楼气窗",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

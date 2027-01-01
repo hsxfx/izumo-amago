@@ -1,0 +1,865 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "V03_S03",
+  "volume_id": "V03",
+  "title": "V03_S03｜湿石墙与温热铜弹壳：格林彭泥潭边的夜枪交易",
+  "source_file": "V03_S03.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "V03_S03_N001",
+  "default_background": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+  "prev_scene": "V03_S02",
+  "next_scene": "V03_S04",
+  "historical_date": "1882年2月10日（星期五）21:35–21:55",
+  "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+  "bgm_id": "",
+  "tooltips": [
+    {
+      "tooltip_id": "TIP_V03_S03_01",
+      "glossary_id": "GLOSS_V03_S03_01",
+      "term": "格林彭泥潭外缘",
+      "category": "location",
+      "unlock_node_id": "V03_S03_N001",
+      "status": "unlocked",
+      "short_def": "达特穆尔沼泽南坡最危险的泥炭地带外围，分布着坍塌矮石墙与废弃羊圈。",
+      "protagonist_note": "大雾一起连三步外的石头都看不清，踏空了半步就能把人吞进泥窝，最适合暗里碰头和藏枪。"
+    },
+    {
+      "tooltip_id": "TIP_V03_S03_02",
+      "glossary_id": "GLOSS_V03_S03_02",
+      "term": "温热黄铜弹壳",
+      "category": "clue",
+      "unlock_node_id": "V03_S03_N005",
+      "status": "unlocked",
+      "short_def": "刚刚击发退出、仍保留底火痕迹与余温的铜质枪弹壳。",
+      "protagonist_note": "还带着余温的黄铜弹壳，说明开枪的人刚才就蹲在这堵矮石墙根底下，跑不远。"
+    },
+    {
+      "tooltip_id": "TIP_V03_S03_03",
+      "glossary_id": "GLOSS_V03_S03_03",
+      "term": "定制烟膏",
+      "category": "item",
+      "unlock_node_id": "V03_S03_C1",
+      "status": "unlocked",
+      "short_def": "梅格暗中调配、掺入苦艾与奎宁成分用于压制夏洛蒂犯瘾抖手的烟膏配料。",
+      "protagonist_note": "借着夜采荒原草药的名头带在篮底，既是吊住大侦探神经的缰绳，也是牵制莫兰上校的筹码。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "V03_S03_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夜里九点三十五分，格林彭泥潭外缘的大雾压得很低，湿冷的荒原风裹着泥炭腥味，漫过坍塌的矮石墙与废羊圈。",
+      "next": "V03_S03_N002",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S03_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把深灰旧羊毛圆帽压低到眉骨上，暗赤铜长发全塞进帽里，黑羊皮长手套紧裹住右腕。挎着装石楠和苦艾的藤篮，我贴着湿冷石墙摸进废羊圈缺口，鼻尖忽然扫过一缕刚散开的硝烟味。",
+      "next": "V03_S03_N003",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": "meg_outdoor_hat_on"
+    },
+    {
+      "id": "V03_S03_N003",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "“脚踩稳了，小丫头。左边半步就是泥窝，掉进去叫都没人听见。大晚上挎个破草篮钻羊圈，你这身行头可不像出来采药的。”",
+      "next": "V03_S03_N004",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "moran_moor_hunter_hat_on"
+    },
+    {
+      "id": "V03_S03_N004",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“哟，我当是谁蹲在这儿喂风呢。上校您这身粗呢猎袄穿得挺像样，就是枪管还烫手呢，刚打完什么野物呀？”",
+      "next": "V03_S03_N005",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "meg_outdoor_hat_on"
+    },
+    {
+      "id": "V03_S03_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "墙根下的黑影挪了一步，粗呢大衣下摆挂满苍耳。他单手把双膛猎枪托抵回肩窝，目光先落在我紧裹右腕的黑羊皮长手套上，又慢悠悠扫过矮石墙砖缝里那枚还带着余温的黄铜弹壳。",
+      "next": "V03_S03_N006",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": "moran_moor_hunter_hat_on"
+    },
+    {
+      "id": "V03_S03_N006",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "“大冷天采草根，用得着护腕皮套捂这么严？谁打发你往泥潭边钻的。”",
+      "next": "V03_S03_N007",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "moran_moor_hunter_hat_on"
+    },
+    {
+      "id": "V03_S03_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“荒原刺多，露水又冻人，我一个学徒不戴手套怎么掐草根嘛。倒是您，蹲在这儿盯着庄园二楼那盏灯，教授催您来德文郡打野鸭子？”",
+      "next": "V03_S03_N008",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "meg_outdoor_hat_on"
+    },
+    {
+      "id": "V03_S03_N008",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "“嘴倒利索。风偏刚试准，惊飞只夜鸦算它倒霉。至于庄园里那位——今晚这声响，够她老实待着别回伦敦。”",
+      "next": "V03_S03_N009",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "moran_moor_hunter_hat_on"
+    },
+    {
+      "id": "V03_S03_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“闹场走火啊。上校您刚才那发可没准头，弹壳滚石缝里了，还冒着余温呢。庄园里住着大侦探，她鼻子灵得很，您真不怕她顺着味儿抓个正着？”",
+      "next": "V03_S03_N010",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "meg_outdoor_hat_on"
+    },
+    {
+      "id": "V03_S03_N010",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "“抓着我之前，我先得算算你这根墙头草值几个子儿。庄园北口亮起马灯了，靴子踩湿草的动静，最多两分钟就能走到羊圈外头。”",
+      "next": "V03_S03_N011",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "moran_moor_hunter_hat_on"
+    },
+    {
+      "id": "V03_S03_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "浓雾深处果然飘来一团昏黄灯晕，跟着风送过来一阵急促又平稳的皮靴声，直冲着矮石墙这头逼近。",
+      "next": "V03_S03_N012",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S03_N012",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "“两分钟。帮我把姓福尔摩斯的往北边碎石坡引过去，或者我连你一起推进格林彭。别废话了，选。”",
+      "next": "V03_S03_C1",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "moran_moor_hunter_hat_on"
+    },
+    {
+      "id": "V03_S03_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "马灯昏黄光圈顺着雾气舔上羊圈门板，莫兰把枪管压低半尺贴住矮石墙。我压紧帽檐，手藏在黑羊皮手套里，打算抢在夏洛蒂赶到前先把谁捏在手里？",
+      "next": "",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "借护篮俯身抄走温热铜弹壳，反咬膛线证据逼他先收枪。",
+          "next": "V03_S03_C1_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s03_c1_pocket_warm_casing",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "搬出伦敦带血徽暗记的备份抄件，拿南岸警局的线反压他。",
+          "next": "V03_S03_C1_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s03_c1_threaten_badge_copy",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "点明篮底的定制烟膏拴着夏洛蒂神经，搅黄了教授全砸。",
+          "next": "V03_S03_C1_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s03_c1_bait_custom_opium",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S03_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我故意往矮石墙边一矮身，假装扶稳藤篮，黑羊皮手套顺势掠过砖缝，把那枚温热黄铜弹壳稳稳抄进袖袋。",
+      "next": "V03_S03_C1_A2",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": "meg_outdoor_hat_on"
+    },
+    {
+      "id": "V03_S03_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“上校，这枚铜弹壳还烙着您这杆猎枪的撞针印呢。我现在喊一嗓子，把壳子往夏洛蒂的马灯底下一抛，您猜她是信猎户打野鸭，还是顺着火药味查到巴格特牌桌上去？”",
+      "next": "V03_S03_C1_A3",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "meg_outdoor_hat_on"
+    },
+    {
+      "id": "V03_S03_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "“小丫头，手够快的啊。行，弹壳搁你袖子里也别太得意，真喊破喉咙，你先挨这一枪再等她捡尸。”",
+      "next": "V03_S03_N014",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "moran_moor_hunter_hat_on"
+    },
+    {
+      "id": "V03_S03_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“您省省力气吧。我出门前留了份带血徽暗记的抄件在伦敦，今晚十点半没收到我发的平安电报，天亮前就会递进苏格兰场。南岸码头那几本暗账，怕是兜不住了。”",
+      "next": "V03_S03_C1_B2",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "meg_outdoor_hat_on"
+    },
+    {
+      "id": "V03_S03_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "“血徽？你一个东区卖药的学徒，连白厅门朝哪开都不知道，也敢拿那枚印记唬老子？”",
+      "next": "V03_S03_C1_B3",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "moran_moor_hunter_hat_on"
+    },
+    {
+      "id": "V03_S03_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“唬没唬您，扣一下扳机不就知道了。就是怕您交完这枪差，明早还得自己跟教授解释警局为何提前查南岸码头的暗账。”",
+      "next": "V03_S03_N014",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "meg_outdoor_hat_on"
+    },
+    {
+      "id": "V03_S03_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我轻轻掀开藤篮一角苦艾，底下压着半个干油纸包，隐隐散出苦艾混奎宁的淡味，又立刻按严盖住。",
+      "next": "V03_S03_C1_C2",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": "meg_outdoor_hat_on"
+    },
+    {
+      "id": "V03_S03_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“您瞧仔细了。庄园里那位犯起瘾来手抖得连烟斗都点不着，全靠我篮底这点定制烟膏压着呢。您要是现在一枪打飞了我，明早她疯起来连夜搭火车回伦敦，教授这局棋全砸您手里。”",
+      "next": "V03_S03_C1_C3",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "meg_outdoor_hat_on"
+    },
+    {
+      "id": "V03_S03_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "“怪不得大侦探连个采药的丫头都带到德文郡来了。拿药拴人，手段够脏的，我倒小瞧了你。”",
+      "next": "V03_S03_N014",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "moran_moor_hunter_hat_on"
+    },
+    {
+      "id": "V03_S03_N014",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "“梅格！你在前头吗？雾这么大别乱跑，把药篮子拎稳了！”",
+      "next": "V03_S03_N015",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S03_N015",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“听见没，大侦探嗓子都喊劈了。上校，咱们谁也别跟谁耗着，我只给您三十秒算笔明账。”",
+      "next": "V03_S03_N016",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "meg_outdoor_hat_on"
+    },
+    {
+      "id": "V03_S03_N016",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "“说。教授要我在荒原闹出动静拴住姓福尔摩斯的，今晚这杆枪必须见一声响，没这声动静，我没法跟伦敦回电。”",
+      "next": "V03_S03_N017",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "moran_moor_hunter_hat_on"
+    },
+    {
+      "id": "V03_S03_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“开枪可以呀。往东南角那堵废石槽打，动静足够把庄园护院惊起来乱点灯笼，把夏洛蒂拴在泥潭这头，教授交代您的差事照样圆满。可要是子弹偏近她半步，或者掀了我这顶破帽子露了底，咱们今晚就一块儿被巡警锁进班房蹲着。”",
+      "next": "V03_S03_N018",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "meg_outdoor_hat_on"
+    },
+    {
+      "id": "V03_S03_N018",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "“你倒会替教授分忧。我打空槽，那你拿什么压住姓福尔摩斯的，不让她顺着弹道翻出我的脚印？”",
+      "next": "V03_S03_N019",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "moran_moor_hunter_hat_on"
+    },
+    {
+      "id": "V03_S03_N019",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“哎哟，我这身泥就是现成的幌子呀。您只要再留个实凭据，证明今晚这声枪是咱们各退一步的买卖，我自有法子把她糊弄过去。”",
+      "next": "V03_S03_N020",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "meg_outdoor_hat_on"
+    },
+    {
+      "id": "V03_S03_N020",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "“少磨蹭，靴子离矮石墙不到二十码了。你要怎么收场，快定。”",
+      "next": "V03_S03_C2",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "moran_moor_hunter_hat_on"
+    },
+    {
+      "id": "V03_S03_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "马灯光晕把羊圈歪斜木门照得发白，风里甚至能听见夏洛蒂大衣下摆擦过湿荆棘的响声。这最后十秒，我要怎么跟莫兰敲定这笔夜枪交易？",
+      "next": "",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "定死双面契约：他退西泥沟放空枪，那枚铜壳归我扣死。",
+          "next": "V03_S03_C2_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s03_c2_seal_two_way_pact",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "引他往废泥炭棚放枪，顺手把局搅成偷猎客误伤戏码。",
+          "next": "V03_S03_C2_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s03_c2_misdirect_moor_shot",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "逼他留下带记号的哑火铜壳，敲定下周庄园有异动再碰头。",
+          "next": "V03_S03_C2_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s03_c2_keep_moran_on_hook",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S03_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“退去西边的泥沟放空枪，脚印贴着草根抹匀了。那枚热弹壳归我扣着，我替您瞒住今夜；哪天您想翻脸了，它就替我说话。”",
+      "next": "V03_S03_C2_A2",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "meg_outdoor_hat_on"
+    },
+    {
+      "id": "V03_S03_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "“行，成交。红毛丫头，算你狠。等回了伦敦，巴格特那张牌桌给你留个位子。”",
+      "next": "V03_S03_C2_A3",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "moran_moor_hunter_hat_on"
+    },
+    {
+      "id": "V03_S03_C2_A3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰往矮石墙外轻啐了一口，拎起长枪猫腰滑下西侧泥沟，转眼就让浓雾吞得连影子都不剩。",
+      "next": "V03_S03_N021",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": "moran_moor_hunter_hat_on"
+    },
+    {
+      "id": "V03_S03_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“去东南的废泥炭棚外头打一枪，惊飞那群夜鹭。大侦探只要看见泥炭棚边滚着散弹铅粒，自会当成乡下的偷猎客走火，连您一根毛都查不着。”",
+      "next": "V03_S03_C2_B2",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "meg_outdoor_hat_on"
+    },
+    {
+      "id": "V03_S03_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "“借偷猎客的皮？倒是省得我费劲抹火药味了。丫头，别在夏洛蒂面前露馅就行。”",
+      "next": "V03_S03_C2_B3",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "moran_moor_hunter_hat_on"
+    },
+    {
+      "id": "V03_S03_C2_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "他干脆利落压低身子，从大衣兜抓出几粒旧铅丸随手撒进了石墙外的草丛，翻过断墙消失在东南雾障里。",
+      "next": "V03_S03_N021",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": "moran_moor_hunter_hat_on"
+    },
+    {
+      "id": "V03_S03_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“光走人不行，留一枚刻了暗记的哑火铜壳搁石缝里。下周庄园那边真有了异动，您敲两声窗，我拿它对号。没听见暗号，咱们谁也别先越线。”",
+      "next": "V03_S03_C2_C2",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "meg_outdoor_hat_on"
+    },
+    {
+      "id": "V03_S03_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "莫兰",
+      "text": "“你倒挺会使唤老兵。接好了，划了十字这道口子的就是。别弄丢了，教授问起来我可不替你兜底。”",
+      "next": "V03_S03_C2_C3",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "moran_moor_hunter_hat_on"
+    },
+    {
+      "id": "V03_S03_C2_C3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "他弹过来了一枚冰冷哑火壳，我隔着黑羊皮手套稳稳接住塞进袖袋。抬眼再看时，矮石墙那边只剩下湿风卷着草屑打转。",
+      "next": "V03_S03_N021",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": "meg_outdoor_hat_on"
+    },
+    {
+      "id": "V03_S03_N021",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "砰！远雾深处炸出一声沉闷枪响，震得羊圈边的枯草抖了抖，惊起几只黑鸦扑腾着钻上了黑夜。",
+      "next": "V03_S03_N022",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S03_N022",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂提着马灯大步跨进废羊圈缺口，大衣下摆吸透泥水，灯芯亮光直直照在我压低的深灰旧羊毛圆帽上。",
+      "next": "V03_S03_N023",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": "charlotte_outdoor_coat_hat_on"
+    },
+    {
+      "id": "V03_S03_N023",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "“梅格，刚才那声枪打在哪儿了？你站着别动，帽檐压这么低，连脸都遮严了。风里全是新鲜火药味，这羊圈里刚才还有别人。”",
+      "next": "V03_S03_N024",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "charlotte_outdoor_coat_hat_on"
+    },
+    {
+      "id": "V03_S03_N024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“哎哟，福尔摩斯小姐您吓死我了。我就在这儿采两把苦艾呢，雾大得连手都看不清，冷不丁一声枪响，腿都吓软了。”",
+      "next": "V03_S03_N025",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "meg_outdoor_hat_on"
+    },
+    {
+      "id": "V03_S03_N025",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "“少装傻。石墙外头的草叶倒了半尺，鞋印大得能塞下男人军靴，直接朝墙外雾障里退出去了。篮子里除了石楠和苦艾，你的袖口还藏了什么？”",
+      "next": "V03_S03_N026",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "charlotte_outdoor_coat_hat_on"
+    },
+    {
+      "id": "V03_S03_N026",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“您这双眼可真够尖的。风这么大，怕油纸包受潮才往袖子里塞着呢。倒是您，马灯举这么高，不怕远处真有偷猎客拿咱俩当靶子？先回去吧，夜露寒得很。”",
+      "next": "V03_S03_N027",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "meg_outdoor_hat_on"
+    },
+    {
+      "id": "V03_S03_N027",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "“偷猎客不会卡着风口朝空处放冷枪。少废话，跟紧我步子，回庄园洗干净鞋上的泥，这笔账明早再跟你慢慢算。”",
+      "next": "V03_S03_N028",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "charlotte_outdoor_coat_hat_on"
+    },
+    {
+      "id": "V03_S03_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂冷哼一声，伸手拽住了我大衣的左袖，提灯调头往庄园石子路走去。我顺着她的力道跟了上去，右手始终隔着黑羊皮手套稳稳按住藏在袖袋里的硬物。",
+      "next": "V03_S03_N029",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": "charlotte_outdoor_coat_hat_on"
+    },
+    {
+      "id": "V03_S03_N029",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "马灯昏黄的光圈在湿石子路上晃动，夏洛蒂走得极快，风衣角扫过荒草哗啦作响。我低头踩进她的脚印里，隔着软皮摸了摸袖袋里那点冷硬的分量——明早她要算账，我也正好拿莫兰留下的口子探她的底。",
+      "next": "",
+      "background": "BG_DARTMOOR_MOOR_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_dartmoor_moor_fog_v1.jpg",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "meg_outdoor_hat_on"
+    }
+  ]
+}

@@ -1,0 +1,1054 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "R3_S05",
+  "volume_id": "",
+  "title": "偏街诊所的氯仿与铜扣：军医局催签的红边函",
+  "source_file": "R3_S05.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "R3_S05_N001",
+  "default_background": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+  "prev_scene": "R3_S04",
+  "next_scene": "R3_S06",
+  "historical_date": "",
+  "location": "西区偏街旧诊所侧室",
+  "bgm_id": "",
+  "tooltips": [
+    {
+      "glossary_id": "chloroform_test_vial",
+      "term": "氯仿试瓶",
+      "unlock_node_id": "R3_S05_N009",
+      "status": "unlocked",
+      "protagonist_note": "琼在西区诊所侧室备下的琥珀色玻璃试瓶，原本用于急救与术前麻醉，今夜连同止血绷带与撬锁薄铜片一并列入登船截货的家什。"
+    },
+    {
+      "glossary_id": "red_border_medical_letter",
+      "term": "军医局红边公函",
+      "unlock_node_id": "R3_S05_N024",
+      "status": "unlocked",
+      "protagonist_note": "军医局旧识差役梅森送来的加急公函，暗红边线与下午四点复核戳暗示内务部已开始倒查南岸旧药房清册。"
+    },
+    {
+      "glossary_id": "eh_wax_corner",
+      "term": "E.H. 火漆残角",
+      "unlock_node_id": "R3_S05_N036",
+      "status": "unlocked",
+      "protagonist_note": "公函封口蜡泥下隐现的字母残印，与东印度码头“特许免检便签”的副署如出一辙，说明白厅旧司已经盯上琼的临时接应点。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "R3_S05_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "正午十二点一刻，双轮出租马车停在西区偏街的石板巷口。煤烟味混着诊所门槛里渗出的石炭酸气，顺着阴冷的穿堂风漫到街角。",
+      "next": "R3_S05_N002",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我虚掩上通往前厅的侧室木门，抬手只把黑丝绒面纱往上掀开半掌宽，露出一双眼睛与鼻梁。黑羊皮长手套仍严严实实裹到腕骨上方，遮住那道旧疤。桌对面，琼·华生正用绒布擦拭黑药箱的铜扣，右手偶尔隔着呢袖按一下左肩旧伤。",
+      "next": "R3_S05_N003",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N003",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "靴子别踩到药柜底下的白布。你比约好的晚了一刻钟，东印度码头那边顺不顺？",
+      "next": "R3_S05_N004",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N004",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "外街马车堵死了，能准时跨进这扇门就算体面。鞋底没沾泥，倒是你这屋里的石炭酸气，闻着叫人清醒。",
+      "next": "R3_S05_N005",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N005",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "少贫嘴。坐下说，手腕别总压在桌沿上，冷天里捂太久发闷。你打听出那艘船的底细了吗？",
+      "next": "R3_S05_N006",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N006",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "查到了。多佛来的双桅商船，新刷了个名号叫灰雀号。报关写的是工业灰泥，吃水却沉得贴河底。",
+      "next": "R3_S05_N007",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N007",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "一袋灰泥也没卸？那舱里压着的到底是什么货，能叫老磅秤手慌成那样？",
+      "next": "R3_S05_N008",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "灰泥？天亮前卸了四只包铅铁箍箱，沉得很，全锁进外堤三号湿货棚了。放行条上盖着白厅旧司的特许免检印。",
+      "next": "R3_S05_N009",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼手里的绒布停在铜扣边缘，眉心拧起一道浅纹。她拉开抽屉，先取出两卷止血绷带与琥珀色氯仿试瓶，又把撬锁薄铜片和油布短斗篷码上木桌。",
+      "next": "R3_S05_N010",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N010",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "止血绷带和氯仿我都备齐了。可你刚才只说了旧司的箱子，码头外头就没有别的人盯着？",
+      "next": "R3_S05_N011",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "多的是。巡港文书官皮尔森拿着封栈令催查蜡封，北口铁栅边还杵着个左耳缺口的退伍兵，靴跟锃亮，十有八九是莫兰的人。",
+      "next": "R3_S05_N012",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N012",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "两拨人把外泊位卡在中间，你还要我陪你夜里摸进湿货棚？梅格，这趟混水比咱们原先说好的深得多。",
+      "next": "R3_S05_N013",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N013",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "拖不得。蒸汽吊机挪到了入夜退潮后，灰雀号主桅升了暗灰旗，拖船马上靠泊。今晚不掀盖，明早货就没影了。",
+      "next": "R3_S05_N014",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N014",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "我是军医，梅格。止血绷带是用来救人的，氯仿试瓶也不是给你撬货棚、放倒巡港守卫用的。你在白厅文书官和莫兰旧部的夹缝里闯进去，出事了连句托辞都编不圆。",
+      "next": "R3_S05_N015",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N015",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她把黑药箱扣子按合，指节抵在桌沿绷得发白。侧室里静了一阵，外头的雾气贴着窗玻璃渗进寒意。",
+      "next": "R3_S05_N016",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N016",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼的医德底线和护短性子又撞一块儿了。她肩伤一阴天就犯疼，嘴上说着不干，手却早就把氯仿和撬锁薄铜片排到了我顺手的一侧。现在得给她一个留下来或者退一步的理由。",
+      "next": "R3_S05_C1",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼在医疗底线与共犯担当之间僵住了，我该怎么回应她？",
+      "next": "",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "直接摊出灰雀号涉军方旧药案的利害，把选择权交回琼手里。",
+          "next": "R3_S05_C1_A1",
+          "effects": {
+            "flag_id": "FLAG_R3_S05_C1_OPEN_CHOICE",
+            "joan_trust": 2,
+            "clue_military_drug_link": true
+          },
+          "conditions": []
+        },
+        {
+          "text": "轻佻递过黑药箱请她只守外围接应，不逼她脏手。",
+          "next": "R3_S05_C1_B1",
+          "effects": {
+            "flag_id": "FLAG_R3_S05_C1_OUTER_SUPPORT",
+            "joan_trust": 1,
+            "joan_shielded": true
+          },
+          "conditions": []
+        },
+        {
+          "text": "点破琼早已替我改过一次诊单，回头路早断了，逼她同船。",
+          "next": "R3_S05_C1_C1",
+          "effects": {
+            "flag_id": "FLAG_R3_S05_C1_FORCE_COMPLICIT",
+            "joan_guilt": 2,
+            "joan_trust": -1,
+            "joan_on_board": true
+          },
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "好，我不拿瞎话糊弄你。那四只包铅箱子压着的东西，八成跟前些年军方压下去的旧药案脱不了干系。你真觉得旧司动用特许免检，只是为了运几箱工业灰泥吗？",
+      "next": "R3_S05_C1_A2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "军方旧药案？你从哪儿听来的风声？野战医院撤编那会儿，确实有一批登记含糊的麻醉原液与鸦片酊没交回总库，我以为早销毁了。",
+      "next": "R3_S05_C1_A3",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "没销毁，正沉在东边泥里换钱呢。门栓就在你手边，华生医生。想赶我出去，现在就行。",
+      "next": "R3_S05_C1_A4",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "把门栓松开？然后由着你一个人提着撬锁铜片去撞莫兰的枪口，再让那批烂药流回街面？……算了，梅格，药箱我留着。今晚去东印度码头，我陪你走这一趟。",
+      "next": "R3_S05_N020",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我隔着黑羊皮手套把黑药箱往她那边推回半尺，顺手把氯仿试瓶和撬锁薄铜片全扫进自己袖袋，嘴角轻挑。",
+      "next": "R3_S05_C1_B2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "别摆出上军事法庭的架势了。脏事归我这个跑码头的，哪用您亲手沾泥？拎稳药箱，守在外围货栈后头接应就行。",
+      "next": "R3_S05_C1_B3",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "你别用这种轻飘飘的腔调打发我。我不是怕脏手，我是怕你今晚真流了血，连个止血的地方都找不着。",
+      "next": "R3_S05_C1_B4",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "所以才请您守在风口里。真瘸着腿出来，正好顺手给我缠两圈绷带。",
+      "next": "R3_S05_C1_B5",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "……油嘴滑舌。外围就外围。真要见了血，你立刻退出来，不许拿命去换那几只铁箍箱子。",
+      "next": "R3_S05_N020",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "少讲医德了，太晚。上回那张诊单是谁改的日期？墨迹早干透了，您还退得回坎大哈吗？",
+      "next": "R3_S05_C1_C2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C1_C2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼脸色白了一层，左手抵住桌沿，指甲抠进木缝里，半晌没接话。",
+      "next": "R3_S05_C1_C3",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "梅格，你年纪轻轻，说话怎么这么刻薄。那张诊单是我亲手签的，我没想赖账。",
+      "next": "R3_S05_C1_C4",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "赖也赖不掉。旧司顺着签字查下来，头一个传唤的是您这位挂名军医，可轮不到我。咱们早绑在一条船上了。",
+      "next": "R3_S05_C1_C5",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C1_C5",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "……把油布短斗篷递过来吧。这笔账我记着。等今晚把箱子弄清楚，你别想再拿旧诊单堵我的嘴。",
+      "next": "R3_S05_N020",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N020",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "话音未落，偏街石板上忽然响起一阵沉实齐整的军靴踏石声，由远及近，直停在旧诊所前门阶下。",
+      "next": "R3_S05_N021",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N021",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门环连叩三下，力道规矩得很。琼冲我抬了抬下巴，扯过粗麻布罩住桌上的油布短斗篷和零散家什，自己快步走到前厅迎门。我扶正黑丝绒帽檐、拉严面纱，闪身退进药柜旁的布隔帘后头。",
+      "next": "R3_S05_N022",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N022",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "进来吧，前门没落锁。哪位？",
+      "next": "R3_S05_N023",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N023",
+      "type": "dialogue",
+      "speaker": "char_medical_orderly",
+      "speaker_name": "",
+      "text": "华生医生，打扰了。军医局文书处叫我跑这一趟。您先前在南岸核对的几份旧药房清册，还缺经手人的亲笔复签，主管官吩咐午后务必送回院里。",
+      "next": "R3_S05_N024",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N024",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我从布隔帘的缝隙里瞥见，前厅门缝递进一只厚实的牛皮纸封套，边角印着暗红边线，表层蜡封压着军医局的徽章式样。差役站在门槛外，目光往半开的侧室门里扫了一圈。",
+      "next": "R3_S05_N025",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N025",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "原来是梅森下士。这阵子阴雨多，我左肩的老伤犯得厉害，没法立刻回院当值。公函我收下了，下午复核完，明早亲自送到文书处柜台。",
+      "next": "R3_S05_N026",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N026",
+      "type": "dialogue",
+      "speaker": "char_medical_orderly",
+      "speaker_name": "",
+      "text": "医生，上头催得急，内务部刚调过一批旧账。您若不方便出门，不如现在就在红边回执上签个名，我好回去复命。",
+      "next": "R3_S05_N027",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N027",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "梅森下士，你在阿富汗跟我共过事，该知道我从不在没核实原件的回执上签字。内务部要查，叫他们按规矩发正式书面调阅函过来。函我留着，不劳你干等。",
+      "next": "R3_S05_N028",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N028",
+      "type": "dialogue",
+      "speaker": "char_medical_orderly",
+      "speaker_name": "",
+      "text": "……是，医生。话我一定原样带回去。您多保重身子，那我先告辞了。",
+      "next": "R3_S05_N029",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "外头木门合上，军靴踏石声沿着偏街远去。直到巷口安静下来，我才从布隔帘后迈出一步。琼低头拆开红边公函，指腹压在暗红边线上停了停。",
+      "next": "R3_S05_N030",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N030",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "动作真快。连内务部调旧账的风声都送到你门槛上了。",
+      "next": "R3_S05_N031",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N031",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "不只是催签。函纸背面盖了下午四点复核的收件戳，西区这间旧诊所怕是留不到天亮了。梅森刚才走得太痛快，回去必会报备我拒签回执。",
+      "next": "R3_S05_N032",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N032",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "四点前就得收网。趁天没黑透，把傍晚去码头的暗记敲死。",
+      "next": "R3_S05_N033",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N033",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "红边公函一到，西区这处接应点随时会被军医局或白厅旧司摸过来。离开前，我得再抓实一道保命的后手，无论是撤离信号、防身药剂，还是能骗过港警的条子。",
+      "next": "R3_S05_C2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "西区撤离窗口正在收紧，我该和琼敲定哪一道分工与暗记？",
+      "next": "",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "约定若午夜前未见我提琥珀风灯折返，琼即带备档撤往肯辛顿。",
+          "next": "R3_S05_C2_A1",
+          "effects": {
+            "flag_id": "FLAG_R3_S05_C2_AMBER_SIGNAL",
+            "escape_plan": "kensington_backup"
+          },
+          "conditions": []
+        },
+        {
+          "text": "请琼预先配好两小瓶无味镇静剂，缝进我的袖袋。",
+          "next": "R3_S05_C2_B1",
+          "effects": {
+            "flag_id": "FLAG_R3_S05_C2_SEDATIVE_VIALS",
+            "item_sedative_vials": 2,
+            "joan_guilt": 1
+          },
+          "conditions": []
+        },
+        {
+          "text": "要琼用军医名义开一张伪造的港区检疫通行条作备用底牌。",
+          "next": "R3_S05_C2_C1",
+          "effects": {
+            "flag_id": "FLAG_R3_S05_C2_FAKE_QUARANTINE",
+            "item_quarantine_pass": true,
+            "paper_trail_risk": 1
+          },
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "听好了。今晚折返时，我会在石堤南角晃两下琥珀风灯。过了午夜不见灯，别死等，带备档和药箱撤往肯辛顿。",
+      "next": "R3_S05_C2_A2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "琥珀风灯晃两下……我记下了。肯辛顿有我的旧寓所，锁匙在药箱暗格里。你要是误了五分钟呢？",
+      "next": "R3_S05_C2_A3",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "我命硬，用不着替我收尸。把备档带出去，才算留了活路。",
+      "next": "R3_S05_C2_A4",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "……成。午夜以前，我在外街煤堆旁看着风灯。你最好说话算话。",
+      "next": "R3_S05_N034",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "棚里人多地方窄。配两小瓶无味镇静剂，缝进我右袖夹层里，关键时候比撬锁铜片管用。",
+      "next": "R3_S05_C2_B2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C2_B2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼盯着药架上那排玻璃滴瓶停了一息，最终还是取下两只拇指粗的细口小瓶，倒进无色药液，压紧橡木塞，拿细针黑线替我稳稳缝进袖袋里侧。",
+      "next": "R3_S05_C2_B3",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "剂量只够迷昏人。别随手滴进茶杯酒壶里。失手灌死了人，别指望我替你开死亡证明。",
+      "next": "R3_S05_C2_B4",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "手稳着呢，哪会糟蹋你的好药。线头剪齐了吗？趁天黑前走。",
+      "next": "R3_S05_N034",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "港警最怕传染病。替我填张港区检疫条子，盖上你的旧戳，被拦住时省事。",
+      "next": "R3_S05_C2_C2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "伪造检疫通行条，那是重罪。你真一点退路也不给我留，非得把我这张军医执照也搭进东印度码头的泥水里？",
+      "next": "R3_S05_C2_C3",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "掀开灰雀号的箱子，还怕一张废纸？只在皮尔森拦路时亮出来。快签吧。",
+      "next": "R3_S05_C2_C4",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_C2_C4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼抿紧嘴唇，蘸墨在空白处方签背写下几行拉丁药名与隔离批注，重重盖上褪色的医务墨水戳记并签下姓名缩写，折成方块递进我掌心。",
+      "next": "R3_S05_N034",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N034",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "壁钟刚敲过一点零五分，斜照进窗棂的灰白日光凉了下来，诊所前街又掠过一辆双轮马车的辘辘车声。",
+      "next": "R3_S05_N035",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N035",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把油布短斗篷叠进布袋，按稳黑丝绒面纱下沿，又检查了一遍黑羊皮长手套的腕口。临推门前，琼的目光落在那封红边公函的火漆背面，停住了脚步。",
+      "next": "R3_S05_N036",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N036",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "梅格，等一下。表层这枚军医局火漆底下，还覆着一层旧印泥。边角没刮干净，压的是“E.H.”两个字母。",
+      "next": "R3_S05_N037",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S05_N037",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "跟那张特许免检放行条同一副印。旧司已经摸到门槛了，别管这屋子，傍晚前码头外街见。",
+      "next": "",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_PADDINGTON_CLINIC_BACKROOM_V1.jpg",
+      "location": "西区偏街旧诊所侧室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

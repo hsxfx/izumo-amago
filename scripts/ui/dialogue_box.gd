@@ -9,6 +9,7 @@ signal skip_requested
 signal hide_requested
 signal history_requested
 signal title_requested
+signal settings_requested
 signal glossary_requested(entry_id: String, anchor: Vector2)
 signal layout_requested
 
@@ -123,6 +124,7 @@ func _init() -> void:
 	controls.add_child(_quiet_button("跳过", func(): skip_requested.emit()))
 	controls.add_child(_quiet_button("隐藏", func(): hide_requested.emit()))
 	controls.add_child(_quiet_button("回看", func(): history_requested.emit()))
+	controls.add_child(_quiet_button("设置", func(): settings_requested.emit()))
 	controls.add_child(_quiet_button("标题", func(): title_requested.emit()))
 	_refresh_speed_label()
 
@@ -434,7 +436,7 @@ func _quiet_button(text: String, cb: Callable) -> Button:
 	b.add_theme_color_override("font_hover_color", Color(1.0, 0.94, 0.78, 1.0))
 	b.add_theme_color_override("font_pressed_color", AdvTheme.GOLD_SOFT)
 	b.mouse_filter = Control.MOUSE_FILTER_STOP
-	b.custom_minimum_size = Vector2(68, 40)
+	b.custom_minimum_size = Vector2(58, 40)
 	var normal := StyleBoxFlat.new()
 	normal.bg_color = Color(0.14, 0.11, 0.09, 0.96)
 	normal.border_color = Color(0.70, 0.56, 0.32, 0.78)

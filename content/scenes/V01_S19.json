@@ -1,0 +1,889 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "V01_S19",
+  "volume_id": "V01",
+  "title": "石炭酸与未寄出的退伍军医信",
+  "source_file": "V01_S19.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "V01_S19_N001",
+  "default_background": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+  "prev_scene": "V01_S18",
+  "next_scene": "V01_S20",
+  "historical_date": "1881年11月16日（星期三）20:15–21:05",
+  "location": "泰晤士南岸平价诊所后室（室内）",
+  "bgm_id": "",
+  "tooltips": [
+    {
+      "glossary_id": "GLOSS_V01_19_01",
+      "term": "生物碱中毒症状核对单",
+      "unlock_node_id": "V01_S19_N011",
+      "status": "unlocked",
+      "protagonist_note": "琼桌角那张手抄纸写着瞳仁缩小、脉缓、冷汗、呼吸发浅。她天天守在贝克街二百二十一号，盯得这么细，到底是替福尔摩斯小姐防着药劲儿，还是替别处的旧事留账？",
+      "category": "clue"
+    },
+    {
+      "glossary_id": "GLOSS_V01_19_02",
+      "term": "樟脑温筋膏",
+      "unlock_node_id": "V01_S19_M5",
+      "status": "unlocked",
+      "protagonist_note": "黑锡扁盒装的自家调药，抹上去先凉后热，专治阴湿天筋骨发僵。这位退伍军医嘴上硬得跟石头一样，手底下倒还是医者那套软心肠。",
+      "category": "item"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "V01_S19_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八一年十一月十六日，星期三，晚八点十五分。泰晤士南岸起了厚雾，河腥气混着石炭酸味压在平价诊所的窄巷里。",
+      "next": "V01_S19_N002",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V01_S19_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把油布伞夹在左臂底下，停在诊所门外两步远的巷口阴影里。深灰旧毛呢帽压低到眉骨，右腕上的黑羊皮手套叫雾气打得发潮发硬。",
+      "next": "V01_S19_N003",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_hatted_petite"
+    },
+    {
+      "id": "V01_S19_N003",
+      "type": "dialogue",
+      "speaker": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "text": "“小姐，咳……这雾大得连煤气灯都照不透三步。真要我老头子一直蹲这墙根底下？”",
+      "next": "V01_S19_N004",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "char_harold_apothecary_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_master"
+    },
+    {
+      "id": "V01_S19_N004",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“您蹲巷口风口里就行，别凑到窗根底下晃悠。盯紧了两头：穿蓝制服的巡警，还有手里不拿药篮、光往门牌上扫的生面孔。瞧见了就咳三声，听见没有？”",
+      "next": "V01_S19_N005",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_hatted_petite"
+    },
+    {
+      "id": "V01_S19_N005",
+      "type": "dialogue",
+      "speaker": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "text": "“听见了，听见了。咳三声嘛，老头子这嗓子不用装也咳得出来。您快去快回，这石炭酸味闻久了扎鼻子。”",
+      "next": "V01_S19_N006",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "char_harold_apothecary_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_master"
+    },
+    {
+      "id": "V01_S19_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我没再理他，转身轻叩诊所后门两下。木门很快拉开一条缝，暖黄的灯火夹着碘酒与苦药草的气息漫了出来。",
+      "next": "V01_S19_N007",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_hatted_petite"
+    },
+    {
+      "id": "V01_S19_N007",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "“凯恩小姐？这么晚了，雾又这么重，你怎么过河来了？”",
+      "next": "V01_S19_N008",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "clinic_indoors"
+    },
+    {
+      "id": "V01_S19_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“华生医生晚上好呀。上回雨大，您硬塞给我的那把黑油布伞，我晒干叠好给您送回来啦。顺道问一句，您说配给我抹手腕的那盒药膏，今儿是不是齐了？”",
+      "next": "V01_S19_N009",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_hatted_petite"
+    },
+    {
+      "id": "V01_S19_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她侧身让我进了后室。炉子上熬着热水，我反手带上门，摘下旧毛呢帽抖了抖雾水，暗赤铜色长发顺着肩头滑下来。",
+      "next": "V01_S19_N010",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": "apothecary_unhatted_petite"
+    },
+    {
+      "id": "V01_S19_N010",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "“先坐炉边烤烤火吧，把伞靠在门框边就行。你这头发潮成这样，再闷在帽子里头容易受寒。”",
+      "next": "V01_S19_N011",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "clinic_indoors"
+    },
+    {
+      "id": "V01_S19_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我嘴上乖巧应着，靠放黑伞时眼角往她那张旧木桌一扫。灯影底下摊着两样东西：一封还没封口的厚信，信封上写着阿富汗旧同僚的军衔和姓氏；旁边压着张手抄纸，标题写着生物碱中毒症状核对单。",
+      "next": "V01_S19_N012",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": "apothecary_unhatted_petite"
+    },
+    {
+      "id": "V01_S19_N012",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "信口敞着，蜡印还没熔，火漆棒就搁在旁边凉透了。那张核对单上记着瞳仁缩、脉缓、冷汗、睡沉。她是在替福尔摩斯小姐防药性，还是阿富汗那边真有谁出了事？我猜不透全貌，可这股压在墨迹里的焦躁味，我隔着药柜也能闻出来。",
+      "next": "V01_S19_N013",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_unhatted_petite"
+    },
+    {
+      "id": "V01_S19_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼走回桌边，低头把铜扣擦得锃亮的黑皮药箱合上，又将钢笔规规整整放回笔架，这才抬眼盯住我。她的右手悄悄按了按左肩锁骨底下。",
+      "next": "V01_S19_N014",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": "clinic_indoors"
+    },
+    {
+      "id": "V01_S19_N014",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "“凯恩小姐，我让你进屋烤火，没让你替我审桌子上的信。”",
+      "next": "V01_S19_N015",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "clinic_indoors"
+    },
+    {
+      "id": "V01_S19_N015",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "“诊所的病历也好，私人信件也好，都不是给客人的消遣。你在白教堂跑药房，该懂什么能看、什么不该看。”",
+      "next": "V01_S19_C1",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "clinic_indoors"
+    },
+    {
+      "id": "V01_S19_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼沉下脸把笔架摆直，一眼逮住了我往桌角瞟的目光。怎么接她这句警告：",
+      "next": "",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "垂眼装乖，笑称自己只瞄见了信封上没干透的红火漆，顺势退开一步。",
+          "next": "V01_S19_C1_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s19_c1_play_shy",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "坦白瞥见了“生物碱中毒症状核对单”，轻声问她是不是贝克街那位又加重了剂量。",
+          "next": "V01_S19_C1_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s19_c1_ask_alkaloid",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "不接信的事，反倒关切她按着左肩锁骨的动作，打趣阴湿夜旧弹片又作痛了。",
+          "next": "V01_S19_C1_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s19_c1_poke_shoulder",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V01_S19_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“哎呀，华生医生别动气嘛。我一个连洋字都认不全的小姑娘，哪看得懂您信里写什么？我就是瞧那火漆棒搁歪了，怕滚地上烫着您的鞋面。”",
+      "next": "V01_S19_C1_A2",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_unhatted_petite"
+    },
+    {
+      "id": "V01_S19_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "“少跟我打马虎眼。你要真认不全字，上回怎么帮我把那叠补签单按日期理得一丝不差？收起你那套小机灵，退到椅子边上去。”",
+      "next": "V01_S19_C1_A3",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "clinic_indoors"
+    },
+    {
+      "id": "V01_S19_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“好好好，我退就是啦。您这火气比东区的炭炉子还旺，我不招您。”",
+      "next": "V01_S19_M1",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_unhatted_petite"
+    },
+    {
+      "id": "V01_S19_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“信封我没多看，实在抱歉。可旁边那张纸头上的‘生物碱’三个字太熟眼了，我成天跟药锅打交道，很难装作看不见。医生，是不是贝克街那位这几天又加量了？”",
+      "next": "V01_S19_C1_B2",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_unhatted_petite"
+    },
+    {
+      "id": "V01_S19_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "“夏洛蒂的事，轮不到你来操心。倒是我该问问你，老哈罗德往那七成定制料里头掺了多少歪门邪道的东西？连脉象沉缓都比上个月怪。”",
+      "next": "V01_S19_C1_B3",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "clinic_indoors"
+    },
+    {
+      "id": "V01_S19_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“那您可冤枉我啦。我只管跑腿送瓶子，至于您怀疑配比出了问题，不妨找她本人对质。我若是敢偷塞私货，福尔摩斯小姐那双眼睛早把我拆皮剥骨了。”",
+      "next": "V01_S19_M1",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_unhatted_petite"
+    },
+    {
+      "id": "V01_S19_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“您先别板着脸训我呀。瞧您方才放钢笔的时候，右手又往左肩锁骨底下按了一下。今晚南岸这雾气湿得渗人，旧弹片又闹腾了吧？”",
+      "next": "V01_S19_C1_C2",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_unhatted_petite"
+    },
+    {
+      "id": "V01_S19_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "“那是老毛病，用不着你岔开话题。我倒奇怪，十九岁的小姑娘，眼睛怎么比军营里查岗的军士长还毒？”",
+      "next": "V01_S19_C1_C3",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "clinic_indoors"
+    },
+    {
+      "id": "V01_S19_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“穷人家的孩子眼睛不亮，冬天怎么捡得到好煤渣呢。您若真觉得那信碍眼，扣进抽屉里不就得了，我发誓不偷看。”",
+      "next": "V01_S19_M1",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_unhatted_petite"
+    },
+    {
+      "id": "V01_S19_M1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼沉默两秒，伸手把那封没封口的信翻面扣好，又将核对单折了两道压进皮面笔记本里。",
+      "next": "V01_S19_M2",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": "clinic_indoors"
+    },
+    {
+      "id": "V01_S19_M2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "“凯恩小姐，我不管你是帮谁跑腿。有些旧事埋在沙土里已经够难看了，翻出来对谁都没有好处。”",
+      "next": "V01_S19_M3",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "clinic_indoors"
+    },
+    {
+      "id": "V01_S19_M3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "煤气灯芯轻轻嘶了一声。炉上的锡壶冒出一缕细白蒸汽，冲淡了几分刺鼻的石炭酸气息。",
+      "next": "V01_S19_M4",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V01_S19_M4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我正想再顶半句嘴，湿冷雾气钻进骨缝，右腕内侧那道旧酸疤忽然扯着抽紧。我忍不住拿左手拇指隔着黑羊皮手套，轻轻抵住右腕内侧稳住手势。",
+      "next": "V01_S19_M5",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": "apothecary_unhatted_petite"
+    },
+    {
+      "id": "V01_S19_M5",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼的眼神一下落在我按着皮手套的拇指上。她抿了抿唇，刚才那股冷硬劲儿松了一截，转身拉开药柜最下层，取出一只巴掌大的黑锡扁盒。",
+      "next": "V01_S19_M6",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": "clinic_indoors"
+    },
+    {
+      "id": "V01_S19_M6",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "“伸手过来。我不是没瞧见你从进门起，右腕就一直在避力。”",
+      "next": "V01_S19_M7",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "clinic_indoors"
+    },
+    {
+      "id": "V01_S19_M7",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "“这是樟脑温筋膏，睡前用温布敷两分钟再抹。你这伤是早年让酸液灼的吧？再熬着不护，阴雨天连药瓶子都攥不稳。”",
+      "next": "V01_S19_M8",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "clinic_indoors"
+    },
+    {
+      "id": "V01_S19_M8",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "我本来还琢磨着怎么顺走她两页核对单上的字句，可这只带着炉火余温的黑锡盒就这么推到了我手边。真让人讨厌呀——越是守着体面的好医生，偏偏越容易拿这种笨拙的善意堵得我接不上话。",
+      "next": "V01_S19_C2",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_unhatted_petite"
+    },
+    {
+      "id": "V01_S19_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼把樟脑温筋膏推到桌沿，嘴硬心软地看着我的右腕。这盒药膏怎么收下：",
+      "next": "",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "乖乖道谢收进大衣内袋，再顺口问一句“您这封信真不打算寄出去吗”。",
+          "next": "V01_S19_C2_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s19_c2_take_and_probe",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "摸出两先令硬币放上桌面，笑着说不白拿军医的好意，免得以后还不起人情。",
+          "next": "V01_S19_C2_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s19_c2_pay_coin",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "嘴上嫌弃味儿冲，还是老老实实接过药膏，临走提醒她夜里别老吹着冷风。",
+          "next": "V01_S19_C2_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s19_c2_tease_and_care",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V01_S19_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“那我就不客气收下啦，谢谢华生医生。您这人情我先记账本里。”",
+      "next": "V01_S19_C2_A2",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_unhatted_petite"
+    },
+    {
+      "id": "V01_S19_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“不过临走前我多句嘴——桌角那封信要是攒了好多天，真不打算封口寄出去吗？寄晚了，收信的人怕是等急了。”",
+      "next": "V01_S19_C2_A3",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_unhatted_petite"
+    },
+    {
+      "id": "V01_S19_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "“收信的人等得起。倒是你，别总把脑袋往不该伸的门缝里探。拿着药膏赶紧回去，雾越来越大了。”",
+      "next": "V01_S19_M2_END",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "clinic_indoors"
+    },
+    {
+      "id": "V01_S19_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“药膏我收着，这两先令请您一定留着。白教堂的规矩是账目清白，白拿您的好东西，夜里我睡不踏实呀。”",
+      "next": "V01_S19_C2_B2",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_unhatted_petite"
+    },
+    {
+      "id": "V01_S19_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "“收回去。这是给穷苦病人的平价药，不收你那两先令。你要真想还，下次别再往贝克街送那种害人的劣质烟膏。”",
+      "next": "V01_S19_C2_B3",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "clinic_indoors"
+    },
+    {
+      "id": "V01_S19_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“那这笔生意我可亏大啦，您开的条件太贵，我得回去好好掂量掂量。”",
+      "next": "V01_S19_M2_END",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_unhatted_petite"
+    },
+    {
+      "id": "V01_S19_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“唔，樟脑味儿这么冲，明儿早起怕是满被窝都是您诊所的味道啦。不过看在您亲手配的份上，我就勉为其难天天抹吧。”",
+      "next": "V01_S19_C2_C2",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_unhatted_petite"
+    },
+    {
+      "id": "V01_S19_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "“贫嘴。药膏是用来治手的，别拿去涂门框。出门前把帽子戴好，河边风硬。”",
+      "next": "V01_S19_C2_C3",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "clinic_indoors"
+    },
+    {
+      "id": "V01_S19_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“知道啦。医生自己也早点歇着，左肩贴块热布，别硬撑到半夜呀。”",
+      "next": "V01_S19_M2_END",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_unhatted_petite"
+    },
+    {
+      "id": "V01_S19_M2_END",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把黑锡扁盒贴身收进大衣内袋，拿回深灰旧毛呢帽稳稳扣回头上，把暗赤铜色长发一缕不剩地压进帽檐底下。",
+      "next": "V01_S19_N016",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_hatted_petite"
+    },
+    {
+      "id": "V01_S19_N016",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "“慢走，凯恩小姐。下次若只是送伞，白日里来便好。”",
+      "next": "V01_S19_N017",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "clinic_indoors"
+    },
+    {
+      "id": "V01_S19_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "木门在身后轻轻合拢。浓雾扑面，我沿湿滑石板走到巷口，老哈罗德正缩着脖子扶着砖墙，手里攥着那顶旧深褐鸭舌帽。",
+      "next": "V01_S19_N018",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_hatted_petite"
+    },
+    {
+      "id": "V01_S19_N018",
+      "type": "dialogue",
+      "speaker": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "text": "“小姐，可算出来了。巷口干净得很，就两个挑菜筐的苦力路过，没瞧见蓝制服。”",
+      "next": "V01_S19_N019",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "char_harold_apothecary_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_master"
+    },
+    {
+      "id": "V01_S19_N019",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "“嗯，干得不错。往渡口走吧，回去把炉子压小火，明早有别的活儿要办。”",
+      "next": "V01_S19_N020",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_hatted_petite"
+    },
+    {
+      "id": "V01_S19_N020",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "晚九点零五分，南岸煤气灯在浓雾里晕开两团昏黄。两人一前一后没入窄巷，诊所后室那扇木窗仍亮着微弱暖光。",
+      "next": "V01_S19_N021",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V01_S19_N021",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "掌心隔着大衣摸到那只黑锡扁盒，还带着点诊所炉边余温。她背着一笔不肯寄出的旧债，偏偏还舍得给敌人的跑腿递药膏。琼·华生呀，等下次再见，我倒想看看你还能死守那道体面墙多久。",
+      "next": "",
+      "background": "BG_southbank_clinic_night",
+      "background_path": "res://assets/backgrounds/bg_southbank_clinic_night_v1.jpg",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "apothecary_hatted_petite"
+    }
+  ]
+}

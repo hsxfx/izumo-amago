@@ -1,0 +1,1000 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "R3_S02",
+  "volume_id": "R3",
+  "title": "封条后的半窑灰与铅字模：南岸旧印务仓的第一次亮牌",
+  "source_file": "R3_S02.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "R3_S02_N001",
+  "default_background": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+  "prev_scene": "R3_S01",
+  "next_scene": "R3_S03",
+  "historical_date": "1882-05-10 08:00-09:00",
+  "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+  "bgm_id": "bgm_ash_leadtype_carriage",
+  "tooltips": [
+    {
+      "tooltip_id": "TT_R3_S02_01",
+      "glossary_id": "GL_R3_DOVER_COPPERPLATE_SHARD",
+      "term": "多佛汇票铜版残角",
+      "category": "关键证物",
+      "unlock_node_id": "R3_S02_N012",
+      "short_def": "在南岸旧印务仓冷铅炉灰中摸出的烧卷铜版碎片，反刻有多佛港汇票栏线与半截船号，证实暗款转运线仍未断绝。",
+      "protagonist_note": "火急火燎也没把这小角烧化，倒省得我白跑一趟南岸冷灰堆了。"
+    },
+    {
+      "tooltip_id": "TT_R3_S02_02",
+      "glossary_id": "GL_R3_WHITEHALL_WAX_STAMP",
+      "term": "白厅内勤暗码旧火漆印",
+      "category": "关键证物",
+      "unlock_node_id": "R3_S02_N012",
+      "short_def": "随铜版残角一同藏于铸铅炉灰底的小号火漆印，底座斜刻白厅内勤专用暗码，与莫兰外围手下的粗陋作风截然不同。",
+      "protagonist_note": "白厅自家丢的印章掉在莫兰的灰堆里，这笔账可比多佛汇票好看多了。"
+    },
+    {
+      "tooltip_id": "TT_R3_S02_03",
+      "glossary_id": "GL_R3_SOUTHBANK_CLERK_CORDON",
+      "term": "南岸封锁线巡查文书",
+      "category": "人物备注",
+      "unlock_node_id": "R3_S02_N005",
+      "short_def": "奉内务部之命守在旧印务仓木栅栏口的外勤文书，只认黄铜通行牌与红带编号，对仓内昨夜焚纸之事知之不详。",
+      "protagonist_note": "认牌不认人的老实守卫，三两句就能叫他把值班口风松出来。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "R3_S02_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年五月十日，星期三上午八点整。过完伦敦桥南岸的薄雾，旧印务仓外头已经拉起麻绳封锁线，焦木与湿煤灰的味道顺着河风往领口里钻。",
+      "next": "R3_S02_N002",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压了压黑丝绒面纱女帽檐，隔着黑羊皮长手套从呢料大衣暗袋里摸出那枚黄铜通行牌，朝拦在木栅栏口的内务部外勤巡查文书递了过去。",
+      "next": "R3_S02_N003",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N003",
+      "type": "dialogue",
+      "speaker": "char_clerk_southbank",
+      "speaker_name": "外勤巡查文书",
+      "text": "「小姐，请留步。港务署昨晚刚贴了封条，没有上峰书面许可，外人不得入内。」",
+      "next": "R3_S02_N004",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N004",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「请看清编号，先生。这枚铜牌不是街头摊子买来凑数的。」",
+      "next": "R3_S02_N005",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N005",
+      "type": "dialogue",
+      "speaker": "char_clerk_southbank",
+      "speaker_name": "外勤巡查文书",
+      "text": "「红带暗纹，三号库编号……您是帕尔默街那边派来的？怎么没见着随行的书吏。」",
+      "next": "R3_S02_N006",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N006",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「带两个叮当作响的书吏来，仓里的灰早散了。我就看一眼冷炉膛，顺道核对几盒铅字模，绝不撕您贴好的封条。您吹了一早晨河风，手里这本值班簿都快潮透了吧。」",
+      "next": "R3_S02_N007",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N007",
+      "type": "dialogue",
+      "speaker": "char_clerk_southbank",
+      "speaker_name": "外勤巡查文书",
+      "text": "「昨晚里头烧过一炉纸，灰还没清。港务署的人天快亮才散，交代别乱翻灰堆。您既持着三号库铜牌，请脚下留神，二十分钟内出来，我好在值班簿上签记时间。」",
+      "next": "R3_S02_N008",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「足够了，先生。您可以照实记下我进出的时间。」",
+      "next": "R3_S02_N009",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我弯腰钻过麻绳，踩着黑糊糊的碎纸灰进仓。排字架子倒了半边，北墙铸铅小炉凉透了，炉膛堆着半窑灰白残渣。",
+      "next": "R3_S02_N010",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N010",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（昨儿半夜才灭的火，烧得倒挺急。排字工拿走的都是整盒好字模，偏偏炉底还压着两块没化开的硬家伙，看来走的时候连火钳都嫌烫手。）",
+      "next": "R3_S02_N011",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用铁尺拨开浮灰，手套磕到两样硬物：一块烧卷了边儿的黄铜薄片，一枚沾灰的小号火漆印。",
+      "next": "R3_S02_N012",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N012",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（铜片上是反刻的多佛汇票栏线，还有半个船号没烧花。再瞧这枚旧火漆印，底座斜刻的编号格式跟三号暗库红带卷宗上的内勤暗纹如出一辙，绝非莫兰手下那群糙汉能刻出来的。）",
+      "next": "R3_S02_N013",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "八点二十五分，我退回木栅栏外头，朝文书点了下头，便拐进斜对面雾蒙蒙的巷口。那辆没有徽记的黑漆封闭马车早就静悄悄停在榆树影子底下。",
+      "next": "R3_S02_N014",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "车门没锁，我提裙坐进车厢。迈克罗夫特免帽，深灰礼帽搁在皮座旁，膝头横着黑柄长伞与黄铜怀表。",
+      "next": "R3_S02_N015",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N015",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「十八分钟。比我想的快了些。」",
+      "next": "R3_S02_N016",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N016",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「阁下不是向来讲究省时省力？里头满地焦灰呛人，我查完便出来了。倒是您这辆车停得够偏，费了点工夫才寻见。」",
+      "next": "R3_S02_N017",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N017",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「外头那位文书没刁难你吧。」",
+      "next": "R3_S02_N018",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N018",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「他瞧见您给的铜牌，倒挺规矩。不过昨夜那炉火烧得极急，连张完整的纸角都没剩，准是有人提前递了消息。」",
+      "next": "R3_S02_N019",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N019",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「少兜圈子。把灰里摸到的东西拿出来。」",
+      "next": "R3_S02_N020",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N020",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（老狐狸隔着车窗就把我看穿了。铜版残角交出去倒无妨，可这枚刻着内勤斜码的旧火漆印要是全交出去，我手里就少了一根扎白厅的硬刺。）",
+      "next": "R3_S02_C1",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "车厢里昏沉沉的，迈克罗夫特正等着我交差。这枚刻着内勤斜码的旧火漆印，我该怎么处置？",
+      "next": "",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "把旧火漆印严严实实藏进袖口，只掏出那半块多佛汇票铜版残角交差。",
+          "next": "R3_S02_C1_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r3_s02_c1_hide_wax_stamp",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "当场亮出旧火漆印的半边印痕，试探迈克罗夫特认不认这组白厅内勤暗码。",
+          "next": "R3_S02_C1_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r3_s02_c1_show_half_wax_code",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "把火漆印和铜版残角一并摆出来，顺势讨要印务仓原封条底单与调派字据。",
+          "next": "R3_S02_C1_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r3_s02_c1_hand_both_demand_sheet",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「就这一小片烧卷了边的铜版。我把冷灰翻了三遍，手套上全是黑炭，再没别的硬东西了。」",
+      "next": "R3_S02_C1_A2",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C1_A2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把手缩进大衣袖筒，顺势把那枚沉甸甸的旧火漆印滑进暗袋夹层，只把沾灰的铜版残角放到皮座中间的小木几上。",
+      "next": "R3_S02_C1_A3",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「铸铅炉底连一枚印章都没留下？」",
+      "next": "R3_S02_C1_A4",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「您若信不过我的手脚，明早大可以亲自拎着黑柄长伞去灰堆里再翻一遍。连铜版都烧变形了，莫兰手下那帮排字工真带了印章，早就揣着过河了。」",
+      "next": "R3_S02_C1_A5",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C1_A5",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（把那枚旧火漆印捂紧了，他眼下没抓到把柄，只能先收下这半块铜版残角。）",
+      "next": "R3_S02_N021",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「铜版残角在这儿，阁下瞧这半个多佛船号还认得出吧。至于旁边摸到的旧火漆印，我先给您瞧半边底座——原印我暂且收着，免得颠进马车坐垫缝里丢了。」",
+      "next": "R3_S02_C1_B2",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C1_B2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我隔着黑羊皮手套捏住旧火漆印，只露出底座半截斜刻暗码停在他眼前，另一只手稳稳按住铜版残角，隔着面纱盯紧他握住怀表的那只手。",
+      "next": "R3_S02_C1_B3",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「敢留一半在口袋里。凯恩小姐好算计。」",
+      "next": "R3_S02_C1_B4",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「您教我的，白厅的规矩向来是留一分凭据才好保命。这组斜刻暗码，阁下不会装作不认识吧？若是哪位书吏不小心掉进南岸灰堆，总得让我知道该绕着谁走。」",
+      "next": "R3_S02_C1_B5",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C1_B5",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「内务部的旧印丢了两三年，收好你的手，不劳你替我操心。」",
+      "next": "R3_S02_N021",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「两样东西全搁您面前：半片铜版，外加这枚刻着斜码的旧火漆印，您自己慢慢瞧。我一分没私留。」",
+      "next": "R3_S02_C1_C2",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「倒是坦白。想要什么价钱。」",
+      "next": "R3_S02_C1_C3",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「价钱不高，把昨晚封仓那张原封条底单抄一份给我，再准我明早调两个不爱多嘴的码头跑腿。总不能叫我光靠两只脚去追内务部自己丢的印章。」",
+      "next": "R3_S02_C1_C4",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「印章我收走了，底单今午送帕尔默街。别越界查旧印。」",
+      "next": "R3_S02_N021",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N021",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特用帕子裹起铜版残角收进大衣内袋，桌面重归整洁，怀表表盖咔嗒扣上。车厢外头马夫轻轻咳了一声，雨雾开始往玻璃窗上凝水珠。",
+      "next": "R3_S02_N022",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N022",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「铜版残角边缘挂着北墙铸铅小炉独有的灰白铅渣，说明汇票还在南岸转手。不过我好奇另一桩事。」",
+      "next": "R3_S02_N023",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N023",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「封锁线凌晨才撤哨，凯恩小姐却径直摸去了北墙铸铅炉。东区是谁走漏了消息？」",
+      "next": "R3_S02_N024",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N024",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（来了。他不知道朱迪丝就躲在白教堂药房地窖里，也不知道我心里记着抄本少退三位的破绽。这句问话就是套子，顺着他往东区答，准得把药铺后巷牵出来。）",
+      "next": "R3_S02_C2",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特冷眼追问东区旧人脉，我得立刻稳稳挡开这记试探，不能露半点白教堂药房地窖的底。",
+      "next": "",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "推到老哈罗德与码头赊药船工头上，装乖说全靠酒馆里的碎嘴闲话。",
+          "next": "R3_S02_C2_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r3_s02_c2_blame_dock_rumor",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "反将一军说靠三号暗库黄铜牌自己看穿的，顺带嫌弃外勤巡查文书漏风。",
+          "next": "R3_S02_C2_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r3_s02_c2_deflect_to_clerk",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "岔开话题拿南岸驳船夜潮与铅灰记号顶回去，绝口不提任何东区名字。",
+          "next": "R3_S02_C2_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r3_s02_c2_pivot_to_southbank_marks",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「阁下高看我了。老哈罗德铺子对面的酒馆里，昨夜三个醉酒搬运工吵着要结脚钱，嘴里一直嚷嚷北墙烟囱冒臭煤灰。我端着药罐路过听了一耳朵，便记下了。」",
+      "next": "R3_S02_C2_A2",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「酒馆醉话能叫你直奔铸铅炉？」",
+      "next": "R3_S02_C2_A3",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「我在药铺嗅惯了焦锡和铅膏味，进门自然先寻炉膛口。南岸船工常在白教堂赊药酒，嘴上本就松。阁下若连醉汉都要盘查，我倒省事了。」",
+      "next": "R3_S02_C2_A4",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「药铺的旧账暂且搁下，别拿它敷衍我。」",
+      "next": "R3_S02_N025",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「阁下这话不公道。外头那位文书亲口说仓里昨夜烧过一炉纸。您自己的人守不住嘴，反倒来盘问我的东区旧交情？」",
+      "next": "R3_S02_C2_B2",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「我的人只说烧过纸，没说在北墙。」",
+      "next": "R3_S02_C2_B3",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「印务仓就那么大点地方，南边全是倒塌的排字架，不往北墙找炉子，难道钻油墨桶里翻？您这块铜牌真不好使唤，还得替您教文书闭嘴。」",
+      "next": "R3_S02_C2_B4",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「嘴硬没用。后天早上我只看名单。」",
+      "next": "R3_S02_N025",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「阁下别光盯着我的东区熟人，先查查南岸昨夜涨潮的驳船停在哪条栈桥更要紧。排字工走得急，北墙门框上的铅灰记号都没来得及擦。」",
+      "next": "R3_S02_C2_C2",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「转移话题的本事，比你进仓的手脚还熟。」",
+      "next": "R3_S02_C2_C3",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「承蒙夸奖，阁下。东区那些小人物连多佛汇票的影儿都摸不着，报上来徒耗您三号暗库的灯油。真要抓莫兰余党，盯紧南岸河道和驳船脚夫更实在。」",
+      "next": "R3_S02_C2_C4",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「河道的事归港务署。东区的嘴归你管。」",
+      "next": "R3_S02_N025",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N025",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "他拿黑柄长伞的伞尖轻轻叩了两下车厢底板，示意谈话到这儿为止。车厢里沉默了片刻，只有外头河风拍打雨棚的细响。",
+      "next": "R3_S02_N026",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N026",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「五月十二日清晨六点，三号暗库。别迟到，也别空手。」",
+      "next": "R3_S02_N027",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N027",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「记牢了，阁下。那我先回去替您跑腿，免得后天早晨空手敲您的铁门。」",
+      "next": "R3_S02_N028",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我拉开车门，扶正黑丝绒面纱女帽，黑羊皮长手套攥紧口袋里的黄铜通行牌，转身踩进潮湿的石板巷子。",
+      "next": "R3_S02_N029",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R3_S02_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "九点整的教堂钟声刚落过雾顶，黑漆马车轧过积水驶离南岸。我攥紧口袋里冰凉的黄铜通行牌，指腹蹭过手套上残存的铅灰——街角电报局刚卸下木板门，必须赶在午后底单送往帕尔默街前，先回北岸查清铜版上那半个船号。",
+      "next": "",
+      "background": "BG_SOUTHBANK_WAREHOUSE_FOG_V1",
+      "background_path": "res://assets/backgrounds/bg_thames_south_warehouse_fog_v1.jpg",
+      "location": "伦敦·泰晤士河南岸旧印务仓封锁线内外及街角封闭马车",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

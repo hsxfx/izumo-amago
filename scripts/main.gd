@@ -8,9 +8,12 @@ var ui: CanvasLayer
 var root_ui: Control
 var title: TitleScreen
 var stage: AdvStage
+var settings_panel: SettingsPanel
+var route_panel: PanelContainer
 var _capture_dir := ""
 var _capture_tag := ""
 var _capture_review := false
+var _audio_check := false
 
 
 func _ready() -> void:
@@ -28,9 +31,16 @@ func _ready() -> void:
 	root_ui.add_child(stage)
 	stage.bind_runner(Game.runner)
 	stage.title_requested.connect(_show_title)
+	stage.route_select_requested.connect(_show_routes)
 	title = TitleScreen.new()
 	root_ui.add_child(title)
 	title.start_requested.connect(_start_demo)
+	title.settings_requested.connect(_open_title_settings)
+	settings_panel = SettingsPanel.new()
+	root_ui.add_child(settings_panel)
+	route_panel = _route_panel()
+	root_ui.add_child(route_panel)
+	route_panel.visible = false
 	title.help_requested.connect(func():
 		title.visible = false
 		stage.visible = true
@@ -52,6 +62,8 @@ func _ready() -> void:
 		_smoke.call_deferred()
 	elif "--walk-scenes" in OS.get_cmdline_user_args():
 		_walk_scenes.call_deferred()
+	elif _audio_check:
+		_run_audio_check.call_deferred()
 	print("startup: title after %d ms" % Time.get_ticks_msec())
 
 
@@ -63,6 +75,8 @@ func _parse_args() -> void:
 			_capture_tag = arg.substr("--capture-tag=".length())
 		elif arg == "--capture-review":
 			_capture_review = true
+		elif arg == "--audio-check":
+			_audio_check = true
 
 
 func _apply_orientation() -> void:
@@ -81,6 +95,7 @@ func _on_root_resized() -> void:
 		title.set_portrait(portrait)
 	if stage != null:
 		stage._layout()
+	_layout_overlays()
 
 
 func _show_title() -> void:
@@ -89,18 +104,75 @@ func _show_title() -> void:
 	stage.visible = false
 	title.visible = true
 	title.set_background(Game.pack.background_path("title") if Game.pack != null else "")
-	title.set_scene_title("福尔摩斯的共犯")
+	title.set_scene_title("绯烬共犯")
 	title.set_portrait(root_ui.size.y > root_ui.size.x)
 	title.sync_speed()
+	route_panel.visible = false
+	settings_panel.visible = false
+	if AudioDirector != null:
+		AudioDirector.play_title()
+	_layout_overlays()
 
 
 func _start_demo() -> void:
 	title.visible = false
+	route_panel.visible = false
+	settings_panel.visible = false
 	stage.visible = true
 	stage.dialogue.visible = true
 	stage.bind_runner(Game.runner)
 	Game.start_demo()
 	stage.bind_runner(Game.runner)
+
+
+func _open_title_settings() -> void:
+	settings_panel.open_panel()
+	_layout_overlays()
+	if AudioDirector != null:
+		AudioDirector.play_ui("click")
+
+
+func _show_routes() -> void:
+	stage.visible = false
+	title.visible = false
+	route_panel.visible = true
+	_layout_overlays()
+
+
+func _route_panel() -> PanelContainer:
+	var panel := PanelContainer.new()
+	panel.add_theme_stylebox_override("panel", AdvTheme.panel_style())
+	panel.mouse_filter = Control.MOUSE_FILTER_STOP
+	var col := VBoxContainer.new()
+	col.add_theme_constant_override("separation", 8)
+	panel.add_child(col)
+	col.add_child(AdvTheme.label("选择路线", 22, AdvTheme.GOLD_SOFT, false, true))
+	for row in Game.routes:
+		var scene_id := str(row.get("start_scene", ""))
+		var label := "%s　%s" % [str(row.get("id", "")), str(row.get("label", ""))]
+		var button := AdvTheme.button(label, _begin_route.bind(scene_id), true)
+		col.add_child(button)
+	return panel
+
+
+func _begin_route(scene_id: String) -> void:
+	route_panel.visible = false
+	stage.visible = true
+	Game.start_route(scene_id)
+	stage.bind_runner(Game.runner)
+
+
+func _layout_overlays() -> void:
+	if root_ui == null:
+		return
+	var portrait := root_ui.size.y > root_ui.size.x
+	var width := 360.0 if portrait else 440.0
+	if settings_panel != null:
+		settings_panel.position = Vector2(24, 24)
+		settings_panel.size = Vector2(width, 230)
+	if route_panel != null:
+		route_panel.position = Vector2(24, 80)
+		route_panel.size = Vector2(width, 360)
 
 
 func _smoke() -> void:
@@ -247,6 +319,10 @@ func _run_review_capture() -> void:
 	stage.dialogue._refresh_speed_label()
 	await _wait_frames(8)
 	await _save_shot("title")
+	_open_title_settings()
+	await _wait_frames(4)
+	await _save_shot("title-settings")
+	settings_panel.hide_panel()
 	_start_demo()
 	await _wait_frames(4)
 	# Advance to the first line that names a glossary term, then catch it mid-reveal.
@@ -254,7 +330,7 @@ func _run_review_capture() -> void:
 	while Game.runner.active and guard < 40:
 		guard += 1
 		var line := str(Game.runner.view().get("text", ""))
-		if line.find("白教堂") >= 0 or line.find("贝克街") >= 0 or line.find("福尔摩斯") >= 0:
+		if line.find("白教堂") >= 0 or line.find("贝克街") >= 0 or line.find("哈罗德") >= 0:
 			break
 		if stage.dialogue.is_revealing():
 			stage.dialogue.reveal_all()
@@ -277,7 +353,7 @@ func _run_review_capture() -> void:
 	while Game.runner.active and guard2 < 40:
 		guard2 += 1
 		var view := Game.runner.view()
-		if str(view.get("speaker_name", "")) != "" and str(view.get("sprite", "")).begins_with("PORTRAIT_"):
+		if str(view.get("speaker_name", "")) != "" and str(view.get("sprite", "")) != "":
 			break
 		if stage.dialogue.is_revealing():
 			stage.dialogue.reveal_all()
@@ -325,6 +401,33 @@ func _run_review_capture() -> void:
 	stage.dialogue.reveal_all()
 	await _wait_frames(4)
 	await _save_shot("play-choice")
+	stage.open_settings()
+	await _wait_frames(4)
+	await _save_shot("play-settings")
+	get_tree().quit(0)
+
+
+func _run_audio_check() -> void:
+	await _wait_frames(8)
+	var title_music := AudioDirector.music_playing()
+	var title_path := AudioDirector.last_bgm_path
+	AudioDirector.play_ui("click")
+	await _wait_frames(2)
+	var click_playing := AudioDirector.ui_playing()
+	var click_path := AudioDirector.last_ui_path
+	_start_demo()
+	await _wait_frames(6)
+	var scene_music := AudioDirector.music_playing()
+	var scene_path := AudioDirector.last_bgm_path
+	print("AUDIO title_music=%s path=%s" % [title_music, title_path])
+	print("AUDIO click=%s path=%s" % [click_playing, click_path])
+	print("AUDIO scene_music=%s path=%s" % [scene_music, scene_path])
+	print("AUDIO volumes master=%.2f music=%.2f effects=%.2f" % [Game.master_volume, Game.music_volume, Game.effects_volume])
+	if not title_music or not click_playing or not scene_music:
+		push_error("AUDIO FAILED")
+		get_tree().quit(1)
+		return
+	print("AUDIO OK")
 	get_tree().quit(0)
 
 

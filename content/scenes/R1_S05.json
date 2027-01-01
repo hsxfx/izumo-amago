@@ -1,0 +1,1040 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "R1_S05",
+  "volume_id": "",
+  "title": "白教堂地窖的炭笔账页与潮汐暗棋：假证人链条",
+  "source_file": "R1_S05.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "R1_S05_N001",
+  "default_background": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+  "prev_scene": "R1_S04",
+  "next_scene": "R1_S06",
+  "historical_date": "",
+  "location": "白教堂老哈罗德药铺后院地下暗室",
+  "bgm_id": "",
+  "tooltips": [
+    {
+      "glossary_id": "GL_WHITECHAPEL_CELLAR",
+      "term": "白教堂药铺地下暗室",
+      "unlock_node_id": "R1_S05_N002",
+      "status": "unlocked",
+      "protagonist_note": "老哈罗德药铺后院底下的潮冷地窖，厚铁门从里外都能落锁。进门叩两短一长才开闩，出了这扇门，帽纱与手套半点也松不得。"
+    },
+    {
+      "glossary_id": "GL_IRON_GALL_LEDGER",
+      "term": "铁胆墨水潮汐账页",
+      "unlock_node_id": "R1_S05_N010",
+      "status": "unlocked",
+      "protagonist_note": "朱迪丝不用笨重的算器，单凭炭笔与铁胆墨水就能在旧潮汐表上拆出三段假证人链条，墨色越沉，越容不得半点错漏。"
+    },
+    {
+      "glossary_id": "GL_TWO_KNOCK_WARNING",
+      "term": "两下叩板警讯",
+      "unlock_node_id": "R1_S05_N014",
+      "status": "unlocked",
+      "protagonist_note": "药铺老板老哈罗德约好的街面暗号。天花板短叩两下，代表街角巡警正在换哨，地窖里必须立刻压低油灯收声。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "R1_S05_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十一点半整，双轮马车停在白教堂外街的转角。铅灰色的雾气贴着湿砖墙往下沉，巷子里一股煤烟混着药渣的气味。我绕进老哈罗德药铺后院，屈指叩响地窖的铁门：两短，一长。",
+      "next": "R1_S05_N002",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "厚重的铁闩在门后滑开，我闪身进去，反手把门重新扣死。地窖里没了街面上的冷风，我也只拂去帽沿沾着的湿煤灰，黑丝绒面纱女帽仍稳稳戴在头上，暗赤铜长发全数收严在帽纱里。我抖掉袖口浮灰，顺手拉平右腕黑羊皮手套，严严实实遮住那道旧疤。",
+      "next": "R1_S05_N003",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N003",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "离正午还差半个钟头。马车停在哪儿了？外头没带尾巴吧？",
+      "next": "R1_S05_N004",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N004",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "车停在外街拐角，没带尾巴。白厅那点眼力，还摸不到这儿来。倒是西区，两便士没白花。侧巷那张查封令是个空钩子，七号黑油布箱轻得发飘，秤砣底下的半截复写纸也是摆出来钓鱼的。",
+      "next": "R1_S05_N005",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N005",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "意料之中。我哥哥从不用重箱子当诱饵，太费脚夫，也容易在南岸留下过秤的记录。",
+      "next": "R1_S05_N006",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N006",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "教授早就猜到了？那怎么不早说一声，害我顶着大雾白跑一趟。沙德韦尔茶棚的风口冷得透骨，您倒好，坐在油灯底下烤炉火。",
+      "next": "R1_S05_N007",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N007",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "我就算早说，你难道就不去亲眼验一遍了？梅格，坐吧。既然你看穿了西区是个假局，不如替我算一笔账：白厅既然知道箱子是诱饵，为何不直接派人搜白教堂？",
+      "next": "R1_S05_N008",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N008",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她在油灯的阴影里盯着我的眼睛，苍白的发鬓垂在耳侧，连指尖都没有挪动。外头满世界都以为她摔死在了瑞士瀑布底下，她偏偏还能坐在这张破木箱后头摆出沙龙里的架子。她这是在试我手里还藏了多少实话，顺便把话头抢回自己手里。",
+      "next": "R1_S05_C1",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝坐在矮桌后头等我接话，右腕旧伤藏在深色袖口里。这一句我该怎么回，才能压住她的气焰又逼出真底牌：",
+      "next": "",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "摊开两便士买来的码头风声，反逼朱迪丝交出多佛真船期。",
+          "next": "R1_S05_C1_A1",
+          "effects": {
+            "flags_set": [
+              "FLAG_R1_S05_C1_PRESS_DOVER"
+            ],
+            "judith_respect": 1,
+            "leverage_gain": "dover_schedule_probe"
+          },
+          "conditions": []
+        },
+        {
+          "text": "顺势递热茶与止痛药压住她伤口，试探暗室里的控制权。",
+          "next": "R1_S05_C1_A2",
+          "effects": {
+            "flags_set": [
+              "FLAG_R1_S05_C1_TEA_CONTROL"
+            ],
+            "judith_dependence": 1,
+            "control_shift": "darkroom_care"
+          },
+          "conditions": []
+        },
+        {
+          "text": "故意留半句夏洛蒂在伦敦的动向做诱饵，刺探朱迪丝底线。",
+          "next": "R1_S05_C1_A3",
+          "effects": {
+            "flags_set": [
+              "FLAG_R1_S05_C1_CHARLOTTE_BAIT"
+            ],
+            "tension_level": 1,
+            "probe_target": "charlotte_baseline"
+          },
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "因为搜白教堂太容易打草惊蛇，抓不到您真正的出口。我在沙德韦尔茶棚花两便士买了个准信，天亮前就有两个穿湿呢大衣的先生去问过油布箱，压根没提过哪家药铺。您哥哥摆明了在等沉不住气的人去接多佛船单。既然您问我，不如把真船期摊出来，别跟我打哑谜了。",
+      "next": "R1_S05_C1_A1_2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C1_A1_2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把那半截复写纸拍在矮桌的边缘上，指腹压住了发皱的纸角，眼睛直盯着她没退半步。",
+      "next": "R1_S05_C1_A1_3",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C1_A1_3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "胆子倒是不小。就凭码头茶棚两便士买来的碎嘴话，也想换我手里的多佛船期？梅格，你这笔买卖开得太黑了。",
+      "next": "R1_S05_C1_A1_4",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C1_A1_4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "黑不黑，您先瞧瞧外头天色。午后西区那趟马车，还得靠我替您遮痕迹。少了我这双脚，您怎么走出这间地窖？",
+      "next": "R1_S05_C1_A1_5",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C1_A1_5",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "行了，收起你那点讨价还价的腔调。多佛直航早废了，我昨晚就划掉了那一栏。真正要走的船期不在大码头，而在南岸的落潮点。",
+      "next": "R1_S05_C1_A1_6",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C1_A1_6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "这不痛快多了。早这么交底，也省得我白费口舌。",
+      "next": "R1_S05_N009",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C1_A2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我转身拎起炉边的小铁壶，斟了半杯温热的粗红茶，又从围裙暗袋里摸出两粒苦味止痛丸，一并推到朱迪丝手边。我摘下左手手套，用指背轻轻碰了碰杯壁试温。",
+      "next": "R1_S05_C1_A2_2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C1_A2_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "白厅不敢直接搜，是因为没拿到实证，怕闹大了不好收场。再说了，您这副脸色也撑不住跟我吵架，先把药咽了吧。地窖潮气这么重，右腕的旧伤要是裂开了，疼的可是您自己。",
+      "next": "R1_S05_C1_A2_3",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C1_A2_3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "茶留着，药拿开。我还没虚弱到需要东区小姑娘喂药的地步。收好你的手套，别在我面前乱晃。",
+      "next": "R1_S05_C1_A2_4",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C1_A2_4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "真倔，好心也不领。行，药我搁桌角，等晚些时候疼得握不住钢笔，别怪我没提醒。别忘了，这扇铁门从我这边落锁。",
+      "next": "R1_S05_C1_A2_5",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C1_A2_5",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "少拿锁孔威胁我。迈克罗夫特忌惮的，从来都是没盖棺的丑闻。他要体面地把人摁死在纸面上，才不敢派巡警来砸老哈罗德的铺子。",
+      "next": "R1_S05_C1_A2_6",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C1_A2_6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "体面人真是麻烦透了。那行，趁茶还温着，您慢慢喝，咱们接着往下算。",
+      "next": "R1_S05_N009",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "他不急着搜白教堂，多半在等别人先替他掀盖子。贝克街那位福尔摩斯小姐，前两天好像派人往东区问过一回旧药单，我没急着回话。",
+      "next": "R1_S05_C1_A3_2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C1_A3_2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "油灯的火苗晃了一晃，朱迪丝压在纸边的右手停了半拍，深色袖口边缘露出右腕那道发白的旧痕。",
+      "next": "R1_S05_C1_A3_3",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C1_A3_3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "夏洛蒂。她真的回伦敦了，还是只派华生来东区嗅味？把你知道的原话告诉我。",
+      "next": "R1_S05_C1_A3_4",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C1_A3_4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "急什么，我又没亲眼见着人，顺嘴一提罢了。可您刚才沉下声那一下，不像把她当死人。白厅不搜这儿，莫非也怕她先撞进来？",
+      "next": "R1_S05_C1_A3_5",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C1_A3_5",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "别拿那半截虚话来试探我。你心里清楚得很，迈克罗夫特宁愿留个空套，也不会让街面巡警把两桩旧案扯到同一张早报上。",
+      "next": "R1_S05_C1_A3_6",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C1_A3_6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "好吧，算我多嘴。不过您记住这个名字时的眼神，我可记在心里了。",
+      "next": "R1_S05_N009",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N009",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "油灯芯爆出一粒细小的灯花，昏黄的光晕晃过矮桌。桌上平摊着一张发黄的潮汐表与毛边账页，朱迪丝移开茶杯，拉过了炭笔与铁胆墨水瓶。",
+      "next": "R1_S05_N010",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她拧开玻璃墨水瓶，钢笔尖划过潮汐栏，留下一串细瘦的深青色数字。她又抓起炭笔，在纸背利落勾出三段折线，直接绕开了西区主码头。",
+      "next": "R1_S05_N011",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N011",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "西区那张空单既然想钓鱼，咱们就把饵吃干净，再换条水路反咬一口。今夜不走正规泊位，改道泰晤士河口的旧驳船。我手头还留着一条假证人链条，足够把迈克罗夫特派出来的眼线拖死在北岸。",
+      "next": "R1_S05_N012",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "纸上画得挺漂亮，可东区这些假证人嘴碎起来，比真巡警还要命。两杯麦酒下肚，连昨天的潮水都能编出新花样，您打算怎么堵？",
+      "next": "R1_S05_N013",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N013",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "拆成三截，谁也不认得谁的脸。船夫只认半张旧收据；渡口挑夫看灯号，不问船上拉的什么；茶棚那边塞了两先令，专门往外漏错潮期。就算白厅半路拎走一个，也拼不出整张货单。封口费总共三镑六先令，误了二十分钟，船一离岸，这本账就烂在河泥里。",
+      "next": "R1_S05_N014",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "话音才刚落下，头顶的木板突然响了两下。极轻，却又急又促。那是老哈罗德在楼上铺子里敲地板的警讯。",
+      "next": "R1_S05_N015",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N015",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "两下短叩，街角有巡警在换哨了。算算换哨的脚程，这会儿怕是离药铺窗台不过十几步远。再在地窖里磨蹭下去，谁也别想安稳从后院溜出去。",
+      "next": "R1_S05_N016",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N016",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "巡警换哨只留十分钟的空档。账页上的墨迹刚干，今夜离城前这最后一步暗棋怎么落，轮到你拿主意了。说快一点。",
+      "next": "R1_S05_N017",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "难得教授肯让我挑一回。听好了，选定了可不许反悔。",
+      "next": "R1_S05_C2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "楼上老哈罗德的脚步声贴着楼梯口打转，暗室里只剩油灯芯滋滋轻响。我得立刻拍板最后一步暗棋：",
+      "next": "",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "借朱迪丝旧印鉴伪造假密报寄往白厅，引走巡警与便衣视线。",
+          "next": "R1_S05_C2_A1",
+          "effects": {
+            "flags_set": [
+              "FLAG_R1_S05_C2_FAKE_DISPATCH"
+            ],
+            "whitehall_diversion": true,
+            "judith_seal_used": true
+          },
+          "conditions": []
+        },
+        {
+          "text": "要求朱迪丝当场写下转移河口驳船与南岸换船的亲笔口令，把退路攥进自己手心。",
+          "next": "R1_S05_C2_A2",
+          "effects": {
+            "flags_set": [
+              "FLAG_R1_S05_C2_WRITTEN_ORDER"
+            ],
+            "ticket_control": "mc_held",
+            "judith_trust_shift": -1
+          },
+          "conditions": []
+        },
+        {
+          "text": "留朱迪丝在暗室静候，由梅格单身去接应外围暗线核验驳船。",
+          "next": "R1_S05_C2_A3",
+          "effects": {
+            "flags_set": [
+              "FLAG_R1_S05_C2_SOLO_CONTACT"
+            ],
+            "solo_risk": 1,
+            "barge_verified_next": true
+          },
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "把您贴身藏着的那枚旧印鉴借我一用。我写封没署全名的假密报寄去白厅，就说泰晤士北岸旧仓库午夜有人转移黑油布箱。等巡警全扑向北岸去查封，白教堂这条巷子自然就空了。",
+      "next": "R1_S05_C2_A1_2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C2_A1_2",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "那枚旧印鉴只要沾了封蜡，白厅档案房不出半个钟头就能对出我的印纹。你确定拿它去赌这一手？",
+      "next": "R1_S05_C2_A1_3",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C2_A1_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "要的就是认出半个轮廓。造得太全反倒显假，半真半假才勾得迈克罗夫特连夜核对。半个钟头，够咱们挪到南岸了。",
+      "next": "R1_S05_C2_A1_4",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C2_A1_4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "灯花轻爆了一声，朱迪丝才从内袋摸出那枚黄铜小印，按在矮桌木纹上。她没急着松手，只先将半截封蜡推过纸页。",
+      "next": "R1_S05_C2_A1_5",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C2_A1_5",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "只准盖半边印纹。信纸写完当场烧掉草稿，别留碎灰落在油灯托盘里。",
+      "next": "R1_S05_C2_A1_6",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C2_A1_6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "晓得了，我做事您还信不过？准把迈克罗夫特的眼线遛得团团转。",
+      "next": "R1_S05_N018",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "假证人链条归您管，可船票的退路得归我攥在手里。您现在蘸铁胆墨水，写一张转移河口驳船与南岸换船的亲笔口令交给我。省得到河口交接时，驳船夫只认您的花体字不认我这张脸。",
+      "next": "R1_S05_C2_A2_2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C2_A2_2",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "你信不过我？还是怕我半路上把你一个人扔在东区码头？",
+      "next": "R1_S05_C2_A2_3",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C2_A2_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "两样都占一点。教授最会算损耗，我一个东区跑腿的，总得留张保命凭据。快落笔吧，街角的哨子可不等体面人慢吞吞挑字眼。",
+      "next": "R1_S05_C2_A2_4",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C2_A2_4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝冷冷盯了我片刻，终究还是提起钢笔，在窄纸条上落下三行瘦硬的花体字。她吹干了墨迹，折成小方片递了过来。",
+      "next": "R1_S05_C2_A2_5",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C2_A2_5",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "拿稳了。这页纸如果落进白厅手里，够把咱俩一并送上绞架。",
+      "next": "R1_S05_C2_A2_6",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C2_A2_6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "那更得贴身藏好，半个字也不丢。",
+      "next": "R1_S05_N018",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "您继续留在暗室里别露头。外围那条暗线和泰晤士河口的旧驳船，我单身去接应核验。省得您一出门就招来半条街的眼睛，反而坏了整盘事。",
+      "next": "R1_S05_C2_A3_2",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C2_A3_2",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "河口黑市不讲伦敦上流圈的礼数。你一个人过去，真要遇上船夫变卦，连个垫底的后手都没有。",
+      "next": "R1_S05_C2_A3_3",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C2_A3_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "教授这是在担心我？放心，我从小在东区巷子里钻惯了，真翻脸跑路，脚程比您快得多。里头油灯调暗些，等我傍晚带准信回来。",
+      "next": "R1_S05_C2_A3_4",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C2_A3_4",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝没有再拦着我，只伸手从账页夹层里抽出半枚刻着船锚缺口的旧铜牌，推过了木桌面。",
+      "next": "R1_S05_C2_A3_5",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C2_A3_5",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "见了人先亮出缺口。如果对方敢主动提西区的旧箱子，立刻掉头就走，别回头。",
+      "next": "R1_S05_C2_A3_6",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_C2_A3_6",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "记住了。谁先提西区，谁就是白厅埋的钉子。",
+      "next": "R1_S05_N018",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝收拢了毛边账页与铁胆墨水瓶，拧低油灯芯，暗室顿时沉入半明半暗里。她退回了木箱后的阴影中，不再多看门口。",
+      "next": "R1_S05_N019",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N019",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "出门记得把铁闩挂严实了。今夜要是出了岔子，白教堂和河口这两头，总得有一个人把尾巴断干净。",
+      "next": "R1_S05_N020",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N020",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "那可说好了，断尾巴归我，欠我的船票和账单，教授一便士都别想赖账。老老实实待在里头等我吧。",
+      "next": "R1_S05_N021",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N021",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我按了按黑丝绒面纱女帽的帽沿，把垂落的黑纱理严实，确认暗赤铜长发没有半缕露在外面，又拉紧右腕黑羊皮手套。我贴住潮冷的铁门，屏息听向门缝外。",
+      "next": "R1_S05_N022",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S05_N022",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "楼上老哈罗德的扫地声放得很轻，前街远远掠过一声巡警铜哨的余音。十二点一刻将近，白教堂的煤雾压在门缝外，我握住冰凉的铁闩，慢慢往后拨开一道缝。",
+      "next": "",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_WHITECHAPEL_CELLAR_DAWN_V1.jpg",
+      "location": "白教堂老哈罗德药铺后院地下暗室",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

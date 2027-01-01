@@ -3,6 +3,7 @@ extends Control
 ## ADV reading stage: full-bleed background, complete sprite canvas, dialogue box.
 
 signal title_requested
+signal route_select_requested
 
 var backdrop: AdvBackdrop
 var characters: CharacterLayer
@@ -11,6 +12,7 @@ var glossary_popup: GlossaryPopup
 var history_panel: PanelContainer
 var history_label: Label
 var help_panel: PanelContainer
+var settings_panel: SettingsPanel
 var _ui_hidden := false
 var _skip := false
 var _auto_wait := 0.0
@@ -42,12 +44,15 @@ func _init() -> void:
 	add_child(help_panel)
 	history_panel.visible = false
 	help_panel.visible = false
+	settings_panel = SettingsPanel.new()
+	add_child(settings_panel)
 	dialogue.advance_requested.connect(_on_advance)
 	dialogue.choice_requested.connect(_on_choice)
 	dialogue.skip_requested.connect(func(): _skip = true)
 	dialogue.hide_requested.connect(_toggle_hide)
 	dialogue.history_requested.connect(_toggle_history)
 	dialogue.title_requested.connect(func(): title_requested.emit())
+	dialogue.settings_requested.connect(open_settings)
 	dialogue.glossary_requested.connect(_open_glossary)
 	dialogue.layout_requested.connect(_layout)
 	resized.connect(_layout)
@@ -71,6 +76,11 @@ func open_help() -> void:
 	_layout()
 
 
+func open_settings() -> void:
+	settings_panel.open_panel()
+	_layout()
+
+
 func _overlay_panel() -> PanelContainer:
 	var p := PanelContainer.new()
 	p.add_theme_stylebox_override("panel", AdvTheme.panel_style())
@@ -87,11 +97,16 @@ func _on_node(view: Dictionary) -> void:
 	_ui_hidden = false
 	dialogue.visible = true
 	var bg_slot := str(view.get("background", ""))
+	if bg_slot == "":
+		bg_slot = "stage"
 	if bg_slot != "":
 		var bg_path := Game.pack.background_path(bg_slot) if Game.pack != null else ""
+		if bg_path == "" and Game.pack != null:
+			bg_path = Game.pack.background_path("stage")
 		backdrop.show_path(bg_slot, bg_path)
 		if AudioDirector != null:
-			AudioDirector.play_scene(bg_slot, str(view.get("location", "")))
+			var bgm_id := Game.pack.bgm_id if Game.pack != null else ""
+			AudioDirector.play_scene(bg_slot, str(view.get("location", "")), bgm_id)
 	var sprite_slot := str(view.get("sprite", ""))
 	var sprite_path := Game.pack.sprite_path(sprite_slot) if Game.pack != null else ""
 	characters.show_sprite(sprite_path)
@@ -101,6 +116,9 @@ func _on_node(view: Dictionary) -> void:
 
 func _on_ended(reason: String) -> void:
 	if reason == "returned" or reason == "chapter_end":
+		if Game.chain_scenes and Game.needs_route_select():
+			route_select_requested.emit()
+			return
 		if Game.chain_scenes and Game.continue_after_scene():
 			bind_runner(Game.runner)
 			return
@@ -130,6 +148,9 @@ func _on_advance() -> void:
 		return
 	if help_panel.visible:
 		help_panel.visible = false
+		return
+	if settings_panel.visible:
+		settings_panel.hide_panel()
 		return
 	if _ui_hidden:
 		_toggle_hide()
@@ -249,6 +270,10 @@ func _layout() -> void:
 	for panel in [history_panel, help_panel]:
 		panel.position = Vector2(_safe.position.x + side, _safe.position.y + 16.0)
 		panel.size = Vector2(_safe.size.x - side * 2.0, dialogue.position.y - _safe.position.y - 28.0)
+	if settings_panel != null:
+		var panel_w := minf(420.0, _safe.size.x - side * 2.0)
+		settings_panel.position = Vector2(_safe.position.x + side, _safe.position.y + 24.0)
+		settings_panel.size = Vector2(panel_w, 220.0)
 
 
 func _safe_rect() -> Rect2:
