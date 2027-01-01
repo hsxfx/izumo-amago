@@ -2,7 +2,9 @@
 
 《出云尼子》是一部面向 Windows 和 Android 的 ADV（视觉小说）。玩家在全幅背景前阅读对白，立绘按交付画布完整显示。
 
-当前可以游玩开场《文明十八年元旦・月山雪夜》。对白来自已交付剧本 `V01_S01`。立绘是 Drive 原图，没有重绘，也没有再裁切。其余场次仍待接入。
+可以从标题开始阅读已接入的场次。对白来自 Drive `RELEASE/json` 下载的剧本，没有另写正文。立绘是交付原图，没有重绘，也没有再裁切。阿萤、尼子经久、毛利元就用了清理后的立绘。阿雾童装图发髻上还有绿边，先继续用游戏里已有的阿雾立绘，等替换图到了再换。背景对不上原编号时，用同一地点已有的底图，并在 `content/resolve.json` 里留下记录。严岛、白鹿城、布部山没有自己的底图；只有找不到更近的图时，才借用附近场次的图，并注明那不是当地原图。
+
+配乐和音效只用音频计划里已经上传的文件。
 
 ## 交付物
 
@@ -34,6 +36,7 @@ godot --path .
 ```bash
 godot --headless --path . --import
 godot --headless --path . -- --smoke-test
+godot --headless --path . -- --walk-scenes
 ```
 
 ## 立绘约定
@@ -43,8 +46,9 @@ godot --headless --path . -- --smoke-test
 - 阿穗等完整画布同样整张显示，不另裁成胸像。
 - 有毛边时，运行时加干净外轮廓。残留的键控色只在显示时清掉，源文件不改，也不再裁画布。
 - 源文件保持透明 PNG。不要再压成 JPEG 或有损 WebP。
+- 剧本把人物写成孩子时，只按原文显示，不另做性化处理。
 
-开场用到的原图见 `assets/sprites/README.md`。其余立绘和背景仍待接入。
+立绘原图见 `assets/sprites/README.md`。
 
 ## 构建 exe 与 apk
 
@@ -58,36 +62,3 @@ export ANDROID_HOME="$HOME/android-sdk"
 export JAVA_HOME="/usr/lib/jvm/java-21-openjdk-amd64"
 tools/export.sh
 ```
-
-脚本会：
-
-1. 若还没有调试库，生成一次性 `android/keystore/debug.keystore`（不入库）
-2. 写入本机 Godot 编辑器设置里的 SDK / JDK 路径
-3. 导出内嵌 pck 的 `build/windows/izumo-amago.exe`
-4. 用调试签名导出 `build/android/izumo-amago.apk`（arm64）
-
-编辑器导出也可以：项目 → 导出，选用 `Windows` 或 `Android` 预设。Windows 预设关闭了代码签名。Android 可用调试库或自备的临时库；商店发布需要自己的发行库，不在本壳范围内。
-
-手动命令：
-
-```bash
-godot --headless --path . --import
-godot --headless --path . --export-release "Windows" build/windows/izumo-amago.exe
-godot --headless --path . --export-debug "Android" build/android/izumo-amago.apk
-```
-
-Android 调试导出前设置：
-
-```bash
-export GODOT_ANDROID_KEYSTORE_DEBUG_PATH="$PWD/android/keystore/debug.keystore"
-export GODOT_ANDROID_KEYSTORE_DEBUG_USER="androiddebugkey"
-export GODOT_ANDROID_KEYSTORE_DEBUG_PASSWORD="android"
-```
-
-## 字体
-
-界面使用 `fonts/NotoSansSC-Regular.subset.ttf`（Noto Sans SC，SIL OFL，见 `fonts/OFL.txt`），覆盖 GB2312 和壳界面用字。不依赖系统中文字体。
-
-## 许可
-
-代码按仓库根目录的 MIT License。字体按 SIL Open Font License。立绘与背景原图权利归原作者 / 项目交付方，本仓库只保存接入样例。

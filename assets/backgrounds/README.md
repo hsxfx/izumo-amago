@@ -1,3 +1,5 @@
-# 既有背景
+# 背景
 
-`BG_L01_gassantoda_snowy_night_r01.jpg` 是 Drive `RELEASE/art` 的原图副本，没有重绘。壳用它证明全幅背景。其余背景仍在 Drive，后续接入。
+90 张底图来自导入包 `backgrounds/`，对应 Drive `RELEASE/art`。没有重画。
+
+剧本编号和文件的对应关系写在 `content/resolve.json`。对不上原文件的编号，优先用同一地点已有底图。`BG_L06`、`BG_L07`、`BG_L08` 没有文件。附近场次的候选图只在找不到更近的同地点图时使用，记录里写明它们不是当地原图。

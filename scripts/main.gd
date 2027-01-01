@@ -47,6 +47,8 @@ func _ready() -> void:
 		_run_capture.call_deferred()
 	elif "--smoke-test" in OS.get_cmdline_user_args():
 		_smoke.call_deferred()
+	elif "--walk-scenes" in OS.get_cmdline_user_args():
+		_walk_scenes.call_deferred()
 	print("startup: title after %d ms" % Time.get_ticks_msec())
 
 
@@ -91,6 +93,7 @@ func _start_demo() -> void:
 	title.visible = false
 	stage.visible = true
 	stage.dialogue.visible = true
+	stage.bind_runner(Game.runner)
 	Game.start_demo()
 	stage.bind_runner(Game.runner)
 
@@ -102,6 +105,7 @@ func _smoke() -> void:
 		push_error("SMOKE FAILED: title missing")
 		get_tree().quit(1)
 		return
+	Game.chain_scenes = false
 	_start_demo()
 	await get_tree().process_frame
 	await get_tree().process_frame
@@ -115,6 +119,10 @@ func _smoke() -> void:
 			push_error("SMOKE FAILED: sprite cropped, floating, or tucked behind the dialogue box")
 			get_tree().quit(1)
 			return
+		if stage.dialogue.visible and not stage.dialogue.text_fits_above_controls():
+			push_error("SMOKE FAILED: dialogue line clipped behind the control row")
+			get_tree().quit(1)
+			return
 		var choices: Array = Game.runner.view().get("choices", [])
 		if choices.size() > 0:
 			Game.runner.choose(0)
@@ -126,6 +134,41 @@ func _smoke() -> void:
 		get_tree().quit(1)
 		return
 	print("SMOKE OK")
+	get_tree().quit(0)
+
+
+func _walk_scenes() -> void:
+	await get_tree().process_frame
+	Game.chain_scenes = false
+	var played := 0
+	var failed: PackedStringArray = []
+	var total := Game.scene_count()
+	for i in total:
+		var row: Dictionary = Game.catalog[i]
+		var path := str(row.get("path", ""))
+		Game.reload_pack(path)
+		Game.runner.start()
+		var guard := 0
+		var saw_text := false
+		while Game.runner.active and guard < 800:
+			guard += 1
+			var view := Game.runner.view()
+			if str(view.get("text", "")) != "":
+				saw_text = true
+			var choices: Array = view.get("choices", [])
+			if choices.size() > 0:
+				Game.runner.choose(int(choices[0].get("index", 0)))
+			else:
+				Game.runner.advance()
+		if Game.runner.active or not saw_text or guard >= 800:
+			failed.append(str(row.get("scene_id", path)))
+		else:
+			played += 1
+	print("WALK %d/%d" % [played, total])
+	if failed.size() > 0:
+		print("WALK FAILED ", ",".join(failed))
+		get_tree().quit(1)
+		return
 	get_tree().quit(0)
 
 

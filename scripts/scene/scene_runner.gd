@@ -18,9 +18,9 @@ func _init(p_pack: ScriptPack = null) -> void:
 	pack = p_pack
 
 
-func start(start_id: String = "") -> void:
+func start(start_id: String = "", kept_flags: Dictionary = {}) -> void:
 	history.clear()
-	flags.clear()
+	flags = kept_flags.duplicate(true)
 	_held_sprite = ""
 	active = true
 	var nid := start_id if start_id != "" else (pack.start_id if pack != null else "")
@@ -40,6 +40,8 @@ func view() -> Dictionary:
 	var raw: Array = node.get("choices", [])
 	for i in raw.size():
 		var ch: Dictionary = raw[i]
+		if not _conditions_met(ch.get("conditions", null)):
+			continue
 		choices.append({
 			"index": i,
 			"text": str(ch.get("text", "...")),
@@ -60,6 +62,7 @@ func view() -> Dictionary:
 		"text": str(node.get("text", "")),
 		"stage": str(node.get("stage", "")),
 		"background": str(node.get("background", "")),
+		"location": str(node.get("location", "")),
 		"sprite": sprite,
 		"choices": choices,
 		"placeholder": pack.placeholder,
@@ -72,7 +75,7 @@ func advance() -> void:
 	if not node.get("choices", []).is_empty():
 		return
 	var nxt := str(node.get("next", ""))
-	if nxt == "" or nxt == "null":
+	if nxt == "" or nxt == "null" or nxt == "END":
 		_finish("chapter_end")
 		return
 	_enter(nxt)
@@ -87,14 +90,14 @@ func choose(index: int) -> void:
 	var chosen: Dictionary = raw[index]
 	_apply_effects(chosen.get("effects", {}))
 	var nxt := str(chosen.get("next", ""))
-	if nxt == "" or nxt == "null":
-		_finish("returned")
+	if nxt == "" or nxt == "null" or nxt == "END":
+		_finish("chapter_end")
 		return
 	_enter(nxt)
 
 
 func _enter(nid: String) -> void:
-	if pack == null or nid == "" or nid == "null":
+	if pack == null or nid == "" or nid == "null" or nid == "END":
 		_finish("chapter_end")
 		return
 	var n := pack.node(nid)
@@ -127,9 +130,12 @@ func _resolve_branch(n: Dictionary) -> String:
 	var branch: Dictionary = n.get("branch", {})
 	var flag := str(branch.get("flag", ""))
 	var cases: Dictionary = branch.get("cases", {})
-	var value := str(flags.get(flag, ""))
+	var raw: Variant = flags.get(flag, "")
+	var value := str(raw).to_lower() if typeof(raw) == TYPE_BOOL else str(raw)
 	if cases.has(value):
 		return str(cases[value])
+	if cases.has(str(raw)):
+		return str(cases[str(raw)])
 	return str(branch.get("default", ""))
 
 
@@ -138,10 +144,28 @@ func _apply_effects(effects: Variant) -> void:
 		return
 	var data: Dictionary = effects
 	var set_flags: Variant = data.get("set_flags", {})
-	if typeof(set_flags) != TYPE_DICTIONARY:
-		return
-	for key in set_flags.keys():
-		flags[str(key)] = set_flags[key]
+	if typeof(set_flags) == TYPE_DICTIONARY:
+		for key in set_flags.keys():
+			flags[str(key)] = set_flags[key]
+	for key in data.keys():
+		if str(key) == "set_flags":
+			continue
+		flags[str(key)] = data[key]
+
+
+func _conditions_met(conditions: Variant) -> bool:
+	if conditions == null or typeof(conditions) != TYPE_DICTIONARY:
+		return true
+	var data: Dictionary = conditions
+	if data.is_empty():
+		return true
+	var needed: Variant = data.get("flags", data.get("requires", data))
+	if typeof(needed) != TYPE_DICTIONARY:
+		return true
+	for key in needed.keys():
+		if str(flags.get(str(key), "")) != str(needed[key]):
+			return false
+	return true
 
 
 func _finish(reason: String) -> void:

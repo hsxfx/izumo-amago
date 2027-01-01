@@ -46,10 +46,14 @@ func _init() -> void:
 
 
 func bind_runner(runner: SceneRunner) -> void:
-	if runner.node_changed.is_connected(_on_node):
+	if runner == null:
 		return
-	runner.node_changed.connect(_on_node)
-	runner.ended.connect(_on_ended)
+	if not runner.node_changed.is_connected(_on_node):
+		runner.node_changed.connect(_on_node)
+	if not runner.ended.is_connected(_on_ended):
+		runner.ended.connect(_on_ended)
+	if runner.active and not runner.node.is_empty():
+		_on_node(runner.view())
 
 
 func open_help() -> void:
@@ -73,8 +77,11 @@ func _on_node(view: Dictionary) -> void:
 	_ui_hidden = false
 	dialogue.visible = true
 	var bg_slot := str(view.get("background", ""))
-	var bg_path := Game.pack.background_path(bg_slot) if Game.pack != null else ""
-	backdrop.show_path(bg_slot, bg_path)
+	if bg_slot != "":
+		var bg_path := Game.pack.background_path(bg_slot) if Game.pack != null else ""
+		backdrop.show_path(bg_slot, bg_path)
+		if AudioDirector != null:
+			AudioDirector.play_scene(bg_slot, str(view.get("location", "")))
 	var sprite_slot := str(view.get("sprite", ""))
 	var sprite_path := Game.pack.sprite_path(sprite_slot) if Game.pack != null else ""
 	characters.show_sprite(sprite_path)
@@ -84,6 +91,11 @@ func _on_node(view: Dictionary) -> void:
 
 func _on_ended(reason: String) -> void:
 	if reason == "returned" or reason == "chapter_end":
+		if Game.chain_scenes and Game.continue_after_scene():
+			bind_runner(Game.runner)
+			return
+		if AudioDirector != null:
+			AudioDirector.stop_all()
 		title_requested.emit()
 
 
@@ -100,6 +112,8 @@ func _on_advance() -> void:
 	if dialogue.is_revealing():
 		dialogue.reveal_all()
 		return
+	if AudioDirector != null:
+		AudioDirector.play_ui("click")
 	if Game.runner != null:
 		Game.runner.advance()
 
@@ -108,6 +122,8 @@ func _on_choice(index: int) -> void:
 	if dialogue.is_revealing():
 		dialogue.reveal_all()
 		return
+	if AudioDirector != null:
+		AudioDirector.play_ui("choice")
 	if Game.runner != null:
 		Game.runner.choose(index)
 
@@ -169,12 +185,20 @@ func _layout() -> void:
 	dialogue.size = Vector2(_safe.size.x - side * 2.0, 180.0)
 	dialogue.reflow()
 	var box_h := dialogue.preferred_height(portrait)
-	var min_h := 188.0 if portrait else 168.0
-	var max_h := size.y * (0.56 if portrait else 0.48)
+	var min_h := 204.0 if portrait else 176.0
+	var max_h := size.y * (0.72 if portrait else 0.62)
 	box_h = clampf(box_h, min_h, max_h)
 	dialogue.position = Vector2(_safe.position.x + side, _safe.position.y + _safe.size.y - box_h - 12.0)
 	dialogue.size = Vector2(_safe.size.x - side * 2.0, box_h)
 	dialogue.reflow()
+	# If wrapping still needs more room, grow the box so the last line stays above the controls.
+	var guard := 0
+	while not dialogue.text_fits_above_controls() and box_h < max_h and guard < 8:
+		guard += 1
+		box_h = minf(max_h, box_h + 18.0)
+		dialogue.position = Vector2(_safe.position.x + side, _safe.position.y + _safe.size.y - box_h - 12.0)
+		dialogue.size = Vector2(_safe.size.x - side * 2.0, box_h)
+		dialogue.reflow()
 	characters.set_safe_and_box(_safe, dialogue.position.y)
 	for panel in [history_panel, help_panel]:
 		panel.position = Vector2(_safe.position.x + side, _safe.position.y + 16.0)

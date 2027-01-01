@@ -27,7 +27,8 @@ var _portrait := false
 const CPS := 42.0
 
 
-const FOOTER := 48.0
+const FOOTER := 64.0
+const TEXT_GAP := 16.0
 
 func _init() -> void:
 	mouse_filter = Control.MOUSE_FILTER_STOP
@@ -78,8 +79,8 @@ func _init() -> void:
 	controls.set_anchors_preset(Control.PRESET_BOTTOM_WIDE)
 	controls.offset_left = 22
 	controls.offset_right = -18
-	controls.offset_top = -42
-	controls.offset_bottom = -8
+	controls.offset_top = -50
+	controls.offset_bottom = -10
 	controls.add_theme_constant_override("separation", 4)
 	controls.alignment = BoxContainer.ALIGNMENT_END
 	controls.mouse_filter = Control.MOUSE_FILTER_STOP
@@ -161,18 +162,36 @@ func set_portrait(portrait: bool) -> void:
 
 func preferred_height(portrait: bool) -> float:
 	var font_size := 22 if portrait else 24
-	var width := maxf(80.0, size.x - 68.0)
-	var wrapped := AdvTheme.wrap_cjk(_full_text, AdvTheme.ensure_font(), font_size, width)
+	var font := AdvTheme.ensure_font()
+	var width := body_label.size.x if body_label != null else 0.0
+	if width <= 8.0:
+		width = maxf(80.0, size.x - 60.0)
+	var wrapped := AdvTheme.wrap_cjk(_full_text, font, font_size, width)
 	var lines := maxi(2, wrapped.split("\n").size())
-	var line_h := float(font_size) + 11.0
-	var h := 28.0 + float(lines) * line_h + FOOTER + 12.0
+	# Font height already includes the face metrics. line_spacing is added on top,
+	# so a short estimate lets the last line paint into the control row.
+	var line_h := font.get_height(font_size) + float(body_label.get_theme_constant("line_spacing")) + 2.0
+	var h := 20.0 + 8.0 + float(lines) * line_h + FOOTER + TEXT_GAP
 	if name_plate.visible:
-		h += 36.0
+		h += 40.0
 	if stage_label.visible:
-		h += 22.0
+		h += 24.0
 	if choice_box.visible:
 		h += float(choice_box.get_child_count()) * 52.0 + 8.0
 	return h
+
+
+func text_fits_above_controls() -> bool:
+	if body_label == null or controls == null or not visible:
+		return true
+	if body_label.text.strip_edges() == "":
+		return true
+	var font := body_label.get_theme_font("font")
+	var font_size := body_label.get_theme_font_size("font_size")
+	var lines := maxi(1, body_label.text.split("\n").size())
+	var line_h := font.get_height(font_size) + float(body_label.get_theme_constant("line_spacing"))
+	var text_bottom := body_label.global_position.y + float(lines) * line_h
+	return text_bottom <= controls.global_position.y - 6.0
 
 
 func reflow() -> void:
