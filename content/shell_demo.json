@@ -1,0 +1,81 @@
+{
+  "id": "shell-demo",
+  "title": "壳演示（占位）",
+  "placeholder": true,
+  "notice": "这不是出云尼子的正式剧本。正式剧本要等后续接入。立绘样例是 Drive 原图，未重绘。",
+  "start": "n01",
+  "backgrounds": {
+    "title": "res://assets/backgrounds/BG_L01_gassantoda_snowy_night_r01.jpg",
+    "stage": "res://assets/backgrounds/BG_L01_gassantoda_snowy_night_r01.jpg"
+  },
+  "sprites": {
+    "c06_tsunehisa": "res://assets/sprites/C06_tsunehisa__F01__P01__E01__r01.png",
+    "c04_ohotaru": "res://assets/sprites/C04_ohotaru__F02__P01__E01__r01.png",
+    "c05_oho": "res://assets/sprites/C05_oho__F01__P01__E01__r01.png"
+  },
+  "speakers": {
+    "shell": "壳"
+  },
+  "nodes": {
+    "n01": {
+      "presentation": "narration",
+      "background": "stage",
+      "text": "这是出云尼子 ADV 的播放壳演示。对白是占位，不是正式剧本。背景使用已交付的月山雪夜图，只作舞台样例。",
+      "next": "n02"
+    },
+    "n02": {
+      "presentation": "narration",
+      "background": "stage",
+      "sprite": "c06_tsunehisa",
+      "sprite_caption": "既有立绘原图 · 未重绘 · 完整画布",
+      "stage": "十四张立绘已经裁在画布底边。壳把整张画布当胸像完整显示，不再裁一次，也不把人物藏进对话框。",
+      "text": "尼子经久这张原图顶到画布底边。请看底边是否完整留在对话框上方。",
+      "next": "n03"
+    },
+    "n03": {
+      "presentation": "spoken",
+      "speaker": "shell",
+      "background": "stage",
+      "sprite": "c06_tsunehisa",
+      "sprite_caption": "既有立绘原图 · 未重绘 · 完整画布",
+      "text": "我是壳，不是剧中人物。这张立绘若有毛边，壳加外轮廓；残留的键控色只在运行时清掉，不重画，也不再裁画布。",
+      "next": "n04"
+    },
+    "n04": {
+      "presentation": "spoken",
+      "speaker": "shell",
+      "background": "stage",
+      "sprite": "c04_ohotaru",
+      "sprite_caption": "既有立绘原图 · 未重绘 · 完整画布",
+      "stage": "对话框分成姓名、舞台提示、正文和操作行。",
+      "text": "阿萤这张也是交付原图。点一下先把字走完，再点一下前进。",
+      "next": "n05"
+    },
+    "n05": {
+      "presentation": "narration",
+      "background": "stage",
+      "sprite": "c05_oho",
+      "sprite_caption": "既有立绘原图 · 未重绘 · 完整画布",
+      "text": "阿穗这张画布里人物完整，包括草鞋。壳同样整张显示，不裁成胸像。下面只有壳的分支，用来证明选项画在框内。",
+      "choices": [
+        {"text": "继续看占位对白", "next": "n06"},
+        {"text": "回到标题", "next": ""}
+      ]
+    },
+    "n06": {
+      "presentation": "spoken",
+      "speaker": "shell",
+      "background": "stage",
+      "sprite": "c05_oho",
+      "sprite_caption": "既有立绘原图 · 未重绘 · 完整画布",
+      "text": "横屏十六比九和竖屏手机都会重排舞台。中文使用内置字体，不依赖系统字体。",
+      "next": "n07"
+    },
+    "n07": {
+      "presentation": "narration",
+      "background": "stage",
+      "text": "壳演示到此结束。正式剧本仍待接入。其余立绘和背景也按原图保留，不在这里重出。",
+      "next": ""
+    }
+  }
+}
