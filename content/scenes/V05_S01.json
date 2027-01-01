@@ -1,0 +1,982 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "V05_S01",
+  "volume_id": "V05",
+  "title": "月台雾笛与两张联程票：维多利亚站的离岸分岔",
+  "source_file": "V05_S01.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "V05_S01_N001",
+  "default_background": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+  "prev_scene": "V04_S30",
+  "next_scene": "V05_S02",
+  "historical_date": "1882-05-01 06:15-07:05",
+  "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+  "bgm_id": "bgm_victoria_platform_mist",
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V05_S01_01",
+      "glossary_id": "GL_V05_VICTORIA_THROUGH_TICKET",
+      "term": "维多利亚至迈林根联程票",
+      "category": "核心信物",
+      "unlock_node_id": "V05_S01_N019",
+      "short_def": "由伦敦维多利亚站经多佛跨海轮渡、巴塞尔中转直赴瑞士迈林根的硬纸联程票，全程约三十六小时。",
+      "protagonist_note": "两张硬纸票压在雾水里，接不接都得拿命来填。"
+    },
+    {
+      "tooltip_id": "TT_V05_S01_02",
+      "glossary_id": "GL_V05_PARTINGTON_COPY",
+      "term": "帕廷顿残页抄件",
+      "category": "核心证物",
+      "unlock_node_id": "V05_S01_N002",
+      "short_def": "梅格连夜誊写的布鲁斯—帕廷顿图纸残页关键尺寸与暗码编号，原页仍留藏在伦敦安全处。",
+      "protagonist_note": "真东西永远不能全交出去，留一手才能喘气。"
+    },
+    {
+      "tooltip_id": "TT_V05_S01_03",
+      "glossary_id": "GL_V05_SOUTHBANK_MED_KIT",
+      "term": "南岸药房急救包",
+      "category": "关键道具",
+      "unlock_node_id": "V05_S01_N009",
+      "short_def": "梅格在南岸药房重新补齐的油布便携急救包，含绷带、碘酊、镇痛安瓶及干净奎宁。",
+      "protagonist_note": "华生医生闻一闻蜡封就知道有没有掺料。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "V05_S01_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年五月一日，星期一，清晨六点一刻。机车锅炉在三号站台尽头闷喘了一声，铁皮茶棚的檐角滴着冷露，发青的河雾贴着石板往里漫。",
+      "next": "V05_S01_N002",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把宽檐煤灰呢帽往下压了压，藏严实赤铜色发梢，黑羊皮长手套攥紧油布急救包和那叠折正的帕廷顿残页抄件，绕开剪票口外的巡警，贴住茶棚铁柱停了脚。",
+      "next": "V05_S01_N003",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "长椅边，夏洛蒂·福尔摩斯戴着深灰猎鹿帽，灰呢大衣立领竖得笔直，右手食指一下一下轻敲锡烟盒。琼·华生扣着深绿圆帽，左肩微缩，右手时不时按住锁骨下方。",
+      "next": "V05_S01_N004",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N004",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「梅格？外头铁警查得紧，你连站台票都没买吧。」",
+      "next": "V05_S01_N005",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「跟着送奶推车从北侧货门溜进来的，一便士没花。」",
+      "next": "V05_S01_N006",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N006",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「站过来。鞋边沾着南岸的石炭酸和湿煤灰，直说吧。」",
+      "next": "V05_S01_N007",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「福尔摩斯小姐眼神真快。四月二十七号夜里，票务房那头传出风声，说您订了五月一日早班经多佛赴巴塞尔的联程票。昨夜白厅的限期刚过，我哪敢不赶来送一程。」",
+      "next": "V05_S01_N008",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N008",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把油布急救包搁上长椅一角，指尖压住包扣。琼扫了一眼包面上褪色的红十字油印，又抬眼打量我的右腕。",
+      "next": "V05_S01_N009",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N009",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「这是南岸夜诊所的帆布包。清早湿气重，你右手还捂在羊皮手套里，不发僵么？先喝半杯热姜茶暖暖手。」",
+      "next": "V05_S01_N010",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N010",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「东区跑街的皮厚，冻不坏。倒是您这左肩，跨海轮渡上吹一夜海风，别硬撑。」",
+      "next": "V05_S01_N011",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N011",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「我旧伤有数。你把南岸夜诊所的急救包补齐了送来，里头装的都是正经药吧？别再掺你那些来路不明的苦粉。」",
+      "next": "V05_S01_N012",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N012",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「行了，琼。梅格，怀里那叠纸露了蓝墨水角，掏出来。」",
+      "next": "V05_S01_N013",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N013",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（铜钟指到六点半了。夏洛蒂盯着我胸口暗袋，琼的手还没离包扣。先递哪一样，才好试出她俩今天带了多少防备？）",
+      "next": "V05_S01_N014",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N014",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「两样都在这儿。不过交手之前，总得先问一句，您今早最缺哪一样？」",
+      "next": "V05_S01_N015",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N015",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "远处机车拉响一声长汽笛，铁棚跟着轻轻一颤。站台那头的行李推车吱呀轧过石板，提着黄铜灯的检票员在浓雾里隐约晃过人影。",
+      "next": "V05_S01_N016",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N016",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「六点三十五了。东西放长椅上，别耽误发车。」",
+      "next": "V05_S01_C1",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "汽笛余音散在雾里，夏洛蒂和琼都盯着我的手。我先亮出哪一样：",
+      "next": "",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "先交帕廷顿残页抄件，点破多佛港有人截留密电。",
+          "next": "V05_S01_C1_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s01_c1_hand_partington_first",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "先递南岸夜诊所急救包，戳穿夏洛蒂一路硬撑戒断。",
+          "next": "V05_S01_C1_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s01_c1_offer_medical_kit_first",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "亮出瑞士暗匙拓样与旧账尾号，反敲迈林根那头。",
+          "next": "V05_S01_C1_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s01_c1_flash_swiss_key_sample",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「抄件先过目，原页还锁在别处。昨晚多佛电报站漏了两封往返巴塞尔的回执，怕是有人赶在您前头动了线。」",
+      "next": "V05_S01_C1_A2",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C1_A2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂抽过抄件抖开，眉峰轻蹙，指尖很快顺着蓝墨水描出的铆钉间距滑了两遍。",
+      "next": "V05_S01_C1_A3",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「第三号气阀的改数没漏。多佛漏回执不奇怪，迈克罗夫特本就没打算让我走得顺当。原页留好，别把白厅引去南岸。」",
+      "next": "V05_S01_N017",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「先查包吧，华生医生。绷带、碘酊、两支镇痛安瓶全补齐了，另附一小瓶干净奎宁，够福尔摩斯小姐在渡轮上撑过头一夜发冷。」",
+      "next": "V05_S01_C1_B2",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「没抖，风大。你胆子倒不小，敢把药瓶往我眼前递。」",
+      "next": "V05_S01_C1_B3",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「蜡封是南岸夜诊所的规矩，没动过手脚。收着吧，跨海近两天路程，总不能在巴塞尔站台病倒。」",
+      "next": "V05_S01_N017",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「抄件和包都在这儿，另附一片蜡拓。梅费尔花房那回趁乱拓下的旧锁匙齿痕，对上南岸毒药单尾号，迈林根那头早替您留了门。」",
+      "next": "V05_S01_C1_C2",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C1_C2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂捏起那片薄蜡迎着茶棚煤气灯照了一秒，脸色冷下去几分，随即稳稳夹进烟盒内侧。",
+      "next": "V05_S01_C1_C3",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「三道斜齿，瑞士锁匠的手路。朱迪丝在迈林根留了暗柜，你憋到今早才拿出来。」",
+      "next": "V05_S01_N017",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "六点四十分，站台铜钟铛铛敲了两下。前头三节车厢的黄铜门把陆续转开，白雾贴着铁轨缓缓漫过靴面。",
+      "next": "V05_S01_N018",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂把急救包递给琼收好，自己却从大衣内袋缓缓抽出一只牛皮纸信封，抖出两张印着法文与德文地名的联程硬纸票，啪地压在长椅扶手上。",
+      "next": "V05_S01_N019",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N019",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「四月二十七号夜里订的五月一日早班票，经多佛、巴塞尔赴迈林根。我让报童多买了一张，名字栏留白。昨夜白厅限期已过，别绕弯子了。」",
+      "next": "V05_S01_N020",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N020",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哟，福尔摩斯小姐还真阔绰。怕我趁您离英，把贝克街翻个底朝天？」",
+      "next": "V05_S01_N021",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N021",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「我不怕你翻贝克街，怕的是伦敦和多佛两头一起漏风。要么跟我跨海去碰朱迪丝，要么留伦敦，替我盯死多佛和白厅。」",
+      "next": "V05_S01_N022",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N022",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「夏洛蒂，真带她去瑞士？那边山路险，朱迪丝可不守伦敦这套规矩……」",
+      "next": "V05_S01_N023",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N023",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「她在伦敦照样得碰迈克罗夫特。把她放回暗处，咱们反倒摸不准她站哪边。趁铃响前，让她亲口挑。」",
+      "next": "V05_S01_N024",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N024",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「梅格，南岸假附页和我的手稿都已经锁进了抽屉。你留下，就替我盯住雷斯垂德；你要跟去，我只能把夜诊所后门托给外人。」",
+      "next": "V05_S01_N025",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N025",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（硬纸票边已经被雾水润软了。跟着跨海要直接撞上朱迪丝，留伦敦又得顶着白厅和便衣的眼线。这一句应下去，就没法回头了。）",
+      "next": "V05_S01_C2",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "六点五十，发车头遍铜铃响起。留白联程票压在扶手上，我怎么接：",
+      "next": "",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "伸手收下联程票：随夏洛蒂跨海赴瑞士，亲手直面朱迪丝。",
+          "next": "V05_S01_C2_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s01_c2_join_switzerland_crossing",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "把票推回长椅：留守伦敦，替她钉死多佛与白厅的后路。",
+          "next": "V05_S01_C2_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s01_c2_hold_london_backdoor",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "只留巴塞尔中转副联：先清伦敦暗栓，十日无电再跨海接应。",
+          "next": "V05_S01_C2_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s01_c2_split_basel_contingency",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「白送的跨海票哪有退的道理？这趟瑞士我跟了。别误会，我只是不想朱迪丝一个人把这笔好生意吞干抹净。」",
+      "next": "V05_S01_C2_A2",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C2_A2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我两指捏起那张留白联程票，利落塞进大衣内袋，顺手拍了拍包里的药管。",
+      "next": "V05_S01_C2_A3",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「票收好。你先留在伦敦盯完八点半多佛电报窗，今晚再搭晚班潮汐邮车过海补上。我先到巴塞尔，周三正午在南站老钟楼下留记号等你，过时不候。」",
+      "next": "V05_S01_C2_A4",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「带条厚呢披肩，山里夜冷。南岸夜诊所的暗屉钥匙我托给老药师了，这一路别再乱来。」",
+      "next": "V05_S01_N026",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「车票您收回去吧，我晕船，也不爱看雪。多佛电报局和白厅那头没人盯着，您就算赢了瑞士也回不了贝克街。」",
+      "next": "V05_S01_C2_B2",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C2_B2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把硬纸票沿着扶手轻轻推回她膝边，黑羊皮手套在木纹上擦出一道干响。",
+      "next": "V05_S01_C2_B3",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「算你清醒。帕廷顿原页贴身带，每逢周三午后用化名往巴塞尔邮局发一段货号。迈克罗夫特真要封港，别硬顶，先把底稿转去南岸。」",
+      "next": "V05_S01_C2_B4",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「南岸夜诊所后门留着暗扣，手稿副册锁在第二格柜底。记着我的话，别把苏格兰场往无辜街坊身上引。」",
+      "next": "V05_S01_N026",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「正票您收着，我只撕巴塞尔中转那张副联。我先留伦敦清多佛的暗栓，十天内收不到迈林根的暗语电报，我立刻买票过海找人。」",
+      "next": "V05_S01_C2_C2",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C2_C2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂盯着我看了两息，自己动手沿虚线扯下副联，连同铅笔写着邮局信箱号的纸角一并递到我手里。",
+      "next": "V05_S01_C2_C3",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「五月十一号正午之前，没见着写‘雨季停运’的电报，你就直接过海。副联收紧，别让白厅沾边。」",
+      "next": "V05_S01_C2_C4",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「留条折中道也好。真要动身前，把夜诊所铁匣里封好的记录转到妥当地方。」",
+      "next": "V05_S01_N026",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "六点五十八分，站台尽头的蒸汽阀门嘶嘶地泄了气，浓白的水雾扑过茶棚铁栏。检票员举起了黄铜摇铃，催促旅客登车。",
+      "next": "V05_S01_N027",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂起身整了整深灰猎鹿帽檐，灰呢大衣下摆扫过湿石板。琼拎起黑皮药箱和急救包跟在半步后头，迎着潮风紧了紧领口。",
+      "next": "V05_S01_N028",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N028",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「帽檐按紧。剪票口那两个穿便衣的，已经往茶棚瞧了两眼。等车出站，顺牛奶推车的货门走，别回头。」",
+      "next": "V05_S01_N029",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N029",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「放心，我这条命比车票金贵。二位到了巴塞尔，记得往伦敦递个平安信。」",
+      "next": "V05_S01_N030",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N030",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "text": "「保重，梅格。右腕阴天记得热敷。不管最后在伦敦还是瑞士碰头，都得活着回来。」",
+      "next": "V05_S01_N031",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "七点零二分，两道身影先后踏上三号站台的二等车厢踏板，车门咔哒扣紧。我按住宽檐煤灰呢帽，确认半缕红发也没露在风里。",
+      "next": "V05_S01_N032",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N032",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（汽笛震得耳膜发麻，铁轮缓缓压过钢轨。八点半的多佛电报窗快开了，我得趁便衣围上来之前，先摸清是谁在剪票口外盯梢。）",
+      "next": "V05_S01_N033",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S01_N033",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "七点零五分，机车吐出一团滚烫白汽，沿着铁轨压过茶棚檐角。我压低煤灰呢帽，按住怀里票纸与暗号，退进柱影，快步拐向北侧货门。",
+      "next": "",
+      "background": "BG_VICTORIA_STATION_FOG_V1",
+      "background_path": "res://assets/backgrounds/BG_VICTORIA_STATION_FOG_PLATFORM_V1.jpg",
+      "location": "伦敦·维多利亚车站三号站台浓雾茶棚与候车月台（室外/半室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

@@ -1,0 +1,1022 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "V05_S02",
+  "volume_id": "V05",
+  "title": "黑天鹅绒盒与空算盘：梅费尔沙龙的瑞士启程约",
+  "source_file": "V05_S02.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "V05_S02_N001",
+  "default_background": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+  "prev_scene": "V05_S01",
+  "next_scene": "V05_S03",
+  "historical_date": "1882-05-01 11:20-12:10",
+  "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+  "bgm_id": "bgm_mayfair_salon_clock",
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V05_S02_01",
+      "glossary_id": "GL_V05_SWISS_KEY_TRUE",
+      "term": "缺齿黄铜暗匙真品",
+      "category": "核心证物",
+      "unlock_node_id": "V05_S02_N003",
+      "short_def": "盛放在黑天鹅绒盒中的原始黄铜钥匙，缺齿处对应瑞士迈林根金库或加密暗格，是朱迪丝启程前随身携带的真品。",
+      "protagonist_note": "少掉的那一齿才最要命，配错了只能干瞪眼。"
+    },
+    {
+      "tooltip_id": "TT_V05_S02_02",
+      "glossary_id": "GL_V05_EMPTY_ABACUS",
+      "term": "空算盘",
+      "category": "场景隐喻",
+      "unlock_node_id": "V05_S02_N019",
+      "short_def": "置于梅费尔沙龙长案上的木制算盘，珠子全数归底归零，暗示朱迪丝启程前将伦敦旧账清零重算。",
+      "protagonist_note": "珠子归零时，最容易把活人抹进损耗里。"
+    },
+    {
+      "tooltip_id": "TT_V05_S02_03",
+      "glossary_id": "GL_V05_VICTORIA_MANIFEST",
+      "term": "维多利亚站早班登车名录",
+      "category": "情报暗线",
+      "unlock_node_id": "V05_S02_N011",
+      "short_def": "伊芙琳·万斯从维多利亚站电报房截获的登车抄件，确认夏洛蒂·福尔摩斯与琼·华生已买票离英，未载后续转线细节。",
+      "protagonist_note": "电报房里轻松抄到的名录，往往只是幌子。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "V05_S02_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年五月一日，星期一，上午十一点二十分。梅费尔莫里亚蒂宅邸二楼北侧的数学沙龙拉着半幅深灰绒帘，雨后的冷光斜切过胡桃木长案。",
+      "next": "V05_S02_N002",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我在门廊外把宽檐煤灰呢帽和深灰外氅交给侍者，进门前顺手按紧高领边缘，确认盘紧的红发藏在领扣与暗夹里没有外露。双手仍裹在黑羊皮长手套中，遮住右腕旧疤。",
+      "next": "V05_S02_N003",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "长案上立着扣死了铜锁的硬皮旅行箱，旁侧敞着一只黑天鹅绒盒，里头躺着缺齿黄铜暗匙真品，齿槽边缘那道熟悉的磨痕在冷光里泛青。盒边搁着一把珠子全数归底的空算盘。朱迪丝室内免帽，黑发挽成了冷硬低髻坐在高背椅上；伊芙琳·万斯立在门边的窗影里。",
+      "next": "V05_S02_N004",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N004",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「进来。门带上。站着说也行，我没多少工夫耗在茶水里。」",
+      "next": "V05_S02_N005",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N005",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「马车十一点五十分就要套鞍。凯恩小姐，您只有半个钟头。」",
+      "next": "V05_S02_N006",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N006",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「万斯小姐卡的钟点真准。教授收拾得这么利落，这是打算避开五月伦敦的潮气？」",
+      "next": "V05_S02_N007",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N007",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「东区的闲话省省。我请的是对账的人。」",
+      "next": "V05_S02_N008",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N008",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "（暗匙真品摊在绒盒里，算盘珠子全拨空了。昨夜白厅的四月三十日限期刚过，她这是要趁离英前把旧账清干净。）",
+      "next": "V05_S02_N009",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「那就不绕弯子。教授今天找我，是要核哪一笔老账？」",
+      "next": "V05_S02_N010",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N010",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝没有接话，只向门边抬了下下巴。万斯走上两步，从西装内袋抽出一张折得方正的薄纸，轻轻搁在黑天鹅绒盒和空算盘之间。",
+      "next": "V05_S02_N011",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N011",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「今早维多利亚站早班登车名录，刚从站台电报房截出来的抄件。夏洛蒂·福尔摩斯和琼·华生买了二等车厢联程票，随早班跨海线离英了。」",
+      "next": "V05_S02_N012",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N012",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "（万斯只截到了公开的名录，没查到月台上的暗话。朱迪丝现在急着把伦敦这一摊收口了。）",
+      "next": "V05_S02_N013",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N013",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哎哟，那位还真舍得丢下贝克街赶早班车？那教授的午后马车，可得抓紧了。」",
+      "next": "V05_S02_N014",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N014",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「她们既已过海，去向离不了山谷。凯恩，伦敦留给我们的时间，只剩这盏茶凉前的工夫。」",
+      "next": "V05_S02_N015",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N015",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「昨夜白厅限期刚过，多佛港风声紧。教授，午后两点半赶赴多佛转夜班渡轮的马车不能再拖了，伦敦电报房那边只留线到今晚午夜。」",
+      "next": "V05_S02_N016",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N016",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「我知道钟点。蓝封药单和伯尔斯通残信的尾巴还留在伦敦，凯恩，你今天总不会空手上门。」",
+      "next": "V05_S02_N017",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "黑天鹅绒盒彻底敞开，黄铜暗匙缺掉的一齿在冷光里分外醒目。两人同时看向我的黑羊皮手套。",
+      "next": "V05_S02_C1",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "黄铜暗匙真品就在眼前，朱迪丝和万斯盯着我的手。我先拿哪一件事压价：",
+      "next": "",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "亮毒账副纸破绽：多佛旧仓那批异常药账还没平，替她收尾得先看真货。",
+          "next": "V05_S02_C1_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s02_c1_lever_poisoned_ledger",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "借伯尔斯通密码反将：没有对译底法，真匙带去瑞士也开不了最后一格暗账。",
+          "next": "V05_S02_C1_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s02_c1_lever_birlstone_cipher",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "敲打万斯名录漏洞：她们只截到公开车票，换线转车的暗桩编号只有我摸得着。",
+          "next": "V05_S02_C1_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s02_c1_probe_vance_gap",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「空手哪敢登门。南岸那批混了慢毒的蓝封奎宁副纸还在我手里压着，多佛旧海关仓昨晚刚查过验货单。这笔尾巴不扫干净，就算您坐船渡过海峡进了瑞士，白厅顺着药单摸回来，照样能封了这间宅邸。」",
+      "next": "V05_S02_C1_A2",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「蓝封药单盖的是前任代班旧戳，少拿半真半假的抄纸唬人。」",
+      "next": "V05_S02_C1_A3",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「停，伊芙琳。凯恩，报出副纸右上角的批号，少一个字，今天别想走。」",
+      "next": "V05_S02_C1_A4",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「七四零丙。替您看着尾巴，我这趟才不算白跑。」",
+      "next": "V05_S02_N018",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「真钥匙固然精致，可迈林根那头要是还锁着伯尔斯通密码，光凭铜匙拧不开最后一格。上回萨塞克斯残页里的移位字码我摸出了一半路数，您说这够不够换句实话？」",
+      "next": "V05_S02_C1_B2",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「萨塞克斯的私札从未出过书房，你少在这儿信口开河。」",
+      "next": "V05_S02_C1_B3",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「闭嘴，伊芙琳。凯恩，报出第三行错位格。答错了，你的手别想完整带出门。」",
+      "next": "V05_S02_C1_B4",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「左退三格，逢素数跳行。剩下的等谈妥价钱再说。」",
+      "next": "V05_S02_N018",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「站台电报房能抄到的，本来就是留给外人看的公开票根。夏洛蒂要在中途哪座小镇下车换线，纸上可没写。东区跑船的暗桩编号只有我摸得着，这价码够不够？」",
+      "next": "V05_S02_C1_C2",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「维多利亚站发车表交叉核过两遍，凭你几句空话也想挑错？」",
+      "next": "V05_S02_C1_C3",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「够了，伊芙琳。公开名录拦不住福尔摩斯半路换车。下回把站外马车夫的口供一并核齐。」",
+      "next": "V05_S02_C1_C4",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「教授明白。真漏了那条线，吃亏的又不止我一个。」",
+      "next": "V05_S02_N018",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "壁炉旁的立钟走过十一点四十。茶水已经凉透了，窗外街上传来双轮马车碾过湿石板的轻响。",
+      "next": "V05_S02_N019",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝抬手拨了一颗算盘珠，脆响过后又把它推回底梁，让整把算盘重新归零。",
+      "next": "V05_S02_N020",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N020",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「算你没白在贝克街和苏格兰场的夹缝里混。离开伦敦就没有回头车，两条路，你现在挑。」",
+      "next": "V05_S02_N021",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N021",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「第一，随我赴瑞士迈林根，以账目证人身份核清密码与旧账。事成，余息分你一成，东区旧底一笔勾销。」",
+      "next": "V05_S02_N022",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N022",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「第二，留守伦敦，接管多佛旧仓清账。白厅封条贴上门之前，把尾货、药单和假凭全洗净。办妥，三间货运栈暗股归你。」",
+      "next": "V05_S02_N023",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N023",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「教授，多佛旧仓交给外人太冒险了。万一她转头把底单卖给白厅……」",
+      "next": "V05_S02_N024",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N024",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「她不敢。她自己沾着南岸药单，真闹开了，迈克罗夫特先锁的不是我。凯恩，选。」",
+      "next": "V05_S02_N025",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N025",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "（去迈林根等于把脖子递进她手里，还得撞上先走的夏洛蒂；留多佛清账，随时要替她顶白厅的雷。掌心在手套里渗出薄汗，今天要是不给句准话，怕是连这道橡木门都出不去。）",
+      "next": "V05_S02_N026",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝轻叩了两下黑天鹅绒盒的边沿，万斯也从门边压近了半步。",
+      "next": "V05_S02_C2",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "硬皮旅行箱已经上锁，两套契约摆在桌上。在朱迪丝启程前，我给出哪一种表态：",
+      "next": "",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "应下随行瑞士迈林根：先拓一份黄铜暗匙真品的蜡印凭据，免得半道被踹下车。",
+          "next": "V05_S02_C2_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s02_c2_accept_meiringen_witness",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "接下留守多佛旧仓清账：索要黑金调拨底单和备用印鉴，把伦敦后路握在手里。",
+          "next": "V05_S02_C2_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s02_c2_take_dover_clearance",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "两头留口暂不画押：借口还要核对登车名录与毒账尾数，先留住双边联络口信。",
+          "next": "V05_S02_C2_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s02_c2_hedge_both_contracts",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「我跟您去阿尔卑斯山。但上船前，得让我按这把缺齿暗匙拓一份蜡印带在身上，免得进了山谷，证人先没了命。」",
+      "next": "V05_S02_C2_A2",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C2_A2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝神色不动，从案角抽屉取出软蜡和银镊推过去。我夹起暗匙压进软蜡，待蜡片微凉，利落收进黑羊皮手套袖口。",
+      "next": "V05_S02_C2_A3",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「拓浅了对不上号别怨我。下午一点前回住处收拾，晚班渡轮船票伊芙琳会塞进你门缝，别带多余纸片。」",
+      "next": "V05_S02_C2_A4",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「船票按单号核对。上船前要是让我看见第三个人跟着，票立刻作废。」",
+      "next": "V05_S02_N027",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「高山冷风我吹不得，还是留伦敦看门实在。多佛旧仓我接了，但调拨底单和备用印鉴得先给我，不然码头工头可不听东区丫头的招呼。」",
+      "next": "V05_S02_C2_B2",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C2_B2",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝转向万斯。万斯沉默片刻，从文件夹底层抽出一张盖着红蜡角印的薄卡，搁在空算盘边。",
+      "next": "V05_S02_C2_B3",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「底单带走，备用印鉴在多佛老仓三号铁柜。三天内我要在迈林根旅馆见到清账密电，漏一个名字，三间栈房照样保不住你。」",
+      "next": "V05_S02_C2_B4",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「只要白厅不提前动手封仓，三天后电报准到。」",
+      "next": "V05_S02_N027",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「药单尾数还没跟站台抄件对拢，这会儿画押太草率。迈林根联络口信先留我一份，今晚我扫清伦敦尾巴再给您准话。」",
+      "next": "V05_S02_C2_C2",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「两头都不肯画押，你是想拿着教授的信物，再给自己留条退路？」",
+      "next": "V05_S02_C2_C3",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「退路本就得自己挣。不信，大可拿这把空算盘砸过来。」",
+      "next": "V05_S02_C2_C4",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「够了。真匙我带走，迈林根联络口信留你一份。今晚午夜电报房封线前，向伊芙琳报明上船还是守仓，别再耍花招。」",
+      "next": "V05_S02_N027",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "远处教堂传来逼近正午十二点的钟声。窗光挪过桌面，掠过旅行箱的黄铜角扣。",
+      "next": "V05_S02_N028",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝合上黑天鹅绒盒，收进硬皮旅行箱内袋并扣死锁扣。",
+      "next": "V05_S02_N029",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N029",
+      "type": "dialogue",
+      "speaker": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「茶凉了。伊芙琳，带她下楼。」",
+      "next": "V05_S02_N030",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "char_judith_salon_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N030",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「请吧，凯恩小姐。楼梯口候着您的帽子和外氅。记住钟点。」",
+      "next": "V05_S02_N031",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N031",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「祝教授一路顺风。山里水气重，当心脚下打滑。」",
+      "next": "V05_S02_N032",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N032",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我退到了二楼走廊，接回宽檐煤灰呢帽压稳了，顺手扯紧了黑羊皮长手套。身后沙龙的橡木门咔哒合拢了。",
+      "next": "V05_S02_N033",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N033",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "（两点半赴多佛的马车就要出发，夏洛蒂和琼此刻怕是已经过了坎特伯雷。留在伦敦还是渡海进山谷，钟表已经开始走字了。）",
+      "next": "V05_S02_N034",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S02_N034",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十二点十分，我走下了梅费尔宅邸的石阶，迎着潮冷的午风拐进了街角，指尖隔着羊皮手套按住了袖口的暗袋。",
+      "next": "",
+      "background": "BG_MAYFAIR_MATH_SALON_DAY_V1",
+      "background_path": "res://assets/backgrounds/bg_moriarty_salon_inner_v1.jpg",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸二楼北侧数学沙龙（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

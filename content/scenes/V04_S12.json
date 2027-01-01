@@ -1,0 +1,967 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "V04_S12",
+  "volume_id": "V04",
+  "title": "幕间 B｜萨里回邮与未寄出的戏票：艾琳·艾德勒的离场前夜",
+  "source_file": "V04_S12.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "V04_S12_N001",
+  "default_background": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+  "prev_scene": "V04_S11",
+  "next_scene": "V04_S13",
+  "historical_date": "1882-04-08 00:15-01:05",
+  "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+  "bgm_id": "bgm_irene_farewell_lamp",
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V04_S12_01",
+      "term": "萨里郡回邮邮戳",
+      "category": "暗线线索",
+      "unlock_node_id": "V04_S12_N008",
+      "short_def": "四月五日下午自萨里郡乡间邮局退回的邮戳印记，油墨微花但日期清晰，较平常驿程快了半日。",
+      "protagonist_note": "空包裹原封退回，说明乡下收信口子暂未暴露，只是经手站有人暗中催过了邮袋。"
+    },
+    {
+      "tooltip_id": "TT_V04_S12_02",
+      "term": "波西米亚旧底片副本",
+      "category": "核心道具",
+      "unlock_node_id": "V04_S12_N014",
+      "short_def": "封存于蜡边油纸薄袋内的波西米亚旧照备份玻璃片，原片已另行锁存，此件留在伦敦既可作幌子也易招祸。",
+      "protagonist_note": "多佛港加强暗舱盘查后，带着无名底片出境太扎眼，留在原地或化作灰烬都比随身稳妥。"
+    },
+    {
+      "tooltip_id": "TT_V04_S12_03",
+      "term": "未寄出的戏票暗票",
+      "category": "关键伏笔",
+      "unlock_node_id": "V04_S12_N021",
+      "short_def": "印有金色剧院徽章的前排包厢戏票，背面铅笔写有多佛开往加莱夜班渡轮的暗票编号，走私人代理人印鉴。",
+      "protagonist_note": "这是留给同行的退路，也是一把容易漏出离境日期的钥匙，给不给全看对梅格押多少筹码。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "V04_S12_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年四月八日，星期六，零点十五分。布里奥尼别墅二楼静得只剩灯芯轻响。",
+      "next": "V04_S12_N002",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "西区刚歇了小雨。我披着酒红丝绒晨袍坐在梳妆台前的矮凳上，长发松挽，未戴礼帽，指尖挑开最后一封信的火漆，红屑落在黄铜托盘边。",
+      "next": "V04_S12_N003",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N003",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「后巷巡夜人刚吹过铜哨，没人蹲守。教授让我把多佛港今晚的新船期送来，比上礼拜多出一班凌晨四点的货邮船。」",
+      "next": "V04_S12_N004",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N004",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「把插销推上吧，万斯小姐。这楼的木梯半夜爱响，外头真有人听墙角，连茶杯碰碟子都瞒不住。坐吗？」",
+      "next": "V04_S12_N005",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N005",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「不必。四月四号衣帽间谈妥的放行条件，还剩两项没签字。港务署今晚临时加了行李抽检，教授给你的出境空窗没剩几天。」",
+      "next": "V04_S12_N006",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N006",
+      "type": "monologue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "（那天衣帽间的煤烟味好像还沾在披肩上。梅格戴着黑手套，步子稳得不像个跑腿的。港务署一加抽检，留给我的收拾工夫真没剩几天了。）",
+      "next": "V04_S12_N007",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N007",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我走到红木书案前，把压平的信封和多佛船期密笺排开，指腹抹过右上角发淡的墨印。",
+      "next": "V04_S12_N008",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N008",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「瞧这一封。萨里郡回邮邮戳盖得歪斜，油墨蹭花了一角，日子倒是清楚，四月五号下午乡下邮局发的。空名头的假包裹退回来了。」",
+      "next": "V04_S12_N009",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N009",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「我核过驿站收发簿。萨里线平常走三天，这回两天半。火漆没拆，经手人多半催了件，邮袋没在中转站过夜。」",
+      "next": "V04_S12_N010",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N010",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「没人顺着地址往乡下打听，这笔账我就认。那三位都动了手，万斯小姐，你看哪个最先扑到布里奥尼别墅门前？」",
+      "next": "V04_S12_N011",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N011",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「我只认纸面。福尔摩斯小姐这两天没往后台送花篮，有人见她进出过帕尔迈尔大街后门。南岸那边，教授已经收紧驳船报关单，夜船暗舱涨了三成。至于梅格，四月四号以后没再露面。」",
+      "next": "V04_S12_N012",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N012",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「都盯着帕尔迈尔大街和南岸呢。只要那位福尔摩斯小姐还没摸到布里奥尼别墅的后墙，我就还有换装的工夫。」",
+      "next": "V04_S12_N013",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我拉开梳妆台最底层的暗屉，摸出一只蜡边油纸薄袋，放在波西米亚旧信函旁边。",
+      "next": "V04_S12_N014",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N014",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「原片锁在别处，这是波西米亚旧底片副本。波西米亚男爵前几天还派人送过花篮，心里巴不得我把它揣上船沉进海峡。你说，留着压秤，还是拿火舔了？」",
+      "next": "V04_S12_N015",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N015",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「带出境风险最高。多佛今晚加了暗舱盘查，无名底片一旦被扣，波西米亚男爵和白厅都会顺着船名查，连带拖累教授的港口线。烧掉最干净。」",
+      "next": "V04_S12_N016",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N016",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「男爵送花篮时说得比谁都诚恳，翻起脸来连礼帽都不摘。倒是你，万斯小姐，后半夜替教授跑这一趟，只为了盯我上船？」",
+      "next": "V04_S12_N017",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N017",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「教授的账本要你干净离境，别把波西米亚的麻烦拖到多佛码头。条件谈清、清场单签完字，我自然走人。」",
+      "next": "V04_S12_N018",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N018",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「爽快。趁现在手头清静，先把波西米亚那份副本了结了。」",
+      "next": "V04_S12_C1",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "油纸薄袋就搁在黄铜烛盘边缘。萨里郡回邮已经平安落地，波西米亚旧底片副本该怎么收场，得赶在天亮前定下来：",
+      "next": "",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "当场烧毁副本：用煤油灯火引燃玻璃片外的蜡纸与底片夹层，把灰烬冲进洗漱盆，绝不给多佛海关留半点把柄。",
+          "next": "V04_S12_C1_A1",
+          "effects": {
+            "flags": {
+              "v04_s12_c1_burn_bohemia_copy": true
+            }
+          },
+          "conditions": []
+        },
+        {
+          "text": "封入戏帽箱作幌子：把副本藏进送去戏院寄存的旧绒帽箱夹层，让白厅与王室特使继续围着空房子打转。",
+          "next": "V04_S12_C1_B1",
+          "effects": {
+            "flags": {
+              "v04_s12_c1_seal_hatbox_decoy": true
+            }
+          },
+          "conditions": []
+        },
+        {
+          "text": "交由万斯走暗邮转投：换套干净火漆寄往萨里郡外围的中转邮柜，既不带身上船，也留个牵制特使的死扣。",
+          "next": "V04_S12_C1_C1",
+          "effects": {
+            "flags": {
+              "v04_s12_c1_route_surrey_drop": true
+            }
+          },
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我拆开蜡边，用黄铜镊子夹住油纸角凑到煤油灯罩口烧尽，再拿旧手帕包住玻璃底片，抵着桌角压成细碎。",
+      "next": "V04_S12_C1_A2",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「烧干净了倒痛快。原片安稳锁着，男爵要想继续做美梦，就慢慢找吧。总比带着一块玻璃在多佛码头被人掀箱子强。」",
+      "next": "V04_S12_C1_A3",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「托盘里的碎渣我待会儿用温水冲走，玻璃碎末包进废报纸扔去后街煤桶。明早就算有人撬开抽屉，也只能闻到点蜡油味。」",
+      "next": "V04_S12_C1_A4",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「成，顺便把窗户掀开一条缝，别让这股焦味赖在我的丝绒窗帘上。」",
+      "next": "V04_S12_N019",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我没碰灯火，反而把油纸薄袋塞进脚边一只磨旧的深蓝绒帽箱，用两枚细发卡别紧内衬的暗袋。",
+      "next": "V04_S12_C1_B2",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「戏院后台存着几十只旧箱子，男爵的人爱翻就去翻。只要副本还在伦敦城里，他们就顾不上盯多佛码头。」",
+      "next": "V04_S12_C1_B3",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「寄存条让剧院账房按替补戏服入库，不沾布里奥尼别墅的印记，也不沾教授那边的线。明早六点女工提走，七点前混进后台仓库。」",
+      "next": "V04_S12_C1_B4",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「别忘了在箱面贴张旧演出的残签，越不起眼越没人伸手去掀。」",
+      "next": "V04_S12_N019",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把油纸薄袋往书案对面推了推，又扯过一张没署名的硬卡纸垫在底下。",
+      "next": "V04_S12_C1_C2",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「不带身上船，也不留在这间屋子里。你找个不熟面孔的邮差，把它寄回萨里外围那家老茶铺的挂号柜，账记在我戏服商头上。」",
+      "next": "V04_S12_C1_C3",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「中转柜只收挂号件，取件凭对折硬卡。我明早九点前找外线邮差用假姓发走，不留布里奥尼的火漆，也不惊动您乡下那头。」",
+      "next": "V04_S12_C1_C4",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「留着它，万一哪天我还得杀回伦敦唱场压轴戏，总算有个现成的筹码。」",
+      "next": "V04_S12_N019",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "壁炉架上的小铜钟走到了零点四十分。窗外云层透出点薄光，书案上的多佛船期密笺被夜风掀动了一角。",
+      "next": "V04_S12_N020",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N020",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我坐回梳妆台前，从镜框背后抽出一只米黄色硬信封，倒出两张薄纸。前排包厢戏票背面角落，用铅笔写着一行极细的数字。",
+      "next": "V04_S12_N021",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N021",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「就剩这张没寄出的戏票了。背面那串铅笔号，走的是我剧院那头的夜班渡轮。」",
+      "next": "V04_S12_N022",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N022",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「这串暗票号挂在您私人剧院的旧印鉴下。一旦落进福尔摩斯小姐手里，顺着船舱登记簿就能反推出您真正的出海日期；教授那边也绝不容多佛线漏风。您打算留给谁？」",
+      "next": "V04_S12_N023",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N023",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「除了梅格，还能有谁？南岸那回她没坏我的事，萨里的口风也守得紧。那丫头既沾过码头这边的浑水，又常往贝克街那位跟前凑，哪天风向一转，伦敦怕是容不下她。」",
+      "next": "V04_S12_N024",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N024",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「她是聪明人，也是最容易翻脸的共犯。把私人渡轮暗票交出去，等于亲手把后门钥匙塞到她手里。按账面算，不划算。」",
+      "next": "V04_S12_N025",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N025",
+      "type": "monologue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "（万斯算得比谁都冷。好在这串号走的是备用改签舱，烧不穿我明早的船期。况且留梅格一条欧陆活路，往后伦敦那两位再算旧账，总有枚现成的活棋牵着她们。）",
+      "next": "V04_S12_N026",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N026",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把米黄信封摊在多佛船期密笺旁边，指尖按住那张印着金色剧院徽章的前排戏票。",
+      "next": "V04_S12_C2",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "离凌晨一点只剩十五分钟，桌上的戏票背面还留着渡轮暗票号。给梅格留不留这条欧陆后路，我必须亲手写下结语：",
+      "next": "",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "留给梅格作暗路：将连着欧陆渡轮暗票号的戏票塞进信封，嘱咐车夫天亮后绕开贝克街耳目悄悄递去。",
+          "next": "V04_S12_C2_A1",
+          "effects": {
+            "flags": {
+              "v04_s12_c2_leave_ferry_ticket": true
+            }
+          },
+          "conditions": []
+        },
+        {
+          "text": "剪毁渡轮副联：只留一张干干净净的剧院戏票作告别玩笑，暗票号当场剪碎烧灰，不拿自己的出海口子去赌人情。",
+          "next": "V04_S12_C2_B1",
+          "effects": {
+            "flags": {
+              "v04_s12_c2_keep_opera_stub_only": true
+            }
+          },
+          "conditions": []
+        },
+        {
+          "text": "暂存万斯手中：暗票交由万斯保管到四月十五日之后，梅格若真能从伦敦三方绞杀里全身而退，再把票放出去。",
+          "next": "V04_S12_C2_C1",
+          "effects": {
+            "flags": {
+              "v04_s12_c2_hold_ticket_with_vance": true
+            }
+          },
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我拎起细钢笔，在戏票空白处划了一道简短的剧院谢幕记号，没签真名，重新折进米黄信封。",
+      "next": "V04_S12_C2_A2",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「欠下的戏票就该送出去。她要是真被逼急了，凭这串号能在多佛夜船上买张不登记真名的散票。敢不敢走这步，就看她自己了。」",
+      "next": "V04_S12_C2_A3",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「我让西区剧场后门拉活的老马夫去投，不留手写地址，也不敲前门。收信时背后若跟着生面孔，马夫直接折回来烧掉。」",
+      "next": "V04_S12_C2_A4",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「嗯，记得多给那车夫两先令茶钱，让他把嘴闭得严实些。」",
+      "next": "V04_S12_N027",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我拿起梳妆台上的小银剪，咔嚓两声剪掉戏票背面的暗票号副联，收进黄铜托盘凑到灯罩边烧成黑灰。",
+      "next": "V04_S12_C2_B2",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「行了，只留张体面的头排戏票。伦敦的浑水她既然自己选了蹚进去，出海的船票就让她自己掏钱买吧，我可不替人包圆退路。」",
+      "next": "V04_S12_C2_B3",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「这是最稳妥的账目。剪下的号段没有外泄，您私人的代理人印鉴也依旧干净。要不要顺带把这半张戏票留给女工收着？」",
+      "next": "V04_S12_C2_B4",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「压在梳妆镜角上吧。等哪天夏洛蒂或者梅格推门进来扑个空，好歹有张纸片陪她们喝杯凉茶。」",
+      "next": "V04_S12_N027",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把硬信封对折，压进万斯放在书案角的牛皮公文袋边缘，没有封死火漆。",
+      "next": "V04_S12_C2_C2",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「先压在你这儿当押契，留到四月十五号以后。那丫头要真有本事在伦敦挣出条活路，再把票递过去；要是连四月中旬都熬不过，省下船票钱也挺好。」",
+      "next": "V04_S12_C2_C3",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「记下了。十五号前谁问都算废票；到日子多佛线平安落地、她也没出卖教授和萨里这边，我再按暗语递出去。」",
+      "next": "V04_S12_C2_C4",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「跟聪明人说话就是省唾沫，合上袋扣吧。」",
+      "next": "V04_S12_N027",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "小铜钟敲过一点，尾音很快散在厚绒窗帘里。楼下街口偶尔滚过一趟晚归马车的铁轮声，转眼又沉寂下去。",
+      "next": "V04_S12_N028",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我站起身拢紧酒红丝绒晨袍的腰带，顺手把梳妆台抽屉里的铜锁扣合，没留下半点散落的信屑。",
+      "next": "V04_S12_N029",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N029",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「明早五点半，后巷马车按约停在院墙拐角。您换素色羊毛斗篷，不带大箱子，剧院账房的封存单我已经核过。加莱港口见了回执，教授这边的放行契就算两清。」",
+      "next": "V04_S12_N030",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N030",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「没问题，万斯小姐。幕布拉下来之前，总得留点掌声给空房子听。明早我要是从后门走利索了，伦敦这帮体面人大概得对着我的梳妆镜发好一会儿呆。」",
+      "next": "V04_S12_N031",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N031",
+      "type": "dialogue",
+      "speaker": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "text": "「楼下灯我替您留一盏到天亮。早点歇着，艾德勒小姐。」",
+      "next": "V04_S12_N032",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V04_S12_N032",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "万斯取起门边的深灰大衣与牛皮公文袋，门轴轻响后带严房门。我走回红木书案前拨低煤油灯芯，将萨里郡回邮信封覆在多佛船期密笺上。指尖刚要离开，却摸到回邮火漆边缘泛着一丝不合时宜的微黏——窗外巷口，恰巧停住一辆没挂铃的马车。",
+      "next": "",
+      "background": "BG_BRIONY_LODGE_STUDY_V1",
+      "background_path": "res://assets/backgrounds/bg_briony_lodge_parlor_v1.jpg",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

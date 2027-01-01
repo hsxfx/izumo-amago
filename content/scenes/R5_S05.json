@@ -1,0 +1,1232 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "R5_S05",
+  "volume_id": "R5",
+  "title": "通风小窗的旧墨水瓶与证物库里的双封抉择",
+  "source_file": "R5_S05.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "R5_S05_N001",
+  "default_background": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+  "prev_scene": "R5_S04",
+  "next_scene": "R5_S06",
+  "historical_date": "1882-05-10 13:20-14:05",
+  "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+  "bgm_id": "bgm_evidence_room_tension",
+  "tooltips": [
+    {
+      "tooltip_id": "TT_R5_S05_01",
+      "glossary_id": "GL_R5_C17_CRATE",
+      "term": "C字十七号证物箱",
+      "category": "关键物证",
+      "unlock_node_id": "R5_S05_N017",
+      "short_def": "存放在苏格兰场证物库二号货架第三格的黑漆木箱，内藏与港口失窃案直接相关的关键抄件与签名联。",
+      "protagonist_note": "箱扣外层已由白厅人马先行封好，赶在午后三点双签前动了手脚。"
+    },
+    {
+      "tooltip_id": "TT_R5_S05_02",
+      "glossary_id": "GL_R5_WAX_SEAL_NOTCH",
+      "term": "麻绳火漆封与缺齿铜模印",
+      "category": "物证特征",
+      "unlock_node_id": "R5_S05_C1",
+      "short_def": "双股粗麻绳交叉扎紧后滴加暗红火漆，印面右齿有一道旧裂，偏斜一线，与文具火漆铺上午被提走的旧铜印模完全吻合。",
+      "protagonist_note": "只要印纹右齿对上号，内务部想赖也赖不掉提前接触证物的账。"
+    },
+    {
+      "tooltip_id": "TT_R5_S05_03",
+      "glossary_id": "GL_R5_THREE_COUGH_SIGNAL",
+      "term": "三声轻咳撤离暗号",
+      "category": "接头暗号",
+      "unlock_node_id": "R5_S05_N028",
+      "short_def": "克拉拉与梅格临时约定的应急暗号：一短两长三声轻咳代表格雷格森警长已折返至门口，必须立刻撤出。",
+      "protagonist_note": "隔着木门压得极轻，混在归档夹落地的乱响里，警长压根没起疑。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "R5_S05_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年五月十日，午后一点二十分。苏格兰场后院东侧巷道刚被细雨打湿，黑砖墙缝里渗着潮气，远处马车轮子碾过石板。",
+      "next": "R5_S05_N002",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低黑丝绒面纱女帽，臂弯挎着一只盖着灰布的旧藤篮，黑羊皮长手套贴紧潮冷砖面，停在证物库东墙外。我仰脸望向通风小窗，窄窄的窗台左角正摆着一只旧蓝墨水瓶。",
+      "next": "R5_S05_N003",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N003",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「摆得倒端正。大小姐办事，比警署里那帮坐班的利索多了。」",
+      "next": "R5_S05_N004",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我踩上墙根堆着的旧煤箱，刚搭上矮墙砖沿，小窗里头轻轻响了两下叩击。窗缝推开一道口子，克拉拉素白的脸贴在阴影里。",
+      "next": "R5_S05_N005",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N005",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「你来得准时，比我还稳当些。巷口别久留，踩着矮墙进来，里头的铁闩我先拨松了。」",
+      "next": "R5_S05_N006",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N006",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「巡警刚往北门转了。格雷格森警长真被你支开了？别我刚落脚，就撞见他端着茶杯堵在门前查岗。」",
+      "next": "R5_S05_N007",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N007",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「放心。我拿上个月安特卫普港的旧提单去请教他，只说有一处货重与存根差了数。他最重老资历，这会儿正举着放大镜在二楼东头核账呢。」",
+      "next": "R5_S05_N008",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「连老资格的虚荣心都拿捏住了，这法子使唤得真顺手。你父亲没起疑？」",
+      "next": "R5_S05_N009",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N009",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「父亲用完午饭便去了白厅递报表，两点前不会回署。我只管替你守住这道门，余下的你不必分心。」",
+      "next": "R5_S05_N009A",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N009A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「前阵子你在档案室还怕他查抽屉，这才几天，连支开老警长都这么熟练了。」",
+      "next": "R5_S05_N009B",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N009B",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「总要学着长点记性的。你要的东西牵着三点双签，我若摸不清这点门道，往后拿什么替你盯着内务部的来信。」",
+      "next": "R5_S05_N010",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N010",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「嘴上淡定，手心怕是早潮了吧。箱子在哪个格？报个准位置。」",
+      "next": "R5_S05_N011",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N011",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「进门往左拐，二号铁木货架第三格，贴黄纸签的C字十七号证物箱。你要找的抄件压在箱底，外头还是今早送来的麻绳火漆封。梅格，别蹭掉窗台的瓶子，我先回走廊盯着。」",
+      "next": "R5_S05_N012",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「碰不坏你的小道具。走廊一有动静就递声儿，千万别硬拦着他。」",
+      "next": "R5_S05_N013",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "窗影悄然撤走，门外廊道响起克拉拉克制的皮鞋声。我先把旧藤篮轻轻递进窗台搁稳，扯紧帽檐下的系带，借着黑羊皮手套抓稳铁框，收肩屈膝从通风小窗钻进证物库，再把篮子重新挂回臂弯。",
+      "next": "R5_S05_N014",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "库里弥漫着陈年旧纸、樟脑与铁锈味。窄窄夹道只够一个人侧身挪动，高窗透下的灰白斜光照在二号货架上。",
+      "next": "R5_S05_N015",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N015",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「一格、二格……三格在这儿，找着了。」",
+      "next": "R5_S05_N016",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把这只沉甸甸的黑漆木箱轻轻拖到货架中层偏亮处，低头细看扣环。双股粗麻绳交叉捆紧，结口压着一枚厚实的暗红火漆封。",
+      "next": "R5_S05_N017",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「右齿边歪了一丝毛口，斜着裂开一道。准是上午被提走的那枚铜印模，白厅的手脚倒快。」",
+      "next": "R5_S05_N018",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N018",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「（门缝外压低声音）找着了吗？楼上刚响起合抽屉的闷响，他怕是快翻完旧账了。」",
+      "next": "R5_S05_N018A",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N018A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「找着了，封得挺瓷实。你把廊口那盏挂灯拨暗点，别让光漏进窗缝。他若问，就说怕强光伤旧卷宗。」",
+      "next": "R5_S05_N018B",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N018B",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「好，我这就把灯芯拧小半圈。你手底下稳着些，别叫箱扣划着。」",
+      "next": "R5_S05_N019",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N019",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「嗯，快收尾了。你顺道去楼梯口泡壶热茶挡一挡，给我多留几分钟。」",
+      "next": "R5_S05_N020",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N020",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "只够挑一种办法。拆封调件最彻底也最凶险；叠压副封能搅浑三点的水；速抄留暗记最稳妥，可原件依旧留在箱里。",
+      "next": "R5_S05_C1",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "面对封着麻绳火漆封的C字十七号证物箱，我必须在楼上警长折返前动手。",
+      "next": "",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "用热铜勺背小心揭开火漆封，调换箱内关键验尸抄件再原样压回。",
+          "next": "R5_S05_C1_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s05_c1_swap_autopsy_copy",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "在原封外加压一层带缺齿特征的副火漆，故意制造「内务部重复验封」疑云拖延三点双签。",
+          "next": "R5_S05_C1_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s05_c1_add_double_wax_seal",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "只速抄箱内签名页与涉案人编号，留一枚微不可察的旧铜别针卡在箱扣里做二次查验暗记。",
+          "next": "R5_S05_C1_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s05_c1_copy_and_pin_marker",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我划燃火柴烘热随身小铜勺的背面，贴紧暗红火漆底缘一点点切进去，软化的蜡油散出微苦的松香味。",
+      "next": "R5_S05_C1_A2",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「（压低气声）慢些……缺齿印别裂。成了，整块起来了。」",
+      "next": "R5_S05_C1_A3",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C1_A3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我掀开箱盖，翻到压在最底层的验尸抄件，抽换进克拉拉提前用蓝黑公文墨水重抄的副页，再将原件塞进裙袋内夹。",
+      "next": "R5_S05_C1_A4",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「（轻声）先这么压回去。但愿他眼力没那么尖。」",
+      "next": "R5_S05_C1_A5",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C1_A5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉这手抄本的纸色配得极像，三点钟落笔签字的那位先生怕是瞧不出调了包。原件到了手里，这笔买卖赚大了；只是蜡边多了一道二次受热的亮痕，难免叫拿着放大镜细查的老油条起疑。",
+      "next": "R5_S05_N021",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我没有动原先那道火漆封，拿出备用的深红蜡棒烤软，紧挨着原封右侧滴下厚厚一滩，用随身的缺齿纹片斜压下去。",
+      "next": "R5_S05_C1_B2",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「（气声）原封旁再压一层。两枚缺齿印，看谁敢先落笔。」",
+      "next": "R5_S05_C1_B3",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C1_B3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "蜡油迅速凝冷，新旧两色火漆贴得紧实，麻绳结节也挂上了新鲜的红屑。我吹冷指尖残温，把纹片收进袖口暗袋。",
+      "next": "R5_S05_C1_B4",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「（极轻）三点双签，先黄了吧。」",
+      "next": "R5_S05_C1_B5",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C1_B5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "白厅的文书官最爱互相推诿，瞧见两枚一样的缺齿印叠在一起，保管没人敢先签字。这一招能拖黄三点双签，省得翻箱留把柄，却也明明白白惊动了对面，接下来苏格兰场肯定要严查封蜡账簿。",
+      "next": "R5_S05_N021",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我绕到箱扣外侧，避开交叉勒紧的麻绳与暗红火漆封，拨开箱盖侧边未入封的活插袋，抽出一截露角的随箱签名联副本，借着高窗斜光飞快抄录。",
+      "next": "R5_S05_C1_C2",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「（气声）缩写H·M，三串码头旧号，全对上了。」",
+      "next": "R5_S05_C1_C3",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C1_C3",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "抄完最后一个数字，我把副页轻轻推回侧边活插袋，又从袖边捻出一枚细小的旧铜别针，顺着铜扣阴影卡进去，刚好露出一丁点尖端。",
+      "next": "R5_S05_C1_C4",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「（极轻）谁再动这箱子，别针一掉就有数。」",
+      "next": "R5_S05_C1_C5",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C1_C5",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "签名缩写与那批失踪的铅封箱脱不了干系。麻绳火漆封完好无损，白厅一时查不出破绽；可原件还躺在箱里，真要翻盘还得靠这串编号另找底牌。",
+      "next": "R5_S05_N021",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N021",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把C字十七号证物箱推回第三格的灰印里，刚理好臂弯藤篮上的盖布，走廊尽头突然响起一阵急促沉重的警靴声。",
+      "next": "R5_S05_N022",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N022",
+      "type": "dialogue",
+      "speaker": "char_gregson",
+      "speaker_name": "格雷格森警长",
+      "text": "「（走廊外钥匙串哗啦撞响）雷斯垂德小姐，安特卫普那笔账没差数，是你把旧存根倒着拿了！奇怪，证物库的门怎虚掩着，里头有当差的？」",
+      "next": "R5_S05_N023",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N023",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「（压低气声）折返得倒快，这老头子鼻子真灵。」",
+      "next": "R5_S05_N024",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N024",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门外传来哗啦一声巨响，一整摞牛皮纸归档夹和零散卷宗砸满木地板，几支蘸水笔杆顺着门缝骨碌碌滚了进来。",
+      "next": "R5_S05_N025",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N025",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「真对不住您，警长。我抱得太高，裙摆挂着地毯边了。这些都是下午待审的旧夹子，万万沾不得靴底泥水。」",
+      "next": "R5_S05_N026",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N026",
+      "type": "dialogue",
+      "speaker": "char_gregson",
+      "speaker_name": "格雷格森警长",
+      "text": "「小心，别踩乱编号页！往旁边挪些，我替你按住最底下那叠。弄乱了次序，白厅那帮挑剔的先生又要借题发挥。」",
+      "next": "R5_S05_N027",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N027",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「承蒙警长搭手。这几页是去年码头失窃案的附件，一旦混到一处，明日复核起来便费周折了。」",
+      "next": "R5_S05_N027A",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N027A",
+      "type": "dialogue",
+      "speaker": "char_gregson",
+      "speaker_name": "格雷格森警长",
+      "text": "「哼，这几张黄纸边缘都毛了，规矩办事就该垫块木板。雷斯垂德小姐，平时理档可不能图省事。」",
+      "next": "R5_S05_N027B",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N027B",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「警长教训得是。眼看三点就要复核，我一时赶工。对了，右下角这行编号墨迹晕了半个字，不知您眼力准，可能替我辨一辨是七还是九？」",
+      "next": "R5_S05_N028",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N028",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "纸页翻动声里，木门外贴着门缝传来一阵刻意放轻的动静，正好落在约好的节拍上。",
+      "next": "R5_S05_N029",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N029",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「咳……咳、咳。这陈年纸灰真呛嗓子。真是失礼，我得把这一叠重新理齐再搬进去，劳您先歇口气，别总弯着腰。」",
+      "next": "R5_S05_N030",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N030",
+      "type": "dialogue",
+      "speaker": "char_gregson",
+      "speaker_name": "格雷格森警长",
+      "text": "「不要紧，顺手的事。你嗓子听着发干，理完了便去楼下茶房喝口热茶，别染了风寒还硬撑当差。」",
+      "next": "R5_S05_N031",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我退到通风窗下方准备翻出，黑羊皮长手套先搭上窗框，视线却在窗台那只旧蓝墨水瓶与手边二号货架底档间顿了一瞬。",
+      "next": "R5_S05_C2",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "门外纸夹散落，格雷格森随时可能推门进来。翻出通风窗前的这一步，我该留下什么？",
+      "next": "",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "顺手抹净窗台蓝墨水瓶并带走，不留克拉拉任何把柄。",
+          "next": "R5_S05_C2_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s05_c2_remove_ink_bottle",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "留一张无字折角药纸压在货架底，给克拉拉确认行动已成的暗信。",
+          "next": "R5_S05_C2_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s05_c2_leave_folded_paper",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "趁门外混乱反手把通风窗插销复原一半，为三点前若生变留一道后手。",
+          "next": "R5_S05_C2_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s05_c2_half_latch_window",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C2_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我探手抓起窗台那只旧蓝墨水瓶，用袖角蹭干瓶底残留的圆圈水渍，顺手把它裹进藤篮最底层的软布里。",
+      "next": "R5_S05_C2_A2",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「（气声）瓶子我带走，不留靶子。」",
+      "next": "R5_S05_C2_A3",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「（极轻）回头递信报平安。」",
+      "next": "R5_S05_C2_A4",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C2_A4",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她替我挡了这一回，我总不能留个现成记号叫人顺藤摸瓜。窗台干净得只剩薄灰，看不出一点痕迹；先让她悬一会儿心，也比留把柄强。",
+      "next": "R5_S05_N032",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我从裙袋边抽出半张裁齐的无字白药纸，对折两道露出尖锐三角，就势弯身塞进窗边二号货架的底脚阴影里。",
+      "next": "R5_S05_C2_B2",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「（气声）折角你认得……扫一眼便安了。」",
+      "next": "R5_S05_C2_B3",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「（极轻）旁人瞧了，不过是废纸。」",
+      "next": "R5_S05_C2_B4",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C2_B4",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "纸角贴着黑砖缝隙，哪怕格雷格森扫过来一眼，也只会当成旧夹子里掉出的废纸片。等警长转身离开，她进来收拾时扫见这个记号，便知道这一局没白赌。",
+      "next": "R5_S05_N032",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我探出外墙后没有拽严木窗，捏住铁插销轻轻往槽口推了半截，让它从屋里看去像卡死了，外头使点劲却还能拨开。",
+      "next": "R5_S05_C2_C2",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「（气声）留半道活榫……万一生变。」",
+      "next": "R5_S05_C2_C3",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「（极轻）锈槽动静，正好盖住了。」",
+      "next": "R5_S05_C2_C4",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_C2_C4",
+      "type": "monologue",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "留个能拨开的活榫，万一三点签字前闹出什么岔子，我还得顺着这条道再进来一次。只是这半松的插销瞒不了细心人，要是巡查员碰一碰窗框，东侧这条道就废了。",
+      "next": "R5_S05_N032",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N032",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我翻身落回旧煤箱，站稳青砖地面，贴紧窗下墙根阴影屏住呼吸。木窗留着一道极细的缝隙，黑丝绒面纱严严实实垂在眼前，黑羊皮长手套没露出一丁点皮肤。",
+      "next": "R5_S05_N033",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N033",
+      "type": "dialogue",
+      "speaker": "char_gregson",
+      "speaker_name": "格雷格森警长",
+      "text": "「……行了，总算都拾起来了。屋里倒无异常，就是穿堂风太凉。走吧，三点之前还得把C字十七号箱子核出来。」",
+      "next": "R5_S05_N034",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N034",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「是，警长。我这就去把东侧门帘放下来，免得潮气再灌进屋里。」",
+      "next": "R5_S05_N035",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N035",
+      "type": "dialogue",
+      "speaker": "char_gregson",
+      "speaker_name": "格雷格森警长",
+      "text": "「算你懂事。回值班室先把移交单拟妥，内务部的马车快到了，别叫人干等着。」",
+      "next": "R5_S05_N035A",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N035A",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "「明白，警长。我顺道把编号再对一遍，不叫先生们挑出差池。」",
+      "next": "R5_S05_N035B",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N035B",
+      "type": "dialogue",
+      "speaker": "char_gregson",
+      "speaker_name": "格雷格森警长",
+      "text": "「去吧，把茶具也顺手撤干净。白厅来的人，嘴上客气，眼睛可刁得很。」",
+      "next": "R5_S05_N036",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N036",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「……声音半点没发颤，真有两下子。白厅想顺顺当当签下那两笔字，怕是没那么容易。」",
+      "next": "R5_S05_N037",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R5_S05_N037",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "巷口钟楼两点整的钟声才歇了没几分钟。我拎起藤篮绕过拐角，前院石阶上忽停下一辆挂着黑漆内务部徽记的四轮轿式马车，车帘挑开一角。",
+      "next": "",
+      "background": "BG_YARD_EVIDENCE_VENT_AND_AISLE_AFTERNOON_V1",
+      "background_path": "res://assets/backgrounds/ART_094_bg_scotland_yard_evidence_vault_rain_v1.jpg",
+      "location": "苏格兰场后院证物库东侧通风小窗外巷道 → 证物库二号货架夹道",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

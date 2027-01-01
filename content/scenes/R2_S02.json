@@ -1,0 +1,1412 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "R2_S02",
+  "volume_id": "R2",
+  "title": "布莱克本河运栈的湿账本：两箱铅锭的南岸签收人",
+  "source_file": "R2_S02.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "R2_S02_N001",
+  "default_background": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+  "prev_scene": "R2_S01",
+  "next_scene": "R2_S03",
+  "historical_date": "1882-05-10 07:15-08:15",
+  "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+  "bgm_id": "bgm_south_bank_wet_ledger",
+  "tooltips": [
+    {
+      "tooltip_id": "TT_R2_S02_01",
+      "glossary_id": "GL_R2_WET_LEDGER",
+      "term": "布莱克本湿账本",
+      "category": "关键证物",
+      "unlock_node_id": "R2_S02_N020",
+      "short_def": "藏在布莱克本河运栈柜台木盖板下的油布包裹厚皮账册，因浸过河水发胀起皱，记录昨夜驳船靠桩转运两箱铅锭的改签去向。",
+      "protagonist_note": "沾着河泥和松脂味儿，比老会计嘴里那套推脱话诚实多啦。"
+    },
+    {
+      "tooltip_id": "TT_R2_S02_02",
+      "glossary_id": "GL_R2_OLD_SHIPYARD_CELLAR3",
+      "term": "旧修船厂三号冷仓",
+      "category": "核心场所",
+      "unlock_node_id": "R2_S02_N025",
+      "short_def": "位于伦敦桥南侧荒废旧修船厂内的阴冷货仓，退潮时泥腥味极重，是两箱铅锭改签后的南岸最新落点。",
+      "protagonist_note": "连野猫都嫌脏的地方，拿来藏沉甸甸的铅锭再合适不过了。"
+    },
+    {
+      "tooltip_id": "TT_R2_S02_03",
+      "glossary_id": "GL_R2_WHITEHALL_OLD_SEAL_INK",
+      "term": "白厅废弃旧泥印",
+      "category": "关键线索",
+      "unlock_node_id": "R2_S02_N030",
+      "short_def": "三年前白厅换版停用的旧款红色印泥，质地发乌且混有细砂粒，此次出现在布莱克本湿账本的改签提货栏右下角。",
+      "protagonist_note": "敢拿着老爷们扔掉的旧泥印压黑货单子，来头肯定不一般。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "R2_S02_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年五月十日，星期三清晨七点十五分。南岸驳船码头的鹅卵石巷口沾满了夜潮的水汽，布莱克本河运栈门口挂着的那盏煤油风灯在湿风里晃个不停。",
+      "next": "R2_S02_N002",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我按正了黑丝绒面纱女帽，把暗赤铜长发全拢进了纱网里，两只黑羊皮长手套拉到手肘遮住了右腕旧疤。夏洛蒂扶住宽檐毡帽，旧灰斗篷扫过门槛，先一步推开了账房的木门。",
+      "next": "R2_S02_N003",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N003",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「站侧边，别挡门。」",
+      "next": "R2_S02_N004",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N004",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「晓得了，您在前头板着脸压场，我在后头打下手，马车里刚定好的规矩。」",
+      "next": "R2_S02_N005",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N005",
+      "type": "dialogue",
+      "speaker": "npc_blackburn_clerk",
+      "speaker_name": "账房老会计",
+      "text": "「今儿的早班船还没靠齐呢，两位太太要是催煤油货单，劳驾午后再来。」",
+      "next": "R2_S02_N006",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N006",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「不催煤油。看昨夜进仓水单。」",
+      "next": "R2_S02_N007",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N007",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂把多佛港抄来的薄棉纸副本往高柜台上一拍。高脚木凳后头的老会计手里那支掸墨水瓶灰的鹅毛笔杆停住了，隔着铜边老花镜往纸面上瞟了一眼。",
+      "next": "R2_S02_N008",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N008",
+      "type": "dialogue",
+      "speaker": "npc_blackburn_clerk",
+      "speaker_name": "账房老会计",
+      "text": "「这上头的号数归内河驳船管，小姐您找错地方了。咱们这儿只管记吨位、收过桥费。」",
+      "next": "R2_S02_N009",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「老伯伯别急着推呀。您的袖口上沾着蓝黑印油呢，湿漉漉的还没干透。刚补记过夜班单子吧？」",
+      "next": "R2_S02_N010",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N010",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「别多嘴。让我问。」",
+      "next": "R2_S02_N011",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哎哟，我这不是替您瞧仔细点儿嘛。省得他当咱们两个外乡丫头好糊弄了。」",
+      "next": "R2_S02_N012",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N012",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（头两句她还嫌我抢步子，可她的眼神已经扫向老会计的袖口了。至于朱迪丝藏在白教堂药房地窖这事，半个字也不能漏。）",
+      "next": "R2_S02_N013",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N013",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「昨夜两点前后，多佛西堤转回来的驳船靠过南岸。货单上写的是两箱压舱铅锭。底账拿来。」",
+      "next": "R2_S02_N014",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N014",
+      "type": "dialogue",
+      "speaker": "npc_blackburn_clerk",
+      "speaker_name": "账房老会计",
+      "text": "「那批货压根没进过咱们的后院！东家交代过，来路不明的重货一律不收，两位还是去别家问吧。」",
+      "next": "R2_S02_N015",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N015",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「我查的是苏格兰场的备案单。你要抗检？」",
+      "next": "R2_S02_N016",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N016",
+      "type": "dialogue",
+      "speaker": "npc_blackburn_clerk",
+      "speaker_name": "账房老会计",
+      "text": "「小姐您这话可太沉重了，我一个领周薪记账的老头子，哪敢抗官家的检呀。真……真没那本账。」",
+      "next": "R2_S02_N017",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「福尔摩斯小姐，您闻见没？这柜台脚下的木板缝里直往外冒咸河泥腥气，还渗着湿油布水渍。底下藏着刚泡过水的东西呢。」",
+      "next": "R2_S02_N018",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N018",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「脚底木盖板，掀开。」",
+      "next": "R2_S02_N019",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N019",
+      "type": "dialogue",
+      "speaker": "npc_blackburn_clerk",
+      "speaker_name": "账房老会计",
+      "text": "「别动那块板子！里头潮得很，全是烂纸！」",
+      "next": "R2_S02_N020",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N020",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂没理他，绕过柜台角，用靴尖挑开了松动的木盖板。里头藏着一只用油布裹了半圈的厚皮账册，封面被河水浸得发胀，边缘还滴着泥水。",
+      "next": "R2_S02_N021",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N021",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「这就是你说的没进仓。」",
+      "next": "R2_S02_N022",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哟，老伯伯真爱开玩笑。这湿账本捂得跟底舱泡透的咸鱼桶似的，还瞒得挺严实呀。」",
+      "next": "R2_S02_N023",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N023",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「五月九日夜，驳船靠桩，两箱铅锭过秤。原定留栈，今早四点改签转运。」",
+      "next": "R2_S02_N024",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「改签去哪儿啦？念给我听听呗。」",
+      "next": "R2_S02_N025",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N025",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「伦敦桥南侧，旧修船厂三号冷仓。」",
+      "next": "R2_S02_N026",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N026",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「三号冷仓……那地方退潮的时候泥腥味能熏死半条街，平时连野猫都不去蹲着呢。把两箱铅锭塞那儿去，怕是想避开早上的巡警查仓。」",
+      "next": "R2_S02_N027",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂俯下身子，从旧灰斗篷的口袋里摸出铜框放大镜，凑近改签栏右下角那枚暗红色印记细看。镜片底下，印泥红得发乌，里头混着细砂粒，边角还缺了个小口。",
+      "next": "R2_S02_N028",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N028",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「不对劲。看这个印泥。」",
+      "next": "R2_S02_N029",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N029",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「这印子发乌还掉渣，可不像码头船行用的便宜木戳。」",
+      "next": "R2_S02_N030",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N030",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「白厅废弃旧泥印。三年前换版停用。」",
+      "next": "R2_S02_N031",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N031",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哟，敢拿白厅老爷们扔废纸篓里的旧印泥来压船单？这手笔可真够嚣张的。提货的人签了假名吧？」",
+      "next": "R2_S02_N032",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N032",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「只画了个花押，没留姓名。」",
+      "next": "R2_S02_N033",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N033",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（白厅的旧印泥居然压到南岸黑货上……朱迪丝若真在今晚露面，怕是走不出这条街。）",
+      "next": "R2_S02_N034",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N034",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「老头。今早四点来改签提货的，是个什么人？」",
+      "next": "R2_S02_N035",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N035",
+      "type": "dialogue",
+      "speaker": "npc_blackburn_clerk",
+      "speaker_name": "账房老会计",
+      "text": "「黑漆漆的雨夜，风灯又挂得高，他把帽檐压得低低的，我眼神不好，真没看清脸面呀！」",
+      "next": "R2_S02_C1",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "账房老会计咬死雨夜没看清提货人的脸面。我该怎么跟夏洛蒂搭腔，从他嘴里撬出那人的真实体貌？",
+      "next": "",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "让夏洛蒂拿私藏白厅废弃旧泥印的重罪压住他，逼他按官面的规矩交实话。",
+          "next": "R2_S02_C1_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s02_c1_official_pressure",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "由我凑近柜台聊起南岸码头的黑市规矩，顺势戳破他收过封口茶钱的事。",
+          "next": "R2_S02_C1_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s02_c1_street_bribe_expose",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "不打招呼直接配合，先让夏洛蒂报个错钟点套话，我立刻接茬点出鞋泥和身量。",
+          "next": "R2_S02_C1_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s02_c1_synced_trap",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「福尔摩斯小姐，这种白厅旧印泥沾在账本上，够不够苏格兰场把他关进阴冷地窖蹲一宿呀？」",
+      "next": "R2_S02_C1_A2",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「够。伪造官印，连同账房一并封门。」",
+      "next": "R2_S02_C1_A3",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C1_A3",
+      "type": "dialogue",
+      "speaker": "npc_blackburn_clerk",
+      "speaker_name": "账房老会计",
+      "text": "「别别别！看在上帝份上，两位小姐饶命！我没伪造，那是提货的汉子自己掏出来的铜印盒，硬叫我照着盖的！」",
+      "next": "R2_S02_C1_A4",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「多高，什么口音，用哪只手。」",
+      "next": "R2_S02_C1_A5",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C1_A5",
+      "type": "dialogue",
+      "speaker": "npc_blackburn_clerk",
+      "speaker_name": "账房老会计",
+      "text": "「高个子，瘦得跟竹竿似的，穿件油布长雨衣。他递铜印盒用的是左手，右肩有点歪，走路左脚沉，听口音像是北边煤港来的。」",
+      "next": "R2_S02_N036",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「老伯伯，您柜角那枚亮晃晃的半克朗硬币还没塞进抽屉呢。大清早谁出手这么阔绰，给您留了份双倍茶钱？」",
+      "next": "R2_S02_C1_B2",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C1_B2",
+      "type": "dialogue",
+      "speaker": "npc_blackburn_clerk",
+      "speaker_name": "账房老会计",
+      "text": "「那是昨儿晚上东家赏的……哎哟，姑娘您手别往柜角伸呀！」",
+      "next": "R2_S02_C1_B3",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「别缩手。我凑近瞧见了，硬币边上沾着旧泥印的红渣。撒谎？」",
+      "next": "R2_S02_C1_B4",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「您看，硬币都替您认账啦。趁河对面那帮混混还没找上门，赶紧把提货人的模样倒个干净。」",
+      "next": "R2_S02_C1_B5",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C1_B5",
+      "type": "dialogue",
+      "speaker": "npc_blackburn_clerk",
+      "speaker_name": "账房老会计",
+      "text": "「我说，我说还不行嘛！是个高瘦的男人，油布雨衣下摆沾满了黄泥。左手递钱，右手一直缩在袖子里没伸出来，右肩往下塌着点儿，嗓子哑得像砂纸。」",
+      "next": "R2_S02_N036",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「账上涂改得乱。来人是凌晨两点吧。」",
+      "next": "R2_S02_C1_C2",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C1_C2",
+      "type": "dialogue",
+      "speaker": "npc_blackburn_clerk",
+      "speaker_name": "账房老会计",
+      "text": "「哪儿能呀，两点钟驳船还没卸稳呢！那人明明是四点差刻才敲的后窗！」",
+      "next": "R2_S02_C1_C3",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哟，四点差刻您倒记得这么准，窗台外头那串黄泥靴印就是他的呗？这么高个子，怕得顶着雨棚边沿弯腰进门吧？」",
+      "next": "R2_S02_C1_C4",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C1_C4",
+      "type": "dialogue",
+      "speaker": "npc_blackburn_clerk",
+      "speaker_name": "账房老会计",
+      "text": "「可不嘛，他帽子差点蹭掉了风灯罩！瘦长条的个头，穿旧油布雨衣，右肩斜着，用左手掏印盒压红泥，说话带点北边港口的硬腔调。」",
+      "next": "R2_S02_C1_C5",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C1_C5",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「够了。左手压印、右肩斜、北边口音，记下了。」",
+      "next": "R2_S02_N036",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N036",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂掏出小本子记下了两行字。我退后半步理了理面纱，余光扫过临街的格子玻璃窗，发现对面雨棚底下站了个竖着衣领、两手揣兜的男人，鞋尖正朝着账房门口。",
+      "next": "R2_S02_N037",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N037",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哎呀，南岸的雾湿气太重了，对面雨棚底下晾着的湿衣服站半天都没干呢。老伯伯，您家账房门窗关这么严实，不怕潮霉了账册呀？」",
+      "next": "R2_S02_N038",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N038",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我没转头看夏洛蒂，只用黑羊皮手套轻轻叩了两下黄铜压纸条。夏洛蒂连眼皮也没抬，直接往前迈了半步挡住老会计往窗外看的视线。",
+      "next": "R2_S02_N039",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N039",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「少管外头。说修船厂的钥匙。」",
+      "next": "R2_S02_N040",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N040",
+      "type": "dialogue",
+      "speaker": "npc_blackburn_clerk",
+      "speaker_name": "账房老会计",
+      "text": "「修船厂三号冷仓早就荒着了，钥匙归码头工头看管，我哪儿摸得着呀……」",
+      "next": "R2_S02_N041",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N041",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「工头住哪条巷子。」",
+      "next": "R2_S02_N042",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N042",
+      "type": "dialogue",
+      "speaker": "npc_blackburn_clerk",
+      "speaker_name": "账房老会计",
+      "text": "「顺着南岸河堤往东走，过了煤仓拐进黑猫巷第三户。不过这时候他准在码头酒馆醒酒呢。」",
+      "next": "R2_S02_N043",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N043",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「福尔摩斯小姐，那件湿衣服要动弹啦。他刚往柱子后头缩了缩，右手正摸腰间呢，再耗两分钟怕是要堵巷口了。」",
+      "next": "R2_S02_N044",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N044",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「看见了。他站了超过十分钟。」",
+      "next": "R2_S02_N045",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N045",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哟，原来您早就盯上他了。刚进门还嫌我抢步子，这会儿倒挺合拍嘛。」",
+      "next": "R2_S02_N046",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N046",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「别废话。定个走法。」",
+      "next": "R2_S02_N047",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N047",
+      "type": "dialogue",
+      "speaker": "npc_blackburn_clerk",
+      "speaker_name": "账房老会计",
+      "text": "「两位小姐在说谁呢？外头雨棚底下……难道是东家派来看场的？」",
+      "next": "R2_S02_N048",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N048",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「闭嘴坐好。门栓插上。」",
+      "next": "R2_S02_C2",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "账房窗外雨棚下的暗哨已经起疑，手正摸向腰间。我该怎么跟夏洛蒂决断下一步？",
+      "next": "",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "立刻从账房后门抽身，趁暗哨没吹哨报信，抢先赶去旧修船厂三号冷仓截货。",
+          "next": "R2_S02_C2_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s02_c2_escape_back_door",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "反钓暗哨，故意大声报个西岸假货栈的名字，等他转身报信时暗中缀上去。",
+          "next": "R2_S02_C2_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s02_c2_bait_false_wharf",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "分头行事，夏洛蒂正门亮身份引开暗哨目光，我绕后巷暗影摸到他身后盯住去向。",
+          "next": "R2_S02_C2_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s02_c2_split_flank_lookout",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「别跟条看门狗耗工夫啦。您刚拿了湿账本，咱们直接从后门溜去河堤，抢在他们挪货前头堵住旧修船厂三号冷仓！」",
+      "next": "R2_S02_C2_A2",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「行。账本塞我斗篷里。」",
+      "next": "R2_S02_C2_A3",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「那老会计怎么办？万一他一转身就往窗外喊呢？」",
+      "next": "R2_S02_C2_A4",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「他不敢。他怕苏格兰场甚过东家。」",
+      "next": "R2_S02_C2_A5",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C2_A5",
+      "type": "dialogue",
+      "speaker": "npc_blackburn_clerk",
+      "speaker_name": "账房老会计",
+      "text": "「两位放心，我这就把门栓插死了，哪儿也不去！」",
+      "next": "R2_S02_N049",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「咱俩干嘛白白跑路呀？反钓他一回呗。我故意大声喊个假地方，看他急着跑去哪儿报信，说不定直接带咱们摸清幕后老窝。」",
+      "next": "R2_S02_C2_B2",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「好主意。喊哪儿？」",
+      "next": "R2_S02_C2_B3",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「就喊西岸海关五号码头！老伯伯，刚才那批货真是发往西岸海关五号码头吧？这下咱们可算抓到正主啦！」",
+      "next": "R2_S02_C2_B4",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「声音够大。外头那位动脚了。」",
+      "next": "R2_S02_C2_B5",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C2_B5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「瞧见了吧，往东侧巷道溜了，咱们先绕去伦敦桥南侧河堤缀上去！」",
+      "next": "R2_S02_N049",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「还照老法子来呗。您揣着名片从正门走出去，叫他眼珠子全钉在您身上；我绕后巷摸过去，看他往哪条街递信。」",
+      "next": "R2_S02_C2_C2",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「太险。别靠太近。」",
+      "next": "R2_S02_C2_C3",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「放心啦，我身上连半点煤油味都没有，他闻不见。您数二十下再推正门。」",
+      "next": "R2_S02_C2_C4",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「十下。别让我等。」",
+      "next": "R2_S02_C2_C5",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_C2_C5",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「十下就十下，我摸清他去向后，一刻钟内去伦敦桥南侧河堤石路与您汇合。」",
+      "next": "R2_S02_N049",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N049",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "湿账本已稳妥收进夏洛蒂的旧灰斗篷内袋。照定下的路数甩脱暗哨后，我们在通往伦敦桥南侧的河堤石路口汇合，我最后压稳黑丝绒面纱女帽、拉紧黑羊皮长手套的袖扣，并步踏进潮雾。",
+      "next": "R2_S02_N050",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N050",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「还不算笨。跟紧。」",
+      "next": "R2_S02_N051",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N051",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哎哟，大侦探居然肯夸东区的丫头不笨，真是太阳从西边出来了。走快点儿吧，别等三号冷仓的铅锭长腿跑了。」",
+      "next": "R2_S02_N052",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R2_S02_N052",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "清晨八点十五分，伦敦桥南侧的旧修船厂方向响起一声沉闷的汽笛。潮雾压得更低了，夏洛蒂按住斗篷内袋，先一步踏进湿滑的石路。",
+      "next": "",
+      "background": "BG_VICTORIAN_WHARF_OFFICE_FOG_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸萨瑟克区布莱克本河运栈账房",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

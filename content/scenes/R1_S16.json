@@ -1,0 +1,998 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "R1_S16",
+  "volume_id": "R1",
+  "title": "蓝灯水阶与青砖暗窗：假凭据与巡河警长的夜巡账",
+  "source_file": "R1_S16.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "R1_S16_N01",
+  "default_background": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+  "prev_scene": "R1_S15",
+  "next_scene": "R1_S17",
+  "historical_date": "",
+  "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+  "bgm_id": "",
+  "tooltips": [],
+  "nodes": [
+    {
+      "id": "R1_S16_N01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十四点零五分，巡河蓝灯的冷光顺着水雾扫进南闸二号泊位。汽艇铁锚砸上石水阶，激起一阵混着煤油味的河水拍岸声，沉重的铁钉靴底很快踩上了湿滑的木栈道。",
+      "next": "R1_S16_N02",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N02",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我拉紧大衣领口，隔着黑羊皮手套按住发冷的右腕，随夏洛蒂和琼闪身退回青砖库房，顺手掩住了那扇锈迹斑斑的铁门。",
+      "next": "R1_S16_N03",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N03",
+      "type": "dialogue",
+      "speaker": "NPC_GOOSE",
+      "speaker_name": "",
+      "text": "蓝灯靠泊了？不对啊，规矩是傍晚涨潮前才来提货，怎么两点刚过就踩到门口来了！",
+      "next": "R1_S16_N04",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N04",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "闭嘴，把你那张发白的脸转到灯罩背面去。手抖成这样，不用人查你就先招了。",
+      "next": "R1_S16_N05",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N05",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "西窗外头刚靠岸，领头的是苏格兰场的雷斯垂德警长。",
+      "next": "R1_S16_N06",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N06",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "雷斯垂德？他平日只在北岸办案，怎么乘巡河蓝灯艇摸到二号泊位来了？",
+      "next": "R1_S16_N07",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N07",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "后头还跟着两个水警巡警，走得极急，八成是临时接的差事。",
+      "next": "R1_S16_N08",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N08",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "木桌上那只四寸见方的黄铜密钥匣还敞着冷蜡封皮，皇冠带盾的纹章在灯火底下反着微光。外头靴声已经走到第八根拴船桩，再慢一步就要被堵死在屋里。",
+      "next": "R1_S16_N09",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N09",
+      "type": "dialogue",
+      "speaker": "NPC_GOOSE",
+      "speaker_name": "",
+      "text": "小姐们，你们刚才抢了我的匣子，现在雷斯垂德真踹门进来，我就得背私运白厅物件的罪名！快替我想个法子！",
+      "next": "R1_S16_N10",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N10",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "你那张交接水牌还留在桌角，先收起来。想活命就照着我们的话应付，少露一个字。",
+      "next": "R1_S16_N11",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N11",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "梅格，压低帽檐，别让湿灯照出红发。",
+      "next": "R1_S16_N12",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N12",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我抬手把鬓边垂下的发缕拢回黑丝绒女帽底下，顺手拉紧面纱，目光扫过木桌中央那只冷蜡斑驳的黄铜密钥匣。",
+      "next": "R1_S16_N13",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N13",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "门外停住了，正在对门牌。只剩二十秒，密钥匣放哪儿？梅格，你定。",
+      "next": "R1_S16_N14",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N14",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "炉边有冷炭灰和油布，墙角堆着松香空盒，我医药箱也有夹层。",
+      "next": "R1_S16_N15",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N15",
+      "type": "dialogue",
+      "speaker": "NPC_GOOSE",
+      "speaker_name": "",
+      "text": "那只空木盒原先装松香块，铅封早松了一半，拿火钳压一下就能顶过去！",
+      "next": "R1_S16_N16",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N16",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "别吵，灯罩拨暗一格。屋里得看着像刚收完湿货。",
+      "next": "R1_S16_N17",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N17",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雷斯垂德的敲门手势随时会落下来。屋里只剩二十秒，你打算怎么藏匿这只白厅内务冷蜡黄铜密钥匣？",
+      "next": "",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "抹上炉底冷炭灰，裹进旧油布塞入墙角煤筐底下。",
+          "next": "R1_S16_N18",
+          "effects": {
+            "flags": [
+              "r1_s16_c1_ash_oilcloth"
+            ]
+          },
+          "conditions": []
+        },
+        {
+          "text": "把真匣塞进贴身大衣暗兜，拿那只假铅封松香木盒摆上桌调包。",
+          "next": "R1_S16_N21",
+          "effects": {
+            "flags": [
+              "r1_s16_c1_lead_decoy"
+            ]
+          },
+          "conditions": []
+        },
+        {
+          "text": "借琼的出诊急件皮箱垫底，直接当着警长的面用军医急务搪塞。",
+          "next": "R1_S16_N24",
+          "effects": {
+            "flags": [
+              "r1_s16_c1_joan_urgent_case"
+            ]
+          },
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N18",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我抓起炉台边一把冷炭灰拍在油布折角上，把黄铜密钥匣严严实实裹成一团乌黑脏包，顺手捅进墙角受潮的碎煤筐底层。",
+      "next": "R1_S16_N19",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N19",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "把指缝里的煤灰擦进桌缝，别留黑印在灯罩上。灰鹅，站到煤筐左边挡住光线。",
+      "next": "R1_S16_N20",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N20",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "成了。冷灰吸油，凑近闻不出冷蜡味，只要他不翻煤筐底就查不到。",
+      "next": "R1_S16_N27",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N21",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我趁灰鹅愣神的工夫把真匣贴身按进风衣内兜，扣紧铜纽，转手把那只半松的铅封松香木盒摆回桌心，顺势挪过油灯遮住匣沿毛刺。",
+      "next": "R1_S16_N22",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N22",
+      "type": "dialogue",
+      "speaker": "NPC_GOOSE",
+      "speaker_name": "",
+      "text": "天呐，这松香盒比冷蜡匣轻了好几盎司，您真不怕警长上手掂？",
+      "next": "R1_S16_N23",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N23",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "真掂就说是河务局封的松香样品。看好你的账，别往我衣襟上瞟。",
+      "next": "R1_S16_N27",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N24",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "琼迅速弹开牛皮医药箱的铜扣，把黄铜密钥匣塞进厚纱布卷与碘酒瓶之间，压上两张盖着医院红章的出诊急件折单。",
+      "next": "R1_S16_N25",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N25",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "药味能盖住冷蜡气。一会儿他若问起，我便说是南岸船工烫伤急需敷料，耽搁不得。",
+      "next": "R1_S16_N26",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N26",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "干脆。军医的箱子苏格兰场向来忌讳乱翻。扣紧卡槽，退到桌尾站定。",
+      "next": "R1_S16_N27",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N27",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "三记重重的敲门声落定，铁门不等回应便被推开半扇。泰晤士河湿冷的雾风卷着蓝灯微光扑进青砖库房，油灯焰苗晃了两晃。",
+      "next": "R1_S16_N28",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N28",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雷斯垂德警长跨过门槛，摘下滴水的圆顶硬帽抖了抖水珠，目光锐利地扫过屋内四人和木桌。",
+      "next": "R1_S16_N29",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N29",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "text": "真巧啊，福尔摩斯小姐，还有华生医生。大白天的雾成这样，二位怎么也躲在南闸这间破砖房里避雨？",
+      "next": "R1_S16_N30",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N30",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "雷斯垂德警长，您倒是稀客。北岸的窃案理顺了，怎么还劳驾您亲自乘巡河蓝灯艇来查二号泊位？",
+      "next": "R1_S16_N31",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N31",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "text": "少拿话激我，我也嫌河风钻骨头。署里刚来了急件，说今天下午南闸泊位有未报关的紧要货走水路，催我涨潮前核一遍账。",
+      "next": "R1_S16_N32",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N32",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "他从大衣内袋掏出那本边缘起毛的黑皮记事本，用拇指蘸了点唾沫翻过两页，铅笔尖停在一行新写的记号上。",
+      "next": "R1_S16_N33",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N33",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "text": "灰鹅，这间库房挂你的牌子。桌上摆着些什么？刚才西巷溜走的跑腿伙计送了什么货，水牌拿来对一眼。",
+      "next": "R1_S16_N34",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N34",
+      "type": "dialogue",
+      "speaker": "NPC_GOOSE",
+      "speaker_name": "",
+      "text": "警长，我这儿只管修船用的松节油、松香样和旧麻绳，哪有什么大货。伙计刚送了两张催款条子就走了。",
+      "next": "R1_S16_N35",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N35",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "警长，刚才这位先生左耳后头受了潮，我在旁顺便看一眼旧伤。这屋里煤烟太重，您若还要细查，不妨先把门敞大些。",
+      "next": "R1_S16_N36",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N36",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "text": "这位戴面纱的小姐倒面生。华生医生新请的助手？站得这么僵，可不像来避雾的。",
+      "next": "R1_S16_N37",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N37",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "爱尔兰人到了河边都怕湿冷，警长别介意。屋里煤烟呛人，核完水牌咱们各自早点散吧。",
+      "next": "R1_S16_N38",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N38",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "他嘴上说署里催办，眼角却不停往桌角和西侧木栅那边飘，记事本上多半早就写着二号泊位的暗记。再拖下去，门外那两名巡警就要拎灯进来翻箱倒柜。",
+      "next": "R1_S16_N39",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N39",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雷斯垂德合上黑皮记事本，右手又一次按向大衣铜扣，明显打算招呼门外的巡警进屋细搜。你打算怎么跟他周旋？",
+      "next": "",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "顺着他的抱怨套话，试探这趟蓝灯汽艇到底受白厅哪位秘书催办。",
+          "next": "R1_S16_N40",
+          "effects": {
+            "flags": [
+              "r1_s16_c2_probe_whitehall_secretary"
+            ]
+          },
+          "conditions": []
+        },
+        {
+          "text": "压低声音点出砖拱巷旧案的风声，敲打他暂缓封库，免得惹火烧身。",
+          "next": "R1_S16_N43",
+          "effects": {
+            "flags": [
+              "r1_s16_c2_brick_arch_pressure"
+            ]
+          },
+          "conditions": []
+        },
+        {
+          "text": "主动递出灰鹅那张残缺的旧交接单，换他立刻签字放我们离场。",
+          "next": "R1_S16_N46",
+          "effects": {
+            "flags": [
+              "r1_s16_c2_goose_partial_receipt"
+            ]
+          },
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N40",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "警长您跑一趟不容易，可巡河署向来不肯把蓝灯艇借给北岸。白厅里是哪位秘书这么急着让您替他踩水阶？",
+      "next": "R1_S16_N41",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N41",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "text": "少打听上面的人。条子从内务部副秘书桌上递下来的，只说两点半前封住二号泊位，其余连我也没资格问。",
+      "next": "R1_S16_N42",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N42",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "副秘书亲自递条子，却连搜查令都省了。警长，这笔账要是将来闹到议会问询，签名的可是您自己。",
+      "next": "R1_S16_N49",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N43",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "警长，砖拱巷那桩旧案前几天才刚压下去，夏洛蒂顺口提过一嘴。您今天硬封二号泊位，保不准有人借机翻您的旧账。",
+      "next": "R1_S16_N44",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N44",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "text": "小姑娘嘴皮子挺利。你连砖拱巷的风声都知道？哼，福尔摩斯小姐带出来的人，说话总爱往人痛处戳。",
+      "next": "R1_S16_N45",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N45",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "她只是提醒您别替人白背黑锅。给二号泊位留半个钟头的缓冲，对苏格兰场和您都没坏处。",
+      "next": "R1_S16_N49",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N46",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我从桌沿抽过那张撕了半边的旧交接单，指尖压住褪色的码头印戳，稳稳推到雷斯垂德黑皮记事本旁边。",
+      "next": "R1_S16_N47",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N47",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "灰鹅今天的货单只剩这半截，松节油和帆布的数量全在这上面。您拿回去好交账，我们也省得在这湿砖屋里干耗。",
+      "next": "R1_S16_N48",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N48",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "text": "行，算你们爽快，缺了半边也好过我空手回署里复命。灰鹅的名字记在本子上了，二位带着助手赶紧走。",
+      "next": "R1_S16_N49",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N49",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雷斯垂德在黑皮记事本上重重划了一道铅笔痕，随手啪地合上本子塞回大衣内袋。窗外河雾翻涌，蓝灯艇的锅炉发出一声低沉的泄气嘶鸣。",
+      "next": "R1_S16_N50",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N50",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "text": "我先去外头栈道盯船期，十分钟内别再让我撞见你们在泊位晃悠。灰鹅，你老实留在屋里听候传问。",
+      "next": "R1_S16_N51",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N51",
+      "type": "dialogue",
+      "speaker": "NPC_GOOSE",
+      "speaker_name": "",
+      "text": "是，是！我一步也不敢挪，绝不给警长添麻烦！",
+      "next": "R1_S16_N52",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N52",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "等雷斯垂德的靴声退下水阶，我迅速取回藏好的黄铜密钥匣塞进大衣暗兜，压低帽檐，随夏洛蒂和琼侧身钻出西侧松动的木栅缝隙。",
+      "next": "R1_S16_N53",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N53",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "总算脱身了。木栅这边风大，梅格你步子放慢些，别在青苔石上滑倒，手腕刚受过寒。",
+      "next": "R1_S16_N54",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N54",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "没事，走稳着呢。他合上本子那么痛快，也没叫外头水警进屋细搜，说明他自己并不打算替白厅把事做绝。",
+      "next": "R1_S16_N55",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N55",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "别大意，这老狐狸只是暂且把账押着。快走，穿过前面那排旧货栈墙角就是河岸巷道。",
+      "next": "R1_S16_N56",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N56",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十四点五十五分，三人在栈道暗棚里躲过两点半的封锁哨，又贴墙绕了半个钟头湿巷，才拐进河岸旧货栈巷。巷里堆满废弃橡木桶，浓雾把河上的巡河蓝灯遮得只剩一团模糊冷影。",
+      "next": "R1_S16_N57",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N57",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂停在背风的木桶旁，接过我递去的黄铜密钥匣，用指腹擦净底沿沾染的冷蜡碎屑，指尖忽然停在一道极细的旧刻痕上。",
+      "next": "R1_S16_N58",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N58",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "冷蜡底沿底下压着一道细刻痕，边缘早就氧化发暗，是用尖头铁针提前划上去的暗记。",
+      "next": "R1_S16_N59",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N59",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "我借镜片看一眼——是 S、T、O，后头还跟着一个五字。",
+      "next": "R1_S16_N60",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R1_S16_N60",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "S.T.O. 是白厅南侧电报局的旧缩写，五字多半指下午五点整的加密发报窗口。拉紧帽纱，梅格，离五点只剩两小时零五分，得赶在发报前堵住那道窗。",
+      "next": "END",
+      "background": "stage",
+      "background_path": "res://assets/backgrounds/BG_OLD_SALT_WAREHOUSE_ALLEY_V1.jpg",
+      "location": "南闸二号泊位青砖库房内 → 库房西侧临水木栅 → 河岸旧货栈巷",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

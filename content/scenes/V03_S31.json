@@ -1,0 +1,935 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "V03_S31",
+  "volume_id": "V03",
+  "title": "冷雾枪声与空药箱：格林彭泥潭的荒原终夜合围",
+  "source_file": "V03_S31.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "V03_S31_N01",
+  "default_background": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+  "prev_scene": "V03_S30",
+  "next_scene": "V03_S32",
+  "historical_date": "1882-03-10 20:15–21:10",
+  "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+  "bgm_id": "BGM_DARTMOOR_AMBUSH_NIGHT",
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V03_S31_01",
+      "term": "编号157封蜡残屑",
+      "category": "物证线索",
+      "unlock_node_id": "V03_S31_N14",
+      "short_def": "卡在油布药箱麻绳疙瘩上的暗红封蜡残片，压纹为缺角三位数编号157，与南岸货栈转运编码体系一致。",
+      "protagonist_note": "这枚蜡印要是落进侦探手账里，迟早顺藤摸到南岸旧码头，得掂量掂量怎么用。"
+    },
+    {
+      "tooltip_id": "TT_V03_S31_02",
+      "term": "南华克码头空壳单",
+      "category": "暗线代号",
+      "unlock_node_id": "V03_S31_N18",
+      "short_def": "压在空药箱湿稻草底下的折皱货运单，印着南华克码头转运戳，收货人栏空白，仅用来掩盖氯仿提前转运。",
+      "protagonist_note": "电报在埃克塞特拖慢钟点，原来是为了把氯仿神不知鬼不觉挪回伦敦南岸。"
+    },
+    {
+      "tooltip_id": "TT_V03_S31_03",
+      "term": "双膛猎枪警示枪响",
+      "category": "环境线索",
+      "unlock_node_id": "V03_S31_N24",
+      "short_def": "格林彭泥潭远坡传来的单发沉闷枪响，枪口故意抬高，实弹擦过石梁震落碎石，意在威慑驱离。",
+      "protagonist_note": "莫兰上校连露面都懒得露，一发抬高枪口的警示实弹就把咱们赶下了石脊，这笔账越来越难算。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "V03_S31_N01",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年三月十日，星期五，晚八点十五分。达特穆尔冷雾压低在格林彭泥潭上空，花岗岩石脊背风处的矮石槽湿滑刺骨。石楠枝桠在黑风里一阵阵低响，泥水气贴着地面往袖口和裤脚里钻。",
+      "next": "V03_S31_N02",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N02",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我把深灰炭绿旧羊毛圆帽压到眉骨，防风斗篷领扣死紧，赤铜长发全塞进了帽里，黑羊皮长手套紧贴腕口。夏洛蒂伏在石垛边拧暗风灯，琼蹲在她右后侧，右手隔着呢大衣按住了左肩旧伤。",
+      "next": "V03_S31_N03",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N03",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「两刻钟了，补给车还没露头。那拨人今晚真走这条窄坡？」",
+      "next": "V03_S31_N04",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N04",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「车轮子不听我吆喝。六天前火把烧剩的水洼就在坡底下，重车要避暗眼，多半得贴着石脊绕过来。」",
+      "next": "V03_S31_N05",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N05",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "「风向不对。烂泥里混了煤油和湿木屑味，车说不定早就停过了。」",
+      "next": "V03_S31_N06",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N06",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂摸出怀里的扁锡药匣，指腹在盖沿摩挲了两下，没打开就塞回了兜里。她的指节发颤，嗓音却硬邦邦地往外挤。",
+      "next": "V03_S31_N07",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N07",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「普林斯顿邮局缺了副联的回执，算日子该传回伦敦了。对面要是听了风声，今晚不会空跑。梅格，南岸换暗语了没有？」",
+      "next": "V03_S31_N08",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N08",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「小姐高看我了。埃克塞特扣着电报改了钟点，我哪有本事替南岸递话？真有这能耐，我早烤火去了。」",
+      "next": "V03_S31_N09",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N09",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "「别乱挪，梅格。待在风灯照得见的地方。夏洛蒂，应急药没再碰吧？石坡陡，犯晕没人拉得住你。」",
+      "next": "V03_S31_N10",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N10",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「没碰。石缝底下有东西，油布掀起来了。下去看。」",
+      "next": "V03_S31_N11",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N11",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "三个人贴着矮石槽滑下了半坡。鞋跟踩碎了石缝里的枯草，荆棘丛里卡着一只捆麻绳的长方木箱，外头罩着黑漆油布，铁搭扣被人撬弯了，掀开的箱盖里塞满了湿稻草，雨水顺着木纹往下淌。",
+      "next": "V03_S31_N12",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N12",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "「空的。有氯仿挥发的凉气，瓶子全被搬走了。」",
+      "next": "V03_S31_N13",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N13",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「剪口还新着，断面没吸透雾水，搬空没过两个钟头。琼，压住箱盖。」",
+      "next": "V03_S31_N14",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N14",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "借着她抬手的灯影，我瞥见麻绳疙瘩上粘着半枚暗红封蜡，压纹是个缺角的一五七。边上还压着半张折皱的货运空壳单，隐约露着南华克码头的印头。这东西要是全摊在明面上，莫兰那双猎枪眼睛怕是早顺着编号摸到我头上。先得把这半块蜡屑扣在手里。",
+      "next": "V03_S31_C1",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "油布药箱已空，半枚一五七封蜡正卡在箱角麻绳边，我该怎么处置它：",
+      "next": "",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "借扶箱角之机偷偷扣下半枚一五七蜡屑藏进斗篷暗袋，只把空壳单露给夏洛蒂看。",
+          "next": "V03_S31_C1_A_1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s31_c1_pocket_wax_shard",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "当场挑下半枚一五七封蜡递到夏洛蒂掌心，拿南岸货号换她在今晚回程里少记我一笔。",
+          "next": "V03_S31_C1_B_1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s31_c1_hand_wax_to_charlotte",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "把撬弯铁扣和空箱往达特穆尔本地私货贩子身上推，趁乱把蜡屑踩进烂泥遮掩货号。",
+          "next": "V03_S31_C1_C_1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s31_c1_blame_local_smuggler",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C1_A_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我低头帮琼按住翘起的油布角，黑羊皮指尖顺势刮下半枚硬脆蜡屑，缩手塞进了防风斗篷暗袋，只把箱底的白纸角拨进灯影。麻绳结上新蹭的白痕和我指背沾的那点暗红细蜡末，正好落在光圈边缘。",
+      "next": "V03_S31_C1_A_2",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C1_A_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「小姐快瞧，稻草底下压着张南华克的纸片。货早叫人挪走了。」",
+      "next": "V03_S31_C1_A_3",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C1_A_3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「麻绳结上有新刮断的蜡茬口。你指背蹭着红蜡末呢，刚才真没碰过？」",
+      "next": "V03_S31_C1_A_4",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C1_A_4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "我迎着她的目光把指尖缩回斗篷边。「天黑雾重，摸了把湿稻草哪分得清什么末子。纸上只留个货栈抬头，没写签收人。」",
+      "next": "V03_S31_N18",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C1_B_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我挑断那截沾蜡麻绳，把半枚暗红封蜡连着底下压皱的单子一并托到夏洛蒂眼前，帽檐压得极低，挡住了她的直视。",
+      "next": "V03_S31_C1_B_2",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C1_B_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「省得搜身。缺角的一五七在这儿，回庄园别把普林斯顿的账记我头上。」",
+      "next": "V03_S31_C1_B_3",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C1_B_3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「你难得爽快，倒让我得提防三分。一五七跟南岸货号连上了。账先搁着，敢瞒半句，蜡照样算你的。」",
+      "next": "V03_S31_C1_B_4",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C1_B_4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「记着就记着，总比当贼防强。单子收严吧，纸边软了。」",
+      "next": "V03_S31_N18",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C1_C_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我靴跟往箱角泥地里重重一碾，把那半枚沾在草梗上的红蜡踩进了湿泥，再拿手套指了指被撬歪的粗铁搭扣。",
+      "next": "V03_S31_C1_C_2",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C1_C_2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「扣子撬得毛躁，多半是本地私酒贩子干的。趁起雾截了药箱换钱去了。」",
+      "next": "V03_S31_C1_C_3",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C1_C_3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "「私酒贩子要氯仿做什么？梅格，你刚才那一脚踩得太实了，挪开鞋底让我看。」",
+      "next": "V03_S31_C1_C_4",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C1_C_4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「泥滑脚打飘，医生别冤枉好人。箱底那张纸才是正经事。」",
+      "next": "V03_S31_N18",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N18",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂抽出了稻草底下的空壳单，借着风灯微弱的火苗细看。纸背沾着一层灰黄潮斑，右下角印着南华克码头的转运戳，撕裂的残角还露着半截「157」货号，收货人栏干干净净。",
+      "next": "V03_S31_N19",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N19",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「收货人留白，就是拿来顶账的。电报拖慢钟点，正是为了腾出今晚转运的空档。」",
+      "next": "V03_S31_N20",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N20",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "「前几天在泥潭外围盯梢的那个持枪人呢？今晚倒不见影子。梅格，你一直盯着西边看什么？」",
+      "next": "V03_S31_N21",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N21",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「我耳根子发痒，总觉得雾里有眼睛量咱们呢。摆个空箱子在这儿，倒像故意让人吹冷风数数的。」",
+      "next": "V03_S31_N22",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N22",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「少装傻。单角印着一五七，货又往南华克回流，少不了熟悉南岸旧码头的人。这号归哪一房管？再绕弯子我就扣你帽带。」",
+      "next": "V03_S31_N23",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N23",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「扣帽带也没用，我摸不着大东家的账房门。不过风灯再亮十秒，咱们三个就成活靶子了。」",
+      "next": "V03_S31_N24",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N24",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "话音未落，远坡冷雾深处砰地炸开了一声沉闷的枪响。实弹擦着北侧石梁飞了过去，震落了几片湿碎石砸在矮岩上。火药焦气顺着冷风钻进鼻子，夏洛蒂右手立刻摸向大衣内侧的枪柄，荒原上听不见半句脚步声。",
+      "next": "V03_S31_N25",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N25",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "那声响闷而厚，是双膛猎枪故意抬高枪口放的警示实弹，拿来把我们从石脊上赶下去的。琼的左肩冷得发僵，按着伤口的右手还没松开；夏洛蒂扣在枪柄上的指节绷得发紧。谁先稳住阵脚，回伦敦南华克那本账，就多一分筹码。",
+      "next": "V03_S31_C2",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "警示枪响震过泥潭，风里全是火药味，撤下石脊前我该押哪一步：",
+      "next": "",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "侧身顶住琼那只受寒发僵的左肩，替她挡住北坡视线先撤进背风石沟。",
+          "next": "V03_S31_C2_A_1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s31_c2_shield_joan_shoulder",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "一把拽住夏洛蒂斗篷后襟把她扯离石垛明面，低声提醒她戒断发抖别硬杠猎枪。",
+          "next": "V03_S31_C2_B_1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s31_c2_pull_charlotte_ridge",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "顺手拎起风灯甩向东侧荆棘丛制造错觉，借着乱光掩护三人溜进西坡暗径。",
+          "next": "V03_S31_C2_C_1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s31_c2_drop_decoy_lantern",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C2_A_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低身子挤到琼左侧，拿防风斗篷的肩头抵着她发僵的胳膊，借着矮岩遮蔽顺着石沟滑出去了两步。",
+      "next": "V03_S31_C2_A_2",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C2_A_2",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "「往哪儿挤！我还能抬枪，别挡在枪口前头！」",
+      "next": "V03_S31_C2_A_3",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C2_A_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「别逞强了，您左肩早冻硬了。栽进石沟里，谁盯着小姐戒药？走吧。」",
+      "next": "V03_S31_C2_A_4",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C2_A_4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「都闭嘴，贴石壁往下走。琼，扶稳她袖子。」",
+      "next": "V03_S31_N30",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C2_B_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我隔着黑手套一把攥住了夏洛蒂的斗篷后襟，借着坡势用力往矮岩后头一扯，她手里的风灯啪地磕在石面上灭了一半。",
+      "next": "V03_S31_C2_B_2",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C2_B_2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「放手！再晚两秒我就能顺着硝烟散向和回音估出方位！」",
+      "next": "V03_S31_C2_B_3",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C2_B_3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "我死攥着她斗篷没松。「这发实弹是赶咱们下坡的，第二枪就不会偏高了。留着命回伦敦算账！」",
+      "next": "V03_S31_C2_B_4",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C2_B_4",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "「她没说错，夏洛蒂。对面占了先手，撤回背风坡。」",
+      "next": "V03_S31_N30",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C2_C_1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我顺手拎起石边那盏半暗的风灯，朝东侧荆棘坡用力甩了过去。黄铜灯罩滚了两圈，把枯草照得晃晃悠悠，西侧石径顿时沉进了漆黑里。",
+      "next": "V03_S31_C2_C_2",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C2_C_2",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「反应不慢。扔远了，再摔坏灯记你双倍价钱。贴西边石缝走！」",
+      "next": "V03_S31_C2_C_3",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C2_C_3",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "「抓紧我袖口，别踩东边软泥洼。梅格，走前头领步。」",
+      "next": "V03_S31_C2_C_4",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_C2_C_4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「破灯我赔您，总比挨枪子强。跟紧了走。」",
+      "next": "V03_S31_N30",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N30",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "三人借着矮岩掩护滑下了石脊背坡，碎石沙沙滚进了冷雾里。脚底的泥潭边沿发出闷钝的吸声，远坡再没响起第二声枪，只剩风刮过石楠枝桠的低响，和三人压得极浅的喘息声。",
+      "next": "V03_S31_N31",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N31",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「达特穆尔没网可收了。线头全指回伦敦南岸，明早东返伦敦。」",
+      "next": "V03_S31_N32",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N32",
+      "type": "dialogue",
+      "speaker": "char_joan",
+      "speaker_name": "琼",
+      "text": "「早点回去也好，再熬在雾里夏洛蒂撑不住。梅格，你一路跟着，箱子的事回去核对。」",
+      "next": "V03_S31_N33",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "char_joan_doctor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N33",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「不敢不跟。二位踩稳石头，普林斯顿的砖道还在前头呢。」",
+      "next": "V03_S31_N34",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S31_N34",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "九点十分，我抬手按稳深灰炭绿旧羊毛圆帽，防风斗篷遮严鬓边赤铜长发，黑羊皮手套紧扣腕口。石脊彻底退入夜雾背后，指腹还残留着那截麻绳的湿凉触感，明早东返伦敦的死线已经压到了眼前。",
+      "next": "",
+      "background": "BG_GRIMPEN_TOR_RIDGE_NIGHT_V1",
+      "background_path": "res://assets/backgrounds/BG_COVENT_GARDEN_BOX3_NIGHT_V1.jpg",
+      "location": "德文郡·格林彭泥潭花岗岩石脊（室外）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

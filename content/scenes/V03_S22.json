@@ -1,0 +1,863 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "V03_S22",
+  "volume_id": "V03",
+  "title": "雾夜车窗与双面残账：帕尔默街的电报审计",
+  "source_file": "V03_S22.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "V03_S22_N001",
+  "default_background": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+  "prev_scene": "V03_S21",
+  "next_scene": "V03_S23",
+  "historical_date": "1882-02-27 21:30",
+  "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+  "bgm_id": "BGM_HIGH_SOCIETY_DANGER",
+  "tooltips": [
+    {
+      "id": "GLOSS_V03_22_01",
+      "glossary_id": "GLOSS_V03_22_01",
+      "term": "白厅电报审计",
+      "category": "lore",
+      "description": "第欧根尼俱乐部与白厅针对跨区急电、铁路货期及异常报损单的抽查机制。1882年冬雨期间被迈克罗夫特用作拦查私家马车与核验苏格兰场漏账的体面由头。",
+      "protagonist_note": "第欧根尼俱乐部与白厅针对跨区急电、铁路货期及异常报损单的抽查机制。1882年冬雨期间被迈克罗夫特用作拦查私家马车与核验苏格兰场漏账的体面由头。",
+      "unlock_node_id": "V03_S22_N021",
+      "status": "unlocked"
+    },
+    {
+      "id": "GLOSS_V03_22_02",
+      "glossary_id": "GLOSS_V03_22_02",
+      "term": "南岸157号残账",
+      "category": "clue",
+      "description": "经苏格兰场扣押调包后流出的不完整抄件，吃水吨位与三号封蜡编号存在十七吨差额。梅格借此在朱迪丝与迈克罗夫特之间周旋。",
+      "protagonist_note": "经苏格兰场扣押调包后流出的不完整抄件，吃水吨位与三号封蜡编号存在十七吨差额。梅格借此在朱迪丝与迈克罗夫特之间周旋。",
+      "unlock_node_id": "V03_S22_N011",
+      "status": "unlocked"
+    },
+    {
+      "id": "GLOSS_V03_22_03",
+      "glossary_id": "GLOSS_V03_22_03",
+      "term": "埃克塞特六小时延迟",
+      "category": "clue",
+      "description": "迈克罗夫特曾在静室压下埃克塞特延误电报未往下说，今夜却以冬雨断线遮掩；朱迪丝核对西线货运日志后发现，德文郡电报延误早于天气转坏整整六小时。",
+      "protagonist_note": "迈克罗夫特曾在静室压下埃克塞特延误电报未往下说，今夜却以冬雨断线遮掩；朱迪丝核对西线货运日志后发现，德文郡电报延误早于天气转坏整整六小时。",
+      "unlock_node_id": "V03_S22_N038",
+      "status": "unlocked"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "V03_S22_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "1882年2月27日夜里九点半，浓雾裹住了帕尔默街后巷。第欧根尼俱乐部侧门的煤气灯昏黄，一辆双马私家车挂着深帘，静静停在灯影边缘。马蹄偶有轻响，雾气贴着马车夫的帽檐往下淌。",
+      "next": "V03_S22_N002",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低黑丝绒面纱女帽的帽檐，确认里层发网收紧暗赤铜长发，没有半缕漏到雾里。黑羊皮手套裹紧右腕旧疤，我踩着湿冷石砖停在车门外两步远。",
+      "next": "V03_S22_N003",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "厚重的车窗玻璃降下一半，露出一角暗紫黑纱贵妇礼帽。朱迪丝·莫里亚蒂端坐在车厢暗影里，细尖铁胆墨水笔虚压在膝头硬卡纸上，手指没碰丝绒窗帘。",
+      "next": "V03_S22_N004",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N004",
+      "type": "dialogue",
+      "speaker": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「九点三十二。晚了两分钟。把底单递进来。」",
+      "next": "V03_S22_N005",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「雾大路滑，怕弄潮您的单子。抄件在这儿。」",
+      "next": "V03_S22_N006",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N006",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用戴着黑羊皮手套的指尖夹住了折好的残账抄件，隔着降下的车窗递了进去。袖袋最里头还贴着另一份苏格兰场调包前撕下的真编号页，隔着厚呢料硌着胳膊。",
+      "next": "V03_S22_N007",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N007",
+      "type": "dialogue",
+      "speaker": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「字迹齐整，没沾泥。先别走，把这三行加总核一遍。」",
+      "next": "V03_S22_N008",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N008",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "她根本没掀灯罩，只借着窗外煤气灯漏进去那点黄光扫了一遍纸页。我放浅呼吸，脚尖抵住湿石砖缝隙，等着听她先挑哪根刺。",
+      "next": "V03_S22_N009",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N009",
+      "type": "dialogue",
+      "speaker": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「二十四日夜潮吃水九尺，你抄件上的卸货吨位却多出了十七吨。157号泊位的木吊臂撑不住那个数。这笔差额，怎么算？」",
+      "next": "V03_S22_N010",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N010",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「搬运工哪懂吃水深浅，许是把干草捆混进磅秤里了。」",
+      "next": "V03_S22_N011",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N011",
+      "type": "dialogue",
+      "speaker": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「干草捆不会盖苏格兰场查封章。你递进来的第三页少了一角编号，封蜡压痕也比二十一日在拍卖厅见过的浅。这页纸被人换过。」",
+      "next": "V03_S22_N012",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N012",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "笑意收了收。「码头潮重，蜡凉得快，压轻了也是常事。」",
+      "next": "V03_S22_N013",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N013",
+      "type": "dialogue",
+      "speaker": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "她用指腹捻过纸角的蜡屑，凑近嗅了一下。「海关用的是松香混蜂蜡，凉了也不发灰。这是东区杂货铺的劣质石蜡，上面还沾着煤烟末子。」",
+      "next": "V03_S22_N014",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝用吸墨纸压住膝头卡纸边角，另一只手捻起胸前暗银色怀表链的搭扣。她没有抬高声调，车厢里只剩雾气贴着玻璃滑动的轻响。",
+      "next": "V03_S22_N015",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N015",
+      "type": "dialogue",
+      "speaker": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「二十四日晚上帕丁顿延误了四十分钟，警署扣押室的门锁又刚换过。把原账缺的那一截说清楚。」",
+      "next": "V03_S22_N016",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N016",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "我彻底收起笑意。「我要能进扣押室换纸，还站这儿吹雾？」",
+      "next": "V03_S22_N017",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N017",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "朱迪丝已咬住了调包残账的吨位、石蜡与封蜡缺口，巷尾的石阶却隐约传来了稳重的皮靴声。我该怎么接这句盘问？",
+      "next": "",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "把误差全推给苏格兰场旧底簿，装傻示弱套她对警署换锁的底牌",
+          "next": "V03_S22_N018A",
+          "effects": {
+            "v03_s22_blamed_yard_clerks": true
+          },
+          "conditions": []
+        },
+        {
+          "text": "轻飘飘提起南岸灰呢大衣盯梢，把她的算盘拽回波西米亚线头",
+          "next": "V03_S22_N018B",
+          "effects": {
+            "v03_s22_invoked_bohemia_shadow": true
+          },
+          "conditions": []
+        },
+        {
+          "text": "摊开半截残账直接开价，暗示数字缺口是我刻意留给彼此的退路",
+          "next": "V03_S22_N018C",
+          "effects": {
+            "v03_s22_bargained_with_remnant": true
+          },
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N018A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「雷斯垂德警长那间铁柜屋乱得很，书吏把旧底簿跟查封单装串了袋。我托人抄出来的时候就剩这么个残角，哪敢替警署背黑锅。」",
+      "next": "V03_S22_N019A",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N019A",
+      "type": "dialogue",
+      "speaker": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「装串袋？书吏再糊涂也凑不出十七吨。暂记一次。」",
+      "next": "V03_S22_N020",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N018B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「您只顾着算这十七吨。上礼拜二拍卖库外那几位灰呢大衣先生，风声早就摸向南岸157号了。真账要是全递进来，您才该头疼。」",
+      "next": "V03_S22_N019B",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N019B",
+      "type": "dialogue",
+      "speaker": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「波西米亚的人我自会清。下回再少一页，别怪我。」",
+      "next": "V03_S22_N020",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N018C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「缺的那一角是我故意没抄全的。您要查157号，白厅也在查同一本账。全摆进一个信封里，待会儿谁撞见都难看。」",
+      "next": "V03_S22_N019C",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N019C",
+      "type": "dialogue",
+      "speaker": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「学会拿留白开价了。缺页的账，待会儿补齐。」",
+      "next": "V03_S22_N020",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N020",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "第欧根尼俱乐部的黑漆侧门轻响了一声。迈克罗夫特·福尔摩斯戴着深灰礼帽，撑开长柄黑伞缓步踱了出来，皮靴踩过积水石砖却没发出多余声响，伞沿正好遮住半张脸，站定在车轮斜前方。",
+      "next": "V03_S22_N021",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N021",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「打扰了，莫里亚蒂小姐。帕尔默街后巷九点后只放白厅急件。您这辆双马车，压住审计通道了。」",
+      "next": "V03_S22_N022",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N022",
+      "type": "dialogue",
+      "speaker": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「福尔摩斯先生夜兴不浅。俱乐部里连咳嗽都嫌吵，倒值得您亲自撑伞出来核对车辙？」",
+      "next": "V03_S22_N023",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N023",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「内阁一向喜欢按钟点算账。前几日埃克塞特的电报线被冬雨打断了，白厅正逐一排查伦敦东、南两线的延误回执。」",
+      "next": "V03_S22_N024",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N024",
+      "type": "dialogue",
+      "speaker": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「邮政总局归下议院管，轮不到帕尔默街的闲客巡夜。」",
+      "next": "V03_S22_N025",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N025",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「下议院只看年报，不管二十四日晚少掉的海运回执。」",
+      "next": "V03_S22_N026",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N026",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "埃克塞特电报线。上次在静室里他压着延误电报没往下说，今夜倒主动搬出了冬雨断线。我夹在这俩人中间，连袖口的纸角都不敢碰一下。",
+      "next": "V03_S22_N027",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N027",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「凯恩小姐也在。这个钟点不在药铺里歇着，反倒站在车窗边。」",
+      "next": "V03_S22_N028",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N028",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「顺路送上次拍卖库的旧目录回执，雾太大，没找着侧门。」",
+      "next": "V03_S22_N029",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N029",
+      "type": "dialogue",
+      "speaker": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「旧目录算不上急件。先生何必在后巷费鞋底。」",
+      "next": "V03_S22_N030",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N030",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「西边的损耗自有铁路公司填平。我更在意傍晚审计员报上来的事：封口重量差了几分分量，换岗登记也对不上号。莫里亚蒂小姐总不会刚好替人收着？」",
+      "next": "V03_S22_N031",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N031",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雨雾顺着黑伞骨滴落石阶。迈克罗夫特没看车厢，右手拇指缓慢摩挲合拢的黄铜怀表边缘。朱迪丝把细尖笔横搁在膝头残账上，一动不动。",
+      "next": "V03_S22_N032",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N032",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「二位要是想核对雨夜损耗，明日白天约进冷厅慢慢算吧。我站煤气灯底下吹雾，听多了反而误事。」",
+      "next": "V03_S22_N033",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N033",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "迈克罗夫特已点出封口重量与换岗登记对不上号，朱迪丝膝头的笔下正压着我刚递的假抄件。两人都盯着我怎么收场，我得在不露双面底牌的前提下脱身。",
+      "next": "",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "把残页抽回来转递迈克罗夫特充作报损回执，顺手帮朱迪丝抹掉车号",
+          "next": "V03_S22_N034A",
+          "effects": {
+            "v03_s22_handed_remnant_to_mycroft": true
+          },
+          "conditions": []
+        },
+        {
+          "text": "借白厅审计规矩逼朱迪丝当面签收残页，让两位棋手互相牵制",
+          "next": "V03_S22_N034B",
+          "effects": {
+            "v03_s22_pushed_receipt_to_judith": true
+          },
+          "conditions": []
+        },
+        {
+          "text": "只当众报出缺页数与封蜡号，把残账收进袖口谁也不给，趁雾抽身",
+          "next": "V03_S22_N034C",
+          "effects": {
+            "v03_s22_kept_ledger_sealed": true
+          },
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N034A",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "我隔着车窗伸手，等朱迪丝挪开笔尖才把那半页残账抽了出来，转身递向伞下。「先生既要审计回执，这半页报错吨位的废账就先归白厅档吧。上头没挂谁家车号。」",
+      "next": "V03_S22_N035A",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N035A",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "迈克罗夫特接过纸页折好收进了大衣。「倒挺识趣。缺的那一角，下次记得一并捎来。」",
+      "next": "V03_S22_N036A",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N036A",
+      "type": "dialogue",
+      "speaker": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「白厅既愿意接这笔废账，我乐得省事。今晚的差额，改日照样得清。」",
+      "next": "V03_S22_N037",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N034B",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「东西既然递进车窗了，按规矩得请莫里亚蒂小姐签个收到。福尔摩斯先生就站这儿做个见证，省得明早扯皮。」",
+      "next": "V03_S22_N035B",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N035B",
+      "type": "dialogue",
+      "speaker": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "朱迪丝提笔在纸角草草画了个简短记号。「拉白厅替你作保，长进了。收下便是。福尔摩斯先生，伞请让让。」",
+      "next": "V03_S22_N036B",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N036B",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「签收既毕，通道让开。残页搁久发潮，二位好眠。」",
+      "next": "V03_S22_N037",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N034C",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "朱迪丝冷着脸松开笔杆，把半页残账隔窗递了出来。我接过折好收进袖袋。「二位都想要，我可不够分。157号缺三号封蜡页，原纸我先替各位收着，等理清谁该签字再谈。」",
+      "next": "V03_S22_N035C",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N035C",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「在帕尔默街跟我讲价，凯恩小姐倒挺新鲜。记着，保管官家纸页的利息向来不低。」",
+      "next": "V03_S22_N036C",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N036C",
+      "type": "dialogue",
+      "speaker": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「当街收走我的账，好得很。」朱迪丝垂眼理了理袖口，「希望你你那只袖袋够深，装得下两边的催债单。」",
+      "next": "V03_S22_N037",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N037",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "车厢里传来「咔哒」一声轻响。朱迪丝合上暗银色怀表盖，没有立刻拉上丝绒窗帘，隔着半尺冷雾朝巷口方向扫了一眼。",
+      "next": "V03_S22_N038",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N038",
+      "type": "dialogue",
+      "speaker": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "text": "「对了，福尔摩斯先生。这几日我核对过西线的货运日志，德文郡那边的延迟比晴雨表早了整整六个小时。」",
+      "next": "V03_S22_N039",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N039",
+      "type": "dialogue",
+      "speaker": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "text": "「乡间气象局记账向来粗糙。雾大了，起鞭吧。」",
+      "next": "V03_S22_N040",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "char_mycroft_diogenes_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N040",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "深色窗帘彻底垂落，私家马车碾过积水石砖缓缓驶入后巷浓雾。迈克罗夫特收拢黑伞，最后朝我帽檐下瞥了一眼，转身推开俱乐部侧门没入黑暗。",
+      "next": "V03_S22_N041",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V03_S22_N041",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "煤气灯在湿雾里滋滋作响。我按住黑丝绒面纱帽檐，戴着黑羊皮手套的指尖隔着呢料摁了摁那张真编号页。朱迪丝已经开始核算德文郡的钟点了，得赶在马车转出巷口前把风声递出去。",
+      "next": "",
+      "background": "BG_MAYFAIR_AUCTION_VAULT_V1",
+      "background_path": "res://assets/backgrounds/bg_mayfair_auction_vault_v1.jpg",
+      "location": "伦敦·帕尔默街私家马车与第欧根尼后巷",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

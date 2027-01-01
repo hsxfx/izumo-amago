@@ -1,0 +1,955 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "V02_S10",
+  "volume_id": "V02",
+  "title": "肥皂蜡模与折返靴声：雷宅书房的十分钟惊魂",
+  "source_file": "V02_S10__12vz7QyZSk2Vu0kl8ZfjMrxnyH7lvZIy5.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "V02_S10_N001",
+  "default_background": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+  "prev_scene": "V02_S09",
+  "next_scene": "V02_S11",
+  "historical_date": "1881年12月18日（星期日）19:20–20:15",
+  "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+  "bgm_id": "",
+  "tooltips": [
+    {
+      "glossary_id": "GLOSS_V02_10_01",
+      "term": "肥皂蜡模",
+      "unlock_node_id": "V02_S10_N005",
+      "status": "unlocked",
+      "protagonist_note": "趁警长离宅压下的备用铁钥匙香皂模，足够带回白教堂找锁匠锉出副匙。",
+      "category": "item"
+    },
+    {
+      "glossary_id": "GLOSS_V02_10_02",
+      "term": "东区巡逻调班单",
+      "unlock_node_id": "V02_S10_N011",
+      "status": "unlocked",
+      "protagonist_note": "11月3日与12月12日的夜岗被抽空了，与西区公证行的放款展期日严丝合缝。",
+      "category": "document"
+    },
+    {
+      "glossary_id": "GLOSS_V02_10_03",
+      "term": "西区公证行丙号账户",
+      "unlock_node_id": "V02_S10_N011",
+      "status": "unlocked",
+      "protagonist_note": "压在催函背后的匿名债主户头，放款展期竟与夜岗抽空日严丝合缝，绝非单纯讨债。",
+      "category": "clue"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "V02_S10_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "1881年12月18日礼拜日晚七点二十，寒雾裹着煤烟压进了雷宅后廊，书房的门缝漏出一线绿罩煤气灯的冷光。",
+      "next": "V02_S10_N002",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V02_S10_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我掩上门摘下了深灰旧羊毛圆帽，搁在针线篮旁，露出了暗赤铜长发；冬日羊毛披肩搭在茶几边，黑羊皮长手套照旧遮紧右腕的旧疤。",
+      "next": "V02_S10_N003",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_N003",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "雷斯垂德小姐，披肩给您熨平整了，针脚密实，挡风得很。厨娘去后院收炭了？警长真乘马车走了？",
+      "next": "V02_S10_N004",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_N004",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉戴着蕾丝束带闺秀软帽，从书房后走廊退进了偏厅，掌心稳稳托着一块半圆形的肥皂蜡模。",
+      "next": "V02_S10_N005",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "parlor_daily"
+    },
+    {
+      "id": "V02_S10_N005",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "刚走，梅格。局里巡警送来一封急信，催他立刻回苏格兰场点名。我趁他在玄关扣大衣，照你的法子把黑漆座钟底座后头那把备用铁钥匙压下来了。",
+      "next": "V02_S10_N006",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "parlor_daily"
+    },
+    {
+      "id": "V02_S10_N006",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哟，小姐这回胆子可大了，上礼拜还吓得连茶盘都端不稳呢。拿来我瞧瞧齿痕压得浅不浅，别回头白忙活一场，叫白教堂的锁匠师傅笑话咱们外行。",
+      "next": "V02_S10_N007",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_N007",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我提前烤软了香皂，垫着棉布按下去的，三道豁口和里头的斜槽都清清楚楚。趁着钥匙还在手，我顺手开了书房下格抽屉抄下半页纸，又立刻锁好把钥匙放回座钟后头了。",
+      "next": "V02_S10_N008",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "parlor_daily"
+    },
+    {
+      "id": "V02_S10_N008",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哦？上回还信誓旦旦说只记位置不碰里头的纸，这才过了十一天，小姐就自己把柜门拉开啦？快摊到绿罩灯底下来，叫我瞧瞧警长大人藏了什么好东西。",
+      "next": "V02_S10_N009",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_N009",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "前儿他真拉我去了肯辛顿，那个布料商年纪大了我一截，嘴上夸我家教严，眼神却直往父亲的警徽和债契上溜。回来我就琢磨通了，我总得先看清他到底替谁瞒着什么。",
+      "next": "V02_S10_N010",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "parlor_daily"
+    },
+    {
+      "id": "V02_S10_N010",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这就对了嘛，体面人家的女儿学乖巧，头一课该学的就是替自己留条后路。来，跟我说说，这页抄单里头都记着什么名堂？",
+      "next": "V02_S10_N011",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_N011",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我对照着日子一看浑身发毛——11月3日深夜和12月12日清晨，克勒肯维尔交界的两班夜岗都被临时抽走了。偏偏他欠着西区公证行丙号账户一笔抵押债，放款展期的钟点跟抽走巡逻一天不差。",
+      "next": "V02_S10_N012",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "parlor_daily"
+    },
+    {
+      "id": "V02_S10_N012",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "巡逻调班与城西抵押债主竟连在同一张单子上。11月3日砖拱巷死警案那晚的缺口早就被挪空了，难怪警场至今压着血污警徽的旧档不敢深查。",
+      "next": "V02_S10_N013",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_N013",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "瞧瞧右下角那行铅笔小字，“逾期展期，换冬日东区南口调令”。你父亲押进局子里的，可不止这身警服和您的体面。",
+      "next": "V02_S10_N014",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_N014",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "难怪上个月我进书房倒茶他都要数步子。我原以为他只欠笔人情债，竟连值夜巡警都能拿来换展期……",
+      "next": "V02_S10_N015",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "parlor_daily"
+    },
+    {
+      "id": "V02_S10_N015",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "前门的铜锁哐当撞响了，厚底警靴踩碎了门廊薄冰，沉重地折返进屋，朝书房后走廊直逼过来。",
+      "next": "V02_S10_N016",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V02_S10_N016",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "糟了！他忘了拿黑皮公文包，这就折回来了！",
+      "next": "V02_S10_N017",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "parlor_daily"
+    },
+    {
+      "id": "V02_S10_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "别慌，站稳了。听我口令动手。",
+      "next": "V02_S10_C1",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "靴声逼近偏厅的门板，肥皂蜡模和关联抄单还在绿灯下。我立刻定下藏匿去处：",
+      "next": "",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "把肥皂蜡模塞进冬日羊毛披肩的厚褶里，关联抄单压到针线篮底布下。",
+          "next": "V02_S10_C1_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s10_hide_mold_in_wool",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "将肥皂蜡模塞回黑漆座钟的暗格里，抄单折进旧圣经的书脊深处。",
+          "next": "V02_S10_C1_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s10_hide_mold_in_clock",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "让克拉拉把蜡模攥进围裙暗袋，我顺手把抄单滑进黑羊皮手套的袖口。",
+          "next": "V02_S10_C1_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s10_slip_copy_in_sleeve",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V02_S10_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我抖开了羊毛披肩裹住肥皂蜡模，抄单压进了针线篮底布下，再把旧羊毛圆帽搁在篮沿遮严实。",
+      "next": "V02_S10_C1_A2",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "坐回椅子拿银顶针。手别往篮子里躲。",
+      "next": "V02_S10_C1_A3",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "我坐好了。披肩折得很平，羊毛味也盖住了皂香。你往灯影里退半步，别站门正冲着。",
+      "next": "V02_S10_N018",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "parlor_daily"
+    },
+    {
+      "id": "V02_S10_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我掀开了黑漆座钟的活页，将蜡模塞紧内壁；克拉拉飞快地把抄单折进了旧圣经的书脊深处。",
+      "next": "V02_S10_C1_B2",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "圣经扣好了，留着你的蕾丝书签。捧稳那条披肩，就当咱们俩正挑着灯比颜色。",
+      "next": "V02_S10_C1_B3",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "暗缝扣严了。……梅格，我手里稳着呢。",
+      "next": "V02_S10_N018",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "parlor_daily"
+    },
+    {
+      "id": "V02_S10_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉把蜡模滑进了围裙暗袋，我将抄单卷成细条，塞进了黑羊皮手套的袖口里贴腕压住。",
+      "next": "V02_S10_C1_C2",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "手贴着裙摆自然垂下去，别死按着口袋。他急着找公文包，没工夫盯着你的围裙边。",
+      "next": "V02_S10_C1_C3",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "好，我松开帕角。袖口那页纸别蹭出声。",
+      "next": "V02_S10_N018",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "parlor_daily"
+    },
+    {
+      "id": "V02_S10_N018",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "木门砰然推开了，冷雾涌进了偏厅。雷斯垂德大步跨进了门廊，扫了一眼屋里的两个人。",
+      "next": "V02_S10_N019",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V02_S10_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雷斯垂德摘下了警用硬檐圆顶帽夹在臂弯，右手拇指烦躁地摩挲着粗呢大衣的第二颗铜扣。",
+      "next": "V02_S10_N020",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "police_winter"
+    },
+    {
+      "id": "V02_S10_N020",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "书房门怎么虚掩着？又是你这东区送货的丫头！大礼拜天晚上跑走廊口干什么，帽子还摘了搁在篮子那头？",
+      "next": "V02_S10_N021",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "police_winter"
+    },
+    {
+      "id": "V02_S10_N021",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "父亲，您忘了拿公文包吗？黑皮包还在书房靠窗的扶手椅上搁着呢。我怕她身上沾了冷雪弄湿披肩，才叫她进了屋摘了帽子烤烤火。",
+      "next": "V02_S10_N022",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "parlor_daily"
+    },
+    {
+      "id": "V02_S10_N022",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "我问你话了吗，克拉拉。屋里怎么飘着一股肥皂味儿，还混着墨水气？我出门前书房门可没留这么宽的缝。你们俩刚才在灯底下翻什么呢？",
+      "next": "V02_S10_N023",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "police_winter"
+    },
+    {
+      "id": "V02_S10_N023",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "这老鼻子倒灵得很，居然闻出了肥皂味。幸好他急着回局里应付急信，递个顺耳台阶就能把他请出这道门。",
+      "next": "V02_S10_C2",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "雷斯垂德狐疑地扫视着我们两人。我稳住了呼吸，决定怎么打发这位警长：",
+      "next": "",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "演足本分的送货姑娘，报出羊毛披肩工钱与浆洗香皂的来历。",
+          "next": "V02_S10_C2_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s10_play_humble_seamstress",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "轻碰克拉拉的手背，退半步把圆谎的机会留给她自己应对。",
+          "next": "V02_S10_C2_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s10_let_clara_lie_first",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "捧两句他的办案体面，提醒急信误不得、别叫格雷格森抢先。",
+          "next": "V02_S10_C2_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s10_flatter_lestrade_pride",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V02_S10_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "雷斯垂德警长，羊毛披肩刚拿浆洗软皂洗过，晾干还留着皂味。工钱两先令六便士，账条墨水还没干透，您要查尽管看。",
+      "next": "V02_S10_C2_A2",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "哼，谁有工夫查你的破账条！我就是嫌东区那些洗布皂味儿刺鼻。克拉拉，往后少在偏厅收杂物，随我去把公文包拿出来。",
+      "next": "V02_S10_C2_A3",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "police_winter"
+    },
+    {
+      "id": "V02_S10_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长说得是，我结了账立刻走，绝不碍您的眼。",
+      "next": "V02_S10_N024",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_C2_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我往门边的阴影里退了半步，戴手套的指尖轻点了下克拉拉的手背，把台面让给了她。",
+      "next": "V02_S10_C2_B2",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "回父亲，是我方才顺手拿白皂擦了茶盘边，又蹭了书房那点绿灯补记两笔披肩的工钱。我哪敢动您的卷宗呢，这就去给您取公文包。",
+      "next": "V02_S10_C2_B3",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "parlor_daily"
+    },
+    {
+      "id": "V02_S10_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "你向来乖顺懂事，谅你也不敢。记两先令还非得蹭书房灯，快把包递我，马车夫还在雪里催呢。",
+      "next": "V02_S10_N024",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "police_winter"
+    },
+    {
+      "id": "V02_S10_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长多虑了，小姐只拿香皂拭了针线盒，准备给您熨领子。倒是格雷格森警长最爱抢急件，您再耽搁一刻钟，明早别叫旁人占了功劳。",
+      "next": "V02_S10_C2_C2",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "哼，那小子成天盯着我的位置，哪里轮得到你这跑腿的操心！不过倒说了句人话，包里的码头名单急着封口，没工夫跟你磨牙。",
+      "next": "V02_S10_C2_C3",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "police_winter"
+    },
+    {
+      "id": "V02_S10_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "警长请便，小姐这就替您拎包，祝您今夜办案利落。",
+      "next": "V02_S10_N024",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_N024",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉拎出黑皮公文包递了过去，雷斯垂德重新扣回警用硬檐圆顶帽，哼了一声大步迈出了门廊。",
+      "next": "V02_S10_N025",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "police_winter"
+    },
+    {
+      "id": "V02_S10_N025",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "前门重重带上，马蹄踏雪远去。墙钟敲过七点四十五，偏厅重新静下来；我们在绿灯下又仔细核对了一遍抄单明细，转眼便近八点一刻。",
+      "next": "V02_S10_N026",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V02_S10_N026",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "哟，我还当小姐要吓得掀了茶盘呢。结果嗓音都没颤一下，骗起亲爹来一套一套的，真看不出平时那么乖巧。",
+      "next": "V02_S10_N027",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "克拉拉没有再绞手帕边角的流苏，抬手扶正了蕾丝束带闺秀软帽，端起茶壶替我倒了半杯温红茶。",
+      "next": "V02_S10_N028",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "parlor_daily"
+    },
+    {
+      "id": "V02_S10_N028",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "刚才他问肥皂味时我确实慌了一秒。可他瞪着我，满脑子只有公文包和格雷格森，连句冷不冷都没问……梅格，方才我连笑都没僵，你瞧见了吗？",
+      "next": "V02_S10_N029",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "parlor_daily"
+    },
+    {
+      "id": "V02_S10_N029",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "稳得很，比苏格兰场门口站岗的巡警还稳当。蜡模我带回白教堂找哑巴锁匠锉副匙。只是小姐，这把钥匙配完，您可就没回头路了。",
+      "next": "V02_S10_N030",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_N030",
+      "type": "dialogue",
+      "speaker": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "text": "本来就没有回头路。下礼拜三他去局里开年终考评会，书房最底格的那本蓝皮调令簿，我也摸清位置了。下次你不必借送披肩，我给你留着后廊的侧门。",
+      "next": "V02_S10_N031",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "char_clara_parlor_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": "parlor_daily"
+    },
+    {
+      "id": "V02_S10_N031",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "聪明。往后茶里给他放两块方糖，脏活咱们慢慢分。",
+      "next": "V02_S10_N032",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_N032",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我与克拉拉默契取回藏妥的蜡模与抄单，收进内袋后重新戴上旧圆帽压严暗赤铜长发，黑羊皮手套仍遮紧旧疤。",
+      "next": "V02_S10_N033",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    },
+    {
+      "id": "V02_S10_N033",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "我",
+      "text": "夜雾扑上帽檐，鞋底碾过门廊外的薄冰。口袋里那块微温的肥皂蜡模贴着肋侧，明早天一亮就得送去白教堂锁匠铺。",
+      "next": "",
+      "background": "BG_lestrade_parlor_night_v1",
+      "background_path": "res://assets/backgrounds/bg_lestrade_parlor_night_v1.jpg",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": "whitechapel_cloak"
+    }
+  ]
+}

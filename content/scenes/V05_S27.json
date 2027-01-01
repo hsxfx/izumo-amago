@@ -1,0 +1,1260 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "V05_S27",
+  "volume_id": "V05",
+  "title": "无声气枪与碎窗玻璃：空屋二楼的十点合围",
+  "source_file": "V05_S27.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "V05_S27_N001",
+  "default_background": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+  "prev_scene": "V05_S26",
+  "next_scene": "V05_S28",
+  "historical_date": "1882-05-09 21:40-22:35",
+  "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+  "bgm_id": "bgm_empty_house_ambush",
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V05_S27_01",
+      "glossary_id": "GL_V05_VON_HERDER_AIRGUN",
+      "term": "冯·赫德单发无声气枪",
+      "category": "核心武器",
+      "unlock_node_id": "V05_S27_N014",
+      "short_def": "由盲眼德国机械师冯·赫德为莫兰上校定制的压缩空气单发步枪，无火光无硝烟炸响，可将旧左轮铅弹射穿远距离窗玻璃。",
+      "protagonist_note": "金贵是真金贵，可惜一次只能塞一颗旧弹头，气室泄压那一秒就是他命门。"
+    },
+    {
+      "tooltip_id": "TT_V05_S27_02",
+      "glossary_id": "GL_V05_LEAD_PELLET_PACKET",
+      "term": "铅弹油纸包",
+      "category": "关键物证",
+      "unlock_node_id": "V05_S27_N014",
+      "short_def": "莫兰随身携带的防潮油纸包，内装用于单发装填气枪的旧左轮铅弹头，是连接空屋狙击与泰晤士黑市军火的物证。",
+      "protagonist_note": "油纸褶角还蹭着军火油味，踢到气枪旁边正好够苏格兰场写满两页卷宗。"
+    },
+    {
+      "tooltip_id": "TT_V05_S27_03",
+      "glossary_id": "GL_V05_DOVER_BLACK_GOLD_LETTER",
+      "term": "多佛黑金密信",
+      "category": "危机伏笔",
+      "unlock_node_id": "V05_S27_N029",
+      "short_def": "藏于莫兰猎装大衣内袋的硬边蜡封信函，边角压有多佛西堤货运暗戳与暗红火漆，涉及伦敦与欧陆间的黑金交割指令。",
+      "protagonist_note": "这东西比一颗铅弹要命多了，谁先握住火漆暗戳，谁就握住撬动白厅的那根撬棍。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "V05_S27_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年五月九日，星期二夜九点四十分。贝克街对面的废弃空屋积了厚灰，街灯从百叶窗缝里切进几道冷光。对面二二一B起居室的灯已经点亮，窗帘上落了一尊蜡像剪影。",
+      "next": "V05_S27_N002",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我用旧铁钥拧开了后巷煤窖暗门，压紧深灰炭绿的旧羊毛圆帽遮住红发，黑羊皮长手套扣严了袖口，贴着石墙摸上了二楼木梯。",
+      "next": "V05_S27_N003",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N003",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "二楼门侧暗影里蹲着夏洛蒂。她裹紧旧灰斗篷，宽檐旧帽压到眉骨，一点黑发都没露在外面。",
+      "next": "V05_S27_N004",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N004",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「慢了四分钟。后巷的煤窖门锁上了没？」",
+      "next": "V05_S27_N005",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N005",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「虚掩着的，铁钩留了条缝。您总不能让那位上校摸到锁死的铁门，掉头跑去街角抽雪茄吧。」",
+      "next": "V05_S27_N006",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N006",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「少贫嘴。雷斯垂德九点后刚在警署接到我的急信，带了六名巡警蹲在对面拐角的马车棚后头，华生医生也在南口暗处盯哨接应。帽檐压低了，灯亮以前别出声。」",
+      "next": "V05_S27_N007",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N007",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「知道啦，福尔摩斯小姐。我这双黑羊皮手套戴了一整晚，手心早捂出了汗。倒是您，待会儿扑上去可别手抖得抓偏了。」",
+      "next": "V05_S27_N008",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N008",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「管好你自己的站位。莫兰在瑞士吃过暗亏，多半带着旧伤，待会儿摸到窗框边未必敢站直硬架枪。你盯紧他的腰后和内袋，枪管归我。」",
+      "next": "V05_S27_N009",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「明白。他要真只带了那支单发气枪，打完这一发就得重装铅弹。您先抢了枪，我替您摸清他口袋里的家底。」",
+      "next": "V05_S27_N010",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N010",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（她的嗓音比昨夜在火车上稳多了。对面窗帘上的蜡像正顺着晚风轻轻晃动，影子投在窗纸上活脱脱是个坐着翻书的人。今晚只要咬住了这条饵，就先剪掉朱迪丝一条得力的胳膊。）",
+      "next": "V05_S27_N011",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N011",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "楼下的煤窖铁门轻轻响了一声，踩上楼梯的闷步声特意避开了松动木板。我收紧了旧呢外套躲进砖柱后面，夏洛蒂也贴住了门板内侧。",
+      "next": "V05_S27_N012",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N012",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一道高壮的黑影溜进了二楼暗室。莫兰穿着深色厚呢猎装大衣，帽檐压得很低，肩上斜挎着窄长黑帆布套。他没点灯，摸黑蹲到了窗框左侧的低位。",
+      "next": "V05_S27_N013",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N013",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "「哼，窗帘倒拉得挺规矩。灯也点得正是时候。」",
+      "next": "V05_S27_N014",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N014",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "他抽出冯·赫德定制的单发无声气枪，又从大衣内袋摸出铅弹油纸包，挑开褶角捏出了一颗旧左轮弹头，单发推进膛室合上后栓。",
+      "next": "V05_S27_N015",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N015",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰左手托住了枪身，右手肘抵住左膝稳住了右肩旧伤。他推开一条窗缝，枪口探进了雾气，正对着对面二二一B窗帘上的剪影。",
+      "next": "V05_S27_N016",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N016",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "「躲了这么久，也该结账了。」",
+      "next": "V05_S27_N017",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N017",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "噗的一声低沉气爆，没有火光也没有炸响。对面二二一B的窗玻璃清脆裂开了，碎碴哗啦落地，窗帘后的蜡像偏倒下去。莫兰压低枪口，伸手刚去摸膝边的铅弹油纸包。",
+      "next": "V05_S27_N018",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N018",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「动！」",
+      "next": "V05_S27_N019",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N019",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "夏洛蒂从门侧暴起，双手卡住了莫兰的左肘和气枪枪管往上掀。我窜出了砖柱，一脚踹开了地上的铅弹油纸包，顶住他的右肩旧伤把他按倒在了积灰的木地板上。",
+      "next": "V05_S27_N020",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N020",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "「滚开！哪儿钻出来的野丫头！」",
+      "next": "V05_S27_N021",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N021",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰反手一肘扫了过来，我滑开了半步，抄起气枪尾托磕在了他的后颈窝。夏洛蒂拧死了他的左腕，整支单发气枪滑进了墙角的灰堆里。",
+      "next": "V05_S27_N022",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N022",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「看清对面那是谁了吗，上校？蜡像馆的老手艺，比你当年在阿富汗打的靶子结实多了。」",
+      "next": "V05_S27_N023",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N023",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "「……是你？真没摔死啊，福尔摩斯。连旁边这个戴黑羊皮手套的东区丫头也在，算我今晚走眼了。」",
+      "next": "V05_S27_N024",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N024",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哎哟，上校的眼力真毒，黑灯瞎火的还认得我这顶旧帽子。您这把气枪挺金贵的，可惜一次只能塞一颗旧弹头，装得慢了点呀。」",
+      "next": "V05_S27_N025",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N025",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "「闭嘴，东区的耗子。你以为把我按在了这儿，明早太阳照常升起？」",
+      "next": "V05_S27_N026",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N026",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「太阳升不升我不知道，我只知道您今晚得去警署的硬板床上睡一觉啦。」",
+      "next": "V05_S27_N027",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N027",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "话音刚落，窗外街心响起了两声尖锐的铜哨，正是给雷斯垂德定的合围信号。紧接着楼下木门被踹开了，巡警皮靴的咚咚声沿着楼梯涌了上来。",
+      "next": "V05_S27_N028",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N028",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「凯恩，摸他的大衣内袋！趁巡警还没举灯上楼，先看里面有没有汇兑单子！」",
+      "next": "V05_S27_N029",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N029",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我跪在莫兰左侧，隔着黑羊皮手套探进了猎装大衣的内袋，摸到一个压着凸起暗戳的硬边蜡封信封，旁侧还滚出半张铅弹油纸包。这暗红火漆的纹路眼熟得很，多半又跟多佛黑金脱不了干系。",
+      "next": "V05_S27_C1",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "巡警的牛眼提灯光已经晃上了楼梯拐角，我手里攥着多佛黑金密信和铅弹油纸包。这东西该往哪儿放？",
+      "next": "",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "暗藏密信进袖口：把多佛黑金密信偷偷滑进黑羊皮手套夹层里，只把铅弹油纸包留在地上交差。",
+          "next": "V05_S27_C1_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s27_c1_pocket_black_gold_letter",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "当众交给夏洛蒂：把密信和油纸包一并摊给夏洛蒂，逼雷斯垂德当场封存记进警署铁证。",
+          "next": "V05_S27_C1_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s27_c1_hand_all_to_charlotte",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "撕下火漆边角留底：扯走信封上带多佛暗戳的火漆残角，其余的密信塞回莫兰内袋混进卷宗。",
+          "next": "V05_S27_C1_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s27_c1_tear_wax_seal_leave_rest",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C1_A1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我借着宽袖的遮挡，把那封硬边黑金密信滑进了黑羊皮手套内侧，再把铅弹油纸包踢到了气枪旁边。",
+      "next": "V05_S27_C1_A2",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「摸到了，就剩这么个破铅弹油纸包。这老家伙的嘴严实得很，身上干净着呢。」",
+      "next": "V05_S27_C1_A3",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「少跟我耍花样，凯恩。你的袖口刚才鼓了一下。待会儿再跟你算这笔私账。」",
+      "next": "V05_S27_C1_A4",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「福尔摩斯小姐看岔了，那是我塞手帕的地儿。先应付楼梯上的那位警长要紧呀。」",
+      "next": "V05_S27_N030",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C1_B1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我没留私手，把多佛黑金密信和铅弹油纸包并排递进了夏洛蒂手里，暗红火漆在冷光里泛出光泽。",
+      "next": "V05_S27_C1_B2",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「全在这儿了，福尔摩斯小姐。多佛西堤的暗戳，还有他那包旧弹头。省得警署回头说我的手脚不干净。」",
+      "next": "V05_S27_C1_B3",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「难得你肯交底。信我先压着了，等雷斯垂德进来，当着他的面封袋留签。」",
+      "next": "V05_S27_C1_B4",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "「哈，交得倒痛快。可惜你们算漏了一步，那封信上的日期早改过了。」",
+      "next": "V05_S27_N030",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C1_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我趁莫兰挣扎，用力撕下了印有多佛暗戳的火漆残角塞进外套暗袋，剩下的密信推进他大衣里侧，把油纸包甩在了明处。",
+      "next": "V05_S27_C1_C2",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「油纸包在这儿呢。里头的信封我就没敢乱翻，留着苏格兰场自己拆封记档吧。」",
+      "next": "V05_S27_C1_C3",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「你扯火漆那一下手脚倒是利落。留块残角给自己备了退路，挺像你的作风。」",
+      "next": "V05_S27_C1_C4",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「彼此彼此嘛，这年头谁衣兜里没留块压箱底的凭证呢。」",
+      "next": "V05_S27_N030",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N030",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "二楼房门被大力撞开了。雷斯垂德警长拎着黄铜牛眼提灯冲进了门，身后跟着三名举着铁手铐的巡警。",
+      "next": "V05_S27_N031",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N031",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "「都别动！苏格兰场办案！——哎呀，福尔摩斯小姐，真叫您算准了，人赃并获！快，把手铐给他扣死了！」",
+      "next": "V05_S27_N032",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N032",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「警长来得倒是踩点。地上的冯·赫德气枪和铅弹油纸包用布包好，别碰歪了扳机上的油印。他对着二二一B打穿了窗玻璃，足够押进纽盖特。」",
+      "next": "V05_S27_N033",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N033",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "「那是自然，那是自然！局里这回总算能向内政部交份漂亮的卷宗，看格雷格森那小子还敢不敢抢风头！」",
+      "next": "V05_S27_N034",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N034",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「警长您可先把话记稳了，这人抓着归您领功，不过刚才二楼动静大，街对面指不定有人正盯着窗户数人头呢。」",
+      "next": "V05_S27_N035",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N035",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "「凯恩？你这丫头怎么也在屋里……行了行了，帽子压严实些，别往灯底下凑。看在福尔摩斯小姐的面子上，今晚我不追究你撬煤窖门的事了。」",
+      "next": "V05_S27_N036",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N036",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "巡警锁紧了手铐。莫兰半撑起身，沾着灰的脸正对着提灯白光，冲着夏洛蒂和我冷嗤了一声。",
+      "next": "V05_S27_N037",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N037",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "「笑够了吧。你们抓了个打枪的，真以为这就完了？帕廷顿的那几张缺页早就吹进了白厅案头，朱迪丝教授在多佛海峡那边等着的就是今晚这一声哨！」",
+      "next": "V05_S27_N038",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N038",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "「什、什么白厅？什么教授？少在这儿胡说八道混淆视听！堵上他的嘴——不，先记下来，不对，别乱记！」",
+      "next": "V05_S27_N039",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N039",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（莫兰故意当着雷斯垂德的面甩出了白厅和朱迪丝。雷斯垂德一听这两个词，脸都白了。我得抢在他乱写笔录以前接住这句话。）",
+      "next": "V05_S27_C2",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "莫兰被手铐锁着却故意捅出了朱迪丝和白厅的风声，雷斯垂德已经慌了神。我该怎么接下这一句？",
+      "next": "",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "抢话定成胡话：笑着嘲讽莫兰赌输红眼了，把白厅与缺页说成是疯话，替今晚这场合围撇清敏感词。",
+          "next": "V05_S27_C2_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s27_c2_dismiss_whitehall_as_bluff",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "顺势撬问朱迪丝：不顾雷斯垂德的脸色，逼问莫兰多佛接应船号与教授今夜落脚的暗点。",
+          "next": "V05_S27_C2_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s27_c2_press_moran_for_judith_link",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "暗敲雷斯垂德封口：凑近他低声提砖拱巷旧案，提醒他笔录上多写两个字明早就得脱警服。",
+          "next": "V05_S27_C2_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s27_c2_warn_lestrade_keep_quiet",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「哎哟，上校在巴格特俱乐部输了那么多镑，连脑子都输糊涂啦。警长您听听，扛着气枪打碎了人家的玻璃，还顺嘴往白厅老爷们身上赖，这不是疯话是什么。」",
+      "next": "V05_S27_C2_A2",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "「对、对！疯话！行凶未遂还想攀咬白厅要员，简直胡闹！笔录上就写他蓄意行刺福尔摩斯小姐！」",
+      "next": "V05_S27_C2_A3",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "「随你们怎么写。明早十点以前，你们自然会知道我说的是不是疯话。」",
+      "next": "V05_S27_C2_A4",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C2_A4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「少装神弄鬼了。带下去吧，警长，别让他再在这儿吹冷风。」",
+      "next": "V05_S27_N040",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「行啊，既然上校的嘴这么松，不如顺便交代清楚：朱迪丝教授今晚在多佛哪个泊位接货？船号是多少？」",
+      "next": "V05_S27_C2_B2",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "「想知道？去问第欧根尼俱乐部里的那位胖爷吧。我只管开枪，账本归教授和白厅去算。」",
+      "next": "V05_S27_C2_B3",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "「凯恩！你别乱问了，这案子再往高处捅，苏格兰场谁也兜不住！」",
+      "next": "V05_S27_C2_B4",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C2_B4",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「够了，他的嘴里撬不出船号。押走吧，警长，其余的我自然会去查。」",
+      "next": "V05_S27_N040",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C2_C1",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我往雷斯垂德身侧靠了半步，隔着黑羊皮手套碰了碰提灯铜柄，压低了嗓子。",
+      "next": "V05_S27_C2_C2",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「警长，您这笔录可千万握稳喽。白厅和朱迪丝的事一旦落了纸，上头顺藤摸到十一月三日砖拱巷旧案和那枚血污警徽残档，您的警徽怕是比我的旧圆帽还保不住呀。」",
+      "next": "V05_S27_C2_C3",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "text": "「你……闭嘴！我知道分寸！今晚这案子只记凶徒莫兰夜袭贝克街，别的字眼半个不许传出警署大门！」",
+      "next": "V05_S27_C2_C4",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_lestrade_inspector_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_C2_C4",
+      "type": "dialogue",
+      "speaker": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "text": "「啧，小丫头拿警长当风箱扇呢。行，你们慢慢玩，我看谁先烧到了手。」",
+      "next": "V05_S27_N040",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_moran_alley_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N040",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "巡警推搡着莫兰下了木梯，雷斯垂德抱着布包好的气枪和油纸包紧随其后。皮靴声很快散进了贝克街的雾色里。",
+      "next": "V05_S27_N041",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N041",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「窗口风大。别在这儿站着了，对面街角刚停下了一辆没有徽记的黑马车。」",
+      "next": "V05_S27_N042",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N042",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「我瞅见啦，双马双灯，多半又是您那位好兄长派来探底的。怎么着，今晚这一网只捞上来一条莫兰，您还不打算歇口气？」",
+      "next": "V05_S27_N043",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N043",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「歇不了。离五月十日天亮只剩几个钟头了，莫兰说白厅已经见过了帕廷顿缺页，不是吓唬人。这笔账，天亮前得见分晓。」",
+      "next": "V05_S27_N044",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N044",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「行呀，夏洛蒂。那咱们也别在这破屋里吹风了，我顺着后巷煤窖先走一步，省得您兄长的马夫瞧见了我的红头发。」",
+      "next": "V05_S27_N045",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N045",
+      "type": "dialogue",
+      "speaker": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "text": "「帽檐压紧了，别在主街上乱晃。明早六点，我在暗室里等你带来最后的消息。」",
+      "next": "V05_S27_N046",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "char_charlotte_hatted_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N046",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「放心啦，我跑得可比您的兄长派来的马车快多了。」",
+      "next": "V05_S27_N047",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N047",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "她颔首拢紧了旧灰斗篷，把宽檐旧帽压低到眉骨。我也扶正了深灰炭绿的旧羊毛圆帽，把手套右手插进口袋，顺着来路摸下了煤窖石阶。",
+      "next": "V05_S27_N048",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "V05_S27_N048",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "十点三十五分，贝克街的煤气灯晕开了冷黄的光圈。对面二二一B破窗后的蜡像斜歪在窗帘影里，等着天亮前最后的风暴。",
+      "next": "",
+      "background": "BG_EMPTY_HOUSE_SNIPER_ROOM_V1",
+      "background_path": "res://assets/backgrounds/bg_empty_house_sniper_room_v1.jpg",
+      "location": "伦敦·贝克街对面废弃空屋二楼暗室与后巷煤窖（潜伏暗室）",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}

@@ -1,0 +1,1036 @@
+{
+  "format": "fog-holmes-normalized-1",
+  "work_id": "fog_scarlet_v22",
+  "schema_version_source": "4.4",
+  "scene_id": "R4_S02",
+  "volume_id": "R4",
+  "title": "渡口当铺的旧铜匣与萨里郡邮戳：南岸黑金的暗箱交割",
+  "source_file": "R4_S02.json",
+  "source_folder_id": "1jk479e6iqeGYhyn9tqDqsv9C_np3EUft",
+  "entry": "R4_S02_N001",
+  "default_background": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+  "prev_scene": "R4_S01",
+  "next_scene": "R4_S03",
+  "historical_date": "1882-05-10 08:20-09:20",
+  "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+  "bgm_id": "bgm_southbank_fog_tension",
+  "tooltips": [
+    {
+      "tooltip_id": "TT_R4_S02_01",
+      "glossary_id": "GL_R4_OLD_FERRY_PAWNSHOP",
+      "term": "南岸旧渡口当铺",
+      "category": "核心场所",
+      "unlock_node_id": "R4_S02_N001",
+      "short_def": "泰晤士南岸老渡口旁挂着三只褪色铜球的暗桩当铺，后院无窗矮砖屋藏有可直通退潮河岸木梯的旧水门。",
+      "protagonist_note": "掌柜眼神活络得很，收钱不问来路，这种破地方才是南岸真正转手的黑箱口子。"
+    },
+    {
+      "tooltip_id": "TT_R4_S02_02",
+      "glossary_id": "GL_R4_SURREY_BRASS_BOX",
+      "term": "萨里郡邮戳旧铜匣",
+      "category": "关键证物",
+      "unlock_node_id": "R4_S02_N014",
+      "short_def": "伊芙琳·万斯寄存在当铺的巴掌大铜匣，匣角残留褪色紫墨萨里郡邮戳，内含半张多佛至加莱船票底联与三家暗兑商暗号细麻纸。",
+      "protagonist_note": "里头装着真金白银的兑付门路，外头沾着艾琳最怕叫人翻出来的乡下旧印。"
+    },
+    {
+      "tooltip_id": "TT_R4_S02_03",
+      "glossary_id": "GL_R4_THREE_MONEY_CHANGERS",
+      "term": "伦敦三家暗兑商",
+      "category": "暗线线索",
+      "unlock_node_id": "R4_S02_N018",
+      "short_def": "东印度码头钟表铺、金融城旧书铺与索霍意大利琴弦铺，表面经营体面行当，实为南岸黑金与欧陆汇兑的暗桩交割点。",
+      "protagonist_note": "挨个踩一遍准能摸到教授尾款底子，只是得防着白厅便衣先一步堵门。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "R4_S02_N001",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "一八八二年五月十日，星期三上午八点二十分。南岸旧渡口刚退过早潮，湿冷的卵石巷里飘着咸鱼卤与煤焦油混杂的气味。",
+      "next": "R4_S02_N002",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N002",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "我压低黑丝绒面纱女帽，把暗赤铜色的长发严严实实藏进帽檐阴影里，又抻平黑羊皮长手套遮住右腕旧疤。绕过两家关着半扇板门的船具铺，我停在门楣上那三颗褪色铜球招牌底下，推开了旧渡口当铺咯吱作响的小门。",
+      "next": "R4_S02_N003",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N003",
+      "type": "dialogue",
+      "speaker": "char_npc_pawnbroker",
+      "speaker_name": "当铺掌柜",
+      "text": "「早啊，小姐。要典当，还是赎东西？」",
+      "next": "R4_S02_N004",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N004",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「不典也不赎，来取五月二日西堤灯房寄存的铅锭单子。老板，方便去里屋吗？」",
+      "next": "R4_S02_N005",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N005",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "店主搭在柜台上的枯瘦手指停住了。他朝门外雾蒙蒙的街角瞄了一眼，没多问半句，转身撩开油腻的厚呢子帘，示意我绕过狭窄过道，进到后院那间没有窗洞的矮砖暗屋。",
+      "next": "R4_S02_N006",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N006",
+      "type": "dialogue",
+      "speaker": "char_npc_pawnbroker",
+      "speaker_name": "当铺掌柜",
+      "text": "「东西搁在墙角铁柜第二格。另一位太太一刻钟前交代过，等穿黑羊皮手套的姑娘到了，一并交割。外头有人晃悠，二位手脚利索些。」",
+      "next": "R4_S02_N007",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N007",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "掌柜刚退出去掩上门，后院通向杂物棚的小木门便响了两长一短。艾琳戴着那顶深酒红面纱女帽闪进屋来，反手插严门栓，抬手将酒红纱网往上掀开了一截。",
+      "next": "R4_S02_N008",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N008",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「比我预计的晚了五分钟，梅格。」",
+      "next": "R4_S02_N009",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N009",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「后巷绕了俩弯，怕招巡警。您倒准时。」",
+      "next": "R4_S02_N010",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N010",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「先别顾着客套。我刚过马路时瞧见街对面茶亭边站着两个生面孔，灰呢大衣领口挺得像浆过一样，皮靴擦得油亮。南岸码头的苦力可不穿那种鞋。」",
+      "next": "R4_S02_N011",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N011",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「白厅的便衣？嗅觉挺快呀。早上六点多刚封完旧印务仓，八点半就摸到老渡口来了。」",
+      "next": "R4_S02_N012",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N012",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「我绕过茶亭檐角时亲耳听见他们在向报童打听昨晚有没有外地女人寄存旧箱子。趁他们没摸准门牌，先把万斯留的暗箱开了吧。」",
+      "next": "R4_S02_N013",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N013",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳从贴身暗袋里摸出那半张焦边的多佛黑金提单副联残角，我接过来与店主留在桌角的铜牌号一对照，从墙角铁柜里抱出一只巴掌大小的旧铜匣。匣面落了灰，铜扣上还蹭着一点潮湿的煤油残蜡。",
+      "next": "R4_S02_N014",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N014",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「瞧这匣盖角落。紫墨印子虽糊了一半，还是认得出萨里郡的邮戳。万斯手脚真够脏的，临走前还往这儿塞了这么件烫手货。」",
+      "next": "R4_S02_N015",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N015",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「少念叨那枚邮戳。把匣子打开。」",
+      "next": "R4_S02_N016",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N016",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳的笑意敛了大半。我隔着黑羊皮手套拨开铜扣，掀开匣盖。里头铺着一层发黄的油纸，搁着半张多佛至加莱的客轮船票底联，还有一张叠得方方正正的细麻纸。",
+      "next": "R4_S02_N017",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N017",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「船票只撕了半截，开船日期写的是明晚夜潮。至于这细麻纸上头，写着一排排极细的钢笔花体字，工整得很。」",
+      "next": "R4_S02_N018",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N018",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「拿近些我看看。东印度码头钟表铺、金融城旧书铺，还有索霍那间意大利琴弦铺。万斯把三家伦敦暗兑商的暗号全抄在这儿了。」",
+      "next": "R4_S02_N019",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N019",
+      "type": "monologue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "（金融城旧书铺和琴弦铺子，全是体面人进出的地方。白教堂药房地窖里那位可沾不得这些风声，绝不能漏给艾琳半个字。）",
+      "next": "R4_S02_N020",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N020",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「有了这三家暗兑商，咱们不用等万斯在欧陆露面，在伦敦就能先把那截尾款摸清。不过艾德勒小姐，您早先在后台还留着一手呢，今儿这原纸打算怎么分？」",
+      "next": "R4_S02_N021",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N021",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「别急着替我数旧账。萨里郡那条邮路已经叫这只铜匣子蹭上了灰，谁先攥着暗兑商原件，谁就得替另一位担着最烫手的那份干系。」",
+      "next": "R4_S02_N022",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N022",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「那可说好，我只怕您转头带着原件上了加莱的客轮，把我一个人晾在南岸吹冷风。」",
+      "next": "R4_S02_N023",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N023",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「船票只剩半截，我一个人可过不了海。少贫嘴，快拿主意吧，油灯都快烧到底了。」",
+      "next": "R4_S02_C1",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C1",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "细麻纸上的三家暗兑商暗号摊在昏黄油灯下，街对面还蹲着白厅便衣。这张原件该由谁执掌，谁拿抄件？",
+      "next": "",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "由我收好原件，当场另抄一份暗码给艾琳，互相留个对账的把柄。",
+          "next": "R4_S02_C1_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r4_s02_c1_mc_holds_original",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "让艾琳执掌原件，我抄走三家暗号并收下那半张多佛船票底联。",
+          "next": "R4_S02_C1_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r4_s02_c1_irene_holds_original",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "把细麻纸沿着折痕裁成两半，各收半截，凑在一起才能去兑钱。",
+          "next": "R4_S02_C1_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r4_s02_c1_split_linen_half",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C1_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「原件放我这儿。我穿得像个跑腿小丫头，真叫巡警搜了身，也只会当这是张药材单子。我这就拿铅笔给您抄一份工整的，一笔一划都不落。」",
+      "next": "R4_S02_C1_A2",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C1_A2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「你主意打得响。真要出了岔子，白厅先找的确实是我这副歌剧院熟面孔。行，你抄吧，把东印度码头那串钟表刻度记清楚。」",
+      "next": "R4_S02_C1_A3",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C1_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「抄好了，您过目。这下咱们俩手里都有份底账，谁先动心思单干，另一位立刻就晓得。」",
+      "next": "R4_S02_C1_A4",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C1_A4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「字歪了点，倒没抄错数字。拿好原件，别弄湿了。」",
+      "next": "R4_S02_N024",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C1_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「原件给您吧，艾德勒小姐。金融城和索霍那两家掌柜只认体面客，我去容易叫人起疑。我抄一份暗码留着核账，再把这半张船票底联收走，算是彼此放心。」",
+      "next": "R4_S02_C1_B2",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C1_B2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「倒挺大方。拿着半张船票，你是笃定我不会丢下你独走？」",
+      "next": "R4_S02_C1_B3",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C1_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「那可不。没有我手里这半截验票码，您连多佛码头那条跳板都踩不上去呢。合作嘛，总得有点实打实的牵扯。」",
+      "next": "R4_S02_C1_B4",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C1_B4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「小滑头。原件归我，船票归你，明晚退潮前谁也别先改主意。」",
+      "next": "R4_S02_N024",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C1_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「抄一遍总归多一张留痕的纸，不如干脆点，沿折痕裁成两半。前半截记着铺名，后半截记着兑付口令，咱们一人收一半，省得夜里睡不踏实。」",
+      "next": "R4_S02_C1_C2",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C1_C2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「够干脆。真这么拆了，哪天要是有一个折在半道，另一半也就成了废纸。」",
+      "next": "R4_S02_C1_C3",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C1_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「所以我才更得保着您平平安安的呀。您要是进了苏格兰场，我找谁拼这半张纸去？」",
+      "next": "R4_S02_C1_C4",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C1_C4",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「借你的小刀用用。好了，口令归你，铺名归我，谁也别想丢下对方。」",
+      "next": "R4_S02_N024",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N024",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "纸张各自收进贴身暗袋，油灯火苗晃了两下，把两道影子拉长投在潮湿的砖墙上。艾琳抬手理了理酒红披肩，目光落在我那双一直没摘下的黑羊皮长手套上。",
+      "next": "R4_S02_N025",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N025",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「梅格，三家暗兑商的名单都摊开了。你老实告诉我，昨夜万斯逃离印务仓时，真没给你留过第二条暗号？」",
+      "next": "R4_S02_N026",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N026",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「真没。我手头上就您在歌剧院给的那几串西堤灯房数字。倒是您，刚才瞧见铜匣上的萨里郡邮戳，怎么连手都没抖一下？」",
+      "next": "R4_S02_N027",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N027",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「抖也没用，邮戳都盖上了。我已经托老实人发急信雇车去接，今晚就能把乡下亲人挪去肯特郡的修道院外庄，白厅就算掘地三尺，也只找得见空屋子。」",
+      "next": "R4_S02_N028",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N028",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「嘿，难怪您今儿这么痛快。连后院的退路都提前挪空了。」",
+      "next": "R4_S02_N029",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N029",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「不把后顾之忧挪开，怎么跟你这只小红狐狸一块儿把这局搅翻？对了，铜匣底格还塞着张旧当票，待会儿一并烧进煤炉，别留给店主当把柄。」",
+      "next": "R4_S02_N030",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N030",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "话音未落，前堂门帘外头传来当铺掌柜急促的两下咳嗽声，紧接着是鞋底擦过门槛的动静。",
+      "next": "R4_S02_N031",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N031",
+      "type": "dialogue",
+      "speaker": "char_npc_pawnbroker",
+      "speaker_name": "当铺掌柜",
+      "text": "「二位留神，街对面茶亭那俩穿灰呢大衣的过马路了，正往铺子这边晃荡！」",
+      "next": "R4_S02_N032",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N032",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「来得真巧。歌剧团那辆载演出服的黑厢马车还停在东头巷口，车夫听我口哨。后院靠河也有道旧水门，能顺退潮木梯下到驳船上。梅格，拿主意吧。」",
+      "next": "R4_S02_N033",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N033",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「别慌，空匣塞回炭桶，咱们这就挑条稳当道。」",
+      "next": "R4_S02_C2",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C2",
+      "type": "choice",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "白厅便衣正穿过马路朝当铺门口走来，前堂已经听得见街面上的脚步声。这一刻该如何脱身？",
+      "next": "",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [],
+      "choices": [
+        {
+          "text": "一起借当铺河岸暗门走水路，顺退潮木梯下到驳船绕开街面。",
+          "next": "R4_S02_C2_A1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r4_s02_c2_water_gate_escape",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "由艾琳乘剧团马车出前门声东击西，我走后巷混进早班鱼市。",
+          "next": "R4_S02_C2_B1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r4_s02_c2_irene_carriage_decoy",
+              "value": true
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "text": "给掌柜塞两枚先令放出「旧匣早已寄往东区」的假话，趁便衣转身分头走。",
+          "next": "R4_S02_C2_C1",
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r4_s02_c2_pawnbroker_false_trail",
+              "value": true
+            }
+          ],
+          "conditions": []
+        }
+      ],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C2_A1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「前门马车太招摇，万一他们记下车轮辙印，下午就得去歌剧院堵门。走河岸暗门吧，潮水刚退，水底下雾浓，咱俩搭条运煤驳船顺流飘到旧桥墩那边。」",
+      "next": "R4_S02_C2_A2",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C2_A2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「正合我意。就是脏了我这双小羊皮靴子。把你的黑面纱放下来吧，外头风硬。」",
+      "next": "R4_S02_C2_A3",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C2_A3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「靴子脏了回头拿黑金换十双新的。掌柜的，劳驾落了暗门栓，有人问起就说咱们早打前门跑了。」",
+      "next": "R4_S02_N034",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C2_B1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「两个人挤一条暗道目标太大，反倒容易一起被堵住。艾德勒小姐您体面，叫剧团马车停到门口大摇大摆上车，把那俩便衣的眼珠子全勾走。我钻后巷混进鱼市人群，午后再碰头。」",
+      "next": "R4_S02_C2_B2",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C2_B2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「让我给你当活靶子？行啊，我本来也爱看白厅书记官追在马车后头吃灰的模样。记得把暗码藏妥帖了，可别叫鱼市小偷摸去。」",
+      "next": "R4_S02_C2_B3",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C2_B3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「您放心，东区长大的姑娘哪会被鱼市毛贼掏了兜。下午两点老地方见，我请您喝热茶。」",
+      "next": "R4_S02_N034",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C2_C1",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「跑不如糊弄。我兜里有两枚先令，塞给掌柜，让他照实说昨夜确有个穿斗篷的女人来过，不过早把旧匣子连夜转寄去了东区码头仓库。等便衣转身去北岸报信，咱们再各走各路。」",
+      "next": "R4_S02_C2_C2",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C2_C2",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「拿两枚先令支走白厅的猎犬，这买卖划算。不过得提醒店主一句，别把萨里郡邮戳的事漏了嘴。」",
+      "next": "R4_S02_C2_C3",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_C2_C3",
+      "type": "dialogue",
+      "speaker": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "text": "「掌柜是南岸老滑头，嘴严着呢。先令收好，撤。」",
+      "next": "R4_S02_N034",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "style_anchor_mc_hatted_v5_approved_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N034",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "艾琳将深酒红面纱重新拉严，遮住眉眼与笑意，冲我略微颔首。我也压低黑丝绒面纱女帽，隔着黑羊皮手套按紧贴身暗袋里那张折好的暗码纸，确认旧铜匣已经塞进墙角冷炭桶底。",
+      "next": "R4_S02_N035",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N035",
+      "type": "dialogue",
+      "speaker": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "text": "「前门铜铃响了。下午两点，金融城旧书铺对面茶棚见。」",
+      "next": "R4_S02_N036",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [
+        "char_irene_opera_v1_sprite"
+      ],
+      "choices": [],
+      "source_form": ""
+    },
+    {
+      "id": "R4_S02_N036",
+      "type": "narration",
+      "speaker": "",
+      "speaker_name": "",
+      "text": "后院木门在我身后悄然合拢，泰晤士河冷湿的雾气一下子涌进巷子。九点二十分，街角隐约传来皮靴踩过石板的脆响，我压低帽檐，快步拐向通往金融城的湿冷小道。",
+      "next": "",
+      "background": "BG_OLD_FERRY_PAWNSHOP_BACKROOM_V1",
+      "background_path": "res://assets/backgrounds/ART_098_bg_thames_south_bank_jetty_gaslamp_v1.jpg",
+      "location": "伦敦·泰晤士南岸旧渡口当铺后院暗屋",
+      "sprites": [],
+      "choices": [],
+      "source_form": ""
+    }
+  ]
+}
