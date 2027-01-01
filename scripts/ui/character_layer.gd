@@ -1,16 +1,16 @@
 class_name CharacterLayer
 extends Control
-## Draws delivered sprite canvases complete. The Izumo sheets are already busts:
-## show the whole PNG, keep aspect, sit the canvas above the dialogue box.
-## No oval, no extra crop, no tuck behind the box. Fringe gets an outer stroke.
+## Draws each delivered canvas complete. Cropped sheets sit on the dialogue box
+## so the existing cut reads as a bust. Full figures scale up and stand on the stage.
 
 const STROKE_SHADER := preload("res://shaders/sprite_stroke.gdshader")
 
 var _sprite: TextureRect
-var _caption: Label
 var _path := ""
 var _box_top := 0.0
 var _safe := Rect2()
+var _full_body := false
+var _foot_gap := 0.0
 
 
 func _init() -> void:
@@ -18,14 +18,10 @@ func _init() -> void:
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_sprite = TextureRect.new()
 	_sprite.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-	_sprite.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	_sprite.stretch_mode = TextureRect.STRETCH_SCALE
 	_sprite.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_sprite.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
 	add_child(_sprite)
-	_caption = AdvTheme.label("", 14, AdvTheme.GOLD_SOFT)
-	_caption.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	_caption.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	add_child(_caption)
 	resized.connect(_layout)
 
 
@@ -35,8 +31,7 @@ func set_safe_and_box(safe: Rect2, box_top: float) -> void:
 	_layout()
 
 
-func show_sprite(path: String, caption: String = "") -> void:
-	_caption.text = caption
+func show_sprite(path: String, _caption: String = "") -> void:
 	if path == _path and _sprite.texture != null:
 		_layout()
 		return
@@ -44,6 +39,7 @@ func show_sprite(path: String, caption: String = "") -> void:
 	if path == "":
 		_sprite.texture = null
 		_sprite.material = null
+		_full_body = false
 		_layout()
 		return
 	var img := SpritePrep.load_rgba(path)
@@ -51,10 +47,10 @@ func show_sprite(path: String, caption: String = "") -> void:
 		_sprite.texture = null
 		_layout()
 		return
+	_measure_feet(img)
 	_sprite.texture = ImageTexture.create_from_image(img)
 	var mat := ShaderMaterial.new()
 	mat.shader = STROKE_SHADER
-	# Outer stroke contains leftover fringe. The figure itself is never cut.
 	mat.set_shader_parameter("stroke_enabled", true)
 	mat.set_shader_parameter("stroke_width", 1.8)
 	_sprite.material = mat
@@ -71,31 +67,55 @@ func sprite_rect() -> Rect2:
 	return Rect2(_sprite.position, _sprite.size)
 
 
+func is_full_body() -> bool:
+	return _full_body
+
+
+func _measure_feet(img: Image) -> void:
+	var w := img.get_width()
+	var h := img.get_height()
+	var bottom_hits := 0
+	for x in w:
+		if img.get_pixel(x, h - 1).a > 0.08:
+			bottom_hits += 1
+	_full_body = bottom_hits < 8
+	_foot_gap = 0.0
+	if not _full_body:
+		return
+	for y in range(h - 1, -1, -1):
+		for x in w:
+			if img.get_pixel(x, y).a > 0.08:
+				_foot_gap = float(h - 1 - y)
+				return
+
+
 func _layout() -> void:
 	if size.x <= 1.0 or size.y <= 1.0:
 		return
 	var safe := _safe if _safe.size.x > 1.0 else Rect2(Vector2.ZERO, size)
-	var top := safe.position.y + 8.0
-	var bottom := _box_top - 10.0
-	if bottom <= top + 40.0:
-		bottom = size.y * 0.62
-	var avail := Rect2(safe.position.x + 12.0, top, safe.size.x - 24.0, bottom - top)
+	var top := safe.position.y + 2.0
+	var seat := _box_top
+	if seat <= top + 40.0:
+		seat = size.y * 0.72
 	if _sprite.texture == null:
 		_sprite.visible = false
-		_caption.visible = false
 		return
 	_sprite.visible = true
 	var tex_size := _sprite.texture.get_size()
 	if tex_size.x <= 0.0 or tex_size.y <= 0.0:
 		return
-	var scale := minf(avail.size.x / tex_size.x, avail.size.y / tex_size.y)
-	# Keep a readable bust on portrait phones without clipping the canvas.
-	scale = minf(scale, 1.35)
+	var avail_w := maxf(40.0, safe.size.x - 8.0)
+	var avail_h := maxf(40.0, seat - top)
+	# Fit the entire canvas. Never crop, and never leave a bust floating above a gap.
+	var scale := minf(avail_w / tex_size.x, avail_h / tex_size.y)
 	var drawn := tex_size * scale
-	var x := avail.position.x + (avail.size.x - drawn.x) * 0.5
-	var y := avail.position.y + avail.size.y - drawn.y
+	var x := safe.position.x + (safe.size.x - drawn.x) * 0.5
+	var y := seat - drawn.y
+	if _full_body:
+		# Drop the transparent foot padding onto the box so the sandals stand on the stage.
+		# The whole canvas stays visible; only the empty margin crosses the frame.
+		y += _foot_gap * scale + 1.0
+	if y < top:
+		y = top
 	_sprite.position = Vector2(x, y)
 	_sprite.size = drawn
-	_caption.visible = _caption.text != ""
-	_caption.position = Vector2(avail.position.x, maxf(avail.position.y, y - 22.0))
-	_caption.size = Vector2(avail.size.x, 20.0)

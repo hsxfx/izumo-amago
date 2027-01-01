@@ -1,7 +1,6 @@
 class_name DialogueBox
 extends Control
-## ADV dialogue chrome: name plate, stage line, body, choices, control row.
-## Drawn as layered lacquer panels, not a flat purple CRPG box.
+## Finished ADV text window: lacquer frame, speaker plate, body, quiet controls.
 
 signal advance_requested
 signal choice_requested(index: int)
@@ -14,11 +13,9 @@ signal title_requested
 var speaker_label: Label
 var stage_label: Label
 var body_label: Label
-var hint_label: Label
 var choice_box: VBoxContainer
 var controls: HBoxContainer
 var name_plate: PanelContainer
-var frame: PanelContainer
 var auto_btn: Button
 var _full_text := ""
 var _visible_chars := 0
@@ -26,28 +23,34 @@ var _reveal_accum := 0.0
 var _revealing := false
 var _auto := false
 var _has_choices := false
+var _portrait := false
 const CPS := 42.0
 
 
+const FOOTER := 48.0
+
 func _init() -> void:
 	mouse_filter = Control.MOUSE_FILTER_STOP
-	frame = PanelContainer.new()
-	frame.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	frame.add_theme_stylebox_override("panel", AdvTheme.panel_style())
-	add_child(frame)
 	var col := VBoxContainer.new()
+	col.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	col.offset_left = 30
+	col.offset_right = -30
+	col.offset_top = 20
+	col.offset_bottom = -FOOTER
 	col.add_theme_constant_override("separation", 8)
-	frame.add_child(col)
+	add_child(col)
 
 	name_plate = PanelContainer.new()
 	var name_style := StyleBoxFlat.new()
-	name_style.bg_color = Color(0.12, 0.10, 0.09, 0.96)
-	name_style.border_color = AdvTheme.VERMILLION
+	name_style.bg_color = Color(0.20, 0.12, 0.10, 0.92)
+	name_style.border_color = Color(0.77, 0.32, 0.22, 0.95)
 	name_style.border_width_left = 3
+	name_style.border_width_top = 1
+	name_style.border_width_right = 1
 	name_style.border_width_bottom = 1
 	name_style.content_margin_left = 12
 	name_style.content_margin_right = 14
-	name_style.content_margin_top = 4
+	name_style.content_margin_top = 3
 	name_style.content_margin_bottom = 4
 	name_plate.add_theme_stylebox_override("panel", name_style)
 	name_plate.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
@@ -55,41 +58,57 @@ func _init() -> void:
 	name_plate.add_child(speaker_label)
 	col.add_child(name_plate)
 
-	stage_label = AdvTheme.label("", 16, AdvTheme.MUTED, true)
+	stage_label = AdvTheme.label("", 15, AdvTheme.MUTED, true)
 	stage_label.autowrap_mode = TextServer.AUTOWRAP_OFF
+	stage_label.visible = false
 	col.add_child(stage_label)
 
 	body_label = AdvTheme.label("", 24, AdvTheme.PAPER, true)
 	body_label.autowrap_mode = TextServer.AUTOWRAP_OFF
 	body_label.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	body_label.add_theme_constant_override("line_spacing", 7)
 	col.add_child(body_label)
 
 	choice_box = VBoxContainer.new()
 	choice_box.add_theme_constant_override("separation", 8)
 	col.add_child(choice_box)
 
-	var rule := ColorRect.new()
-	rule.custom_minimum_size = Vector2(0, 1)
-	rule.color = Color(0.77, 0.63, 0.36, 0.35)
-	col.add_child(rule)
-
+	# Pin the control row so a tall paragraph cannot clip it out of the frame.
 	controls = HBoxContainer.new()
+	controls.set_anchors_preset(Control.PRESET_BOTTOM_WIDE)
+	controls.offset_left = 22
+	controls.offset_right = -18
+	controls.offset_top = -42
+	controls.offset_bottom = -8
 	controls.add_theme_constant_override("separation", 4)
 	controls.alignment = BoxContainer.ALIGNMENT_END
-	col.add_child(controls)
-	auto_btn = AdvTheme.button("自动", _toggle_auto, true)
+	controls.mouse_filter = Control.MOUSE_FILTER_STOP
+	add_child(controls)
+	auto_btn = _quiet_button("自动", _toggle_auto)
 	controls.add_child(auto_btn)
-	controls.add_child(AdvTheme.button("跳过", func(): skip_requested.emit(), true))
-	controls.add_child(AdvTheme.button("隐藏", func(): hide_requested.emit(), true))
-	controls.add_child(AdvTheme.button("回看", func(): history_requested.emit(), true))
-	controls.add_child(AdvTheme.button("标题", func(): title_requested.emit(), true))
-
-	hint_label = AdvTheme.label("点击继续", 14, AdvTheme.GOLD)
-	hint_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
-	col.add_child(hint_label)
+	controls.add_child(_quiet_button("跳过", func(): skip_requested.emit()))
+	controls.add_child(_quiet_button("隐藏", func(): hide_requested.emit()))
+	controls.add_child(_quiet_button("回看", func(): history_requested.emit()))
+	controls.add_child(_quiet_button("标题", func(): title_requested.emit()))
 
 	gui_input.connect(_on_gui_input)
 	resized.connect(_reflow_text)
+
+
+func _draw() -> void:
+	var r := Rect2(Vector2.ZERO, size)
+	draw_rect(Rect2(r.position + Vector2(0, 5), r.size), Color(0, 0, 0, 0.34), true)
+	draw_rect(r, Color(0.09, 0.08, 0.09, 0.96), true)
+	draw_rect(Rect2(8, 14, size.x - 16, size.y - FOOTER - 18), Color(0.12, 0.11, 0.12, 0.55), true)
+	draw_rect(Rect2(0, size.y - FOOTER, size.x, FOOTER), Color(0.06, 0.05, 0.06, 0.55), true)
+	draw_rect(r.grow(-1.0), Color(0.78, 0.64, 0.38, 0.95), false, 2.0)
+	draw_rect(r.grow(-6.0), Color(0.46, 0.36, 0.22, 0.7), false, 1.0)
+	draw_line(Vector2(16, 11), Vector2(size.x - 16, 11), Color(0.78, 0.28, 0.18, 0.92), 2.0)
+	draw_line(Vector2(18, size.y - FOOTER), Vector2(size.x - 18, size.y - FOOTER), Color(0.78, 0.64, 0.38, 0.42), 1.0)
+	var tick := Color(0.86, 0.72, 0.42, 0.9)
+	for p in [Vector2(10, 10), Vector2(size.x - 10, 10), Vector2(10, size.y - 10), Vector2(size.x - 10, size.y - 10)]:
+		draw_line(p + Vector2(-5, 0), p + Vector2(5, 0), tick, 1.5)
+		draw_line(p + Vector2(0, -5), p + Vector2(0, 5), tick, 1.5)
 
 
 func present(view: Dictionary) -> void:
@@ -107,8 +126,8 @@ func present(view: Dictionary) -> void:
 	body_label.text = ""
 	_reflow_text()
 	_rebuild_choices(view.get("choices", []))
-	hint_label.text = "选择一项" if _has_choices else "点击继续"
 	set_process(true)
+	queue_redraw()
 
 
 func reveal_all() -> void:
@@ -131,12 +150,42 @@ func is_auto() -> bool:
 
 
 func set_portrait(portrait: bool) -> void:
+	_portrait = portrait
 	body_label.add_theme_font_size_override("font_size", 22 if portrait else 24)
-	stage_label.add_theme_font_size_override("font_size", 15 if portrait else 16)
 	speaker_label.add_theme_font_size_override("font_size", 20 if portrait else 22)
 	for child in controls.get_children():
 		if child is Button:
-			(child as Button).custom_minimum_size.y = 44 if portrait else 40
+			(child as Button).custom_minimum_size.y = 34 if portrait else 32
+			(child as Button).add_theme_font_size_override("font_size", 15 if portrait else 16)
+
+
+func preferred_height(portrait: bool) -> float:
+	var font_size := 22 if portrait else 24
+	var width := maxf(80.0, size.x - 68.0)
+	var wrapped := AdvTheme.wrap_cjk(_full_text, AdvTheme.ensure_font(), font_size, width)
+	var lines := maxi(2, wrapped.split("\n").size())
+	var line_h := float(font_size) + 11.0
+	var h := 28.0 + float(lines) * line_h + FOOTER + 12.0
+	if name_plate.visible:
+		h += 36.0
+	if stage_label.visible:
+		h += 22.0
+	if choice_box.visible:
+		h += float(choice_box.get_child_count()) * 52.0 + 8.0
+	return h
+
+
+func reflow() -> void:
+	_reflow_text()
+
+
+func _quiet_button(text: String, cb: Callable) -> Button:
+	var b := AdvTheme.button(text, cb, true)
+	b.add_theme_font_size_override("font_size", 16)
+	b.add_theme_color_override("font_color", Color(0.90, 0.84, 0.72, 1.0))
+	b.add_theme_color_override("font_hover_color", AdvTheme.GOLD_SOFT)
+	b.custom_minimum_size = Vector2(0, 32)
+	return b
 
 
 func _process(delta: float) -> void:
@@ -163,18 +212,18 @@ func _rebuild_choices(choices: Array) -> void:
 		b.focus_mode = Control.FOCUS_NONE
 		b.custom_minimum_size = Vector2(0, 46)
 		b.add_theme_font_override("font", AdvTheme.ensure_font())
-		b.add_theme_font_size_override("font_size", 20)
+		b.add_theme_font_size_override("font_size", 18)
 		b.add_theme_color_override("font_color", AdvTheme.PAPER)
 		var st := StyleBoxFlat.new()
-		st.bg_color = AdvTheme.CHOICE
-		st.border_color = Color(0.77, 0.63, 0.36, 0.45)
+		st.bg_color = Color(0.12, 0.13, 0.16, 0.92)
+		st.border_color = Color(0.72, 0.58, 0.34, 0.4)
 		st.set_border_width_all(1)
 		st.content_margin_left = 14
 		st.content_margin_right = 14
 		st.content_margin_top = 8
 		st.content_margin_bottom = 8
 		var hv := st.duplicate()
-		hv.bg_color = AdvTheme.CHOICE_HOVER
+		hv.bg_color = Color(0.20, 0.16, 0.12, 0.95)
 		b.add_theme_stylebox_override("normal", st)
 		b.add_theme_stylebox_override("hover", hv)
 		b.add_theme_stylebox_override("pressed", hv)

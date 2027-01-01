@@ -1,5 +1,5 @@
 extends Node
-## Boot the ADV shell: title, then the placeholder reading demo.
+## Boot 出云尼子: title, then the opening scene.
 
 const LANDSCAPE := Vector2i(1280, 720)
 const PORTRAIT := Vector2i(720, 1280)
@@ -82,6 +82,8 @@ func _show_title() -> void:
 	stage.visible = false
 	title.visible = true
 	title.set_background(Game.pack.background_path("title") if Game.pack != null else "")
+	if Game.pack != null:
+		title.set_scene_title(Game.pack.title)
 	title.set_portrait(root_ui.size.y > root_ui.size.x)
 
 
@@ -104,13 +106,13 @@ func _smoke() -> void:
 	await get_tree().process_frame
 	await get_tree().process_frame
 	var guard := 0
-	while Game.runner.active and guard < 40:
+	while Game.runner.active and guard < 240:
 		guard += 1
 		if stage.dialogue.is_revealing():
 			stage.dialogue.reveal_all()
 		await get_tree().process_frame
-		if not _sprite_sits_above_box():
-			push_error("SMOKE FAILED: sprite cropped or tucked behind the dialogue box")
+		if not _sprite_seated_on_box():
+			push_error("SMOKE FAILED: sprite cropped, floating, or tucked behind the dialogue box")
 			get_tree().quit(1)
 			return
 		var choices: Array = Game.runner.view().get("choices", [])
@@ -119,11 +121,15 @@ func _smoke() -> void:
 		else:
 			Game.runner.advance()
 		await get_tree().process_frame
+	if Game.runner.active:
+		push_error("SMOKE FAILED: scene did not finish")
+		get_tree().quit(1)
+		return
 	print("SMOKE OK")
 	get_tree().quit(0)
 
 
-func _sprite_sits_above_box() -> bool:
+func _sprite_seated_on_box() -> bool:
 	if stage == null or not stage.visible:
 		return true
 	var rect := stage.characters.sprite_rect()
@@ -131,8 +137,13 @@ func _sprite_sits_above_box() -> bool:
 		return true
 	if not stage.dialogue.visible:
 		return true
-	# Delivered canvases stay complete and sit in air above the dialogue chrome.
-	return rect.position.y >= -0.5 and rect.end.y <= stage.dialogue.position.y + 0.5
+	var box_top := stage.dialogue.position.y
+	var whole := rect.position.y >= -1.0 and rect.position.x >= -1.0
+	if stage.characters.is_full_body():
+		# Full figures keep the canvas intact; visible feet stand on the box.
+		return whole and rect.end.y >= box_top - 2.0 and rect.end.y <= box_top + rect.size.y * 0.08
+	var seated := absf(rect.end.y - box_top) <= 2.5
+	return whole and seated
 
 
 func _run_capture() -> void:
@@ -144,38 +155,55 @@ func _run_capture() -> void:
 	stage.dialogue.reveal_all()
 	await _wait_frames(4)
 	await _save_shot("play-narration")
-	# First sprite beat: C06 bust, full canvas above the box.
-	if stage.dialogue.is_revealing():
-		stage.dialogue.reveal_all()
-	if Game.runner.active:
-		Game.runner.advance()
-	await _wait_frames(6)
+	# Advance V01_S01 until 尼子经久 is on stage.
+	var guard := 0
+	while Game.runner.active and guard < 80:
+		guard += 1
+		var sprite := str(Game.runner.view().get("sprite", ""))
+		if sprite.begins_with("SPR_C06"):
+			break
+		if stage.dialogue.is_revealing():
+			stage.dialogue.reveal_all()
+		var choices: Array = Game.runner.view().get("choices", [])
+		if choices.size() > 0:
+			Game.runner.choose(0)
+		else:
+			Game.runner.advance()
+		await _wait_frames(2)
 	stage.dialogue.reveal_all()
 	await _wait_frames(4)
 	await _save_shot("play-bust")
-	# C04 bust, then the complete C05 canvas.
-	if stage.dialogue.is_revealing():
-		stage.dialogue.reveal_all()
-	if Game.runner.active:
-		Game.runner.advance()
-	await _wait_frames(4)
-	if stage.dialogue.is_revealing():
-		stage.dialogue.reveal_all()
-	if Game.runner.active:
-		Game.runner.advance()
+	# Same delivered sheets, with lines from the imported samples.
+	_show_sample_beat(
+		"阿萤",
+		"津口比腊月听说的时候更闹腾了。东边全是运石的驳船，西边排着往京都去的骡车，港役的木棚就搭在石阶头。",
+		"res://assets/sprites/C04_ohotaru__F02__P01__E01__r01.png"
+	)
 	await _wait_frames(6)
 	stage.dialogue.reveal_all()
 	await _wait_frames(4)
 	await _save_shot("play-hotaru")
-	if stage.dialogue.is_revealing():
-		stage.dialogue.reveal_all()
-	if Game.runner.active and Game.runner.view().get("choices", []).is_empty():
-		Game.runner.advance()
+	_show_sample_beat(
+		"阿穗",
+		"我这就叫短工把茶箱与麻绳抬上船去。油布篷得盖得紧实些，傍晚的江潮重，别让春茶受了湿。",
+		"res://assets/sprites/C05_oho__F01__P01__E01__r01.png"
+	)
 	await _wait_frames(6)
 	stage.dialogue.reveal_all()
 	await _wait_frames(4)
 	await _save_shot("play-full")
 	get_tree().quit(0)
+
+
+func _show_sample_beat(speaker: String, text: String, sprite_path: String) -> void:
+	stage.characters.show_sprite(sprite_path)
+	stage.dialogue.present({
+		"presentation": "spoken",
+		"speaker_name": speaker,
+		"text": text,
+		"choices": [],
+	})
+	stage._layout()
 
 
 func _save_shot(name: String) -> void:

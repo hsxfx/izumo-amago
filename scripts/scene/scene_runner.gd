@@ -1,7 +1,6 @@
 class_name SceneRunner
 extends RefCounted
-## Walks a linear ADV node graph. UI reads view() and calls advance() / choose().
-## Presentation stays outside this runner.
+## Walks a linear ADV node graph, including choices and flag branches.
 
 signal node_changed(view: Dictionary)
 signal ended(reason: String)
@@ -11,6 +10,8 @@ var node: Dictionary = {}
 var node_id := ""
 var active := false
 var history: Array = []
+var flags: Dictionary = {}
+var _held_sprite := ""
 
 
 func _init(p_pack: ScriptPack = null) -> void:
@@ -19,6 +20,8 @@ func _init(p_pack: ScriptPack = null) -> void:
 
 func start(start_id: String = "") -> void:
 	history.clear()
+	flags.clear()
+	_held_sprite = ""
 	active = true
 	var nid := start_id if start_id != "" else (pack.start_id if pack != null else "")
 	_enter(nid)
@@ -43,16 +46,21 @@ func view() -> Dictionary:
 			"next": str(ch.get("next", "")),
 			"enabled": true,
 		})
+	var sprite := str(node.get("sprite", ""))
+	if sprite == "" and node.get("sprite_ids", null) == null:
+		sprite = _held_sprite
+	var speaker_name := str(node.get("speaker_name", ""))
+	if speaker_name == "" or speaker_name == "null":
+		speaker_name = pack.speaker_name(speaker)
 	return {
 		"id": node_id,
 		"presentation": presentation,
 		"speaker": speaker,
-		"speaker_name": pack.speaker_name(speaker),
+		"speaker_name": speaker_name if presentation == "spoken" else "",
 		"text": str(node.get("text", "")),
 		"stage": str(node.get("stage", "")),
 		"background": str(node.get("background", "")),
-		"sprite": str(node.get("sprite", "")),
-		"sprite_caption": str(node.get("sprite_caption", "")),
+		"sprite": sprite,
 		"choices": choices,
 		"placeholder": pack.placeholder,
 	}
@@ -64,7 +72,7 @@ func advance() -> void:
 	if not node.get("choices", []).is_empty():
 		return
 	var nxt := str(node.get("next", ""))
-	if nxt == "":
+	if nxt == "" or nxt == "null":
 		_finish("chapter_end")
 		return
 	_enter(nxt)
@@ -76,15 +84,17 @@ func choose(index: int) -> void:
 	var raw: Array = node.get("choices", [])
 	if index < 0 or index >= raw.size():
 		return
-	var nxt := str(raw[index].get("next", ""))
-	if nxt == "":
+	var chosen: Dictionary = raw[index]
+	_apply_effects(chosen.get("effects", {}))
+	var nxt := str(chosen.get("next", ""))
+	if nxt == "" or nxt == "null":
 		_finish("returned")
 		return
 	_enter(nxt)
 
 
 func _enter(nid: String) -> void:
-	if pack == null or nid == "":
+	if pack == null or nid == "" or nid == "null":
 		_finish("chapter_end")
 		return
 	var n := pack.node(nid)
@@ -92,8 +102,16 @@ func _enter(nid: String) -> void:
 		push_warning("Missing ADV node %s" % nid)
 		_finish("missing_node")
 		return
+	if str(n.get("type", "")) == "branch":
+		_enter(_resolve_branch(n))
+		return
 	node_id = nid
 	node = n
+	var sprite := str(n.get("sprite", ""))
+	if n.has("sprite_ids"):
+		_held_sprite = sprite
+	elif sprite != "":
+		_held_sprite = sprite
 	var v := view()
 	history.append({
 		"id": node_id,
@@ -103,6 +121,27 @@ func _enter(nid: String) -> void:
 		"presentation": v.presentation,
 	})
 	node_changed.emit(v)
+
+
+func _resolve_branch(n: Dictionary) -> String:
+	var branch: Dictionary = n.get("branch", {})
+	var flag := str(branch.get("flag", ""))
+	var cases: Dictionary = branch.get("cases", {})
+	var value := str(flags.get(flag, ""))
+	if cases.has(value):
+		return str(cases[value])
+	return str(branch.get("default", ""))
+
+
+func _apply_effects(effects: Variant) -> void:
+	if typeof(effects) != TYPE_DICTIONARY:
+		return
+	var data: Dictionary = effects
+	var set_flags: Variant = data.get("set_flags", {})
+	if typeof(set_flags) != TYPE_DICTIONARY:
+		return
+	for key in set_flags.keys():
+		flags[str(key)] = set_flags[key]
 
 
 func _finish(reason: String) -> void:

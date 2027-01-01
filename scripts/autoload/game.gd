@@ -1,8 +1,7 @@
 extends Node
-## Boot state for the ADV shell. Loads the placeholder pack until a later worker
-## drops in the real 出云尼子 script.
+## Boot state for 出云尼子. Opens on the first delivered scene, V01_S01.
 
-const PACK_PATH := "res://content/shell_demo.json"
+const PACK_PATH := "res://content/V01_S01.json"
 
 var pack: ScriptPack
 var runner: SceneRunner

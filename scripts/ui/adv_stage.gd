@@ -29,7 +29,7 @@ func _init() -> void:
 	history_panel.add_child(history_label)
 	add_child(history_panel)
 	help_panel = _overlay_panel()
-	var help := AdvTheme.label("点击或按空格：先显示全文，再进入下一句。\n自动：全文出现后稍候前进。\n跳过：快进到选择或结束。\n隐藏：收起对话框，再点一次恢复。\n回看：查看已经读过的句子。\n立绘按交付画布完整显示，底边若原本就被裁切，壳也不会再裁一次。", 18, AdvTheme.PAPER, true)
+	var help := AdvTheme.label("点击或按空格：先显示全文，再进入下一句。\n自动：全文出现后稍候前进。\n跳过：快进到选择或结束。\n隐藏：收起对话框，再点一次恢复。\n回看：查看已经读过的句子。", 18, AdvTheme.PAPER, true)
 	help_panel.add_child(help)
 	add_child(help_panel)
 	history_panel.visible = false
@@ -77,8 +77,7 @@ func _on_node(view: Dictionary) -> void:
 	backdrop.show_path(bg_slot, bg_path)
 	var sprite_slot := str(view.get("sprite", ""))
 	var sprite_path := Game.pack.sprite_path(sprite_slot) if Game.pack != null else ""
-	var caption := str(view.get("sprite_caption", ""))
-	characters.show_sprite(sprite_path, caption)
+	characters.show_sprite(sprite_path)
 	dialogue.present(view)
 	_layout()
 
@@ -166,17 +165,16 @@ func _layout() -> void:
 	_safe = _safe_rect()
 	var portrait := size.y > size.x
 	dialogue.set_portrait(portrait)
-	var box_h := 248.0 if portrait else 214.0
-	if dialogue.choice_box.visible:
-		box_h += 108.0
-	if dialogue.stage_label.visible:
-		box_h += 28.0
-	if dialogue.name_plate.visible:
-		box_h += 12.0
-	box_h = minf(box_h, size.y * 0.46)
-	var side := 12.0 if portrait else 28.0
-	dialogue.position = Vector2(_safe.position.x + side, _safe.position.y + _safe.size.y - box_h - 10.0)
+	var side := 16.0 if portrait else 36.0
+	dialogue.size = Vector2(_safe.size.x - side * 2.0, 180.0)
+	dialogue.reflow()
+	var box_h := dialogue.preferred_height(portrait)
+	var min_h := 188.0 if portrait else 168.0
+	var max_h := size.y * (0.56 if portrait else 0.48)
+	box_h = clampf(box_h, min_h, max_h)
+	dialogue.position = Vector2(_safe.position.x + side, _safe.position.y + _safe.size.y - box_h - 12.0)
 	dialogue.size = Vector2(_safe.size.x - side * 2.0, box_h)
+	dialogue.reflow()
 	characters.set_safe_and_box(_safe, dialogue.position.y)
 	for panel in [history_panel, help_panel]:
 		panel.position = Vector2(_safe.position.x + side, _safe.position.y + 16.0)
