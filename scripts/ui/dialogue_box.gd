@@ -33,6 +33,8 @@ var _has_choices := false
 var _portrait := false
 var _laid_width := 0.0
 var _choice_rows: Array = []
+var _meta_press := false
+var glossary_from_hover := false
 
 const FOOTER := 82.0
 const TEXT_GAP := 20.0
@@ -48,6 +50,7 @@ func _init() -> void:
 	col.offset_top = 26
 	col.offset_bottom = -FOOTER
 	col.add_theme_constant_override("separation", 12)
+	col.mouse_filter = Control.MOUSE_FILTER_PASS
 	add_child(col)
 
 	name_plate = PanelContainer.new()
@@ -64,7 +67,9 @@ func _init() -> void:
 	name_style.content_margin_bottom = 7
 	name_plate.add_theme_stylebox_override("panel", name_style)
 	name_plate.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
+	name_plate.mouse_filter = Control.MOUSE_FILTER_PASS
 	speaker_label = AdvTheme.label("", 24, AdvTheme.GOLD_SOFT, false, true)
+	speaker_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	name_plate.add_child(speaker_label)
 	col.add_child(name_plate)
 
@@ -75,6 +80,7 @@ func _init() -> void:
 	body.autowrap_mode = TextServer.AUTOWRAP_OFF
 	body.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	body.mouse_filter = Control.MOUSE_FILTER_STOP
+	body.gui_input.connect(_on_body_gui_input)
 	body.add_theme_font_override("normal_font", AdvTheme.ensure_serif())
 	body.add_theme_font_override("bold_font", AdvTheme.ensure_bold())
 	body.add_theme_font_size_override("normal_font_size", 24)
@@ -88,9 +94,11 @@ func _init() -> void:
 
 	choice_box = VBoxContainer.new()
 	choice_box.add_theme_constant_override("separation", 8)
+	choice_box.mouse_filter = Control.MOUSE_FILTER_PASS
 	col.add_child(choice_box)
 
 	page_label = AdvTheme.label("", 16, AdvTheme.GOLD_SOFT, false, true)
+	page_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	page_label.set_anchors_preset(Control.PRESET_BOTTOM_LEFT)
 	page_label.offset_left = 34
 	page_label.offset_top = -58
@@ -102,11 +110,11 @@ func _init() -> void:
 	controls.set_anchors_preset(Control.PRESET_BOTTOM_WIDE)
 	controls.offset_left = 148
 	controls.offset_right = -28
-	controls.offset_top = -64
-	controls.offset_bottom = -20
+	controls.offset_top = -68
+	controls.offset_bottom = -18
 	controls.add_theme_constant_override("separation", 6)
 	controls.alignment = BoxContainer.ALIGNMENT_END
-	controls.mouse_filter = Control.MOUSE_FILTER_STOP
+	controls.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(controls)
 	speed_btn = _quiet_button("语速中", _cycle_speed)
 	controls.add_child(speed_btn)
@@ -218,8 +226,9 @@ func set_portrait(portrait: bool) -> void:
 	_apply_type_style()
 	for child in controls.get_children():
 		if child is Button:
-			(child as Button).custom_minimum_size.y = 36 if portrait else 34
-			(child as Button).add_theme_font_size_override("font_size", 14 if portrait else 16)
+			var btn := child as Button
+			btn.custom_minimum_size = Vector2(72 if portrait else 68, 44 if portrait else 40)
+			btn.add_theme_font_size_override("font_size", 15 if portrait else 16)
 	speaker_label.add_theme_font_size_override("font_size", 22 if portrait else 24)
 	page_label.add_theme_font_size_override("font_size", 15 if portrait else 16)
 	_refresh_speed_label()
@@ -363,7 +372,8 @@ func _quiet_button(text: String, cb: Callable) -> Button:
 	b.add_theme_color_override("font_color", Color(0.93, 0.88, 0.76, 1.0))
 	b.add_theme_color_override("font_hover_color", Color(1.0, 0.94, 0.78, 1.0))
 	b.add_theme_color_override("font_pressed_color", AdvTheme.GOLD_SOFT)
-	b.custom_minimum_size = Vector2(58, 34)
+	b.mouse_filter = Control.MOUSE_FILTER_STOP
+	b.custom_minimum_size = Vector2(68, 40)
 	var normal := StyleBoxFlat.new()
 	normal.bg_color = Color(0.14, 0.11, 0.09, 0.96)
 	normal.border_color = Color(0.70, 0.56, 0.32, 0.78)
@@ -445,7 +455,8 @@ func _rebuild_choices(choices: Array) -> void:
 		var b := Button.new()
 		b.text = str(ch.get("text", "..."))
 		b.focus_mode = Control.FOCUS_NONE
-		b.custom_minimum_size = Vector2(0, 52)
+		b.mouse_filter = Control.MOUSE_FILTER_STOP
+		b.custom_minimum_size = Vector2(0, 56 if _portrait else 52)
 		b.add_theme_font_override("font", AdvTheme.ensure_font())
 		b.add_theme_font_size_override("font_size", 18)
 		b.add_theme_color_override("font_color", AdvTheme.PAPER)
@@ -513,16 +524,41 @@ func _refresh_speed_label() -> void:
 
 
 func _on_meta(meta: Variant) -> void:
+	_meta_press = true
+	glossary_from_hover = false
 	glossary_requested.emit(str(meta), get_global_mouse_position())
 
 
 func _on_meta_hover(meta: Variant) -> void:
+	glossary_from_hover = true
 	glossary_requested.emit(str(meta), get_global_mouse_position())
+
+
+func _on_body_gui_input(event: InputEvent) -> void:
+	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
+		if event.pressed:
+			_meta_press = false
+		else:
+			# meta_clicked is emitted from RichTextLabel.gui_input on release.
+			# The gui_input signal runs first; accepting the event here would skip
+			# that handler, so a term click would advance instead of opening the note.
+			call_deferred("_finish_body_press")
+
+
+func _finish_body_press() -> void:
+	if _meta_press:
+		_meta_press = false
+		return
+	_request_advance()
 
 
 func _on_gui_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
-		if _has_choices and not _revealing and not has_more_pages():
-			return
-		advance_requested.emit()
+		_request_advance()
 		accept_event()
+
+
+func _request_advance() -> void:
+	if _has_choices and not _revealing and not has_more_pages():
+		return
+	advance_requested.emit()

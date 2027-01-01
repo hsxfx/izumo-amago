@@ -35,6 +35,7 @@ func _init() -> void:
 	add_theme_stylebox_override("panel", style)
 	var col := VBoxContainer.new()
 	col.add_theme_constant_override("separation", 8)
+	col.mouse_filter = Control.MOUSE_FILTER_PASS
 	add_child(col)
 	_kind = AdvTheme.label("", 14, AdvTheme.VERMILLION, false, true)
 	_term = AdvTheme.label("", 26, AdvTheme.GOLD_SOFT, true, true)
@@ -45,6 +46,7 @@ func _init() -> void:
 	for label in [_kind, _term, _body, _voice]:
 		label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		label.size_flags_vertical = Control.SIZE_SHRINK_BEGIN
+		label.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	col.add_child(_kind)
 	col.add_child(_term)
 	col.add_child(_body)

@@ -15,10 +15,13 @@ var _ui_hidden := false
 var _skip := false
 var _auto_wait := 0.0
 var _safe := Rect2()
+var _glossary_preview := false
 
 
 func _init() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	mouse_filter = Control.MOUSE_FILTER_STOP
+	gui_input.connect(_on_stage_gui_input)
 	backdrop = AdvBackdrop.new()
 	add_child(backdrop)
 	characters = CharacterLayer.new()
@@ -29,10 +32,12 @@ func _init() -> void:
 	add_child(glossary_popup)
 	history_panel = _overlay_panel()
 	history_label = AdvTheme.label("", 18, AdvTheme.PAPER, true)
+	history_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	history_panel.add_child(history_label)
 	add_child(history_panel)
 	help_panel = _overlay_panel()
 	var help := AdvTheme.label("点击或按空格：先显示全文，再进入下一句。\n标出的词可以点开或悬停查看。词条开在对话框上方。\n语速：在慢、中、快之间切换出字速度。\n自动：全文出现后稍候前进。\n跳过：快进到选择或结束。\n隐藏：收起对话框，再点一次恢复。\n回看：查看已经读过的句子。", 18, AdvTheme.PAPER, true)
+	help.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	help_panel.add_child(help)
 	add_child(help_panel)
 	history_panel.visible = false
@@ -105,13 +110,21 @@ func _on_ended(reason: String) -> void:
 
 
 func _open_glossary(entry_id: String, anchor: Vector2) -> void:
+	# A hover preview must not replace a note the player opened by clicking a term.
+	if glossary_popup.visible and dialogue.glossary_from_hover and not _glossary_preview:
+		return
+	_glossary_preview = dialogue.glossary_from_hover
 	glossary_popup.open_entry(entry_id, anchor, Rect2(Vector2.ZERO, size), Rect2(dialogue.position, dialogue.size))
 
 
 func _on_advance() -> void:
 	if glossary_popup.visible:
+		var preview := _glossary_preview
 		glossary_popup.visible = false
-		return
+		_glossary_preview = false
+		# Hover may open a note. The next click still advances.
+		if not preview:
+			return
 	if history_panel.visible:
 		history_panel.visible = false
 		return
@@ -126,6 +139,8 @@ func _on_advance() -> void:
 		return
 	if dialogue.advance_page():
 		_layout()
+		return
+	if Game.runner != null and not Game.runner.view().get("choices", []).is_empty():
 		return
 	if AudioDirector != null:
 		AudioDirector.play_ui("click")
@@ -188,6 +203,14 @@ func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("ui_accept"):
 		_on_advance()
 		get_viewport().set_input_as_handled()
+
+
+func _on_stage_gui_input(event: InputEvent) -> void:
+	if not visible:
+		return
+	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+		_on_advance()
+		accept_event()
 
 
 func _layout() -> void:
